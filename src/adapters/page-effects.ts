@@ -26,6 +26,9 @@ const snapshotOldPage = (spread: HTMLElement, zIndex: number): HTMLElement => {
   const c = spread.cloneNode(true) as HTMLElement;
   c.removeAttribute('id');
   c.querySelectorAll('[id]').forEach(n => (n as HTMLElement).removeAttribute('id'));
+  // Names must go too: a cloned radio/checkbox in the same name group would
+  // uncheck the live original the moment the clone lands in the document.
+  c.querySelectorAll('input,select,textarea,button').forEach(n => (n as HTMLElement).removeAttribute('name'));
   c.dataset.pageEffectClone = '1';
   Object.assign(c.style, {
     position: 'absolute',
@@ -111,7 +114,15 @@ export function initPageEffects(): (() => void) | undefined {
     return row ? (phase === 'out' ? row.out : row.inn) : null;
   };
 
+  // Instant page jump. turnToNextPage/turnToPrevPage skip the flip
+  // animation entirely; flipPrev with flippingTime=0 silently no-ops on the
+  // first call (the old code's "Previous does nothing" bug).
   const jump = (dir: number) => {
+    const f = flip as any;
+    if (typeof f.turnToNextPage === 'function' && typeof f.turnToPrevPage === 'function') {
+      if (dir > 0) f.turnToNextPage(); else f.turnToPrevPage();
+      return;
+    }
     settings.flippingTime = 0;
     try {
       if (dir > 0) origNext('top'); else origPrev('top');
@@ -147,33 +158,36 @@ export function initPageEffects(): (() => void) | undefined {
       }
       const out = keyframes(effect, d, 'out');
       const inn = keyframes(effect, d, 'in');
-      // Snapshot the old page and keep it covering the book while the instant
-      // jump rebuilds the DOM underneath, so no half-built page can flash.
-      // 'cover' wants the old page *under* the sliding new one instead.
-      clone = snapshotOldPage(spread, effect === 'cover' ? 0 : 2);
-      if (effect === 'cover') { spread.style.position = 'relative'; spread.style.zIndex = '1'; }
+      // Snapshot the old page as an opaque overlay clone. It covers the
+      // instant jump and the target-page render, so no half-built page or
+      // blank frame can flash. The real spread is NEVER hidden: the clone
+      // sits exactly on top of it, and keeping it visible means a focused
+      // field is not disturbed by a visibility toggle.
+      clone = snapshotOldPage(spread, 2);
       const target = flip.getCurrentPageIndex() + d;
       jump(dir);
-      spread.style.visibility = 'hidden';
       await waitForPage(target);
-      // 3D effects fold the old page away first, then rotate the new one in;
-      // everything else runs exit and entrance together.
+      // 3D effects fold the old page away first; the new page starts
+      // rotating in 50ms before the old one is fully edge-on, so one of
+      // them is always visible through the handover. Everything else runs
+      // exit and entrance together. 'cover' pulls the spread above the
+      // clone now: the entrance starts offscreen (backwards fill), so the
+      // swap is invisible and the new page slides over the old.
       const sequential = effect === '3d-flip' || effect === 'cube';
+      if (effect === 'cover') { spread.style.position = 'relative'; spread.style.zIndex = '3'; }
       const outAnim = out && clone ? clone.animate(out, {duration: D_OUT, easing: 'ease-in', fill: 'forwards'}) : null;
-      if (sequential && outAnim) await outAnim.finished;
-      spread.style.visibility = '';
-      const inAnim = inn ? spread.animate(inn, {duration: D_IN, easing: 'ease-out', fill: 'forwards'}) : null;
-      if (!sequential && outAnim) await outAnim.finished;
-      if (inAnim) await inAnim.finished;
+      const inAnim = inn ? spread.animate(inn, {duration: D_IN, easing: 'ease-out', delay: sequential ? D_OUT - 50 : 0, fill: 'backwards'}) : null;
+      if (outAnim) await outAnim.finished.catch(() => {});
+      if (inAnim) await inAnim.finished.catch(() => {});
     } catch {
       /* a cancelled animation (fast repeated turns) is fine */
     } finally {
       animating = false;
       clone?.remove();
-      spread.style.visibility = '';
       spread.style.position = prevPos;
       spread.style.zIndex = prevZ;
       spread.getAnimations().forEach(a => a.cancel());
+      maybeRefocus();
     }
   };
 
@@ -191,6 +205,32 @@ export function initPageEffects(): (() => void) | undefined {
       await new Promise(r => requestAnimationFrame(r));
     }
   };
+
+  // Focus continuity across turns. PageFlip blurs a focused answer field on
+  // every page change (it happens with the plain curl too), and a cancelled
+  // swipe does the same even though the page never changed. Track the last
+  // field that had focus; when it lost focus during a turn and its page is
+  // the one on screen again (turn-back, cancelled swipe), give focus back.
+  let lastField: HTMLElement | null = null;
+  let focusLostInTurn = false;
+  spread.addEventListener('focusin', e => { lastField = e.target as HTMLElement; focusLostInTurn = false; });
+  spread.addEventListener('focusout', e => {
+    if (e.target === lastField && (animating || flip.getState() !== 'read')) focusLostInTurn = true;
+  });
+  const maybeRefocus = () => setTimeout(() => {
+    if (!focusLostInTurn || !lastField || !lastField.isConnected) return;
+    const ae = document.activeElement;
+    if (ae && ae !== document.body) return;
+    const cur = document.querySelectorAll('#spread .page')[flip.getCurrentPageIndex()];
+    // Keep the flag until the field's page is back on screen (turn-back) or
+    // the user focuses something else (focusin clears it).
+    if (cur?.contains(lastField)) {
+      lastField.focus({preventScroll: true});
+      focusLostInTurn = false;
+    }
+  }, 0);
+  flip.on('flip', maybeRefocus);
+  flip.on('changeState', (e: any) => { if (e.data === 'read') maybeRefocus(); });
 
   const applyMode = () => {
     const effect = getPageEffect();
