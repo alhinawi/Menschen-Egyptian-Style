@@ -2,6 +2,7 @@
 // Native React components own content, controls and exercise state.
 import type {ExerciseRuntime, LessonDispose, LessonInitializer, PersistenceRuntime} from '../types/runtime';
 import {initReaderLayout} from './reader-layout';
+import {initPageEffects} from './page-effects';
 
 type ListenerRecord = [EventTarget, string, EventListenerOrEventListenerObject | null, boolean | AddEventListenerOptions | undefined];
 
@@ -38,6 +39,9 @@ export function mountLesson(initializers: LessonInitializer[]): LessonDispose {
     // has published its flip globals; no-ops on standalone viewers.
     const layoutDispose = initReaderLayout();
     if (layoutDispose) disposers.push(layoutDispose);
+    // Page-turn effect chooser (Settings); no-op on standalone viewers.
+    const effectsDispose = initPageEffects();
+    if (effectsDispose) disposers.push(effectsDispose);
   } finally {
     EventTarget.prototype.addEventListener = originalAdd;
     window.setTimeout = originalTimeout;
