@@ -211,13 +211,23 @@ export function initPageEffects(): (() => void) | undefined {
   // swipe does the same even though the page never changed. Track the last
   // field that had focus; when it lost focus during a turn and its page is
   // the one on screen again (turn-back, cancelled swipe), give focus back.
+  // The refocus waits until the turn has fully ended AND the page image is
+  // laid out, so it never races the rebuild.
   let lastField: HTMLElement | null = null;
   let focusLostInTurn = false;
   spread.addEventListener('focusin', e => { lastField = e.target as HTMLElement; focusLostInTurn = false; });
   spread.addEventListener('focusout', e => {
     if (e.target === lastField && (animating || flip.getState() !== 'read')) focusLostInTurn = true;
   });
-  const maybeRefocus = () => setTimeout(() => {
+  const maybeRefocus = () => { void (async () => {
+    for (let i = 0; i < 30; i++) {
+      if (!animating && flip.getState() === 'read') {
+        const img = [...spread.querySelectorAll<HTMLImageElement>('img')]
+          .find(im => im.getBoundingClientRect().height > 40);
+        if (img) break;
+      }
+      await new Promise(r => requestAnimationFrame(r));
+    }
     if (!focusLostInTurn || !lastField || !lastField.isConnected) return;
     const ae = document.activeElement;
     if (ae && ae !== document.body) return;
@@ -228,7 +238,7 @@ export function initPageEffects(): (() => void) | undefined {
       lastField.focus({preventScroll: true});
       focusLostInTurn = false;
     }
-  }, 0);
+  })(); };
   flip.on('flip', maybeRefocus);
   flip.on('changeState', (e: any) => { if (e.data === 'read') maybeRefocus(); });
 
