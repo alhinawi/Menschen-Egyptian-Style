@@ -14,6 +14,33 @@ type EffectName =
 const STORAGE_KEY = 'menschen-page-effect';
 const D_OUT = 130, D_IN = 180;
 
+// Zoom chrome (− / % / + / Fit) in the reader header. Removed at Hinawi's
+// request on 2026-11-28 (pinch/double-tap only, like Netzwerky). Flip this
+// to true to bring the controls back; nothing else needs to change.
+export const SHOW_ZOOM_CHROME = false;
+
+// Clone the spread as an absolutely-positioned overlay of the old page, in
+// the same offsetParent so its box (including the inline zoom) matches the
+// spread exactly.
+const snapshotOldPage = (spread: HTMLElement, zIndex: number): HTMLElement => {
+  const c = spread.cloneNode(true) as HTMLElement;
+  c.removeAttribute('id');
+  c.querySelectorAll('[id]').forEach(n => (n as HTMLElement).removeAttribute('id'));
+  c.dataset.pageEffectClone = '1';
+  Object.assign(c.style, {
+    position: 'absolute',
+    left: `${spread.offsetLeft}px`,
+    top: `${spread.offsetTop}px`,
+    width: `${spread.offsetWidth}px`,
+    height: `${spread.offsetHeight}px`,
+    margin: '0',
+    pointerEvents: 'none',
+    zIndex: String(zIndex),
+  });
+  (spread.parentElement || document.body).appendChild(c);
+  return c;
+};
+
 const EFFECTS: Array<{name: EffectName; label: string}> = [
   {name: 'curl', label: 'قلبة ورقة قطري بظل (الورق الحقيقي)'},
   {name: 'slide-push', label: 'سحب للشمال'},
@@ -100,6 +127,8 @@ export function initPageEffects(): (() => void) | undefined {
       return;
     }
     animating = true;
+    let clone: HTMLElement | undefined;
+    const prevPos = spread.style.position, prevZ = spread.style.zIndex;
     try {
       if (matchMedia('(prefers-reduced-motion: reduce)').matches) { jump(dir); return; }
       const d = dir > 0 ? 1 : -1;
@@ -109,23 +138,57 @@ export function initPageEffects(): (() => void) | undefined {
         viewport.appendChild(veil);
         try {
           await veil.animate([{opacity: '0'}, {opacity: '1'}], {duration: D_OUT, easing: 'ease-in', fill: 'forwards'}).finished;
+          const t = flip.getCurrentPageIndex() + d;
           jump(dir);
+          await waitForPage(t);
           await veil.animate([{opacity: '1'}, {opacity: '0'}], {duration: D_IN, easing: 'ease-out', fill: 'forwards'}).finished;
         } finally { veil.remove(); }
         return;
       }
       const out = keyframes(effect, d, 'out');
-      if (out) await spread.animate(out, {duration: D_OUT, easing: 'ease-in', fill: 'forwards'}).finished;
-      jump(dir);
-      spread.getAnimations().forEach(a => a.cancel());
       const inn = keyframes(effect, d, 'in');
-      if (inn) await spread.animate(inn, {duration: D_IN, easing: 'ease-out', fill: 'forwards'}).finished;
-      spread.getAnimations().forEach(a => a.cancel());
+      // Snapshot the old page and keep it covering the book while the instant
+      // jump rebuilds the DOM underneath, so no half-built page can flash.
+      // 'cover' wants the old page *under* the sliding new one instead.
+      clone = snapshotOldPage(spread, effect === 'cover' ? 0 : 2);
+      if (effect === 'cover') { spread.style.position = 'relative'; spread.style.zIndex = '1'; }
+      const target = flip.getCurrentPageIndex() + d;
+      jump(dir);
+      spread.style.visibility = 'hidden';
+      await waitForPage(target);
+      // 3D effects fold the old page away first, then rotate the new one in;
+      // everything else runs exit and entrance together.
+      const sequential = effect === '3d-flip' || effect === 'cube';
+      const outAnim = out && clone ? clone.animate(out, {duration: D_OUT, easing: 'ease-in', fill: 'forwards'}) : null;
+      if (sequential && outAnim) await outAnim.finished;
+      spread.style.visibility = '';
+      const inAnim = inn ? spread.animate(inn, {duration: D_IN, easing: 'ease-out', fill: 'forwards'}) : null;
+      if (!sequential && outAnim) await outAnim.finished;
+      if (inAnim) await inAnim.finished;
     } catch {
       /* a cancelled animation (fast repeated turns) is fine */
     } finally {
       animating = false;
+      clone?.remove();
+      spread.style.visibility = '';
+      spread.style.position = prevPos;
+      spread.style.zIndex = prevZ;
       spread.getAnimations().forEach(a => a.cancel());
+    }
+  };
+
+  // PageFlip's instant jump rebuilds the current page's DOM over the next
+  // frame or two; wait until the target page index is live and a laid-out
+  // page image is back before uncovering the spread. Capped at ~400ms so a
+  // slow render can never stall navigation.
+  const waitForPage = async (target: number) => {
+    for (let i = 0; i < 24; i++) {
+      if (flip.getCurrentPageIndex() === target) {
+        const img = [...spread.querySelectorAll<HTMLImageElement>('img')]
+          .find(im => im.getBoundingClientRect().height > 40);
+        if (img) return;
+      }
+      await new Promise(r => requestAnimationFrame(r));
     }
   };
 
@@ -168,6 +231,34 @@ export function initPageEffects(): (() => void) | undefined {
   const list = EFFECTS.map(e =>
     `<label><input type="radio" name="pageEffect" value="${e.name}"> <span>${e.label}</span></label>`).join('');
   dialog.innerHTML = `<h2>تأثير قلب الصفحة</h2><form method="dialog">${list}<button class="done" value="done">تم</button></form>`;
+  // Zoom chrome restore path (see SHOW_ZOOM_CHROME at the top): re-show the
+  // kept-but-hidden #zoomValue span and re-add − / + / Fit around it, wired
+  // to the zoom API every book adapter publishes.
+  if (SHOW_ZOOM_CHROME) {
+    const w = window as any;
+    const zv = document.querySelector<HTMLElement>('#zoomValue');
+    const mkBtn = (id: string, label: string, text: string, onClick: () => void) => {
+      const b = document.createElement('button');
+      b.id = id;
+      b.type = 'button';
+      b.setAttribute('aria-label', label);
+      b.textContent = text;
+      b.addEventListener('click', onClick);
+      return b;
+    };
+    const minus = mkBtn('minus', 'Verkleinern', '−', () => w.menschenZoomBy?.(-0.2));
+    const plus = mkBtn('plus', 'Vergrößern', '+', () => w.menschenZoomBy?.(0.2));
+    const fitBtn = mkBtn('fit', 'Fit width', 'Fit', () => w.menschenFitZoom?.());
+    if (zv) {
+      zv.hidden = false;
+      zv.style.display = '';
+      zv.insertAdjacentElement('beforebegin', minus);
+      zv.insertAdjacentElement('afterend', fitBtn);
+      zv.insertAdjacentElement('afterend', plus);
+    } else {
+      [minus, plus, fitBtn].forEach(b => anchor.insertAdjacentElement('beforebegin', b));
+    }
+  }
   anchor.insertAdjacentElement('beforebegin', btn);
   document.body.appendChild(style);
   document.body.appendChild(dialog);
