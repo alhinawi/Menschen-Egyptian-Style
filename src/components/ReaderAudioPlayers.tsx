@@ -46,7 +46,7 @@ function Player({audio}:{audio:HTMLAudioElement}){
  return <section className="readerAudioPlayer" aria-label={label}>
   <div className="readerAudioHeading"><strong>{label}</strong><output aria-label="Playback time">{time(state.time)} / {time(duration)}</output></div>
   <div className="readerAudioTransport"><button type="button" disabled={!src} aria-label={state.paused?'Play '+label:'Pause '+label} onClick={()=>{if(audio.paused){document.querySelectorAll('audio').forEach(a=>{if(a!==audio)a.pause()});void audio.play()}else audio.pause()}}>{state.paused?'▶':'Ⅱ'}</button><input type="range" aria-label={'Seek '+label} min={0} max={duration||1} step={0.1} value={Math.min(state.time,duration||1)} disabled={!duration} onChange={e=>{audio.currentTime=Number(e.target.value);setState(s=>({...s,time:Number(e.target.value)}))}}/></div>
-  {transcript&&<div className="readerAudioTranscript">
+  {transcript&&transcript.lines.length>0&&<div className="readerAudioTranscript">
    <p className="readerAudioTranscriptHead">Transkription</p>
    <ol className="readerAudioTranscriptLines" ref={listRef}>{transcript.lines.map((line,i)=><li key={i} className={i===activeLine?'isSpoken':undefined} aria-current={i===activeLine?'true':undefined}>
     {line.sp&&<b className="readerAudioSpeaker">{line.sp}</b>}

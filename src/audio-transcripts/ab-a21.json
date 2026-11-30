@@ -1352,5 +1352,19 @@
         "ar": "بس كفاية كده دلوقتي!"
       }
     ]
+  },
+  "assets/ab-a21-cd1-track20.mp3": {
+    "cd": 1,
+    "track": 20,
+    "aufgabe": "3",
+    "source": "printed",
+    "lines": []
+  },
+  "assets/ab-a21-cd1-track24.mp3": {
+    "cd": 1,
+    "track": 24,
+    "aufgabe": "3",
+    "source": "printed",
+    "lines": []
   }
 }
