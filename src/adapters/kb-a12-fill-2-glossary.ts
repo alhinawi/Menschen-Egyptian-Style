@@ -910,7 +910,7 @@ Object.assign(window.MENSCHEN_WORDS,{
 'tablet':'تابلت',
 'tabletten/medikamente':'أقراص / أدوية',
 'tagung':'مؤتمر',
-'tante':'عمة أو خالة',
+'tante':'طنط / عمة أو خالة',
 'tatsạche':'حقيقة',
 'teister':'تايستر',
 'telefon-họtlaine':'خط ساخن تليفوني',
