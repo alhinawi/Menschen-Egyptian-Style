@@ -61,7 +61,7 @@ export function AudioMarkerButtons(){
    for(const t of tracks){
     const last=out[out.length-1];
     // Combine stacked tracks in the same column, never tracks across columns.
-    if(last&&t.y-last.tracks[last.tracks.length-1].y<46&&Math.abs(t.cx-last.tracks[last.tracks.length-1].cx)<80){last.tracks.push(t);continue}
+    if(last&&t.y-last.tracks[last.tracks.length-1].y<46&&Math.abs(t.cx-last.tracks[last.tracks.length-1].cx)<80&&Math.abs(t.cx-last.tracks[0].cx)<50){last.tracks.push(t);continue}
     // Pin the circle to its printed play marker (source button centre), so it
     // keeps the same anchor at every zoom level instead of the page margin.
     out.push({x:t.cx,y:t.y,tracks:[t]});
@@ -100,8 +100,22 @@ export function AudioMarkerButtons(){
      // invisible text glyphs. Never leave an unresolved overlap at the anchor.
      const x0=Math.min(Math.max(m.x,minX),Math.max(minX,maxX));
      const candidates=[{x:x0,y:m.y}];
+     // A printed marker sitting in the middle of the page (a right-hand column)
+     // keeps its circle beside its own printed exercise: try the small ink-free
+     // gap around the anchor before sliding to a page margin, so it cannot take
+     // the left-margin slot that belongs to a left-hand marker on the same row.
+     if(/\/ab4-6(?:\.html)?$/.test(location.pathname)&&m.tracks.every(t=>t.page==='45')&&x0-minX>60&&maxX-x0>60){
+      const near:{x:number;y:number;d:number}[]=[];
+      for(let dx=-28;dx<=28;dx+=4)for(let dy=-28;dy<=28;dy+=4)if(dx||dy)near.push({x:x0+dx,y:m.y+dy,d:Math.hypot(dx,dy)});
+      near.sort((a,b)=>a.d-b.d);candidates.push(...near);
+     }
      for(const x of [minX,maxX])for(let d=0;d<=220;d+=4)for(const dy of d?[d,-d]:[0])candidates.push({x,y:m.y+dy});
-     const safe=candidates.find(p=>p.y>=sy+58&&!blocked(p.x,p.y,placed));
+     const ownP45=/\/ab4-6(?:\.html)?$/.test(location.pathname)&&m.tracks.every(t=>t.page==='45'&&['29','30','31','32'].includes(t.track));
+     // On this tight two-column pair the visible faces may be close while
+     // the invisible 44px wrappers overlap. Keep both printed cues inside
+     // their own wrapper, with clear faces and neither cue in the other.
+     const faceClear=(x:number,y:number)=>[...obstacles,...placed.map(r=>({left:r.left+12,right:r.right-12,top:r.top+12,bottom:r.bottom-12}))].every(r=>x+10>=r.right||x+34<=r.left||y+10>=r.bottom||y+34<=r.top);
+     const safe=candidates.find(p=>p.y>=sy+58&&(ownP45?faceClear(p.x,p.y):!blocked(p.x,p.y,placed)));
      if(safe){m.x=safe.x;m.y=safe.y;placed.push({left:m.x-2,right:m.x+46,top:m.y-2,bottom:m.y+46});continue}
     }
     if(window.innerWidth>600&&unpanned>=minX&&unpanned<=maxX){
