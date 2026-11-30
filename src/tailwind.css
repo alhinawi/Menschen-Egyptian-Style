@@ -226,6 +226,11 @@ html[data-theme="dark"] .lnv-pg.cur {
 :where(html[data-bookcss]) body{background:var(--ground);padding:62px 0 90px}
 :where(html[data-bookcss]) header:not(.page header){height:58px}
 .headerBrand{display:flex;align-items:center;gap:7px}
+/* Lesson pill sits in the middle of the header: Menschen. left, pill centre, Original right. */
+header:not(.page header):has(.lnv-headerSlot > *) .headerBrand{display:contents}
+header:not(.page header) .lnv-headerSlot > *{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);max-width:calc(100% - 190px)}
+header:not(.page header):has(.lnv-headerSlot > *) .actionLink{margin-inline-start:auto}
+@media(max-width:380px){header:not(.page header):has(.lnv-headerSlot > *) .headerBrand>b{display:inline}}
 :where(html[data-bookcss]) header:not(.page header) button{min-width:44px;padding:7px}
 :where(html[data-bookcss]) .page{height:1515px!important;min-height:1515px!important;margin:0!important;background:#fffefa}
 .p11body{padding:38px 55px 65px 112px}
