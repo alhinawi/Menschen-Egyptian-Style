@@ -412,7 +412,7 @@
       {
         "sp": "Olli",
         "de": "Ach warten Sie... ich nehme doch keine Pommes Frites. Bringen Sie mir lieber einen Salat...aber mit viel Öl und wenig Essig. Ich hoffe, dass er frisch ist?",
-        "ar": "آه استنى... أنا مش هاخد بطاطس محمرة. جيبلي سلطة أحسن... بس بزيت كتير وخل قليل. أتمنى إنها طازة؟"
+        "ar": "آه، لحظة من فضلك... أنا مش هاخد بطاطس محمرة. ممكن حضرتك تجيبلي سلطة أحسن... بس بزيت كتير وخل قليل. أتمنى إنها طازة؟"
       },
       {
         "sp": "Ober",
@@ -676,12 +676,12 @@
       {
         "sp": "Herr Peters",
         "de": "Ich rufe Sie an. Dann machen wir einen Termin aus. Auf Wiedersehen.",
-        "ar": "أنا هكلمك. وبعدين نحدد ميعاد. مع السلامة."
+        "ar": "أنا هكلم حضرتك. وبعدين نحدد ميعاد. مع السلامة."
       },
       {
         "sp": "Trainerin",
         "de": "Auf Wiedersehen Herr Peters.",
-        "ar": "مع السلامة أستاذ بيترز."
+        "ar": "مع السلامة يا مستر بيترز."
       },
       {
         "sp": "Herr Peters",
@@ -709,7 +709,7 @@
       {
         "sp": "Dr. Watzeck",
         "de": "Na, … was kann ich denn heute für Sie tun, Frau Brudler?",
-        "ar": "طيب... أعمللك إيه النهاردة يا مدام برودلر؟"
+        "ar": "طيب... أعمل إيه لحضرتك النهاردة يا مدام برودلر؟"
       },
       {
         "sp": "Frau Brudler",
@@ -1017,6 +1017,72 @@
         "sp": "Ludmilla Stojkovic",
         "de": "Gut, dann … tschüs! …",
         "ar": "طيب، يبقى... سلام!"
+      }
+    ]
+  },
+  "assets/kb-a21-cd1-track10.mp3": {
+    "cd": 1,
+    "track": 10,
+    "aufgabe": "1",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Otto",
+        "de": "Die sind lustig! … Das kann doch keiner lesen! … WAS steht da? … Hase? … Nase? … Aach, Käse soll das heißen! …",
+        "ar": "دول مضحكين! ... مفيش حد يقدر يقرا ده! ... مكتوب إيه؟ ... أرنب؟ ... مناخير؟ ... آه، المقصود جبنة! ..."
+      },
+      {
+        "sp": "Otto",
+        "de": "Einen Käse will er, … einen, was … einen wilden Käse? … Quatsch! … mild steht da … Einen milden Käse! … Tzz, diese Schrift! …",
+        "ar": "عايز جبنة... جبنة إيه... جبنة بطرية؟ ... كلام فاضي! ... مكتوب «خفيف»... جبنة خفيفة! ... بجد، الخط ده! ..."
+      },
+      {
+        "sp": "Supermarkt-Lautsprecherstimme",
+        "de": "Sie suchen ein stilles Mineralwasser? … Probieren Sie doch mal „Pur-A-Quell“. … Heute im Sonderangebot: Nehmen Sie drei Flaschen mit und bezahlen Sie nur für zwei! … „Pur-A-Quell“ … direkt aus der Natur!",
+        "ar": "لو حضرتك بتدور على مياه معدنية من غير كربونات؟ ... حضرتك تجرب «بور-أ-كويل». ... النهاردة في عرض خاص: تلات إزاز وتدفع اتنين بس! ... «بور-أ-كويل»... طبيعية على طول!"
+      }
+    ]
+  },
+  "assets/kb-a21-cd1-track11.mp3": {
+    "cd": 1,
+    "track": 11,
+    "aufgabe": "4",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Käseverkäufer",
+        "de": "Guten Tag! … Was darf‘s sein?",
+        "ar": "أهلاً! ... حضرتك تحتاج إيه؟"
+      },
+      {
+        "sp": "Otto",
+        "de": "Öhm … ich hätte gern … einen milden Käse.",
+        "ar": "أمم... أنا عايز... جبنة خفيفة."
+      },
+      {
+        "sp": "Käseverkäufer",
+        "de": "Einen milden Käse? … Tja, da gibt es viele. … Möchten Sie lieber einen weichen Käse oder einen harten?",
+        "ar": "جبنة خفيفة؟ ... في منها كتير. ... حضرتك تحب جبنة طرية ولا ناشفة؟"
+      },
+      {
+        "sp": "Otto",
+        "de": "Das ist eine gute Frage! … Ich weiß leider auch nicht, was er mag … Warten Sie mal, ich frage meinen Mitbewohner schnell … Hach! Jetzt habe ich mein Handy vergessen! …",
+        "ar": "ده سؤال حلو! ... أنا للأسف مش عارف هو بيحب إيه... لحظة من فضلك، أسأل اللي ساكن معايا... آه! نسيت موبايلي!"
+      },
+      {
+        "sp": "Otto",
+        "de": "Na gut, ich glaube, ich nehme einen weichen und einen harten Käse … Geben Sie mir doch bitte je 200 Gramm von dem da und von dem da.",
+        "ar": "طيب، أظن هاخد واحدة طرية وواحدة ناشفة... ممكن حضرتك تديني 200 جرام من ده و200 من ده."
+      },
+      {
+        "sp": "Käseverkäufer",
+        "de": "Das ist eine sehr gute Wahl! … Die sind beide superlecker!",
+        "ar": "اختيار جميل أوي! ... الاتنين طعمهم تحفة!"
+      },
+      {
+        "sp": "Otto",
+        "de": "Aha …",
+        "ar": "آها..."
       }
     ]
   }
