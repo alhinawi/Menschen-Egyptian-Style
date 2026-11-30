@@ -8,17 +8,23 @@
       {
         "sp": "Prüferin",
         "de": "Als Nächste kommt jetzt bitte Frau Lisa Schwan.",
-        "ar": "التالية من فضلك فراو ليزا شفان."
+        "ar": "التالية من فضلك فراو ليزا شفان.",
+        "start": 24.76,
+        "end": 28.54
       },
       {
         "sp": "Cherry",
         "de": "Viel Glück! Mach’s gut!",
-        "ar": "بالتوفيق! كوني بخير!"
+        "ar": "بالتوفيق! كوني بخير!",
+        "start": 31.4,
+        "end": 32.84
       },
       {
         "sp": "Lisa",
         "de": "Danke!",
-        "ar": "شكراً!"
+        "ar": "شكراً!",
+        "start": 33.6,
+        "end": 33.74
       },
       {
         "sp": "Prüferin",
@@ -28,12 +34,16 @@
       {
         "sp": "Lisa",
         "de": "Hallo!",
-        "ar": "أهلاً!"
+        "ar": "أهلاً!",
+        "start": 37.56,
+        "end": 37.96
       },
       {
         "sp": "Cherry",
         "de": "Puh … das dauert! Oder?",
-        "ar": "أوف … ده بياخد وقت! مش كده؟"
+        "ar": "أوف … ده بياخد وقت! مش كده؟",
+        "start": 44.74,
+        "end": 47.5
       },
       {
         "sp": "Fabian",
@@ -51,32 +61,44 @@
       {
         "sp": "Frau Brehm",
         "de": "Hallo! Schwester Angelika!",
-        "ar": "أهلاً! يا ممرضة أنجليكا!"
+        "ar": "أهلاً! يا ممرضة أنجليكا!",
+        "start": 46.98,
+        "end": 48.38
       },
       {
         "sp": "Schwester Angelika",
         "de": "Ach! Hallo, Frau Brehm! Wie geht es Ihnen?",
-        "ar": "آه! أهلاً يا فراو بريم! حضرتك عاملة إيه؟"
+        "ar": "آه! أهلاً يا فراو بريم! حضرتك عاملة إيه؟",
+        "start": 50.22,
+        "end": 54.5
       },
       {
         "sp": "Frau Brehm",
         "de": "Mir geht’s gut, danke. Aber mein Mann ist leider krank.",
-        "ar": "أنا كويسة، شكراً. بس جوزي للأسف تعبان."
+        "ar": "أنا كويسة، شكراً. بس جوزي للأسف تعبان.",
+        "start": 55.34,
+        "end": 59.68
       },
       {
         "sp": "Schwester Angelika",
         "de": "So? Was hat er denn?",
-        "ar": "إيه؟ عنده إيه؟"
+        "ar": "إيه؟ عنده إيه؟",
+        "start": 60.1,
+        "end": 62.18
       },
       {
         "sp": "Frau Brehm",
         "de": "Er hat seit zwei Tagen Fieber und Kopfschmerzen. Soll er zum Arzt gehen? Oder haben Sie etwas für ihn?",
-        "ar": "عنده حمى وصداع من يومين. يروح للدكتور؟ ولا عند حضرتك حاجة ليه؟"
+        "ar": "عنده حمى وصداع من يومين. يروح للدكتور؟ ولا عند حضرتك حاجة ليه؟",
+        "start": 62.76,
+        "end": 69.56
       },
       {
         "sp": "Schwester Angelika",
         "de": "Kommen Sie mit!",
-        "ar": "تعالي معايا!"
+        "ar": "تعالي معايا!",
+        "start": 70.86,
+        "end": 71.12
       }
     ]
   },
@@ -89,12 +111,16 @@
       {
         "sp": "Frau Brehm",
         "de": "Hallo Schatz! Da bin ich wieder. Wie geht’s?",
-        "ar": "أهلاً يا حبيبي! أنا رجعت. عامل إيه؟"
+        "ar": "أهلاً يا حبيبي! أنا رجعت. عامل إيه؟",
+        "start": 17.14,
+        "end": 20.88
       },
       {
         "sp": "Herr Brehm",
         "de": "Nicht so toll. Mein Kopf tut immer noch weh.",
-        "ar": "مش أوي. راسي لسه بتوجعني."
+        "ar": "مش أوي. راسي لسه بتوجعني.",
+        "start": 22.98,
+        "end": 27.6
       },
       {
         "sp": "Frau Brehm",
@@ -104,47 +130,65 @@
       {
         "sp": "Herr Brehm",
         "de": "Aber das Fieber ist nicht mehr so hoch.",
-        "ar": "بس الحمى مبقتش عالية زي الأول."
+        "ar": "بس الحمى مبقتش عالية زي الأول.",
+        "start": 30.0,
+        "end": 32.58
       },
       {
         "sp": "Frau Brehm",
         "de": "Das ist gut.",
-        "ar": "ده كويس."
+        "ar": "ده كويس.",
+        "start": 33.28,
+        "end": 34.32
       },
       {
         "sp": "Herr Brehm",
         "de": "Warst du bei Schwester Angelika?",
-        "ar": "كنت عند الممرضة أنجليكا؟"
+        "ar": "كنت عند الممرضة أنجليكا؟",
+        "start": 36.52,
+        "end": 38.12
       },
       {
         "sp": "Frau Brehm",
         "de": "H-hm. Sie sagt, du sollst im Bett bleiben, du sollst wenig essen und du sollst viel trinken.",
-        "ar": "أيوه. بتقول لازم تفضل في السرير، وتاكل قليل، وتشرب كتير."
+        "ar": "أيوه. بتقول لازم تفضل في السرير، وتاكل قليل، وتشرب كتير.",
+        "start": 39.48,
+        "end": 46.16
       },
       {
         "sp": "Herr Brehm",
         "de": "Aha. Und was hast du da mitgebracht?",
-        "ar": "آها. وإيه اللي جبتيه ده؟"
+        "ar": "آها. وإيه اللي جبتيه ده؟",
+        "start": 49.28,
+        "end": 51.68
       },
       {
         "sp": "Frau Brehm",
         "de": "Einen Kräutertee. Den sollst du morgens, mittags und abends trinken.",
-        "ar": "شاي أعشاب. لازم تشربه الصبح والضهر والمسا."
+        "ar": "شاي أعشاب. لازم تشربه الصبح والضهر والمسا.",
+        "start": 53.14,
+        "end": 58.76
       },
       {
         "sp": "Herr Brehm",
         "de": "Ich mache mir gleich eine Tasse.",
-        "ar": "هعمل لنفسي كوباية حالاً."
+        "ar": "هعمل لنفسي كوباية حالاً.",
+        "start": 62.42,
+        "end": 64.5
       },
       {
         "sp": "Frau Brehm",
         "de": "N-n! Ich mach‘ das. Du bleibst im Bett!",
-        "ar": "لأ! أنا هعملها. إنت فضل في السرير!"
+        "ar": "لأ! أنا هعملها. إنت فضل في السرير!",
+        "start": 65.38,
+        "end": 68.34
       },
       {
         "sp": "Herr Brehm",
         "de": "Na schön!",
-        "ar": "طيب!"
+        "ar": "طيب!",
+        "start": 68.96,
+        "end": 69.28
       }
     ]
   },
@@ -157,42 +201,58 @@
       {
         "sp": "Schwester Angelika",
         "de": "Hat Ihr Mann auch Schmerzen in den Armen oder Beinen?",
-        "ar": "جوز حضرتك عنده ألم في دراعاته أو رجليه كمان؟"
+        "ar": "جوز حضرتك عنده ألم في دراعاته أو رجليه كمان؟",
+        "start": 6.86,
+        "end": 11.1
       },
       {
         "sp": "Frau Brehm",
         "de": "Nein, er hat nur Kopfschmerzen.",
-        "ar": "لأ، عنده صداع بس."
+        "ar": "لأ، عنده صداع بس.",
+        "start": 11.84,
+        "end": 13.96
       },
       {
         "sp": "Schwester Angelika",
         "de": "Und wie hoch ist das Fieber?",
-        "ar": "والحمى كام؟"
+        "ar": "والحمى كام؟",
+        "start": 14.56,
+        "end": 16.14
       },
       {
         "sp": "Frau Brehm",
         "de": "Nicht sehr hoch. Zwischen 38 und 39.",
-        "ar": "مش عالية أوي. بين 38 و39."
+        "ar": "مش عالية أوي. بين 38 و39.",
+        "start": 16.76,
+        "end": 20.34
       },
       {
         "sp": "Schwester Angelika",
         "de": "Hm. Tut ihm die Brust weh? Hustet er?",
-        "ar": "همم. صدره بيوجعه؟ بيكح؟"
+        "ar": "همم. صدره بيوجعه؟ بيكح؟",
+        "start": 21.22,
+        "end": 23.96
       },
       {
         "sp": "Frau Brehm",
         "de": "Nein, gar nicht.",
-        "ar": "لأ، خالص."
+        "ar": "لأ، خالص.",
+        "start": 24.54,
+        "end": 25.56
       },
       {
         "sp": "Schwester Angelika",
         "de": "So so … Geben Sie ihm doch diesen Tee! Dreimal pro Tag – morgens, mittags und abends.",
-        "ar": "طيب … إدّيله الشاي ده! 3 مرات في اليوم – الصبح والضهر والمسا."
+        "ar": "طيب … إدّيله الشاي ده! 3 مرات في اليوم – الصبح والضهر والمسا.",
+        "start": 26.12,
+        "end": 53.24
       },
       {
         "sp": "Frau Brehm",
         "de": "Vielen Dank, Schwester Angelika!",
-        "ar": "متشكرة جداً يا ممرضة أنجليكا!"
+        "ar": "متشكرة جداً يا ممرضة أنجليكا!",
+        "start": 53.96,
+        "end": 55.62
       }
     ]
   },
@@ -205,102 +265,142 @@
       {
         "sp": "Navigator",
         "de": "Nach 600 Metern bitte rechts abbiegen.",
-        "ar": "بعد 600 متر لف يمين من فضلك."
+        "ar": "بعد 600 متر لف يمين من فضلك.",
+        "start": 14.62,
+        "end": 17.32
       },
       {
         "sp": "Er",
         "de": "600 Meter? … Ach, das ist da unten, vor der Brücke.",
-        "ar": "600 متر؟ … آه، ده تحت هناك، قبل الكوبري."
+        "ar": "600 متر؟ … آه، ده تحت هناك، قبل الكوبري.",
+        "start": 18.54,
+        "end": 23.42
       },
       {
         "sp": "Sie",
         "de": "Jetzt schon nach rechts? Meinst du? … Nein, nein, das ist falsch.",
-        "ar": "دلوقتي يمين؟ إنت متأكد؟ … لأ لأ، ده غلط."
+        "ar": "دلوقتي يمين؟ إنت متأكد؟ … لأ لأ، ده غلط.",
+        "start": 23.42,
+        "end": 32.08
       },
       {
         "sp": "Er",
         "de": "Was? Warum denn?",
-        "ar": "إيه؟ ليه؟"
+        "ar": "إيه؟ ليه؟",
+        "start": 32.54,
+        "end": 34.24
       },
       {
         "sp": "Navigator",
         "de": "Nach 400 Metern bitte rechts abbiegen.",
-        "ar": "بعد 400 متر لف يمين من فضلك."
+        "ar": "بعد 400 متر لف يمين من فضلك.",
+        "start": 34.66,
+        "end": 37.06
       },
       {
         "sp": "Sie",
         "de": "Hier auf meinem Plan steht das ganz anders.",
-        "ar": "هنا في الخريطة بتاعتي مكتوب حاجة تانية خالص."
+        "ar": "هنا في الخريطة بتاعتي مكتوب حاجة تانية خالص.",
+        "start": 38.66,
+        "end": 42.78
       },
       {
         "sp": "Er",
         "de": "Ganz anders? Ja, wie denn? Was steht denn da?",
-        "ar": "حاجة تانية؟ إزاي يعني؟ مكتوب إيه؟"
+        "ar": "حاجة تانية؟ إزاي يعني؟ مكتوب إيه؟",
+        "start": 43.58,
+        "end": 48.18
       },
       {
         "sp": "Navigator",
         "de": "Nach 200 Metern bitte rechts abbiegen.",
-        "ar": "بعد 200 متر لف يمين من فضلك."
+        "ar": "بعد 200 متر لف يمين من فضلك.",
+        "start": 48.18,
+        "end": 51.2
       },
       {
         "sp": "Sie",
         "de": "Nein, das kann einfach nicht sein. Hier geht es noch ein oder zwei Kilometer geradeaus weiter.",
-        "ar": "لأ، مستحيل. هنا الطريق بيكمل مستقيم كيلومتر أو اتنين."
+        "ar": "لأ، مستحيل. هنا الطريق بيكمل مستقيم كيلومتر أو اتنين.",
+        "start": 53.6,
+        "end": 62.58
       },
       {
         "sp": "Er",
         "de": "Ja … was jetzt?",
-        "ar": "طيب … نعمل إيه دلوقتي؟"
+        "ar": "طيب … نعمل إيه دلوقتي؟",
+        "start": 63.52,
+        "end": 64.88
       },
       {
         "sp": "Navigator",
         "de": "Jetzt bitte rechts abbiegen.",
-        "ar": "لف يمين دلوقتي من فضلك."
+        "ar": "لف يمين دلوقتي من فضلك.",
+        "start": 65.58,
+        "end": 66.88
       },
       {
         "sp": "Sie",
         "de": "Nein, nein! Nicht abbiegen! Fahr geradeaus weiter!",
-        "ar": "لأ لأ! متلفش! كمل مستقيم!"
+        "ar": "لأ لأ! متلفش! كمل مستقيم!",
+        "start": 68.06,
+        "end": 72.56
       },
       {
         "sp": "Er",
         "de": "Und wenn dein Plan falsch ist?",
-        "ar": "وإذا كانت خريطتك غلط؟"
+        "ar": "وإذا كانت خريطتك غلط؟",
+        "start": 78.88,
+        "end": 81.12
       },
       {
         "sp": "Navigator",
         "de": "Bitte wenden Sie.",
-        "ar": "لف للخلف من فضلك."
+        "ar": "لف للخلف من فضلك.",
+        "start": 81.24,
+        "end": 82.34
       },
       {
         "sp": "Er",
         "de": "Hörst du?",
-        "ar": "سامعة؟"
+        "ar": "سامعة؟",
+        "start": 82.74,
+        "end": 83.56
       },
       {
         "sp": "Navigator",
         "de": "Bitte wenden Sie.",
-        "ar": "لف للخلف من فضلك."
+        "ar": "لف للخلف من فضلك.",
+        "start": 84.16,
+        "end": 85.42
       },
       {
         "sp": "Er",
         "de": "Was machen wir dann?",
-        "ar": "وبعدين نعمل إيه؟"
+        "ar": "وبعدين نعمل إيه؟",
+        "start": 85.94,
+        "end": 87.22
       },
       {
         "sp": "Sie",
         "de": "SO! SCHLUSS!!",
-        "ar": "خلاص! كفاية!!"
+        "ar": "خلاص! كفاية!!",
+        "start": 87.42,
+        "end": 89.04
       },
       {
         "sp": "Navigator",
         "de": "Bitte wend…",
-        "ar": "لف للخل…"
+        "ar": "لف للخل…",
+        "start": 90.28,
+        "end": 90.78
       },
       {
         "sp": "Sie",
         "de": "Mein Plan ist nicht falsch.",
-        "ar": "خريطتي مش غلط."
+        "ar": "خريطتي مش غلط.",
+        "start": 92.26,
+        "end": 94.34
       },
       {
         "sp": "Er",
@@ -318,82 +418,114 @@
       {
         "sp": "Er",
         "de": "Hallo? Entschuldigung? Können Sie uns helfen?",
-        "ar": "ألو؟ لو سمحت؟ تقدر تساعدنا؟"
+        "ar": "ألو؟ لو سمحت؟ تقدر تساعدنا؟",
+        "start": 13.7,
+        "end": 17.48
       },
       {
         "sp": "Passant",
         "de": "Ja, bitte?",
-        "ar": "أيوه، اتفضل؟"
+        "ar": "أيوه، اتفضل؟",
+        "start": 18.18,
+        "end": 18.88
       },
       {
         "sp": "Er",
         "de": "Wo ist denn hier die Altenburger Landstraße?",
-        "ar": "فين شارع ألتنبورجر لاندشتراسه هنا؟"
+        "ar": "فين شارع ألتنبورجر لاندشتراسه هنا؟",
+        "start": 19.54,
+        "end": 22.24
       },
       {
         "sp": "Passant",
         "de": "Altenburger Landstraße? Oje! Ich bin auch fremd hier",
-        "ar": "شارع ألتنبورجر لاندشتراسه؟ يا نهار! أنا كمان غريب هنا"
+        "ar": "شارع ألتنبورجر لاندشتراسه؟ يا نهار! أنا كمان غريب هنا",
+        "start": 23.38,
+        "end": 29.6
       },
       {
         "sp": "Sie",
         "de": "Wir suchen das Hotel „Maritim“. Kennen Sie das?",
-        "ar": "إحنا بندور على فندق «ماريتيم». حضرتك تعرفه؟"
+        "ar": "إحنا بندور على فندق «ماريتيم». حضرتك تعرفه؟",
+        "start": 30.22,
+        "end": 33.72
       },
       {
         "sp": "Passant",
         "de": "Hotel Maritim? Nein, tut mir leid. Wie gesagt: Ich bin nicht von hier.",
-        "ar": "فندق ماريتيم؟ لأ، آسف. زي ما قلت: أنا مش من هنا."
+        "ar": "فندق ماريتيم؟ لأ، آسف. زي ما قلت: أنا مش من هنا.",
+        "start": 34.38,
+        "end": 41.24
       },
       {
         "sp": "Er",
         "de": "Trotzdem: Dankeschön! Vielen Dank!",
-        "ar": "ومع كده: شكراً! متشكر جداً!"
+        "ar": "ومع كده: شكراً! متشكر جداً!",
+        "start": 42.42,
+        "end": 44.8
       },
       {
         "sp": "Passant",
         "de": "Bitte! Gerne!",
-        "ar": "العفو! بكل سرور!"
+        "ar": "العفو! بكل سرور!",
+        "start": 45.56,
+        "end": 46.72
       },
       {
         "sp": "Sie",
         "de": "Entschuldigung?",
-        "ar": "لو سمحتي؟"
+        "ar": "لو سمحتي؟",
+        "start": 48.94,
+        "end": 49.7
       },
       {
         "sp": "Passantin",
         "de": "Ja?",
-        "ar": "أيوه؟"
+        "ar": "أيوه؟",
+        "start": 50.48,
+        "end": 50.7
       },
       {
         "sp": "Sie",
         "de": "Kennen Sie das Hotel „Maritim“?",
-        "ar": "حضرتك تعرفي فندق «ماريتيم»؟"
+        "ar": "حضرتك تعرفي فندق «ماريتيم»؟",
+        "start": 51.5,
+        "end": 52.98
       },
       {
         "sp": "Passantin",
         "de": "Das „Maritim“? Hach, da sind Sie hier aber ganz falsch! Das ist ja in der Stadtmitte.",
-        "ar": "«ماريتيم»؟ آه، إنتو هنا في المكان الغلط خالص! ده في وسط البلد."
+        "ar": "«ماريتيم»؟ آه، إنتو هنا في المكان الغلط خالص! ده في وسط البلد.",
+        "start": 52.98,
+        "end": 60.56
       },
       {
         "sp": "Sie",
         "de": "Ach, das „Maritim“ ist im Zentrum?",
-        "ar": "آه، «ماريتيم» في المركز؟"
+        "ar": "آه، «ماريتيم» في المركز؟",
+        "start": 61.52,
+        "end": 64.52
       },
       {
         "sp": "Passantin",
         "de": "Ja, zwischen dem Bahnhof und dem Dom.",
-        "ar": "أيوه، بين محطة القطر والكاتدرائية."
+        "ar": "أيوه، بين محطة القطر والكاتدرائية.",
+        "start": 64.96,
+        "end": 69.14
       },
       {
         "sp": "Sie",
         "de": "Und wie kommen wir da hin?",
-        "ar": "وإزاي نوصل هناك؟"
+        "ar": "وإزاي نوصل هناك؟",
+        "start": 69.78,
+        "end": 71.18
       },
       {
         "sp": "Passantin",
         "de": "Also, jetzt wenden Sie zuerst mal und dann fahren Sie einen Kilometer zurück …",
-        "ar": "يعني، دلوقتي لفوا الأول وبعدين ارجعوا كيلومتر …"
+        "ar": "يعني، دلوقتي لفوا الأول وبعدين ارجعوا كيلومتر …",
+        "start": 71.9,
+        "end": 78.38
       }
     ]
   },
@@ -406,127 +538,177 @@
       {
         "sp": "Sie",
         "de": "Kennen Sie das Hotel „Maritim“?",
-        "ar": "حضرتك تعرفي فندق «ماريتيم»؟"
+        "ar": "حضرتك تعرفي فندق «ماريتيم»؟",
+        "start": 4.68,
+        "end": 6.9
       },
       {
         "sp": "Passantin",
         "de": "Das „Maritim“? Hach, da sind Sie hier aber ganz falsch! Das ist ja in der Stadtmitte.",
-        "ar": "«ماريتيم»؟ آه، إنتو هنا في المكان الغلط خالص! ده في وسط البلد."
+        "ar": "«ماريتيم»؟ آه، إنتو هنا في المكان الغلط خالص! ده في وسط البلد.",
+        "start": 7.36,
+        "end": 14.0
       },
       {
         "sp": "Sie",
         "de": "Ach, das „Maritim“ ist im Zentrum?",
-        "ar": "آه، «ماريتيم» في المركز؟"
+        "ar": "آه، «ماريتيم» في المركز؟",
+        "start": 14.92,
+        "end": 17.96
       },
       {
         "sp": "Passantin",
         "de": "Ja, zwischen dem Bahnhof und dem Dom …",
-        "ar": "أيوه، بين محطة القطر والكاتدرائية …"
+        "ar": "أيوه، بين محطة القطر والكاتدرائية …",
+        "start": 18.42,
+        "end": 22.56
       },
       {
         "sp": "Sie",
         "de": "Und wie kommen wir da hin?",
-        "ar": "وإزاي نوصل هناك؟"
+        "ar": "وإزاي نوصل هناك؟",
+        "start": 23.24,
+        "end": 24.62
       },
       {
         "sp": "Passantin",
         "de": "Also, jetzt wenden Sie zuerst mal und dann fahren Sie einen Kilometer zurück.",
-        "ar": "يعني، دلوقتي لفوا الأول وبعدين ارجعوا كيلومتر."
+        "ar": "يعني، دلوقتي لفوا الأول وبعدين ارجعوا كيلومتر.",
+        "start": 25.32,
+        "end": 31.84
       },
       {
         "sp": "Sie",
         "de": "Einfach zurück? Immer geradeaus?",
-        "ar": "يعني نرجع بس؟ على طول مستقيم؟"
+        "ar": "يعني نرجع بس؟ على طول مستقيم؟",
+        "start": 32.54,
+        "end": 35.08
       },
       {
         "sp": "Passantin",
         "de": "Ja, genau, immer geradeaus, dann kommen Sie unter einer Brücke durch und dann warten Sie mal …",
-        "ar": "أيوه بالظبط، على طول مستقيم، وبعدين هتعدوا تحت كوبري وبعدين استنوا …"
+        "ar": "أيوه بالظبط، على طول مستقيم، وبعدين هتعدوا تحت كوبري وبعدين استنوا …",
+        "start": 36.28,
+        "end": 46.84
       },
       {
         "sp": "Sie",
         "de": "Unter einer Brücke …?",
-        "ar": "تحت كوبري …؟"
+        "ar": "تحت كوبري …؟",
+        "start": 47.0,
+        "end": 48.18
       },
       {
         "sp": "Er",
         "de": "Ja-ja, die Brücke! Die haben wir gerade schon mal gesehen …",
-        "ar": "أيوه أيوه، الكوبري! إحنا شفناه من شوية …"
+        "ar": "أيوه أيوه، الكوبري! إحنا شفناه من شوية …",
+        "start": 48.78,
+        "end": 52.8
       },
       {
         "sp": "Passantin",
         "de": "Ah ja, und gleich hinter der Brücke ist eine Ampel. An der Ampel fahren Sie nach links.",
-        "ar": "آه أيوه، وبعد الكوبري على طول فيه إشارة. عند الإشارة لفوا شمال."
+        "ar": "آه أيوه، وبعد الكوبري على طول فيه إشارة. عند الإشارة لفوا شمال.",
+        "start": 53.6,
+        "end": 61.76
       },
       {
         "sp": "Sie",
         "de": "Nach links, hm.",
-        "ar": "شمال، همم."
+        "ar": "شمال، همم.",
+        "start": 62.56,
+        "end": 63.16
       },
       {
         "sp": "Passantin",
         "de": "Dann sehen Sie eine Bank und ein Restaurant. Und jetzt: Achtung! VOR dem Restaurant fahren Sie nach rechts.",
-        "ar": "بعدين هتشوفوا بنك ومطعم. ودلوقتي: انتباه! قبل المطعم لفوا يمين."
+        "ar": "بعدين هتشوفوا بنك ومطعم. ودلوقتي: انتباه! قبل المطعم لفوا يمين.",
+        "start": 64.26,
+        "end": 75.6
       },
       {
         "sp": "Sie",
         "de": "Vor dem Restaurant nach rechts.",
-        "ar": "قبل المطعم يمين."
+        "ar": "قبل المطعم يمين.",
+        "start": 76.64,
+        "end": 78.46
       },
       {
         "sp": "Passantin",
         "de": "Richtig! Dann sind Sie in der Altenburger Straße, da sind viele kleine Cafés. An den Cafés fahren Sie vorbei und dann sehen Sie ihn schon, den Dom.",
-        "ar": "صح! بعدين هتبقوا في شارع ألتنبورجر، فيه كافيهات صغيرة كتير. عدوا الكافيهات وبعدين هتشوفوا الكاتدرائية."
+        "ar": "صح! بعدين هتبقوا في شارع ألتنبورجر، فيه كافيهات صغيرة كتير. عدوا الكافيهات وبعدين هتشوفوا الكاتدرائية.",
+        "start": 79.3,
+        "end": 93.46
       },
       {
         "sp": "Sie",
         "de": "Und das Hotel „Maritim“ …?",
-        "ar": "وفندق «ماريتيم» …؟"
+        "ar": "وفندق «ماريتيم» …؟",
+        "start": 94.1,
+        "end": 95.68
       },
       {
         "sp": "Passantin",
         "de": "Das ist auch dort in der Nähe, gleich neben dem Dom.",
-        "ar": "هو كمان قريب من هناك، جنب الكاتدرائية على طول."
+        "ar": "هو كمان قريب من هناك، جنب الكاتدرائية على طول.",
+        "start": 96.04,
+        "end": 99.78
       },
       {
         "sp": "Sie",
         "de": "Super! Sehr nett! Vielen Dank! …",
-        "ar": "ممتاز! لطيف جداً! متشكرة جداً! …"
+        "ar": "ممتاز! لطيف جداً! متشكرة جداً! …",
+        "start": 100.44,
+        "end": 103.36
       },
       {
         "sp": "Passantin",
         "de": "Kein Problem! Schönen Tag noch!",
-        "ar": "مفيش مشكلة! يوم سعيد!"
+        "ar": "مفيش مشكلة! يوم سعيد!",
+        "start": 103.96,
+        "end": 106.44
       },
       {
         "sp": "Sie",
         "de": "Tschüs! … Hast du gehört?",
-        "ar": "سلام! … سمعت؟"
+        "ar": "سلام! … سمعت؟",
+        "start": 110.37,
+        "end": 111.24
       },
       {
         "sp": "Er",
         "de": "Ja …",
-        "ar": "أيوه …"
+        "ar": "أيوه …",
+        "start": 111.94,
+        "end": 112.18
       },
       {
         "sp": "Sie",
         "de": "Warum schaltest du denn den Navi wieder an? Jetzt wissen wir doch alles … Also: Zuerst hier wenden …",
-        "ar": "ليه شغلت الملاحة تاني؟ دلوقتي عارفين كل حاجة … يلا: الأول نلف هنا …"
+        "ar": "ليه شغلت الملاحة تاني؟ دلوقتي عارفين كل حاجة … يلا: الأول نلف هنا …",
+        "start": 115.44,
+        "end": 125.52
       },
       {
         "sp": "Navigator",
         "de": "Bitte wenden Sie.",
-        "ar": "لف للخلف من فضلك."
+        "ar": "لف للخلف من فضلك.",
+        "start": 126.12,
+        "end": 127.22
       },
       {
         "sp": "Sie",
         "de": "Und jetzt geradeaus und nach einem Kilometer …",
-        "ar": "ودلوقتي مستقيم وبعد كيلومتر …"
+        "ar": "ودلوقتي مستقيم وبعد كيلومتر …",
+        "start": 132.4,
+        "end": 134.48
       },
       {
         "sp": "Navigator",
         "de": "Nach einem Kilometer bitte links abbiegen.",
-        "ar": "بعد كيلومتر لف شمال من فضلك."
+        "ar": "بعد كيلومتر لف شمال من فضلك.",
+        "start": 134.48,
+        "end": 138.24
       },
       {
         "sp": "Sie",
@@ -536,7 +718,9 @@
       {
         "sp": "Navigator",
         "de": "Nach 800 Metern bitte links abbiegen.",
-        "ar": "بعد 800 متر لف شمال من فضلك."
+        "ar": "بعد 800 متر لف شمال من فضلك.",
+        "start": 144.52,
+        "end": 148.58
       }
     ]
   },
@@ -549,32 +733,44 @@
       {
         "sp": "Stimme 1",
         "de": "Oh, hallo!",
-        "ar": "أوه، أهلاً!"
+        "ar": "أوه، أهلاً!",
+        "start": 15.38,
+        "end": 16.94
       },
       {
         "sp": "Stimme 2",
         "de": "Hallo, schön dich zu sehen!",
-        "ar": "أهلاً، حلو إني أشوفك!"
+        "ar": "أهلاً، حلو إني أشوفك!",
+        "start": 17.78,
+        "end": 20.3
       },
       {
         "sp": "Stimme 1",
         "de": "Oh, das finde ich auch. Schön dich zu sehen.",
-        "ar": "أوه، أنا كمان. حلو إني أشوفك."
+        "ar": "أوه، أنا كمان. حلو إني أشوفك.",
+        "start": 21.38,
+        "end": 24.16
       },
       {
         "sp": "Stimme 2",
         "de": "Oh, wie toll, du siehst gut aus.",
-        "ar": "أوه، يا سلام، شكلك حلو."
+        "ar": "أوه، يا سلام، شكلك حلو.",
+        "start": 24.6,
+        "end": 26.7
       },
       {
         "sp": "Stimme 1",
         "de": "Na gut, dann mach’s gut.",
-        "ar": "طيب، خلي بالك من نفسك."
+        "ar": "طيب، خلي بالك من نفسك.",
+        "start": 28.4,
+        "end": 30.6
       },
       {
         "sp": "Stimme 2",
         "de": "Du auch. Bis bald.",
-        "ar": "وإنت كمان. نشوفك قريب."
+        "ar": "وإنت كمان. نشوفك قريب.",
+        "start": 31.18,
+        "end": 32.94
       },
       {
         "sp": "Stimme 1",
@@ -584,7 +780,9 @@
       {
         "sp": "Stimme 2",
         "de": "Tschüs! Alles Gute!",
-        "ar": "سلام! كل خير!"
+        "ar": "سلام! كل خير!",
+        "start": 35.68,
+        "end": 36.4
       }
     ]
   },
@@ -597,127 +795,177 @@
       {
         "sp": "Maria",
         "de": "Das ist Ottos Haus.",
-        "ar": "ده بيت أوتو."
+        "ar": "ده بيت أوتو.",
+        "start": 6.52,
+        "end": 7.48
       },
       {
         "sp": "Elena",
         "de": "Hey. Das ist aber groß! Wie viele Zimmer hat sein Haus denn?",
-        "ar": "يا سلام. ده كبير! بيته فيه كام أوضة؟"
+        "ar": "يا سلام. ده كبير! بيته فيه كام أوضة؟",
+        "start": 8.72,
+        "end": 12.64
       },
       {
         "sp": "Maria",
         "de": "Das weiß ich nicht. Warte mal! Hier vorne links ist die Küche, dahinter ist Ottos Arbeitszimmer und rechts ist sein Wohnzimmer.",
-        "ar": "معرفش. استني! هنا قدام ناحية الشمال المطبخ، ورا منه أوضة مكتب أوتو، وناحية اليمين أوضة المعيشة بتاعته."
+        "ar": "معرفش. استني! هنا قدام ناحية الشمال المطبخ، ورا منه أوضة مكتب أوتو، وناحية اليمين أوضة المعيشة بتاعته.",
+        "start": 13.14,
+        "end": 21.54
       },
       {
         "sp": "Elena",
         "de": "Also drei Zimmer unten im Erdgeschoss. Und oben?",
-        "ar": "يعني 3 أوض تحت في الدور الأرضي. وفوق؟"
+        "ar": "يعني 3 أوض تحت في الدور الأرضي. وفوق؟",
+        "start": 22.12,
+        "end": 25.84
       },
       {
         "sp": "Maria",
         "de": "Im ersten Stock gibt‘s zwei Schlafzimmer und zwei Kinderzimmer.",
-        "ar": "في الدور الأول فيه أوضتين نوم وأوضتين أطفال."
+        "ar": "في الدور الأول فيه أوضتين نوم وأوضتين أطفال.",
+        "start": 26.71,
+        "end": 30.7
       },
       {
         "sp": "Elena",
         "de": "Vier oben plus drei unten … das sind sieben … sieben Zimmer! Boah, ganz schön viele!",
-        "ar": "4 فوق زائد 3 تحت … يبقى 7 … 7 أوض! يا سلام، كتير أوي!"
+        "ar": "4 فوق زائد 3 تحت … يبقى 7 … 7 أوض! يا سلام، كتير أوي!",
+        "start": 31.4,
+        "end": 38.32
       },
       {
         "sp": "Maria",
         "de": "Da oben ist sein Balkon. Und da hinten ist seine Garage und sein Auto!",
-        "ar": "هناك فوق البلكونة بتاعته. وهناك ورا الجراج والعربية بتاعته!"
+        "ar": "هناك فوق البلكونة بتاعته. وهناك ورا الجراج والعربية بتاعته!",
+        "start": 39.72,
+        "end": 44.04
       },
       {
         "sp": "Elena",
         "de": "Wow, Ottos Auto sieht cool aus!",
-        "ar": "يا سلام، عربية أوتو شكلها جامد!"
+        "ar": "يا سلام، عربية أوتو شكلها جامد!",
+        "start": 44.52,
+        "end": 47.02
       },
       {
         "sp": "Maria",
         "de": "Und sein Haus? Wie findest du Ottos Haus?",
-        "ar": "وبيته؟ إيه رأيك في بيت أوتو؟"
+        "ar": "وبيته؟ إيه رأيك في بيت أوتو؟",
+        "start": 47.26,
+        "end": 48.76
       },
       {
         "sp": "Elena",
         "de": "Sein Haus finde ich schön. Aber seinen Garten mag ich nicht so.",
-        "ar": "بيته حلو. بس الجنينة مش حلوة أوي."
+        "ar": "بيته حلو. بس الجنينة مش حلوة أوي.",
+        "start": 50.48,
+        "end": 54.54
       },
       {
         "sp": "Maria",
         "de": "Warum nicht?",
-        "ar": "ليه لأ؟"
+        "ar": "ليه لأ؟",
+        "start": 55.0,
+        "end": 55.6
       },
       {
         "sp": "Elena",
         "de": "Na ja, weißt du, da sind ja nicht mal Blumen!",
-        "ar": "يعني، عارفة، مفيش فيها ولا ورد!"
+        "ar": "يعني، عارفة، مفيش فيها ولا ورد!",
+        "start": 55.6,
+        "end": 58.8
       },
       {
         "sp": "Maria",
         "de": "Genau das hat meine Mama auch gesagt. Sie meint, hier fehlt ’ne Frau.",
-        "ar": "ده بالظبط اللي ماما قالته. بتقول إن هنا ناقص ست."
+        "ar": "ده بالظبط اللي ماما قالته. بتقول إن هنا ناقص ست.",
+        "start": 59.36,
+        "end": 63.1
       },
       {
         "sp": "Elena",
         "de": "Was ist denn mit Ottos Frau? Ist er geschieden oder was?",
-        "ar": "طب فين مرات أوتو؟ هو مطلق ولا إيه؟"
+        "ar": "طب فين مرات أوتو؟ هو مطلق ولا إيه؟",
+        "start": 64.66,
+        "end": 68.5
       },
       {
         "sp": "Maria",
         "de": "Seine Frau? Otto hat keine Frau.",
-        "ar": "مراته؟ أوتو معندوش مراة."
+        "ar": "مراته؟ أوتو معندوش مراة.",
+        "start": 68.92,
+        "end": 70.86
       },
       {
         "sp": "Elena",
         "de": "Was? Aber von wem sind denn dann seine Kinder?",
-        "ar": "إيه؟ طب أولاده من مين إذن؟"
+        "ar": "إيه؟ طب أولاده من مين إذن؟",
+        "start": 71.38,
+        "end": 74.06
       },
       {
         "sp": "Maria",
         "de": "Seine Kinder?",
-        "ar": "أولاده؟"
+        "ar": "أولاده؟",
+        "start": 74.54,
+        "end": 75.28
       },
       {
         "sp": "Elena",
         "de": "Naja, da sind doch zwei Kinderzimmer, oder?",
-        "ar": "يعني، فيه أوضتين أطفال، مش كده؟"
+        "ar": "يعني، فيه أوضتين أطفال، مش كده؟",
+        "start": 77.12,
+        "end": 79.14
       },
       {
         "sp": "Maria",
         "de": "Ja, aber er hat noch keine Kinder. Er möchte gerne welche, aber …",
-        "ar": "أيوه، بس لسه معندوش أطفال. نفسه يبقى عنده، بس …"
+        "ar": "أيوه، بس لسه معندوش أطفال. نفسه يبقى عنده، بس …",
+        "start": 79.7,
+        "end": 83.2
       },
       {
         "sp": "Elena",
         "de": "Okay! Dann braucht er jetzt eine Frau! Zum Beispiel seine Nachbarin",
-        "ar": "تمام! يبقى محتاج مراة دلوقتي! مثلاً جارته"
+        "ar": "تمام! يبقى محتاج مراة دلوقتي! مثلاً جارته",
+        "start": 83.2,
+        "end": 92.26
       },
       {
         "sp": "Maria",
         "de": "Vanilla? Meinst du?",
-        "ar": "فانيلا؟ إنتي شايفة كده؟"
+        "ar": "فانيلا؟ إنتي شايفة كده؟",
+        "start": 92.76,
+        "end": 94.32
       },
       {
         "sp": "Elena",
         "de": "Die ist doch lieb, oder?",
-        "ar": "هي لطيفة، مش كده؟"
+        "ar": "هي لطيفة، مش كده؟",
+        "start": 94.8,
+        "end": 96.06
       },
       {
         "sp": "Maria",
         "de": "Na ja, schon.",
-        "ar": "يعني، أيوه."
+        "ar": "يعني، أيوه.",
+        "start": 96.64,
+        "end": 97.56
       },
       {
         "sp": "Elena",
         "de": "Und sieh mal, da! Vanillas Garten! Die vielen Blumen!",
-        "ar": "وبصي هناك! جنينة فانيلا! الورد الكتير!"
+        "ar": "وبصي هناك! جنينة فانيلا! الورد الكتير!",
+        "start": 98.68,
+        "end": 102.82
       },
       {
         "sp": "Maria",
         "de": "Du, weißt du, was ich glaube? …",
-        "ar": "عارفة أنا مفكرة في إيه؟ …"
+        "ar": "عارفة أنا مفكرة في إيه؟ …",
+        "start": 103.98,
+        "end": 106.02
       }
     ]
   },
@@ -730,7 +978,9 @@
       {
         "sp": "",
         "de": "Ich lebe in Kassel. Von meiner Wohnung aus kann ich das Schloss Wilhelmshöhe und den Schlosspark sehen. Aber leider, leider nur aus dem Badezimmer.",
-        "ar": "أنا عايش في كاسل. من شقتي أقدر أشوف قصر فيلهلمسهويه وحديقة القصر. بس للأسف، للأسف من الحمام بس."
+        "ar": "أنا عايش في كاسل. من شقتي أقدر أشوف قصر فيلهلمسهويه وحديقة القصر. بس للأسف، للأسف من الحمام بس.",
+        "start": 2.26,
+        "end": 14.82
       }
     ]
   },
@@ -743,7 +993,9 @@
       {
         "sp": "",
         "de": "Ich wohne in Halle. Mein Appartement ist genau in der Stadtmitte. Von meinem Fenster aus sehe ich den Marktplatz, den „Roten Turm“ und die Marktkirche.",
-        "ar": "أنا ساكن في هاله. شقتي في وسط البلد بالظبط. من شباكي بشوف ميدان السوق و«البرج الأحمر» وكنيسة السوق."
+        "ar": "أنا ساكن في هاله. شقتي في وسط البلد بالظبط. من شباكي بشوف ميدان السوق و«البرج الأحمر» وكنيسة السوق.",
+        "start": 2.89,
+        "end": 17.14
       }
     ]
   },
@@ -756,7 +1008,9 @@
       {
         "sp": "",
         "de": "Ich wohne in Kiel an der Ostsee. Der Blick aus meinem Fenster ist super, finden Sie nicht? Von hier aus kann ich den Hafen und die Schiffe sehen.",
-        "ar": "أنا ساكن في كيل على بحر البلطيق. المنظر من شباكي حلو أوي، مش شايف كده؟ من هنا أقدر أشوف الميناء والمراكب."
+        "ar": "أنا ساكن في كيل على بحر البلطيق. المنظر من شباكي حلو أوي، مش شايف كده؟ من هنا أقدر أشوف الميناء والمراكب.",
+        "start": 0.66,
+        "end": 15.12
       }
     ]
   },
@@ -769,7 +1023,9 @@
       {
         "sp": "",
         "de": "Ich wohne in Hatzenbühl, das ist ein Ort in der Pfalz. Zum Rhein sind es von hier nur ein paar Kilometer. Aber den Fluss kann ich leider nicht sehen, nur unser Rathaus.",
-        "ar": "أنا ساكن في هاتسنبول، ده مكان في منطقة بفالتس. نهر الراين على بعد كام كيلومتر بس من هنا. بس للأسف مش بشوف النهر، بشوف بس مبنى البلدية بتاعنا."
+        "ar": "أنا ساكن في هاتسنبول، ده مكان في منطقة بفالتس. نهر الراين على بعد كام كيلومتر بس من هنا. بس للأسف مش بشوف النهر، بشوف بس مبنى البلدية بتاعنا.",
+        "start": 0.94,
+        "end": 13.88
       }
     ]
   },
@@ -782,7 +1038,9 @@
       {
         "sp": "",
         "de": "Ich wohne zurzeit in Zürich. Der Fluss da unten, das ist die Limmat. Hinten links sehen Sie die ETH, die Eidgenössische Technische Hochschule und in der Mitte, hinter der Kirche, das ist die Universität. Dort studiere ich.",
-        "ar": "أنا ساكن دلوقتي في زيورخ. النهر اللي تحت ده نهر ليمات. ورا ناحية الشمال شايف ETH، المعهد الفيدرالي للتكنولوجيا، وفي النص، ورا الكنيسة، دي الجامعة. أنا بدرس هناك."
+        "ar": "أنا ساكن دلوقتي في زيورخ. النهر اللي تحت ده نهر ليمات. ورا ناحية الشمال شايف ETH، المعهد الفيدرالي للتكنولوجيا، وفي النص، ورا الكنيسة، دي الجامعة. أنا بدرس هناك.",
+        "start": 0.94,
+        "end": 23.84
       }
     ]
   },
@@ -795,7 +1053,9 @@
       {
         "sp": "",
         "de": "Ich wohne auf dem Land. In Hallbergmoos. Den Ort kennen Sie sicher nicht. … Es ist ein Dorf in der Nähe von München. Direkt neben dem Flughafen.",
-        "ar": "أنا ساكن في الريف. في هالبرجموس. أكيد حضرتك متعرفش المكان ده. … ده قرية قريبة من ميونخ. جنب المطار على طول."
+        "ar": "أنا ساكن في الريف. في هالبرجموس. أكيد حضرتك متعرفش المكان ده. … ده قرية قريبة من ميونخ. جنب المطار على طول.",
+        "start": 9.64,
+        "end": 31.4
       }
     ]
   },
@@ -808,7 +1068,9 @@
       {
         "sp": "Frau",
         "de": "Entschuldigung, … äh … fahren Sie ins Erdgeschoss?",
-        "ar": "لو سمحت، … أمم … نازل للدور الأرضي؟"
+        "ar": "لو سمحت، … أمم … نازل للدور الأرضي؟",
+        "start": 32.1,
+        "end": 35.36
       },
       {
         "sp": "Mann",
@@ -818,32 +1080,44 @@
       {
         "sp": "Frau",
         "de": "Gut, danke!",
-        "ar": "كويس، شكراً!"
+        "ar": "كويس، شكراً!",
+        "start": 35.92,
+        "end": 37.68
       },
       {
         "sp": "Frau",
         "de": "Huch! Was war denn das jetzt?",
-        "ar": "يا نهار! إيه ده؟"
+        "ar": "يا نهار! إيه ده؟",
+        "start": 49.84,
+        "end": 51.36
       },
       {
         "sp": "Mann",
         "de": "Moment mal, bitte! … Na sowas! … Das gibt’s doch nicht, oder?",
-        "ar": "لحظة لو سمحتي! … يا سلام! … ده مش معقول، صح؟"
+        "ar": "لحظة لو سمحتي! … يا سلام! … ده مش معقول، صح؟",
+        "start": 52.02,
+        "end": 60.72
       },
       {
         "sp": "Frau",
         "de": "Stecken wir fest?",
-        "ar": "إحنا عالقين؟"
+        "ar": "إحنا عالقين؟",
+        "start": 61.56,
+        "end": 62.4
       },
       {
         "sp": "Mann",
         "de": "H-hm … Ich glaube schon.",
-        "ar": "أيوه … أعتقد كده."
+        "ar": "أيوه … أعتقد كده.",
+        "start": 63.26,
+        "end": 68.82
       },
       {
         "sp": "Frau",
         "de": "Na super!",
-        "ar": "حلو أوي!"
+        "ar": "حلو أوي!",
+        "start": 68.82,
+        "end": 70.58
       }
     ]
   },
@@ -856,177 +1130,247 @@
       {
         "sp": "Frau",
         "de": "Was machen wir jetzt?",
-        "ar": "نعمل إيه دلوقتي؟"
+        "ar": "نعمل إيه دلوقتي؟",
+        "start": 4.72,
+        "end": 6.52
       },
       {
         "sp": "Mann",
         "de": "Warten, oder? Der Aufzug geht ja sicher gleich wieder.",
-        "ar": "نستنى، صح؟ أكيد الأسانسير هيشتغل تاني حالاً."
+        "ar": "نستنى، صح؟ أكيد الأسانسير هيشتغل تاني حالاً.",
+        "start": 7.12,
+        "end": 12.24
       },
       {
         "sp": "Frau",
         "de": "Naja, wer weiß? Gibt‘s hier keinen Alarmknopf?",
-        "ar": "يعني مين عارف؟ مفيش هنا زرار إنذار؟"
+        "ar": "يعني مين عارف؟ مفيش هنا زرار إنذار؟",
+        "start": 14.16,
+        "end": 17.84
       },
       {
         "sp": "Mitarbeiter",
         "de": "Hotel International, Technischer Service. Was kann ich für Sie tun?",
-        "ar": "فندق إنترناشيونال، الخدمة الفنية. أقدر أساعد حضرتك إزاي؟"
+        "ar": "فندق إنترناشيونال، الخدمة الفنية. أقدر أساعد حضرتك إزاي؟",
+        "start": 22.74,
+        "end": 26.7
       },
       {
         "sp": "Frau",
         "de": "Hallo? Äh, wir haben ein Problem hier: Der Aufzug steckt fest. Wir brauchen Ihre Hilfe.",
-        "ar": "ألو؟ أمم، عندنا مشكلة هنا: الأسانسير واقف. محتاجين مساعدة حضرتك."
+        "ar": "ألو؟ أمم، عندنا مشكلة هنا: الأسانسير واقف. محتاجين مساعدة حضرتك.",
+        "start": 26.7,
+        "end": 34.1
       },
       {
         "sp": "Mitarbeiter",
         "de": "Verstehe …",
-        "ar": "فاهم …"
+        "ar": "فاهم …",
+        "start": 34.88,
+        "end": 35.42
       },
       {
         "sp": "Mann",
         "de": "Ich glaube, wir sind zwischen Etage elf und zwölf.",
-        "ar": "أعتقد إننا بين الدور 11 والدور 12."
+        "ar": "أعتقد إننا بين الدور 11 والدور 12.",
+        "start": 36.24,
+        "end": 39.52
       },
       {
         "sp": "Mitarbeiter",
         "de": "Elf und zwölf … gut, ich komme sofort.",
-        "ar": "11 و12 … كويس، جاي حالاً."
+        "ar": "11 و12 … كويس، جاي حالاً.",
+        "start": 41.16,
+        "end": 44.5
       },
       {
         "sp": "Mann",
         "de": "Danke! … Hm, diese MUSIK!",
-        "ar": "شكراً! … همم، الموسيقى دي!"
+        "ar": "شكراً! … همم، الموسيقى دي!",
+        "start": 45.3,
+        "end": 51.04
       },
       {
         "sp": "Frau",
         "de": "Die gefällt Ihnen nicht, hm? Mir gefällt sie auch nicht so. …Und es ist kalt hier, finden Sie nicht?",
-        "ar": "مش عاجباك، صح؟ وأنا كمان مش عاجباني أوي. … وكمان هنا برد، مش شايف كده؟"
+        "ar": "مش عاجباك، صح؟ وأنا كمان مش عاجباني أوي. … وكمان هنا برد، مش شايف كده؟",
+        "start": 51.84,
+        "end": 59.82
       },
       {
         "sp": "Mann",
         "de": "Tja, das ist die Klimaanlage … Hier! Möchten Sie meine Jacke? …",
-        "ar": "يعني ده التكييف … اتفضلي! تحبي جاكتي؟ …"
+        "ar": "يعني ده التكييف … اتفضلي! تحبي جاكتي؟ …",
+        "start": 61.48,
+        "end": 69.7
       },
       {
         "sp": "Frau",
         "de": "Oh! Das ist sehr nett! … Aber Sie …?",
-        "ar": "أوه! ده لطيف أوي! … بس حضرتك …؟"
+        "ar": "أوه! ده لطيف أوي! … بس حضرتك …؟",
+        "start": 70.4,
+        "end": 74.04
       },
       {
         "sp": "Mann",
         "de": "Mir ist nicht so kalt. Na los, nun nehmen Sie sie schon!",
-        "ar": "أنا مش بردان أوي. يلا بقى خديها!"
+        "ar": "أنا مش بردان أوي. يلا بقى خديها!",
+        "start": 74.04,
+        "end": 78.72
       },
       {
         "sp": "Frau",
         "de": "Also dann: Vielen Dank, … ähh …",
-        "ar": "يبقى كده: متشكرة جداً، … أمم …"
+        "ar": "يبقى كده: متشكرة جداً، … أمم …",
+        "start": 79.2,
+        "end": 82.24
       },
       {
         "sp": "Mann",
         "de": "Martin. Ich heiße Martin. Wir können „DU“ sagen, oder?",
-        "ar": "مارتن. اسمي مارتن. نقدر نقول «إنت»، صح؟"
+        "ar": "مارتن. اسمي مارتن. نقدر نقول «إنت»، صح؟",
+        "start": 83.36,
+        "end": 89.32
       },
       {
         "sp": "Frau",
         "de": "Na klar! Ich bin Gina.",
-        "ar": "طبعاً! أنا جينا."
+        "ar": "طبعاً! أنا جينا.",
+        "start": 89.92,
+        "end": 91.64
       },
       {
         "sp": "Mann",
         "de": "Gina? Hm, der Name gefällt mir. Er ist so … so … Hallo? Hallo!? Hallo!!",
-        "ar": "جينا؟ همم، الاسم عاجبني. هو … هو … ألو؟ ألو!؟ ألو!!"
+        "ar": "جينا؟ همم، الاسم عاجبني. هو … هو … ألو؟ ألو!؟ ألو!!",
+        "start": 92.5,
+        "end": 107.28
       },
       {
         "sp": "Mitarbeiter",
         "de": "Äh … Ja hallo? … Hören Sie mich?",
-        "ar": "أمم … أيوه ألو؟ … سامعني؟"
+        "ar": "أمم … أيوه ألو؟ … سامعني؟",
+        "start": 108.8,
+        "end": 111.96
       },
       {
         "sp": "Mann",
         "de": "Ja?",
-        "ar": "أيوه؟"
+        "ar": "أيوه؟",
+        "start": 112.52,
+        "end": 112.76
       },
       {
         "sp": "Mitarbeiter",
         "de": "Es tut mir leid, aber ich glaube, ich kann das nicht selbst reparieren.",
-        "ar": "آسف، بس أعتقد إني مقدرش أصلحه بنفسي."
+        "ar": "آسف، بس أعتقد إني مقدرش أصلحه بنفسي.",
+        "start": 114.04,
+        "end": 119.48
       },
       {
         "sp": "Mann und Frau",
         "de": "Was?!",
-        "ar": "إيه؟!"
+        "ar": "إيه؟!",
+        "start": 120.12,
+        "end": 120.52
       },
       {
         "sp": "Mitarbeiter",
         "de": "Tut mir leid, das kann wohl nur die Aufzugfirma machen.",
-        "ar": "آسف، ده غالباً شركة الأسانسيرات بس اللي تقدر تعمله."
+        "ar": "آسف، ده غالباً شركة الأسانسيرات بس اللي تقدر تعمله.",
+        "start": 121.26,
+        "end": 125.32
       },
       {
         "sp": "Frau",
         "de": "Und wann kommen die?",
-        "ar": "وهيجوا إمتى؟"
+        "ar": "وهيجوا إمتى؟",
+        "start": 126.74,
+        "end": 128.28
       },
       {
         "sp": "Mitarbeiter",
         "de": "In einer halben Stunde, denke ich. Jetzt ist es zwanzig nach drei … also um kurz vor vier sind die da. Und dann geht‘s sicher ganz schnell.",
-        "ar": "بعد نص ساعة، أعتقد. دلوقتي الساعة 3 وتلت … يعني قبل 4 بشوية هيكونوا هنا. وبعدين أكيد هيخلصوا بسرعة."
+        "ar": "بعد نص ساعة، أعتقد. دلوقتي الساعة 3 وتلت … يعني قبل 4 بشوية هيكونوا هنا. وبعدين أكيد هيخلصوا بسرعة.",
+        "start": 128.86,
+        "end": 140.64
       },
       {
         "sp": "Frau",
         "de": "Moment! Eine Bitte noch: Können Sie die Klimaanlage ausmachen? Es ist sehr kalt hier!",
-        "ar": "لحظة! طلب كمان: ممكن تطفي التكييف؟ هنا برد أوي!"
+        "ar": "لحظة! طلب كمان: ممكن تطفي التكييف؟ هنا برد أوي!",
+        "start": 141.18,
+        "end": 148.18
       },
       {
         "sp": "Mitarbeiter",
         "de": "Okay okay! Mach ich. … Gut so?",
-        "ar": "ماشي ماشي! حاضر. … كده كويس؟"
+        "ar": "ماشي ماشي! حاضر. … كده كويس؟",
+        "start": 148.86,
+        "end": 153.06
       },
       {
         "sp": "Mann",
         "de": "Ja, und noch ‘ne Bitte: Die Musik … können Sie die auch ausmachen?",
-        "ar": "أيوه، وطلب كمان: الموسيقى … ممكن تطفيها هي كمان؟"
+        "ar": "أيوه، وطلب كمان: الموسيقى … ممكن تطفيها هي كمان؟",
+        "start": 154.42,
+        "end": 160.62
       },
       {
         "sp": "Mitarbeiter",
         "de": "Jupp! … So … Also bis gleich!",
-        "ar": "تمام! … كده … نشوفكم حالاً!"
+        "ar": "تمام! … كده … نشوفكم حالاً!",
+        "start": 163.8,
+        "end": 166.92
       },
       {
         "sp": "Frau",
         "de": "Warten Sie! Halt! Jetzt ist das Licht auch aus.",
-        "ar": "استنى! وقف! دلوقتي النور اتطفى كمان."
+        "ar": "استنى! وقف! دلوقتي النور اتطفى كمان.",
+        "start": 166.92,
+        "end": 172.12
       },
       {
         "sp": "Mann",
         "de": "He! Machen Sie das Licht wieder an! Hallo!",
-        "ar": "يا! شغل النور تاني! ألو!"
+        "ar": "يا! شغل النور تاني! ألو!",
+        "start": 173.48,
+        "end": 177.58
       },
       {
         "sp": "Frau",
         "de": "Hör auf, Martin! Er ist weg.",
-        "ar": "بطل يا مارتن! هو مشي."
+        "ar": "بطل يا مارتن! هو مشي.",
+        "start": 178.8,
+        "end": 180.68
       },
       {
         "sp": "Mann",
         "de": "Tja, Gina … Was tun wir jetzt?",
-        "ar": "يعني يا جينا … نعمل إيه دلوقتي؟"
+        "ar": "يعني يا جينا … نعمل إيه دلوقتي؟",
+        "start": 183.06,
+        "end": 186.54
       },
       {
         "sp": "Frau",
         "de": "Ich weiß nicht. … Erzähl‘ mir was aus deinem Leben …",
-        "ar": "معرفش. … احكيلي عن حياتك …"
+        "ar": "معرفش. … احكيلي عن حياتك …",
+        "start": 187.2,
+        "end": 193.38
       },
       {
         "sp": "Mann",
         "de": "Du, das ist aber lang.",
-        "ar": "دي طويلة أوي."
+        "ar": "دي طويلة أوي.",
+        "start": 194.08,
+        "end": 196.16
       },
       {
         "sp": "Frau",
         "de": "Du hast Zeit bis kurz vor vier …",
-        "ar": "عندك وقت لحد قبل 4 بشوية …"
+        "ar": "عندك وقت لحد قبل 4 بشوية …",
+        "start": 197.06,
+        "end": 198.52
       }
     ]
   }

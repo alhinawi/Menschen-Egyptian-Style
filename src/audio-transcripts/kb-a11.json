@@ -28,12 +28,16 @@
       {
         "sp": "Paco",
         "de": "Hallo! Ich heiße Paco und wer bist du?",
-        "ar": "أهلاً! أنا اسمي باكو، وإنتي اسمك إيه؟"
+        "ar": "أهلاً! أنا اسمي باكو، وإنتي اسمك إيه؟",
+        "start": 31.24,
+        "end": 36.18
       },
       {
         "sp": "Nicole",
         "de": "Ich heiße Nicole. … Baramm … bampam …",
-        "ar": "أنا اسمي نيكول. … بارام … بامبام …"
+        "ar": "أنا اسمي نيكول. … بارام … بامبام …",
+        "start": 36.76,
+        "end": 37.96
       },
       {
         "sp": "Nicole & Paco",
@@ -51,22 +55,30 @@
       {
         "sp": "Nicole",
         "de": "Woher kommst du, Paco? Aus Spanien?",
-        "ar": "إنت منين يا باكو؟ من إسبانيا؟"
+        "ar": "إنت منين يا باكو؟ من إسبانيا؟",
+        "start": 7.1,
+        "end": 9.96
       },
       {
         "sp": "Paco",
         "de": "Nein, ich komme aus Mexiko.",
-        "ar": "لأ، أنا من المكسيك."
+        "ar": "لأ، أنا من المكسيك.",
+        "start": 10.68,
+        "end": 12.76
       },
       {
         "sp": "Nicole",
         "de": "Aus Mexiko? Wow!",
-        "ar": "من المكسيك؟ يا سلام!"
+        "ar": "من المكسيك؟ يا سلام!",
+        "start": 13.34,
+        "end": 15.22
       },
       {
         "sp": "Paco",
         "de": "Und woher kommst du? Nein, Moment! Du kommst aus Deutschland, hm?",
-        "ar": "وإنتي منين؟ لأ، استني! إنتي من ألمانيا، صح؟"
+        "ar": "وإنتي منين؟ لأ، استني! إنتي من ألمانيا، صح؟",
+        "start": 16.1,
+        "end": 22.16
       },
       {
         "sp": "Nicole",
@@ -76,17 +88,23 @@
       {
         "sp": "Paco",
         "de": "Aus der Schweiz?",
-        "ar": "من سويسرا؟"
+        "ar": "من سويسرا؟",
+        "start": 25.22,
+        "end": 25.92
       },
       {
         "sp": "Nicole",
         "de": "Nein, ich komme aus Österreich.",
-        "ar": "لأ، أنا من النمسا."
+        "ar": "لأ، أنا من النمسا.",
+        "start": 26.56,
+        "end": 29.0
       },
       {
         "sp": "Paco",
         "de": "Ah, aus Österreich.",
-        "ar": "آه، من النمسا."
+        "ar": "آه، من النمسا.",
+        "start": 29.0,
+        "end": 31.48
       },
       {
         "sp": "Nicole",
@@ -109,32 +127,44 @@
       {
         "sp": "Frau Wachter",
         "de": "Ja, hallo!",
-        "ar": "أيوه، ألو!"
+        "ar": "أيوه، ألو!",
+        "start": 12.46,
+        "end": 16.32
       },
       {
         "sp": "Nicole",
         "de": "Hallo, Frau Wachter! Wie geht’s?",
-        "ar": "أهلاً يا فراو فاختر! عاملة إيه؟"
+        "ar": "أهلاً يا فراو فاختر! عاملة إيه؟",
+        "start": 16.8,
+        "end": 19.08
       },
       {
         "sp": "Frau Wachter",
         "de": "Gut, danke! Und wie geht’s Ihnen?",
-        "ar": "كويسة، شكراً! وحضرتك عامل إيه؟"
+        "ar": "كويسة، شكراً! وحضرتك عامل إيه؟",
+        "start": 19.52,
+        "end": 22.12
       },
       {
         "sp": "Nicole",
         "de": "Auch gut. Ähm, ach ja: Das ist Paco. Und das ist Frau Wachter.",
-        "ar": "كويسة برضه. أمم، آه صح: ده باكو. ودي فراو فاختر."
+        "ar": "كويسة برضه. أمم، آه صح: ده باكو. ودي فراو فاختر.",
+        "start": 22.72,
+        "end": 29.36
       },
       {
         "sp": "Paco",
         "de": "Guten Tag, Frau Wachter.",
-        "ar": "أهلاً بحضرتك يا فراو فاختر."
+        "ar": "أهلاً بحضرتك يا فراو فاختر.",
+        "start": 29.9,
+        "end": 31.24
       },
       {
         "sp": "Frau Wachter",
         "de": "Guten Tag, Herr ... ähm ...",
-        "ar": "أهلاً بيك يا هير ... أمم ..."
+        "ar": "أهلاً بيك يا هير ... أمم ...",
+        "start": 31.54,
+        "end": 33.24
       },
       {
         "sp": "Paco",
@@ -144,37 +174,51 @@
       {
         "sp": "Frau Wachter",
         "de": "Rodriguez? Woher kommen Sie? Aus Spanien?",
-        "ar": "رودريجيز؟ حضرتك منين؟ من إسبانيا؟"
+        "ar": "رودريجيز؟ حضرتك منين؟ من إسبانيا؟",
+        "start": 39.02,
+        "end": 41.42
       },
       {
         "sp": "Paco",
         "de": "Nein, ich …",
-        "ar": "لأ، أنا …"
+        "ar": "لأ، أنا …",
+        "start": 42.22,
+        "end": 42.96
       },
       {
         "sp": "Nicole",
         "de": "Er kommt aus Mexiko.",
-        "ar": "هو من المكسيك."
+        "ar": "هو من المكسيك.",
+        "start": 42.96,
+        "end": 44.12
       },
       {
         "sp": "Frau Wachter",
         "de": "Aah! Aus Mexiko!",
-        "ar": "آه! من المكسيك!"
+        "ar": "آه! من المكسيك!",
+        "start": 45.66,
+        "end": 47.1
       },
       {
         "sp": "Paco",
         "de": "Ja.",
-        "ar": "أيوه."
+        "ar": "أيوه.",
+        "start": 47.8,
+        "end": 48.1
       },
       {
         "sp": "Frau Wachter",
         "de": "Tja, also dann. Auf Wiedersehen, Herr Rodriguez!",
-        "ar": "طيب إذن. مع السلامة يا هير رودريجيز!"
+        "ar": "طيب إذن. مع السلامة يا هير رودريجيز!",
+        "start": 49.62,
+        "end": 52.8
       },
       {
         "sp": "Paco",
         "de": "Auf Wiedersehen, Frau Wachter!",
-        "ar": "مع السلامة يا فراو فاختر!"
+        "ar": "مع السلامة يا فراو فاختر!",
+        "start": 53.86,
+        "end": 55.26
       },
       {
         "sp": "Frau Wachter",
@@ -197,17 +241,23 @@
       {
         "sp": "Nicole",
         "de": "Ähm, ach ja: Das ist Paco. Und das ist Frau Wachter.",
-        "ar": "أمم، آه صح: ده باكو. ودي فراو فاختر."
+        "ar": "أمم، آه صح: ده باكو. ودي فراو فاختر.",
+        "start": 5.7,
+        "end": 11.34
       },
       {
         "sp": "Paco",
         "de": "Guten Tag, Frau Wachter!",
-        "ar": "أهلاً بحضرتك يا فراو فاختر!"
+        "ar": "أهلاً بحضرتك يا فراو فاختر!",
+        "start": 11.9,
+        "end": 13.22
       },
       {
         "sp": "Frau Wachter",
         "de": "Guten Tag, Herr ... ähm ...",
-        "ar": "أهلاً بيك يا هير ... أمم ..."
+        "ar": "أهلاً بيك يا هير ... أمم ...",
+        "start": 13.52,
+        "end": 16.4
       },
       {
         "sp": "Paco",
@@ -217,27 +267,37 @@
       {
         "sp": "Frau Wachter",
         "de": "Rodriguez? Woher kommen Sie? Aus Spanien?",
-        "ar": "رودريجيز؟ حضرتك منين؟ من إسبانيا؟"
+        "ar": "رودريجيز؟ حضرتك منين؟ من إسبانيا؟",
+        "start": 21.04,
+        "end": 23.38
       },
       {
         "sp": "Paco",
         "de": "Nein, ich …",
-        "ar": "لأ، أنا …"
+        "ar": "لأ، أنا …",
+        "start": 24.2,
+        "end": 25.1
       },
       {
         "sp": "Nicole",
         "de": "Er kommt aus Mexiko.",
-        "ar": "هو من المكسيك."
+        "ar": "هو من المكسيك.",
+        "start": 25.1,
+        "end": 26.1
       },
       {
         "sp": "Frau Wachter",
         "de": "Aah! Aus Mexiko!",
-        "ar": "آه! من المكسيك!"
+        "ar": "آه! من المكسيك!",
+        "start": 27.56,
+        "end": 29.02
       },
       {
         "sp": "Paco",
         "de": "Ja.",
-        "ar": "أيوه."
+        "ar": "أيوه.",
+        "start": 29.02,
+        "end": 30.06
       }
     ]
   },
@@ -250,22 +310,30 @@
       {
         "sp": "Frau Wachter",
         "de": "Ja, hallo!",
-        "ar": "أيوه، ألو!"
+        "ar": "أيوه، ألو!",
+        "start": 1.6,
+        "end": 6.14
       },
       {
         "sp": "Nicole",
         "de": "Hallo, Frau Wachter! Wie geht’s?",
-        "ar": "أهلاً يا فراو فاختر! عاملة إيه؟"
+        "ar": "أهلاً يا فراو فاختر! عاملة إيه؟",
+        "start": 6.64,
+        "end": 8.92
       },
       {
         "sp": "Frau Wachter",
         "de": "Gut, danke! Und wie geht’s Ihnen?",
-        "ar": "كويسة، شكراً! وحضرتك عامل إيه؟"
+        "ar": "كويسة، شكراً! وحضرتك عامل إيه؟",
+        "start": 9.32,
+        "end": 11.98
       },
       {
         "sp": "Nicole",
         "de": "Auch gut.",
-        "ar": "كويسة برضه."
+        "ar": "كويسة برضه.",
+        "start": 12.56,
+        "end": 13.04
       }
     ]
   },
@@ -278,27 +346,37 @@
       {
         "sp": "",
         "de": "Hallo",
-        "ar": "أهلاً"
+        "ar": "أهلاً",
+        "start": 3.46,
+        "end": 4.16
       },
       {
         "sp": "",
         "de": "Guten Tag",
-        "ar": "نهارك سعيد"
+        "ar": "نهارك سعيد",
+        "start": 5.98,
+        "end": 7.14
       },
       {
         "sp": "",
         "de": "Guten Morgen",
-        "ar": "صباح الخير"
+        "ar": "صباح الخير",
+        "start": 8.7,
+        "end": 9.88
       },
       {
         "sp": "",
         "de": "Guten Abend",
-        "ar": "مساء الخير"
+        "ar": "مساء الخير",
+        "start": 11.58,
+        "end": 12.8
       },
       {
         "sp": "",
         "de": "Gute Nacht",
-        "ar": "تصبح على خير"
+        "ar": "تصبح على خير",
+        "start": 15.26,
+        "end": 15.8
       },
       {
         "sp": "",
@@ -308,7 +386,9 @@
       {
         "sp": "",
         "de": "Auf Wiedersehen",
-        "ar": "مع السلامة"
+        "ar": "مع السلامة",
+        "start": 20.02,
+        "end": 21.36
       }
     ]
   },
@@ -321,22 +401,30 @@
       {
         "sp": "",
         "de": "Ich bin 38. Ich lebe in Bonn. Ich bin verheiratet. Ich habe zwei Kinder. Ich bin Architekt.",
-        "ar": "أنا عندي 38 سنة. عايش في بون. متجوز. عندي طفلين. أنا مهندس معماري."
+        "ar": "أنا عندي 38 سنة. عايش في بون. متجوز. عندي طفلين. أنا مهندس معماري.",
+        "start": 10.68,
+        "end": 20.56
       },
       {
         "sp": "",
         "de": "Ich bin 32 und komme aus der Schweiz. Ich wohne in Köln. Ich lebe getrennt. Ich habe zwei Kinder. Ich arbeite als Journalistin bei X-Media.",
-        "ar": "أنا عندي 32 سنة وجاية من سويسرا. ساكنة في كولن. أنا منفصلة. عندي طفلين. بشتغل صحفية في X-Media."
+        "ar": "أنا عندي 32 سنة وجاية من سويسرا. ساكنة في كولن. أنا منفصلة. عندي طفلين. بشتغل صحفية في X-Media.",
+        "start": 23.94,
+        "end": 37.9
       },
       {
         "sp": "",
         "de": "Ich wohne in Berlin. Ich bin 25. Ich bin nicht verheiratet. Ich bin Diplom-Informatiker und arbeite als IT-Spezialist bei Galaxsyst.",
-        "ar": "أنا ساكن في برلين. عندي 25 سنة. مش متجوز. أنا خريج علوم كمبيوتر وبشتغل متخصص IT في Galaxsyst."
+        "ar": "أنا ساكن في برلين. عندي 25 سنة. مش متجوز. أنا خريج علوم كمبيوتر وبشتغل متخصص IT في Galaxsyst.",
+        "start": 41.8,
+        "end": 53.42
       },
       {
         "sp": "",
         "de": "Ich komme aus Belgien und wohne in Berlin. Ich bin 25 und nicht verheiratet. Ich studiere ‚Marketing Management‘ und ich mache ein Praktikum bei NeXtrom.",
-        "ar": "أنا من بلجيكا وساكن في برلين. عندي 25 سنة ومش متجوز. بدرس «ماركتينج مانجمنت» وبعمل تدريب في NeXtrom."
+        "ar": "أنا من بلجيكا وساكن في برلين. عندي 25 سنة ومش متجوز. بدرس «ماركتينج مانجمنت» وبعمل تدريب في NeXtrom.",
+        "start": 57.18,
+        "end": 68.58
       }
     ]
   },
@@ -349,7 +437,9 @@
       {
         "sp": "",
         "de": "Hallo! Ich heiße Barbara Meinhardt. Ich komme aus der Schweiz und lebe in Köln. Ich bin Historikerin und arbeite als Journalistin bei X-Media.",
-        "ar": "أهلاً! اسمي باربرا ماينهارت. أنا من سويسرا وعايشة في كولن. أنا مؤرخة وبشتغل صحفية في X-Media."
+        "ar": "أهلاً! اسمي باربرا ماينهارت. أنا من سويسرا وعايشة في كولن. أنا مؤرخة وبشتغل صحفية في X-Media.",
+        "start": 3.4,
+        "end": 16.54
       }
     ]
   },
@@ -362,17 +452,23 @@
       {
         "sp": "Interviewer",
         "de": "Test … Test… So! … Bitte!",
-        "ar": "تست … تست … كده! … اتفضل!"
+        "ar": "تست … تست … كده! … اتفضل!",
+        "start": 6.66,
+        "end": 11.52
       },
       {
         "sp": "Markus Bäuerlein",
         "de": "Hallo! Mein Name ist Markus Bäuerlein …",
-        "ar": "أهلاً! اسمي ماركوس بويرلاين …"
+        "ar": "أهلاً! اسمي ماركوس بويرلاين …",
+        "start": 12.5,
+        "end": 15.4
       },
       {
         "sp": "B. Meinhardt-B.",
         "de": "Ich heiße Barbara Meinhardt.",
-        "ar": "أنا اسمي باربرا ماينهارت."
+        "ar": "أنا اسمي باربرا ماينهارت.",
+        "start": 16.6,
+        "end": 17.66
       },
       {
         "sp": "Markus Bäuerlein",
@@ -382,32 +478,44 @@
       {
         "sp": "Interviewer",
         "de": "Wie bitte?",
-        "ar": "نعم؟"
+        "ar": "نعم؟",
+        "start": 21.32,
+        "end": 21.64
       },
       {
         "sp": "Markus Bäuerlein",
         "de": "Barbara Meinhardt-Bäuerlein. Sie heißt Meinhardt-Bäuerlein. Wir sind verheiratet.",
-        "ar": "باربرا ماينهارت-بويرلاين. اسمها ماينهارت-بويرلاين. إحنا متجوزين."
+        "ar": "باربرا ماينهارت-بويرلاين. اسمها ماينهارت-بويرلاين. إحنا متجوزين.",
+        "start": 22.32,
+        "end": 28.18
       },
       {
         "sp": "B. Meinhardt-B.",
         "de": "Wir leben nicht zusammen.",
-        "ar": "إحنا مش عايشين مع بعض."
+        "ar": "إحنا مش عايشين مع بعض.",
+        "start": 28.18,
+        "end": 30.46
       },
       {
         "sp": "Markus Bäuerlein",
         "de": "Wir sind nicht geschieden und wir haben zwei Kinder.",
-        "ar": "إحنا مش مطلقين وعندنا طفلين."
+        "ar": "إحنا مش مطلقين وعندنا طفلين.",
+        "start": 31.16,
+        "end": 34.46
       },
       {
         "sp": "B. Meinhardt-B.",
         "de": "Wir leben getrennt. Die Kinder und ich, wir leben in Köln. Er wohnt in Bonn.",
-        "ar": "إحنا منفصلين. الأولاد وأنا عايشين في كولن. وهو ساكن في بون."
+        "ar": "إحنا منفصلين. الأولاد وأنا عايشين في كولن. وهو ساكن في بون.",
+        "start": 35.12,
+        "end": 42.32
       },
       {
         "sp": "Interviewer",
         "de": "Aha! … Danke! … Vielen Dank!",
-        "ar": "آها! … شكراً! … متشكر جداً!"
+        "ar": "آها! … شكراً! … متشكر جداً!",
+        "start": 42.84,
+        "end": 44.84
       }
     ]
   },
@@ -420,22 +528,30 @@
       {
         "sp": "",
         "de": "Ich bin 38. Ich lebe in Bonn. Ich bin verheiratet. Ich habe zwei Kinder. Ich bin Architekt.",
-        "ar": "أنا عندي 38 سنة. عايش في بون. متجوز. عندي طفلين. أنا مهندس معماري."
+        "ar": "أنا عندي 38 سنة. عايش في بون. متجوز. عندي طفلين. أنا مهندس معماري.",
+        "start": 5.0,
+        "end": 15.5
       },
       {
         "sp": "",
         "de": "Ich bin 32 und komme aus der Schweiz. Ich wohne in Köln. Ich lebe getrennt. Ich habe zwei Kinder. Ich arbeite als Journalistin bei X-Media.",
-        "ar": "أنا عندي 32 سنة وجاية من سويسرا. ساكنة في كولن. أنا منفصلة. عندي طفلين. بشتغل صحفية في X-Media."
+        "ar": "أنا عندي 32 سنة وجاية من سويسرا. ساكنة في كولن. أنا منفصلة. عندي طفلين. بشتغل صحفية في X-Media.",
+        "start": 18.76,
+        "end": 32.8
       },
       {
         "sp": "",
         "de": "Ich wohne in Berlin. Ich bin 25. Ich bin nicht verheiratet. Ich bin Diplom-Informatiker und arbeite als IT-Spezialist bei Galaxsyst.",
-        "ar": "أنا ساكن في برلين. عندي 25 سنة. مش متجوز. أنا خريج علوم كمبيوتر وبشتغل متخصص IT في Galaxsyst."
+        "ar": "أنا ساكن في برلين. عندي 25 سنة. مش متجوز. أنا خريج علوم كمبيوتر وبشتغل متخصص IT في Galaxsyst.",
+        "start": 37.22,
+        "end": 48.32
       },
       {
         "sp": "",
         "de": "Ich komme aus Belgien und wohne in Berlin. Ich bin 25 und nicht verheiratet. Ich studiere ‚Marketing Management‘ und ich mache ein Praktikum bei NeXtrom.",
-        "ar": "أنا من بلجيكا وساكن في برلين. عندي 25 سنة ومش متجوز. بدرس «ماركتينج مانجمنت» وبعمل تدريب في NeXtrom."
+        "ar": "أنا من بلجيكا وساكن في برلين. عندي 25 سنة ومش متجوز. بدرس «ماركتينج مانجمنت» وبعمل تدريب في NeXtrom.",
+        "start": 52.1,
+        "end": 63.48
       }
     ]
   },
@@ -448,67 +564,93 @@
       {
         "sp": "Sven",
         "de": "Hallo! … Supermusik, was? Ähm, wie heißt du? … Ähm, wie alt bist du?",
-        "ar": "أهلاً! … موسيقى جامدة، صح؟ أمم، اسمك إيه؟ … أمم، عندك كام سنة؟"
+        "ar": "أهلاً! … موسيقى جامدة، صح؟ أمم، اسمك إيه؟ … أمم، عندك كام سنة؟",
+        "start": 5.26,
+        "end": 15.14
       },
       {
         "sp": "Nadine",
         "de": "Ich bin 25.",
-        "ar": "أنا عندي 25 سنة."
+        "ar": "أنا عندي 25 سنة.",
+        "start": 15.98,
+        "end": 17.2
       },
       {
         "sp": "Sven",
         "de": "Hey super! Ich bin auch 25!",
-        "ar": "يا سلام! وأنا كمان 25!"
+        "ar": "يا سلام! وأنا كمان 25!",
+        "start": 18.1,
+        "end": 21.24
       },
       {
         "sp": "Nadine",
         "de": "So?",
-        "ar": "بجد؟"
+        "ar": "بجد؟",
+        "start": 21.66,
+        "end": 21.96
       },
       {
         "sp": "Sven",
         "de": "Ja! Und wo wohnst du?",
-        "ar": "أيوه! وإنتي ساكنة فين؟"
+        "ar": "أيوه! وإنتي ساكنة فين؟",
+        "start": 22.4,
+        "end": 24.62
       },
       {
         "sp": "Nadine",
         "de": "Ich wohne in Berlin.",
-        "ar": "أنا ساكنة في برلين."
+        "ar": "أنا ساكنة في برلين.",
+        "start": 25.3,
+        "end": 26.44
       },
       {
         "sp": "Sven",
         "de": "Hey wow! Ich wohne auch in Berlin!",
-        "ar": "يا سلام! وأنا كمان ساكن في برلين!"
+        "ar": "يا سلام! وأنا كمان ساكن في برلين!",
+        "start": 26.44,
+        "end": 29.68
       },
       {
         "sp": "Nadine",
         "de": "Ach ja?",
-        "ar": "بجد؟"
+        "ar": "بجد؟",
+        "start": 30.34,
+        "end": 30.84
       },
       {
         "sp": "Sven",
         "de": "Ja! Ich bin 25 und lebe in Berlin.",
-        "ar": "أيوه! أنا عندي 25 سنة وعايش في برلين."
+        "ar": "أيوه! أنا عندي 25 سنة وعايش في برلين.",
+        "start": 31.62,
+        "end": 35.3
       },
       {
         "sp": "Nadine",
         "de": "Und wie heißt du?",
-        "ar": "واسمك إيه؟"
+        "ar": "واسمك إيه؟",
+        "start": 35.9,
+        "end": 37.16
       },
       {
         "sp": "Sven",
         "de": "Ich heiße Sven Henkenjohann.",
-        "ar": "أنا اسمي سفين هنكنيوهان."
+        "ar": "أنا اسمي سفين هنكنيوهان.",
+        "start": 37.78,
+        "end": 38.58
       },
       {
         "sp": "Nadine",
         "de": "Hey toll! Ich heiße auch Sven Henkenjohann!",
-        "ar": "يا سلام! وأنا كمان اسمي سفين هنكنيوهان!"
+        "ar": "يا سلام! وأنا كمان اسمي سفين هنكنيوهان!",
+        "start": 40.12,
+        "end": 43.12
       },
       {
         "sp": "Sven",
         "de": "Was?!",
-        "ar": "إيه؟!"
+        "ar": "إيه؟!",
+        "start": 44.44,
+        "end": 45.0
       }
     ]
   },
@@ -521,82 +663,114 @@
       {
         "sp": "Herbert",
         "de": "Elvira!",
-        "ar": "إلفيرا!"
+        "ar": "إلفيرا!",
+        "start": 8.72,
+        "end": 9.58
       },
       {
         "sp": "Elvira",
         "de": "Herbert!",
-        "ar": "هيربرت!"
+        "ar": "هيربرت!",
+        "start": 10.1,
+        "end": 10.96
       },
       {
         "sp": "Herbert",
         "de": "Elvira!",
-        "ar": "إلفيرا!"
+        "ar": "إلفيرا!",
+        "start": 11.62,
+        "end": 12.48
       },
       {
         "sp": "Elvira",
         "de": "Wer ist das? … Ist das deine Frau?",
-        "ar": "مين دي؟ … دي مراتك؟"
+        "ar": "مين دي؟ … دي مراتك؟",
+        "start": 13.18,
+        "end": 16.68
       },
       {
         "sp": "Herbert",
         "de": "Nein. Das ist meine Mutter.",
-        "ar": "لأ. دي أمي."
+        "ar": "لأ. دي أمي.",
+        "start": 17.6,
+        "end": 19.76
       },
       {
         "sp": "Elvira",
         "de": "Deine Mutter? Das ist nicht deine Mutter.",
-        "ar": "أمك؟ دي مش أمك."
+        "ar": "أمك؟ دي مش أمك.",
+        "start": 21.08,
+        "end": 24.24
       },
       {
         "sp": "Herbert",
         "de": "Doch.",
-        "ar": "لأ، هي أمي."
+        "ar": "لأ، هي أمي.",
+        "start": 24.9,
+        "end": 25.38
       },
       {
         "sp": "Elvira",
         "de": "Sie ist nicht sehr alt, hm?",
-        "ar": "هي مش كبيرة أوي، صح؟"
+        "ar": "هي مش كبيرة أوي، صح؟",
+        "start": 26.42,
+        "end": 28.0
       },
       {
         "sp": "Herbert",
         "de": "Doch. Sie ist 74.",
-        "ar": "لأ، كبيرة. عندها 74 سنة."
+        "ar": "لأ، كبيرة. عندها 74 سنة.",
+        "start": 28.0,
+        "end": 30.92
       },
       {
         "sp": "Elvira",
         "de": "Ach Herbert! Ist das deine Frau?",
-        "ar": "يا هيربرت! دي مراتك؟"
+        "ar": "يا هيربرت! دي مراتك؟",
+        "start": 31.72,
+        "end": 34.96
       },
       {
         "sp": "Herbert",
         "de": "Elvira! Bitte!",
-        "ar": "إلفيرا! لو سمحتي!"
+        "ar": "إلفيرا! لو سمحتي!",
+        "start": 35.66,
+        "end": 37.12
       },
       {
         "sp": "Elvira",
         "de": "Bist du verheiratet?",
-        "ar": "إنت متجوز؟"
+        "ar": "إنت متجوز؟",
+        "start": 37.96,
+        "end": 39.52
       },
       {
         "sp": "Herbert",
         "de": "Nein, Elvira. Ich bin nicht verheiratet.",
-        "ar": "لأ يا إلفيرا. أنا مش متجوز."
+        "ar": "لأ يا إلفيرا. أنا مش متجوز.",
+        "start": 39.92,
+        "end": 42.74
       },
       {
         "sp": "Elvira",
         "de": "Nein?",
-        "ar": "لأ؟"
+        "ar": "لأ؟",
+        "start": 43.36,
+        "end": 43.72
       },
       {
         "sp": "Herbert",
         "de": "Nein!",
-        "ar": "لأ!"
+        "ar": "لأ!",
+        "start": 44.44,
+        "end": 45.04
       },
       {
         "sp": "Elvira",
         "de": "Oh Herbert! …",
-        "ar": "يا هيربرت! …"
+        "ar": "يا هيربرت! …",
+        "start": 46.46,
+        "end": 47.24
       }
     ]
   },
@@ -609,7 +783,9 @@
       {
         "sp": "",
         "de": "Hallo! Ich bin Mark. Und das sind meine Eltern: Berndt und Olga Poppenreuther. Sie leben in Freiburg und arbeiten als Schauspieler. Mein Opa Carl und meine Schwester Angelica sind auch Schauspieler. Ich nicht. Ich studiere Physik in Stuttgart.",
-        "ar": "أهلاً! أنا مارك. وده أهلي: برند وأولجا بوبنرويتر. عايشين في فرايبورج وبيشتغلوا ممثلين. جدي كارل وأختي أنجليكا كمان ممثلين. أنا لأ. أنا بدرس فيزياء في شتوتجارت."
+        "ar": "أهلاً! أنا مارك. وده أهلي: برند وأولجا بوبنرويتر. عايشين في فرايبورج وبيشتغلوا ممثلين. جدي كارل وأختي أنجليكا كمان ممثلين. أنا لأ. أنا بدرس فيزياء في شتوتجارت.",
+        "start": 2.8,
+        "end": 24.5
       }
     ]
   },
@@ -622,7 +798,9 @@
       {
         "sp": "",
         "de": "Vater – Mutter – Eltern – Sohn – Tochter – Bruder – Schwester – Geschwister – Großvater/Opa – Großmutter/Oma – Großeltern – Enkelin – Enkel – Ehemann – Ehefrau",
-        "ar": "أب – أم – أهل – ابن – بنت – أخ – أخت – إخوات – جد/جدو – جدة/تيتة – الأجداد – حفيدة – حفيد – زوج – زوجة"
+        "ar": "أب – أم – أهل – ابن – بنت – أخ – أخت – إخوات – جد/جدو – جدة/تيتة – الأجداد – حفيدة – حفيد – زوج – زوجة",
+        "start": 3.34,
+        "end": 42.8
       }
     ]
   },
@@ -635,27 +813,37 @@
       {
         "sp": "Ansage Möbelhaus",
         "de": "Na? Wie ist das Bett? Möbel Stegmann – das Bett … der Tisch … die Lampe – Möbel Stegmann …",
-        "ar": "طيب؟ السرير عامل إزاي؟ موبل شتيجمان – السرير … الترابيزة … اللمبة – موبل شتيجمان …"
+        "ar": "طيب؟ السرير عامل إزاي؟ موبل شتيجمان – السرير … الترابيزة … اللمبة – موبل شتيجمان …",
+        "start": 27.52,
+        "end": 38.6
       },
       {
         "sp": "Sibylle",
         "de": "Oh Artur! Guck mal! Der Tisch ist schön.",
-        "ar": "أوه آرتور! بص! الترابيزة حلوة."
+        "ar": "أوه آرتور! بص! الترابيزة حلوة.",
+        "start": 52.85,
+        "end": 57.64
       },
       {
         "sp": "Artur",
         "de": "Naja … Der Tisch ist zu groß. Findest du nicht?",
-        "ar": "يعني … الترابيزة كبيرة أوي. مش شايفة كده؟"
+        "ar": "يعني … الترابيزة كبيرة أوي. مش شايفة كده؟",
+        "start": 60.18,
+        "end": 63.08
       },
       {
         "sp": "Sibylle",
         "de": "Nein, das finde ich nicht. Der Tisch ist modern. Modern und praktisch.",
-        "ar": "لأ، مش شايفة كده. الترابيزة مودرن. مودرن وعملية."
+        "ar": "لأ، مش شايفة كده. الترابيزة مودرن. مودرن وعملية.",
+        "start": 65.94,
+        "end": 73.72
       },
       {
         "sp": "Artur",
         "de": "Soso. ... Hey, Sibylle! Das Bett ist nicht schlecht!",
-        "ar": "طيب. ... يا سيبيل! السرير مش وحش!"
+        "ar": "طيب. ... يا سيبيل! السرير مش وحش!",
+        "start": 77.88,
+        "end": 81.44
       }
     ]
   },
@@ -668,42 +856,58 @@
       {
         "sp": "Sibylle",
         "de": "Der Tisch ist modern. Modern und praktisch.",
-        "ar": "الترابيزة مودرن. مودرن وعملية."
+        "ar": "الترابيزة مودرن. مودرن وعملية.",
+        "start": 4.08,
+        "end": 8.9
       },
       {
         "sp": "Artur",
         "de": "Soso. ... Hey, Sibylle! Das Bett ist nicht schlecht!",
-        "ar": "طيب. ... يا سيبيل! السرير مش وحش!"
+        "ar": "طيب. ... يا سيبيل! السرير مش وحش!",
+        "start": 12.8,
+        "end": 16.62
       },
       {
         "sp": "Verkäufer",
         "de": "Hallo! Brauchen Sie Hilfe?",
-        "ar": "أهلاً! تحتاجوا مساعدة؟"
+        "ar": "أهلاً! تحتاجوا مساعدة؟",
+        "start": 25.38,
+        "end": 27.46
       },
       {
         "sp": "Sibylle",
         "de": "Ja, bitte. Wie viel kostet denn der Tisch?",
-        "ar": "أيوه، لو سمحت. الترابيزة بكام؟"
+        "ar": "أيوه، لو سمحت. الترابيزة بكام؟",
+        "start": 27.46,
+        "end": 32.74
       },
       {
         "sp": "Verkäufer",
         "de": "Der Tisch kostet … ähh … 1478 Euro.",
-        "ar": "الترابيزة بـ … أمم … 1478 يورو."
+        "ar": "الترابيزة بـ … أمم … 1478 يورو.",
+        "start": 33.66,
+        "end": 38.18
       },
       {
         "sp": "Sibylle",
         "de": "Was? 1478 Euro. Das ist aber sehr teuer!",
-        "ar": "إيه؟ 1478 يورو. ده غالي أوي!"
+        "ar": "إيه؟ 1478 يورو. ده غالي أوي!",
+        "start": 38.58,
+        "end": 45.26
       },
       {
         "sp": "Verkäufer",
         "de": "Finden Sie?",
-        "ar": "حضرتك شايفة كده؟"
+        "ar": "حضرتك شايفة كده؟",
+        "start": 46.0,
+        "end": 46.74
       },
       {
         "sp": "Sibylle",
         "de": "Ja, das ist zu teuer.",
-        "ar": "أيوه، ده غالي أوي."
+        "ar": "أيوه، ده غالي أوي.",
+        "start": 47.42,
+        "end": 49.4
       },
       {
         "sp": "Verkäufer",
@@ -713,42 +917,58 @@
       {
         "sp": "Sibylle",
         "de": "Ähh … und die Lampe? Was kostet die Lampe?",
-        "ar": "أمم … واللمبة؟ بكام اللمبة؟"
+        "ar": "أمم … واللمبة؟ بكام اللمبة؟",
+        "start": 51.52,
+        "end": 55.64
       },
       {
         "sp": "Verkäufer",
         "de": "Die Lampe kostet nur 119 Euro. Das ist sehr günstig. Ein Sonderangebot.",
-        "ar": "اللمبة بـ 119 يورو بس. ده سعر كويس جداً. عرض خاص."
+        "ar": "اللمبة بـ 119 يورو بس. ده سعر كويس جداً. عرض خاص.",
+        "start": 57.46,
+        "end": 62.58
       },
       {
         "sp": "Sibylle",
         "de": "So?",
-        "ar": "بجد؟"
+        "ar": "بجد؟",
+        "start": 63.34,
+        "end": 63.86
       },
       {
         "sp": "Verkäufer",
         "de": "Sie kommt aus Italien. Der Designer heißt Enzo Carotti.",
-        "ar": "جاية من إيطاليا. والمصمم اسمه إنزو كاروتي."
+        "ar": "جاية من إيطاليا. والمصمم اسمه إنزو كاروتي.",
+        "start": 64.7,
+        "end": 68.68
       },
       {
         "sp": "Sibylle",
         "de": "Ach! Wirklich?! Vielen Dank!",
-        "ar": "آه! بجد؟! متشكرة جداً!"
+        "ar": "آه! بجد؟! متشكرة جداً!",
+        "start": 70.18,
+        "end": 72.7
       },
       {
         "sp": "Verkäufer",
         "de": "Bitte, bitte!",
-        "ar": "العفو!"
+        "ar": "العفو!",
+        "start": 73.78,
+        "end": 74.38
       },
       {
         "sp": "Sibylle",
         "de": "Hmm? Enzo Carotti? Die Lampe ist wirklich sehr schön und nicht teuer! … Du Artur? … Artur?? … ARTUR!!",
-        "ar": "همم؟ إنزو كاروتي؟ اللمبة حلوة بجد ومش غالية! … يا آرتور؟ … آرتور؟؟ … آرتور!!"
+        "ar": "همم؟ إنزو كاروتي؟ اللمبة حلوة بجد ومش غالية! … يا آرتور؟ … آرتور؟؟ … آرتور!!",
+        "start": 77.6,
+        "end": 89.28
       },
       {
         "sp": "Ansage Möbelhaus",
         "de": "Möbel Stegmann – das Bett … der Tisch … die Lampe – Möbel Stegmann …",
-        "ar": "موبل شتيجمان – السرير … الترابيزة … اللمبة – موبل شتيجمان …"
+        "ar": "موبل شتيجمان – السرير … الترابيزة … اللمبة – موبل شتيجمان …",
+        "start": 101.38,
+        "end": 104.74
       }
     ]
   },
@@ -761,32 +981,44 @@
       {
         "sp": "Kunde",
         "de": "Ähm, Entschuldigung?",
-        "ar": "أمم، لو سمحت؟"
+        "ar": "أمم، لو سمحت؟",
+        "start": 8.0,
+        "end": 8.76
       },
       {
         "sp": "Verkäuferin",
         "de": "Ja, bitte?",
-        "ar": "أيوه، اتفضل؟"
+        "ar": "أيوه، اتفضل؟",
+        "start": 9.2,
+        "end": 9.76
       },
       {
         "sp": "Kunde",
         "de": "Wie viel kostet denn das Bett, bitte?",
-        "ar": "السرير بكام لو سمحتي؟"
+        "ar": "السرير بكام لو سمحتي؟",
+        "start": 10.48,
+        "end": 12.56
       },
       {
         "sp": "Verkäuferin",
         "de": "Das Bett? Das kostet 99 Euro.",
-        "ar": "السرير؟ بـ 99 يورو."
+        "ar": "السرير؟ بـ 99 يورو.",
+        "start": 13.36,
+        "end": 16.0
       },
       {
         "sp": "Kunde",
         "de": "Ah, vielen Dank.",
-        "ar": "آه، متشكر جداً."
+        "ar": "آه، متشكر جداً.",
+        "start": 16.76,
+        "end": 18.04
       },
       {
         "sp": "Verkäuferin",
         "de": "Bitte, gern.",
-        "ar": "العفو، بكل سرور."
+        "ar": "العفو، بكل سرور.",
+        "start": 18.78,
+        "end": 19.32
       }
     ]
   },
@@ -799,22 +1031,30 @@
       {
         "sp": "Verkäufer",
         "de": "Brauchen Sie Hilfe?",
-        "ar": "تحتاجي مساعدة؟"
+        "ar": "تحتاجي مساعدة؟",
+        "start": 3.22,
+        "end": 4.42
       },
       {
         "sp": "Kundin",
         "de": "Ja, bitte. Wie viel kostet das Bild?",
-        "ar": "أيوه، لو سمحت. الصورة بكام؟"
+        "ar": "أيوه، لو سمحت. الصورة بكام؟",
+        "start": 5.3,
+        "end": 8.2
       },
       {
         "sp": "Verkäufer",
         "de": "Einen Moment ... 50 Cent.",
-        "ar": "لحظة ... 50 سنت."
+        "ar": "لحظة ... 50 سنت.",
+        "start": 11.22,
+        "end": 11.9
       },
       {
         "sp": "Kundin",
         "de": "Das ist aber billig!",
-        "ar": "ده رخيص أوي!"
+        "ar": "ده رخيص أوي!",
+        "start": 12.6,
+        "end": 14.24
       }
     ]
   },
@@ -827,27 +1067,37 @@
       {
         "sp": "Kundin",
         "de": "Guten Tag. Ich habe eine Frage.",
-        "ar": "أهلاً. عندي سؤال."
+        "ar": "أهلاً. عندي سؤال.",
+        "start": 3.04,
+        "end": 5.98
       },
       {
         "sp": "Verkäufer",
         "de": "Ja, gern.",
-        "ar": "أيوه، اتفضلي."
+        "ar": "أيوه، اتفضلي.",
+        "start": 6.74,
+        "end": 7.24
       },
       {
         "sp": "Kundin",
         "de": "Der Teppich: Wie viel kostet der denn?",
-        "ar": "السجادة، بكام؟"
+        "ar": "السجادة، بكام؟",
+        "start": 8.26,
+        "end": 10.5
       },
       {
         "sp": "Verkäufer",
         "de": "Der Teppich kostet nur 9 Euro 98. Das ist ein Sonderangebot!",
-        "ar": "السجادة بـ 9 يورو و98 سنت بس. ده عرض خاص!"
+        "ar": "السجادة بـ 9 يورو و98 سنت بس. ده عرض خاص!",
+        "start": 11.48,
+        "end": 16.68
       },
       {
         "sp": "Kundin",
         "de": "Das ist wirklich sehr günstig.",
-        "ar": "ده سعر كويس جداً بجد."
+        "ar": "ده سعر كويس جداً بجد.",
+        "start": 17.7,
+        "end": 19.84
       }
     ]
   },
@@ -860,42 +1110,58 @@
       {
         "sp": "Verkäuferin",
         "de": "Brauchen Sie Hilfe?",
-        "ar": "تحتاجي مساعدة؟"
+        "ar": "تحتاجي مساعدة؟",
+        "start": 5.52,
+        "end": 6.84
       },
       {
         "sp": "Kundin",
         "de": "Ja, bitte.",
-        "ar": "أيوه، لو سمحت."
+        "ar": "أيوه، لو سمحت.",
+        "start": 7.78,
+        "end": 8.42
       },
       {
         "sp": "Frau 1",
         "de": "Kaffee?",
-        "ar": "قهوة؟"
+        "ar": "قهوة؟",
+        "start": 13.84,
+        "end": 14.52
       },
       {
         "sp": "Frau 2",
         "de": "Nein, danke.",
-        "ar": "لأ، شكراً."
+        "ar": "لأ، شكراً.",
+        "start": 15.18,
+        "end": 16.1
       },
       {
         "sp": "Mann",
         "de": "Das macht dann 9 Euro 95, bitte.",
-        "ar": "يبقى 9 يورو و95 سنت، لو سمحتي."
+        "ar": "يبقى 9 يورو و95 سنت، لو سمحتي.",
+        "start": 20.92,
+        "end": 24.78
       },
       {
         "sp": "Frau",
         "de": "Wie bitte?",
-        "ar": "نعم؟"
+        "ar": "نعم؟",
+        "start": 32.12,
+        "end": 34.06
       },
       {
         "sp": "Frau",
         "de": "Oh, vielen Dank!",
-        "ar": "أوه، متشكرة جداً!"
+        "ar": "أوه، متشكرة جداً!",
+        "start": 41.4,
+        "end": 43.3
       },
       {
         "sp": "Mann",
         "de": "Bitte.",
-        "ar": "العفو."
+        "ar": "العفو.",
+        "start": 43.54,
+        "end": 43.96
       }
     ]
   },
@@ -908,47 +1174,65 @@
       {
         "sp": "Frau Paulig",
         "de": "„G“ ?… „K“ … „2“ ? … Nein „Z“! … und … „L“",
-        "ar": "«G»؟ … «K» … «2»؟ … لأ «Z»! … و … «L»"
+        "ar": "«G»؟ … «K» … «2»؟ … لأ «Z»! … و … «L»",
+        "start": 10.66,
+        "end": 22.14
       },
       {
         "sp": "Augenarzt",
         "de": "Gut, Frau Paulig. Und jetzt bitte hier weiter.",
-        "ar": "كويس يا فراو باوليج. وكمان من هنا لو سمحتي."
+        "ar": "كويس يا فراو باوليج. وكمان من هنا لو سمحتي.",
+        "start": 22.14,
+        "end": 26.3
       },
       {
         "sp": "Frau Paulig",
         "de": "Oh! … Das ist jetzt schwierig …",
-        "ar": "أوه! … ده صعب دلوقتي …"
+        "ar": "أوه! … ده صعب دلوقتي …",
+        "start": 27.28,
+        "end": 29.34
       },
       {
         "sp": "Augenarzt",
         "de": "Was ist das?",
-        "ar": "إيه ده؟"
+        "ar": "إيه ده؟",
+        "start": 30.7,
+        "end": 31.44
       },
       {
         "sp": "Frau Paulig",
         "de": "Das ist ein „F“. … Stimmt das?",
-        "ar": "ده «F». … صح كده؟"
+        "ar": "ده «F». … صح كده؟",
+        "start": 32.9,
+        "end": 37.9
       },
       {
         "sp": "Augenarzt",
         "de": "Nein, Frau Paulig. Das ist kein „F“. Es ist ein „P“.",
-        "ar": "لأ يا فراو باوليج. ده مش «F». ده «P»."
+        "ar": "لأ يا فراو باوليج. ده مش «F». ده «P».",
+        "start": 39.18,
+        "end": 43.72
       },
       {
         "sp": "Frau Paulig",
         "de": "Ach ja, richtig! Jetzt sehe ich es auch: Es ist ein „P“.",
-        "ar": "آه صح! دلوقتي شفته أنا كمان: ده «P»."
+        "ar": "آه صح! دلوقتي شفته أنا كمان: ده «P».",
+        "start": 45.56,
+        "end": 50.0
       },
       {
         "sp": "Augenarzt",
         "de": "Und was ist das?",
-        "ar": "وإيه ده؟"
+        "ar": "وإيه ده؟",
+        "start": 50.0,
+        "end": 52.16
       },
       {
         "sp": "Frau Paulig",
         "de": "Das ist eine „3“. Nein, Moment! … Das ist eine ...",
-        "ar": "ده «3». لأ، استنى! … ده …"
+        "ar": "ده «3». لأ، استنى! … ده …",
+        "start": 53.34,
+        "end": 58.28
       }
     ]
   },
@@ -961,42 +1245,58 @@
       {
         "sp": "",
         "de": "Entschuldigung, wie heißt das auf Deutsch?",
-        "ar": "لو سمحت، اسم ده إيه بالألماني؟"
+        "ar": "لو سمحت، اسم ده إيه بالألماني؟",
+        "start": 9.88,
+        "end": 12.52
       },
       {
         "sp": "",
         "de": "Das ist eine Uhr.",
-        "ar": "دي ساعة."
+        "ar": "دي ساعة.",
+        "start": 13.56,
+        "end": 14.66
       },
       {
         "sp": "",
         "de": "Wie bitte? Eine was …?",
-        "ar": "نعم؟ ساعة إيه …؟"
+        "ar": "نعم؟ ساعة إيه …؟",
+        "start": 15.7,
+        "end": 17.6
       },
       {
         "sp": "",
         "de": "Eine Uhr.",
-        "ar": "ساعة."
+        "ar": "ساعة.",
+        "start": 18.56,
+        "end": 19.48
       },
       {
         "sp": "",
         "de": "Eine Uhr. Aha! Und wie schreibt man ‚Uhr‘? U-A … Ua?",
-        "ar": "ساعة. آها! وبتتكتب إزاي «Uhr»؟ U-A … Ua؟"
+        "ar": "ساعة. آها! وبتتكتب إزاي «Uhr»؟ U-A … Ua؟",
+        "start": 20.42,
+        "end": 28.84
       },
       {
         "sp": "",
         "de": "Nein, nein, nein! U-H-R. Die Uhr.",
-        "ar": "لأ، لأ، لأ! U-H-R. الساعة."
+        "ar": "لأ، لأ، لأ! U-H-R. الساعة.",
+        "start": 29.2,
+        "end": 34.98
       },
       {
         "sp": "",
         "de": "Ah! U-H-R. Vielen Dank!",
-        "ar": "آه! U-H-R. متشكر جداً!"
+        "ar": "آه! U-H-R. متشكر جداً!",
+        "start": 40.1,
+        "end": 41.7
       },
       {
         "sp": "",
         "de": "Bitte, bitte!",
-        "ar": "العفو!"
+        "ar": "العفو!",
+        "start": 42.34,
+        "end": 43.32
       }
     ]
   },
@@ -1014,47 +1314,65 @@
       {
         "sp": "",
         "de": "Oh! Danke! Sehr praktisch, der …, das …, oder die …? Ähh … wie sagt man auf Deutsch?",
-        "ar": "أوه! شكراً! عملي جداً، «der» …، «das» …، ولا «die» …؟ أمم … يتقال إزاي بالألماني؟"
+        "ar": "أوه! شكراً! عملي جداً، «der» …، «das» …، ولا «die» …؟ أمم … يتقال إزاي بالألماني؟",
+        "start": 16.7,
+        "end": 25.9
       },
       {
         "sp": "",
         "de": "Der Schirm.",
-        "ar": "الشمسية. «der Schirm»."
+        "ar": "الشمسية. «der Schirm».",
+        "start": 26.94,
+        "end": 27.64
       },
       {
         "sp": "",
         "de": "Aha. Der Schirm. Das ist ein Schirm.",
-        "ar": "آها. «der Schirm». ده «Schirm»."
+        "ar": "آها. «der Schirm». ده «Schirm».",
+        "start": 27.64,
+        "end": 32.42
       },
       {
         "sp": "",
         "de": "Richtig.",
-        "ar": "صح."
+        "ar": "صح.",
+        "start": 33.26,
+        "end": 33.56
       },
       {
         "sp": "",
         "de": "Bitte, wie schreibt man ‚Schirm‘?",
-        "ar": "لو سمحت، بتتكتب إزاي «Schirm»؟"
+        "ar": "لو سمحت، بتتكتب إزاي «Schirm»؟",
+        "start": 34.86,
+        "end": 37.7
       },
       {
         "sp": "",
         "de": "S-C-H-I-R-M.",
-        "ar": "S-C-H-I-R-M."
+        "ar": "S-C-H-I-R-M.",
+        "start": 38.88,
+        "end": 45.22
       },
       {
         "sp": "",
         "de": "S-C-H-I-R-M. Schirm. Danke!",
-        "ar": "S-C-H-I-R-M. «Schirm». شكراً!"
+        "ar": "S-C-H-I-R-M. «Schirm». شكراً!",
+        "start": 45.22,
+        "end": 53.28
       },
       {
         "sp": "",
         "de": "Bitteschön. Gehen wir?",
-        "ar": "العفو. نمشي؟"
+        "ar": "العفو. نمشي؟",
+        "start": 55.34,
+        "end": 55.94
       },
       {
         "sp": "",
         "de": "Ja.",
-        "ar": "أيوه."
+        "ar": "أيوه.",
+        "start": 55.94,
+        "end": 57.22
       }
     ]
   },
@@ -1072,22 +1390,30 @@
       {
         "sp": "",
         "de": "Genau. Das ist eine Seife.",
-        "ar": "بالظبط. دي «Seife»."
+        "ar": "بالظبط. دي «Seife».",
+        "start": 25.74,
+        "end": 28.52
       },
       {
         "sp": "",
         "de": "Und wie schreibt man ‚Seife‘?",
-        "ar": "وبتتكتب إزاي «Seife»؟"
+        "ar": "وبتتكتب إزاي «Seife»؟",
+        "start": 32.34,
+        "end": 35.46
       },
       {
         "sp": "",
         "de": "Ganz einfach: S-E-I-F-E.",
-        "ar": "سهلة جداً: S-E-I-F-E."
+        "ar": "سهلة جداً: S-E-I-F-E.",
+        "start": 35.46,
+        "end": 37.88
       },
       {
         "sp": "",
         "de": "Moment. Noch einmal bitte. S – E … und weiter?",
-        "ar": "لحظة. تاني لو سمحت. S – E … وبعدين؟"
+        "ar": "لحظة. تاني لو سمحت. S – E … وبعدين؟",
+        "start": 43.28,
+        "end": 50.2
       },
       {
         "sp": "",
@@ -1097,12 +1423,16 @@
       {
         "sp": "",
         "de": "Ah ja. Sehr nett! Danke!",
-        "ar": "آه أيوه. لطيف جداً! شكراً!"
+        "ar": "آه أيوه. لطيف جداً! شكراً!",
+        "start": 59.2,
+        "end": 61.16
       },
       {
         "sp": "",
         "de": "Bitte, gerne.",
-        "ar": "العفو، بكل سرور."
+        "ar": "العفو، بكل سرور.",
+        "start": 61.98,
+        "end": 63.38
       }
     ]
   },
@@ -1115,37 +1445,51 @@
       {
         "sp": "",
         "de": "Entschuldigung, das ist ein Streichholz oder?",
-        "ar": "لو سمحت، ده «Streichholz» صح؟"
+        "ar": "لو سمحت، ده «Streichholz» صح؟",
+        "start": 8.04,
+        "end": 11.98
       },
       {
         "sp": "",
         "de": "Ja genau. Das ist ein Streichholz.",
-        "ar": "أيوه بالظبط. ده «Streichholz»."
+        "ar": "أيوه بالظبط. ده «Streichholz».",
+        "start": 12.8,
+        "end": 15.62
       },
       {
         "sp": "",
         "de": "Ähm. Und wie schreibt man ‚Streichholz‘?",
-        "ar": "أمم. وبيتكتب إزاي «Streichholz»؟"
+        "ar": "أمم. وبيتكتب إزاي «Streichholz»؟",
+        "start": 17.66,
+        "end": 21.3
       },
       {
         "sp": "",
         "de": "S-T-R-E-I-C-H-H-O-L-Z. … Au!",
-        "ar": "S-T-R-E-I-C-H-H-O-L-Z. … آه!"
+        "ar": "S-T-R-E-I-C-H-H-O-L-Z. … آه!",
+        "start": 21.3,
+        "end": 33.82
       },
       {
         "sp": "",
         "de": "Habe ich das richtig verstanden: S-T-R-E-I-C-H-H-O-L-Z?",
-        "ar": "أنا فهمت صح: S-T-R-E-I-C-H-H-O-L-Z؟"
+        "ar": "أنا فهمت صح: S-T-R-E-I-C-H-H-O-L-Z؟",
+        "start": 37.58,
+        "end": 51.56
       },
       {
         "sp": "",
         "de": "Ja.",
-        "ar": "أيوه."
+        "ar": "أيوه.",
+        "start": 52.24,
+        "end": 53.04
       },
       {
         "sp": "",
         "de": "Danke!",
-        "ar": "شكراً!"
+        "ar": "شكراً!",
+        "start": 53.56,
+        "end": 54.36
       }
     ]
   },
@@ -1158,57 +1502,79 @@
       {
         "sp": "",
         "de": "Entschuldigung, wie heißt das auf Deutsch?",
-        "ar": "لو سمحت، اسم ده إيه بالألماني؟"
+        "ar": "لو سمحت، اسم ده إيه بالألماني؟",
+        "start": 13.72,
+        "end": 15.72
       },
       {
         "sp": "",
         "de": "Was? Naja, das ist Geld.",
-        "ar": "إيه؟ يعني، ده فلوس."
+        "ar": "إيه؟ يعني، ده فلوس.",
+        "start": 16.48,
+        "end": 19.14
       },
       {
         "sp": "",
         "de": "Nein, nein, nicht das. Das da. Wie heißt das?",
-        "ar": "لأ، لأ، مش ده. ده اللي هناك. اسمه إيه؟"
+        "ar": "لأ، لأ، مش ده. ده اللي هناك. اسمه إيه؟",
+        "start": 20.04,
+        "end": 23.46
       },
       {
         "sp": "",
         "de": "Ach, das! Na, das ist eine Geldbörse.",
-        "ar": "آه، ده! ده «Geldbörse»."
+        "ar": "آه، ده! ده «Geldbörse».",
+        "start": 24.22,
+        "end": 28.22
       },
       {
         "sp": "",
         "de": "Eine Geld…, eine Geld… was?",
-        "ar": "«Geld…»، «Geld…» إيه؟"
+        "ar": "«Geld…»، «Geld…» إيه؟",
+        "start": 28.22,
+        "end": 31.98
       },
       {
         "sp": "",
         "de": "Eine Geldbörse.",
-        "ar": "«Geldbörse»."
+        "ar": "«Geldbörse».",
+        "start": 33.16,
+        "end": 34.88
       },
       {
         "sp": "",
         "de": "Aha. Und wie schreibt man das?",
-        "ar": "آها. وبيتكتب إزاي؟"
+        "ar": "آها. وبيتكتب إزاي؟",
+        "start": 37.32,
+        "end": 38.78
       },
       {
         "sp": "",
         "de": "G-E-L-D-B-Ö-R-S-E. Die Geldbörse. Geldbörse mit Ö.",
-        "ar": "G-E-L-D-B-Ö-R-S-E. «die Geldbörse». «Geldbörse» بحرف Ö."
+        "ar": "G-E-L-D-B-Ö-R-S-E. «die Geldbörse». «Geldbörse» بحرف Ö.",
+        "start": 39.94,
+        "end": 54.16
       },
       {
         "sp": "",
         "de": "Richtig.",
-        "ar": "صح."
+        "ar": "صح.",
+        "start": 54.16,
+        "end": 55.36
       },
       {
         "sp": "",
         "de": "Vielen Dank.",
-        "ar": "متشكر جداً."
+        "ar": "متشكر جداً.",
+        "start": 56.22,
+        "end": 57.18
       },
       {
         "sp": "",
         "de": "Kein Problem!",
-        "ar": "مفيش مشكلة!"
+        "ar": "مفيش مشكلة!",
+        "start": 57.86,
+        "end": 58.6
       }
     ]
   },
@@ -1221,7 +1587,9 @@
       {
         "sp": "Christian Schmidt",
         "de": "Ah! Ich habe einen Laptop und drei Handys. Ich brauche kein Büro.",
-        "ar": "آه! أنا عندي لاب توب وتلات موبايلات. مش محتاج مكتب."
+        "ar": "آه! أنا عندي لاب توب وتلات موبايلات. مش محتاج مكتب.",
+        "start": 68.68,
+        "end": 75.56
       }
     ]
   },
@@ -1234,117 +1602,163 @@
       {
         "sp": "Christian Schmidt",
         "de": "Brenner IT-Consulting. Guten Tag. Hier ist Christian Schmidt.",
-        "ar": "برينر IT-كونسالتينج، أهلاً بحضرتك. معاك كريستيان شميدت."
+        "ar": "برينر IT-كونسالتينج، أهلاً بحضرتك. معاك كريستيان شميدت.",
+        "start": 10.96,
+        "end": 14.76
       },
       {
         "sp": "Frau Feser",
         "de": "Hallo, Herr Schmidt. Hier ist Anne Feser.",
-        "ar": "أهلاً يا هير شميدت. معاك آنه فيزر."
+        "ar": "أهلاً يا هير شميدت. معاك آنه فيزر.",
+        "start": 15.5,
+        "end": 18.84
       },
       {
         "sp": "Christian Schmidt",
         "de": "Ah, hallo Frau Feser!",
-        "ar": "آه، أهلاً يا فراو فيزر!"
+        "ar": "آه، أهلاً يا فراو فيزر!",
+        "start": 19.64,
+        "end": 21.46
       },
       {
         "sp": "Frau Feser",
         "de": "Ich habe eine Frage, Herr Schmidt: Wo ist denn der Schlüssel?",
-        "ar": "عندي سؤال يا هير شميدت: فين المفتاح؟"
+        "ar": "عندي سؤال يا هير شميدت: فين المفتاح؟",
+        "start": 22.14,
+        "end": 26.06
       },
       {
         "sp": "Christian Schmidt",
         "de": "Der Schlüssel?",
-        "ar": "المفتاح؟"
+        "ar": "المفتاح؟",
+        "start": 26.56,
+        "end": 27.28
       },
       {
         "sp": "Frau Feser",
         "de": "Ja, der Schrankschlüssel. Ich brauche Stifte und das Briefpapier.",
-        "ar": "أيوه، مفتاح الدولاب. محتاجة أقلام وورق الرسائل."
+        "ar": "أيوه، مفتاح الدولاب. محتاجة أقلام وورق الرسائل.",
+        "start": 27.28,
+        "end": 33.04
       },
       {
         "sp": "Christian Schmidt",
         "de": "Ach bitte, Frau Feser, fragen Sie doch Frau Esebeck. Sie hat doch den Schlüssel.",
-        "ar": "لو سمحتي يا فراو فيزر، اسألي فراو إيزيبك. هي معاها المفتاح."
+        "ar": "لو سمحتي يا فراو فيزر، اسألي فراو إيزيبك. هي معاها المفتاح.",
+        "start": 34.52,
+        "end": 39.38
       },
       {
         "sp": "Frau Feser",
         "de": "Tja, Frau Esebeck ist aber heute in Frankfurt. Und Sie haben den Schlüssel doch auch.",
-        "ar": "يعني، فراو إيزيبك النهارده في فرانكفورت. وحضرتك كمان معاك المفتاح."
+        "ar": "يعني، فراو إيزيبك النهارده في فرانكفورت. وحضرتك كمان معاك المفتاح.",
+        "start": 40.88,
+        "end": 45.66
       },
       {
         "sp": "Christian Schmidt",
         "de": "Ach ja, richtig.",
-        "ar": "آه أيوه، صح."
+        "ar": "آه أيوه، صح.",
+        "start": 46.86,
+        "end": 47.98
       },
       {
         "sp": "Christian Schmidt",
         "de": "Äh … Moment bitte, Frau Feser!",
-        "ar": "أمم … لحظة لو سمحتي يا فراو فيزر!"
+        "ar": "أمم … لحظة لو سمحتي يا فراو فيزر!",
+        "start": 50.18,
+        "end": 51.7
       },
       {
         "sp": "Christian Schmidt",
         "de": "Brenner IT-Consulting. Guten Tag. Hier ist Christian Schmidt.",
-        "ar": "برينر IT-كونسالتينج، أهلاً بحضرتك. معاك كريستيان شميدت."
+        "ar": "برينر IT-كونسالتينج، أهلاً بحضرتك. معاك كريستيان شميدت.",
+        "start": 52.82,
+        "end": 55.84
       },
       {
         "sp": "Eva",
         "de": "Was? … IT-Consulting? … Das ist doch dein Privat-Handy, oder?",
-        "ar": "إيه؟ … IT-كونسالتينج؟ … ده موبايلك الخاص، مش كده؟"
+        "ar": "إيه؟ … IT-كونسالتينج؟ … ده موبايلك الخاص، مش كده؟",
+        "start": 55.84,
+        "end": 61.02
       },
       {
         "sp": "Christian Schmidt",
         "de": "Eva!",
-        "ar": "إيفا!"
+        "ar": "إيفا!",
+        "start": 61.82,
+        "end": 62.4
       },
       {
         "sp": "Eva",
         "de": "Wo bist du, Schatz? Was machst du?",
-        "ar": "إنت فين يا حبيبي؟ بتعمل إيه؟"
+        "ar": "إنت فين يا حبيبي؟ بتعمل إيه؟",
+        "start": 62.92,
+        "end": 65.02
       },
       {
         "sp": "Christian Schmidt",
         "de": "Jetzt nicht, Eva. Ich habe keine Zeit.",
-        "ar": "مش دلوقتي يا إيفا. معنديش وقت."
+        "ar": "مش دلوقتي يا إيفا. معنديش وقت.",
+        "start": 65.9,
+        "end": 68.34
       },
       {
         "sp": "Eva",
         "de": "Christian? Wo bist du denn?",
-        "ar": "كريستيان؟ إنت فين بقى؟"
+        "ar": "كريستيان؟ إنت فين بقى؟",
+        "start": 68.96,
+        "end": 71.26
       },
       {
         "sp": "Christian Schmidt",
         "de": "Äh … Tschüs Eva!",
-        "ar": "أمم … سلام يا إيفا!"
+        "ar": "أمم … سلام يا إيفا!",
+        "start": 72.04,
+        "end": 73.26
       },
       {
         "sp": "Eva",
         "de": "Christian?",
-        "ar": "كريستيان؟"
+        "ar": "كريستيان؟",
+        "start": 74.1,
+        "end": 74.68
       },
       {
         "sp": "Christian Schmidt",
         "de": "Rechnungen? Formulare? Hach! Mann!",
-        "ar": "الفواتير؟ الاستمارات؟ آه! يا رجل!"
+        "ar": "الفواتير؟ الاستمارات؟ آه! يا رجل!",
+        "start": 79.44,
+        "end": 84.24
       },
       {
         "sp": "Herr Brenner",
         "de": "Brenner!?",
-        "ar": "برينر!؟"
+        "ar": "برينر!؟",
+        "start": 94.18,
+        "end": 95.02
       },
       {
         "sp": "Christian Schmidt",
         "de": "Hallo Chef? Hier ist Christian Schmidt.",
-        "ar": "ألو يا رئيس؟ معاك كريستيان شميدت."
+        "ar": "ألو يا رئيس؟ معاك كريستيان شميدت.",
+        "start": 95.52,
+        "end": 97.86
       },
       {
         "sp": "Herr Brenner",
         "de": "Ah! Schmidt! Ich suche und suche hier … Sagen Sie mal: Wo sind denn die Rechnungen und die Formulare?",
-        "ar": "آه! شميدت! أنا بدور وبدور هنا … قولي بقى: فين الفواتير والاستمارات؟"
+        "ar": "آه! شميدت! أنا بدور وبدور هنا … قولي بقى: فين الفواتير والاستمارات؟",
+        "start": 98.52,
+        "end": 107.42
       },
       {
         "sp": "Christian Schmidt",
         "de": "Die Rechnungen? Tja, Moment … die sind, äh … Ach was, vergessen Sie’s, Herr Brenner! Ich komme. Ich komme. Bis gleich. Auf Wiederhören! Mann! So was! Das gibt‘s doch nicht!",
-        "ar": "الفواتير؟ يعني، لحظة … هي، أمم … خلاص، انسى يا هير برينر! أنا جاي. أنا جاي. نتقابل حالاً. مع السلامة! يا رجل! ده مش معقول!"
+        "ar": "الفواتير؟ يعني، لحظة … هي، أمم … خلاص، انسى يا هير برينر! أنا جاي. أنا جاي. نتقابل حالاً. مع السلامة! يا رجل! ده مش معقول!",
+        "start": 107.42,
+        "end": 129.78
       }
     ]
   },
@@ -1357,27 +1771,37 @@
       {
         "sp": "Frau Feser",
         "de": "Ich habe eine Frage, Herr Schmidt: Wo ist denn der Schlüssel?",
-        "ar": "عندي سؤال يا هير شميدت: فين المفتاح؟"
+        "ar": "عندي سؤال يا هير شميدت: فين المفتاح؟",
+        "start": 5.16,
+        "end": 9.46
       },
       {
         "sp": "Christian Schmidt",
         "de": "Der Schlüssel?",
-        "ar": "المفتاح؟"
+        "ar": "المفتاح؟",
+        "start": 10.02,
+        "end": 10.74
       },
       {
         "sp": "Frau Feser",
         "de": "Ja, der Schrankschlüssel. Ich brauche Stifte und das Briefpapier.",
-        "ar": "أيوه، مفتاح الدولاب. محتاجة أقلام وورق الرسائل."
+        "ar": "أيوه، مفتاح الدولاب. محتاجة أقلام وورق الرسائل.",
+        "start": 11.5,
+        "end": 16.48
       },
       {
         "sp": "Christian Schmidt",
         "de": "Ach bitte, Frau Feser, fragen Sie doch Frau Esebeck. Sie hat doch den Schlüssel.",
-        "ar": "لو سمحتي يا فراو فيزر، اسألي فراو إيزيبك. هي معاها المفتاح."
+        "ar": "لو سمحتي يا فراو فيزر، اسألي فراو إيزيبك. هي معاها المفتاح.",
+        "start": 17.96,
+        "end": 22.82
       },
       {
         "sp": "Frau Feser",
         "de": "Tja, Frau Esebeck ist aber heute in Frankfurt. Und Sie haben den Schlüssel doch auch.",
-        "ar": "يعني، فراو إيزيبك النهارده في فرانكفورت. وحضرتك كمان معاك المفتاح."
+        "ar": "يعني، فراو إيزيبك النهارده في فرانكفورت. وحضرتك كمان معاك المفتاح.",
+        "start": 24.28,
+        "end": 29.12
       }
     ]
   },
@@ -1390,77 +1814,107 @@
       {
         "sp": "Fabian",
         "de": "Wow! Du kannst ja super tanzen!",
-        "ar": "يا سلام! إنتي بترقصي حلو أوي!"
+        "ar": "يا سلام! إنتي بترقصي حلو أوي!",
+        "start": 14.82,
+        "end": 18.9
       },
       {
         "sp": "Rebekka",
         "de": "Was?",
-        "ar": "إيه؟"
+        "ar": "إيه؟",
+        "start": 19.3,
+        "end": 19.86
       },
       {
         "sp": "Fabian",
         "de": "Du kannst super tanzen.",
-        "ar": "إنتي بترقصي حلو أوي."
+        "ar": "إنتي بترقصي حلو أوي.",
+        "start": 20.72,
+        "end": 22.48
       },
       {
         "sp": "Rebekka",
         "de": "Was? Ich versteh dich nicht.",
-        "ar": "إيه؟ مش سامعاك."
+        "ar": "إيه؟ مش سامعاك.",
+        "start": 23.2,
+        "end": 25.56
       },
       {
         "sp": "Fabian",
         "de": "Ich finde, du kannst super tanzen … ähh … super tanzen.",
-        "ar": "أنا شايف إنك بترقصي حلو أوي … أمم … حلو أوي."
+        "ar": "أنا شايف إنك بترقصي حلو أوي … أمم … حلو أوي.",
+        "start": 25.56,
+        "end": 31.98
       },
       {
         "sp": "Rebekka",
         "de": "Oh, danke! …",
-        "ar": "أوه، شكراً! …"
+        "ar": "أوه، شكراً! …",
+        "start": 34.6,
+        "end": 34.92
       },
       {
         "sp": "Fabian",
         "de": "Wie heißt du?",
-        "ar": "اسمك إيه؟"
+        "ar": "اسمك إيه؟",
+        "start": 36.98,
+        "end": 37.88
       },
       {
         "sp": "Rebekka",
         "de": "Was?",
-        "ar": "إيه؟"
+        "ar": "إيه؟",
+        "start": 38.54,
+        "end": 38.76
       },
       {
         "sp": "Fabian",
         "de": "Welche Farbe haben deine Augen, Rebekka?",
-        "ar": "لون عينيكي إيه يا ريبيكا؟"
+        "ar": "لون عينيكي إيه يا ريبيكا؟",
+        "start": 49.5,
+        "end": 50.86
       },
       {
         "sp": "Rebekka",
         "de": "Ja, welche Farbe haben sie denn, Fabian?",
-        "ar": "أيوه، وهي لونها إيه بقى يا فابيان؟"
+        "ar": "أيوه، وهي لونها إيه بقى يا فابيان؟",
+        "start": 52.52,
+        "end": 55.28
       },
       {
         "sp": "Fabian",
         "de": "Moment, sie sind … sie sind … grün … und ein bisschen braun …",
-        "ar": "لحظة، هي … هي … خضرا … وشوية بني …"
+        "ar": "لحظة، هي … هي … خضرا … وشوية بني …",
+        "start": 56.4,
+        "end": 63.24
       },
       {
         "sp": "Rebekka",
         "de": "Und grau, oder? Sind sie nicht auch ein bisschen grau?",
-        "ar": "ورمادي، مش كده؟ مش فيها شوية رمادي كمان؟"
+        "ar": "ورمادي، مش كده؟ مش فيها شوية رمادي كمان؟",
+        "start": 63.76,
+        "end": 67.98
       },
       {
         "sp": "Fabian",
         "de": "Grau? Ich weiß nicht. Deine Augen sind sehr schön!",
-        "ar": "رمادي؟ معرفش. عينيكي حلوة أوي!"
+        "ar": "رمادي؟ معرفش. عينيكي حلوة أوي!",
+        "start": 68.82,
+        "end": 73.98
       },
       {
         "sp": "Rebekka",
         "de": "Oh. Kannst du das noch einmal sagen?",
-        "ar": "أوه. ممكن تقولها تاني؟"
+        "ar": "أوه. ممكن تقولها تاني؟",
+        "start": 74.92,
+        "end": 78.1
       },
       {
         "sp": "Fabian",
         "de": "Du bist sehr schön, Rebekka.",
-        "ar": "إنتي حلوة أوي يا ريبيكا."
+        "ar": "إنتي حلوة أوي يا ريبيكا.",
+        "start": 79.0,
+        "end": 80.3
       },
       {
         "sp": "Fabian",
@@ -1470,7 +1924,9 @@
       {
         "sp": "Rebekka",
         "de": "Fabian?",
-        "ar": "فابيان؟"
+        "ar": "فابيان؟",
+        "start": 105.5,
+        "end": 106.9
       },
       {
         "sp": "Fabian",
@@ -1480,47 +1936,65 @@
       {
         "sp": "Rebekka",
         "de": "Fabian!!",
-        "ar": "فابيان!!"
+        "ar": "فابيان!!",
+        "start": 111.36,
+        "end": 112.76
       },
       {
         "sp": "Fabian",
         "de": "Ich liebe es!",
-        "ar": "أنا بحبه!"
+        "ar": "أنا بحبه!",
+        "start": 112.76,
+        "end": 114.08
       },
       {
         "sp": "Rebekka",
         "de": "FABIAN!!",
-        "ar": "فابيان!!"
+        "ar": "فابيان!!",
+        "start": 114.64,
+        "end": 115.24
       },
       {
         "sp": "Fabian",
         "de": "Du Rebekka, das schmeckt sehr gut.",
-        "ar": "يا ريبيكا، ده طعمه حلو أوي."
+        "ar": "يا ريبيكا، ده طعمه حلو أوي.",
+        "start": 115.76,
+        "end": 118.14
       },
       {
         "sp": "Rebekka",
         "de": "Wirklich?",
-        "ar": "بجد؟"
+        "ar": "بجد؟",
+        "start": 119.04,
+        "end": 119.48
       },
       {
         "sp": "Fabian",
         "de": "Weißt du was? Du kannst wirklich toll kochen! …",
-        "ar": "عارفة إيه؟ إنتي بتطبخي حلو أوي بجد! …"
+        "ar": "عارفة إيه؟ إنتي بتطبخي حلو أوي بجد! …",
+        "start": 120.22,
+        "end": 123.34
       },
       {
         "sp": "Rebekka",
         "de": "So? Aha! ... Hey! Fabian! NEIN!",
-        "ar": "كده؟ آها! ... يا! فابيان! لأ!"
+        "ar": "كده؟ آها! ... يا! فابيان! لأ!",
+        "start": 124.42,
+        "end": 129.64
       },
       {
         "sp": "Fabian",
         "de": "Ach komm! Bitte!",
-        "ar": "يلا بقى! لو سمحتي!"
+        "ar": "يلا بقى! لو سمحتي!",
+        "start": 130.12,
+        "end": 131.08
       },
       {
         "sp": "Rebekka",
         "de": "Nein!",
-        "ar": "لأ!"
+        "ar": "لأ!",
+        "start": 131.6,
+        "end": 131.96
       }
     ]
   },
@@ -1533,17 +2007,23 @@
       {
         "sp": "Andi",
         "de": "Hallo, ich bin der Andi. Mein Hobby ist Fußball. Das da sind meine Freunde. Wir spielen nicht im Verein. Wir sind nur eine Freizeit-Mannschaft. Aber wir können alle ganz gut Fußball spielen. Wir spielen zwei- bis dreimal im Monat hier im Park. Das macht Spaß!",
-        "ar": "أهلاً، أنا آندي. هوايتي الكورة. دول أصحابي. إحنا مش بنلعب في نادي. إحنا بس فريق هواة. بس كلنا بنلعب كورة كويس. بنلعب مرتين أو تلاتة في الشهر هنا في الحديقة. ده ممتع!"
+        "ar": "أهلاً، أنا آندي. هوايتي الكورة. دول أصحابي. إحنا مش بنلعب في نادي. إحنا بس فريق هواة. بس كلنا بنلعب كورة كويس. بنلعب مرتين أو تلاتة في الشهر هنا في الحديقة. ده ممتع!",
+        "start": 7.68,
+        "end": 28.44
       },
       {
         "sp": "Spieler",
         "de": "Hey, Andi! Was ist? Kommst du?",
-        "ar": "يا آندي! إيه الأخبار؟ جاي؟"
+        "ar": "يا آندي! إيه الأخبار؟ جاي؟",
+        "start": 29.24,
+        "end": 32.28
       },
       {
         "sp": "Andi",
         "de": "Ja-a! Also tschüs! … Ich komme! Hier Werner! Hier!",
-        "ar": "أيوه! يلا سلام! … جاي! هنا يا فيرنر! هنا!"
+        "ar": "أيوه! يلا سلام! … جاي! هنا يا فيرنر! هنا!",
+        "start": 33.0,
+        "end": 41.1
       }
     ]
   },
@@ -1556,7 +2036,9 @@
       {
         "sp": "Paulina",
         "de": "Hallo, ich heiße Paulina. Ich höre gern Musik und ich mache selbst gern Musik. Ich spiele Cello. Mein Lieblingskomponist ist Johann Sebastian Bach. Aber auch Jazz finde ich toll. … Naja, ich liebe Musik.",
-        "ar": "أهلاً، اسمي باولينا. بحب أسمع موسيقى وبحب كمان أعزف موسيقى. بعزف تشيلو. المؤلف الموسيقي المفضل عندي يوهان سيباستيان باخ. بس كمان الجاز شايفاه جميل. … يعني، أنا بحب الموسيقى."
+        "ar": "أهلاً، اسمي باولينا. بحب أسمع موسيقى وبحب كمان أعزف موسيقى. بعزف تشيلو. المؤلف الموسيقي المفضل عندي يوهان سيباستيان باخ. بس كمان الجاز شايفاه جميل. … يعني، أنا بحب الموسيقى.",
+        "start": 2.54,
+        "end": 43.88
       }
     ]
   },
@@ -1569,12 +2051,16 @@
       {
         "sp": "Bedienung",
         "de": "So, Ihr Milchkaffee!",
-        "ar": "اتفضلي، قهوتك بالحليب!"
+        "ar": "اتفضلي، قهوتك بالحليب!",
+        "start": 9.0,
+        "end": 13.48
       },
       {
         "sp": "Karina",
         "de": "Vielen Dank!",
-        "ar": "متشكرة جداً!"
+        "ar": "متشكرة جداً!",
+        "start": 14.3,
+        "end": 15.86
       },
       {
         "sp": "Bedienung",
@@ -1584,12 +2070,16 @@
       {
         "sp": "Karina",
         "de": "Hallo, Manuel! … Gut! H-hm … Ins Schwimmbad? … Heute Nachmittag? … Naja, warum nicht? … Um vier? … Ja, okay. … Ja, tschüs!",
-        "ar": "أهلاً يا مانويل! … كويسة! أيوه … في حمام السباحة؟ … النهارده بعد الضهر؟ … يعني، ليه لأ؟ … الساعة 4؟ … أيوه، ماشي. … أيوه، سلام!"
+        "ar": "أهلاً يا مانويل! … كويسة! أيوه … في حمام السباحة؟ … النهارده بعد الضهر؟ … يعني، ليه لأ؟ … الساعة 4؟ … أيوه، ماشي. … أيوه، سلام!",
+        "start": 17.7,
+        "end": 38.16
       },
       {
         "sp": "Karina",
         "de": "Hey Jonas! … Wie geht’s? … Was machst du so? … Ins Kino? Super Idee! Wann denn? … Heute Nachmittag … um vier? … Nein-nein, kein Problem! Ich habe Zeit! … H-hm. … Bis dann! Tschüs!",
-        "ar": "أهلاً يا يوناس! … عامل إيه؟ … بتعمل إيه؟ … السينما؟ فكرة حلوة! إمتى بقى؟ … النهارده بعد الضهر … الساعة 4؟ … لأ لأ، مفيش مشكلة! عندي وقت! … أيوه. … نشوفك! سلام!"
+        "ar": "أهلاً يا يوناس! … عامل إيه؟ … بتعمل إيه؟ … السينما؟ فكرة حلوة! إمتى بقى؟ … النهارده بعد الضهر … الساعة 4؟ … لأ لأ، مفيش مشكلة! عندي وقت! … أيوه. … نشوفك! سلام!",
+        "start": 50.62,
+        "end": 74.26
       },
       {
         "sp": "Karina",
@@ -1607,52 +2097,72 @@
       {
         "sp": "",
         "de": "Wie spät ist es?",
-        "ar": "الساعة كام؟"
+        "ar": "الساعة كام؟",
+        "start": 5.0,
+        "end": 7.0
       },
       {
         "sp": "",
         "de": "Es ist halb sechs.",
-        "ar": "الساعة 5 ونص."
+        "ar": "الساعة 5 ونص.",
+        "start": 7.78,
+        "end": 9.06
       },
       {
         "sp": "",
         "de": "Wie spät ist es denn?",
-        "ar": "الساعة كام بقى؟"
+        "ar": "الساعة كام بقى؟",
+        "start": 12.22,
+        "end": 14.3
       },
       {
         "sp": "",
         "de": "Es ist Viertel vor zehn.",
-        "ar": "الساعة 10 إلا ربع."
+        "ar": "الساعة 10 إلا ربع.",
+        "start": 15.22,
+        "end": 17.0
       },
       {
         "sp": "",
         "de": "Du, Anna, wie spät ist es?",
-        "ar": "يا آنا، الساعة كام؟"
+        "ar": "يا آنا، الساعة كام؟",
+        "start": 20.26,
+        "end": 23.04
       },
       {
         "sp": "",
         "de": "Es ist zwanzig nach drei.",
-        "ar": "الساعة 3 وتلت."
+        "ar": "الساعة 3 وتلت.",
+        "start": 23.6,
+        "end": 26.32
       },
       {
         "sp": "",
         "de": "Wie spät ist es jetzt?",
-        "ar": "الساعة كام دلوقتي؟"
+        "ar": "الساعة كام دلوقتي؟",
+        "start": 28.4,
+        "end": 30.24
       },
       {
         "sp": "",
         "de": "Es ist jetzt fünf vor halb acht.",
-        "ar": "الساعة دلوقتي 7 وخمسة وعشرين."
+        "ar": "الساعة دلوقتي 7 وخمسة وعشرين.",
+        "start": 31.1,
+        "end": 33.92
       },
       {
         "sp": "",
         "de": "Wie spät ist es, Jutta?",
-        "ar": "الساعة كام يا يوتا؟"
+        "ar": "الساعة كام يا يوتا؟",
+        "start": 37.29,
+        "end": 38.46
       },
       {
         "sp": "",
         "de": "Es ist fünf nach halb elf.",
-        "ar": "الساعة 10 ونص وخمسة."
+        "ar": "الساعة 10 ونص وخمسة.",
+        "start": 39.42,
+        "end": 41.7
       }
     ]
   },
@@ -1665,112 +2175,156 @@
       {
         "sp": "Onkel Harry",
         "de": "Gute Nacht, Tim.",
-        "ar": "تصبح على خير يا تيم."
+        "ar": "تصبح على خير يا تيم.",
+        "start": 12.12,
+        "end": 13.5
       },
       {
         "sp": "Tim",
         "de": "Gute Nacht. … Onkel Harry?",
-        "ar": "وإنت من أهله. … يا عمو هاري؟"
+        "ar": "وإنت من أهله. … يا عمو هاري؟",
+        "start": 14.0,
+        "end": 19.44
       },
       {
         "sp": "Onkel Harry",
         "de": "Ja?",
-        "ar": "أيوه؟"
+        "ar": "أيوه؟",
+        "start": 20.0,
+        "end": 20.18
       },
       {
         "sp": "Tim",
         "de": "Wann kommt Mama?",
-        "ar": "ماما هتيجي إمتى؟"
+        "ar": "ماما هتيجي إمتى؟",
+        "start": 20.9,
+        "end": 21.64
       },
       {
         "sp": "Onkel Harry",
         "de": "Morgen früh. So, jetzt schläfst du aber! Gute Nacht.",
-        "ar": "بكره الصبح. يلا بقى نام! تصبح على خير."
+        "ar": "بكره الصبح. يلا بقى نام! تصبح على خير.",
+        "start": 22.52,
+        "end": 27.46
       },
       {
         "sp": "Tim",
         "de": "Gute Nacht. … Onkel Harry?",
-        "ar": "تصبح على خير. … يا عمو هاري؟"
+        "ar": "تصبح على خير. … يا عمو هاري؟",
+        "start": 28.2,
+        "end": 33.3
       },
       {
         "sp": "Onkel Harry",
         "de": "Ja?",
-        "ar": "أيوه؟"
+        "ar": "أيوه؟",
+        "start": 34.14,
+        "end": 34.36
       },
       {
         "sp": "Tim",
         "de": "Ich möchte was essen.",
-        "ar": "عايز آكل حاجة."
+        "ar": "عايز آكل حاجة.",
+        "start": 34.98,
+        "end": 36.1
       },
       {
         "sp": "Onkel Harry",
         "de": "Was? Jetzt noch?",
-        "ar": "إيه؟ دلوقتي؟"
+        "ar": "إيه؟ دلوقتي؟",
+        "start": 36.8,
+        "end": 38.08
       },
       {
         "sp": "Tim",
         "de": "Ja. Ich hab so Hunger.",
-        "ar": "أيوه. أنا جعان أوي."
+        "ar": "أيوه. أنا جعان أوي.",
+        "start": 38.84,
+        "end": 40.24
       },
       {
         "sp": "Onkel Harry",
         "de": "Na gut, dann komm.",
-        "ar": "طيب، تعالى."
+        "ar": "طيب، تعالى.",
+        "start": 41.48,
+        "end": 42.6
       },
       {
         "sp": "Onkel Harry",
         "de": "So, mal sehen. … Möchtest du ein Schinkenbrot?",
-        "ar": "طيب، نشوف. … تحب ساندوتش لحمة مدخنة؟"
+        "ar": "طيب، نشوف. … تحب ساندوتش لحمة مدخنة؟",
+        "start": 48.14,
+        "end": 52.64
       },
       {
         "sp": "Tim",
         "de": "Nein, Schinken mag ich nicht.",
-        "ar": "لأ، مبحبش اللحمة المدخنة."
+        "ar": "لأ، مبحبش اللحمة المدخنة.",
+        "start": 53.14,
+        "end": 54.72
       },
       {
         "sp": "Onkel Harry",
         "de": "Hm. Möchtest du ein Käsebrot?",
-        "ar": "همم. تحب ساندوتش جبنة؟"
+        "ar": "همم. تحب ساندوتش جبنة؟",
+        "start": 57.58,
+        "end": 59.14
       },
       {
         "sp": "Tim",
         "de": "Wäh! Käse! Käse mag ich auch nicht.",
-        "ar": "أيه! جبنة! الجبنة كمان مبحبهاش."
+        "ar": "أيه! جبنة! الجبنة كمان مبحبهاش.",
+        "start": 60.4,
+        "end": 62.68
       },
       {
         "sp": "Onkel Harry",
         "de": "Käse magst du auch nicht? Ja, was magst du denn?",
-        "ar": "الجبنة كمان مبتحبهاش؟ طيب، بتحب إيه بقى؟"
+        "ar": "الجبنة كمان مبتحبهاش؟ طيب، بتحب إيه بقى؟",
+        "start": 63.36,
+        "end": 67.74
       },
       {
         "sp": "Tim",
         "de": "Schokolade.",
-        "ar": "الشوكولاتة."
+        "ar": "الشوكولاتة.",
+        "start": 68.66,
+        "end": 69.26
       },
       {
         "sp": "Onkel Harry",
         "de": "Tut mir leid. Ich hab keine Schokolade.",
-        "ar": "آسف. معنديش شوكولاتة."
+        "ar": "آسف. معنديش شوكولاتة.",
+        "start": 69.82,
+        "end": 72.6
       },
       {
         "sp": "Tim",
         "de": "Ich möchte aber Schokolade!",
-        "ar": "بس أنا عايز شوكولاتة!"
+        "ar": "بس أنا عايز شوكولاتة!",
+        "start": 74.46,
+        "end": 76.32
       },
       {
         "sp": "Onkel Harry",
         "de": "Du, warte mal Tim, hier ist noch ein Stück Kuchen. Möchtest du das haben?",
-        "ar": "استنى يا تيم، هنا لسه حتة كيكة. تحبها؟"
+        "ar": "استنى يا تيم، هنا لسه حتة كيكة. تحبها؟",
+        "start": 78.02,
+        "end": 83.26
       },
       {
         "sp": "Tim",
         "de": "Ja! Ich liebe Kuchen!",
-        "ar": "أيوه! أنا بحب الكيك!"
+        "ar": "أيوه! أنا بحب الكيك!",
+        "start": 83.54,
+        "end": 84.8
       },
       {
         "sp": "Onkel Harry",
         "de": "Na, so ein Glück!",
-        "ar": "يا سلام، الحمد لله!"
+        "ar": "يا سلام، الحمد لله!",
+        "start": 85.52,
+        "end": 86.58
       }
     ]
   },
@@ -1783,7 +2337,9 @@
       {
         "sp": "Durchsage",
         "de": "Achtung: Auf Gleis 22 fährt der Intercity-Express 621 aus Essen über Köln – Frankfurt – Würzburg – Nürnberg ein. Planmäßige Ankunft 14 Uhr 04. Bitte nicht einsteigen. Dieser Zug endet hier.",
-        "ar": "انتباه: على الرصيف 22 هيوصل قطار الإنتر سيتي إكسبريس 621 من إيسن عن طريق كولن – فرانكفورت – فورتسبورج – نورنبرج. الوصول المقرر الساعة 14:04. من فضلكم متركبوش. القطر ده بينتهي هنا."
+        "ar": "انتباه: على الرصيف 22 هيوصل قطار الإنتر سيتي إكسبريس 621 من إيسن عن طريق كولن – فرانكفورت – فورتسبورج – نورنبرج. الوصول المقرر الساعة 14:04. من فضلكم متركبوش. القطر ده بينتهي هنا.",
+        "start": 11.0,
+        "end": 31.64
       }
     ]
   },
@@ -1801,32 +2357,44 @@
       {
         "sp": "Mann",
         "de": "Ja? … Hallo Verena! … Nein, nein, ich bin noch nicht zu Hause. … Ich bin jetzt … warte … hör doch mal! … Hörst du, wo ich bin? … Ja, genau! … Ja, den Koffer hab ich … und die Tasche auch … Mach dir doch nicht immer so viele Sorgen, mein Schatz! … Ich bin schon erwachsen, weißt du? … Ich steige jetzt in die U-Bahn ein … und in vierzig Minuten komme ich zu Hause an … ja, dann rufe ich dich an. … Ja, natürlich! … Tschüs, mein Kind! …",
-        "ar": "أيوه؟ … أهلاً يا فيرينا! … لأ لأ، لسه مش في البيت. … أنا دلوقتي … استني … اسمعي! … سامعة أنا فين؟ … أيوه بالظبط! … أيوه، الشنطة معايا … والحقيبة كمان … متقلقيش عليا كده على طول يا حبيبتي! … أنا كبير خلاص، عارفة؟ … هركب المترو دلوقتي … وبعد 40 دقيقة هوصل البيت … أيوه، وبعدين هكلمك. … أيوه طبعاً! … سلام يا بنتي! …"
+        "ar": "أيوه؟ … أهلاً يا فيرينا! … لأ لأ، لسه مش في البيت. … أنا دلوقتي … استني … اسمعي! … سامعة أنا فين؟ … أيوه بالظبط! … أيوه، الشنطة معايا … والحقيبة كمان … متقلقيش عليا كده على طول يا حبيبتي! … أنا كبير خلاص، عارفة؟ … هركب المترو دلوقتي … وبعد 40 دقيقة هوصل البيت … أيوه، وبعدين هكلمك. … أيوه طبعاً! … سلام يا بنتي! …",
+        "start": 70.32,
+        "end": 119.66
       },
       {
         "sp": "Durchsage",
         "de": "Am Bahnsteig zwei fährt gerade die U2, Richtung Messestadt München ein. Bitte Vorsicht an der Bahnsteigkante.",
-        "ar": "على الرصيف 2 بيوصل دلوقتي المترو U2 في اتجاه ميسه شتات ميونخ. من فضلكم خدوا بالكم من حافة الرصيف."
+        "ar": "على الرصيف 2 بيوصل دلوقتي المترو U2 في اتجاه ميسه شتات ميونخ. من فضلكم خدوا بالكم من حافة الرصيف.",
+        "start": 141.14,
+        "end": 149.56
       },
       {
         "sp": "Durchsage",
         "de": "Achtung! Bitte zurückbleiben!",
-        "ar": "انتباه! من فضلكم ارجعوا لورا!"
+        "ar": "انتباه! من فضلكم ارجعوا لورا!",
+        "start": 183.24,
+        "end": 186.64
       },
       {
         "sp": "Durchsage",
         "de": "Nächster Halt: Innsbrucker Ring. Aussteigen bitte in Fahrtrichtung links.",
-        "ar": "المحطة الجاية: إنسبروكر رينج. النزول من فضلكم ناحية الشمال في اتجاه الحركة."
+        "ar": "المحطة الجاية: إنسبروكر رينج. النزول من فضلكم ناحية الشمال في اتجاه الحركة.",
+        "start": 202.94,
+        "end": 207.44
       },
       {
         "sp": "Durchsage",
         "de": "Achtung! Bitte zurückbleiben!",
-        "ar": "انتباه! من فضلكم ارجعوا لورا!"
+        "ar": "انتباه! من فضلكم ارجعوا لورا!",
+        "start": 230.18,
+        "end": 232.84
       },
       {
         "sp": "Mann",
         "de": "Hallo? Verena? … So, jetzt bin ich zu Hause. … Was ich heute noch mache? … Ach, vielleicht kaufe ich noch was ein. … Und was machst du noch? Siehst du noch ein bisschen fern? … Hm. Rufst du mich morgen mal an? … Ja? … Das ist schön! … Also dann … Ja, bis bald! … Ja, ich hab dich auch lieb. … Tschüs!",
-        "ar": "ألو؟ فيرينا؟ … خلاص، وصلت البيت دلوقتي. … هعمل إيه النهارده تاني؟ … يمكن أشتري حاجة. … وإنتي هتعملي إيه تاني؟ هتتفرجي على التلفزيون شوية؟ … همم. تكلميني بكره؟ … أيوه؟ … حلو! … يلا إذن … أيوه، نتقابل قريب! … أيوه، وأنا كمان بحبك. … سلام!"
+        "ar": "ألو؟ فيرينا؟ … خلاص، وصلت البيت دلوقتي. … هعمل إيه النهارده تاني؟ … يمكن أشتري حاجة. … وإنتي هتعملي إيه تاني؟ هتتفرجي على التلفزيون شوية؟ … همم. تكلميني بكره؟ … أيوه؟ … حلو! … يلا إذن … أيوه، نتقابل قريب! … أيوه، وأنا كمان بحبك. … سلام!",
+        "start": 276.66,
+        "end": 308.08
       }
     ]
   },
@@ -1839,7 +2407,9 @@
       {
         "sp": "Mann",
         "de": "Ja? … Hallo Verena! … Nein, nein, ich bin noch nicht zu Hause. … Ich bin jetzt … warte … hör doch mal! … Hörst du, wo ich bin? … Ja, genau! … Ja, den Koffer hab ich … und die Tasche auch … Mach dir doch nicht immer so viele Sorgen, mein Schatz! … Ich bin schon erwachsen, weißt du? … Ich steige jetzt in die U-Bahn ein … und in vierzig Minuten komme ich zu Hause an … ja, dann rufe ich dich an. … Ja, natürlich! … Tschüs, mein Kind! …",
-        "ar": "أيوه؟ … أهلاً يا فيرينا! … لأ لأ، لسه مش في البيت. … أنا دلوقتي … استني … اسمعي! … سامعة أنا فين؟ … أيوه بالظبط! … أيوه، الشنطة معايا … والحقيبة كمان … متقلقيش عليا كده على طول يا حبيبتي! … أنا كبير خلاص، عارفة؟ … هركب المترو دلوقتي … وبعد 40 دقيقة هوصل البيت … أيوه، وبعدين هكلمك. … أيوه طبعاً! … سلام يا بنتي! …"
+        "ar": "أيوه؟ … أهلاً يا فيرينا! … لأ لأ، لسه مش في البيت. … أنا دلوقتي … استني … اسمعي! … سامعة أنا فين؟ … أيوه بالظبط! … أيوه، الشنطة معايا … والحقيبة كمان … متقلقيش عليا كده على طول يا حبيبتي! … أنا كبير خلاص، عارفة؟ … هركب المترو دلوقتي … وبعد 40 دقيقة هوصل البيت … أيوه، وبعدين هكلمك. … أيوه طبعاً! … سلام يا بنتي! …",
+        "start": 13.56,
+        "end": 63.12
       }
     ]
   },
@@ -1852,7 +2422,9 @@
       {
         "sp": "Durchsage",
         "de": "Am Bahnsteig zwei fährt gerade die U2, Richtung Messestadt München ein. Bitte Vorsicht an der Bahnsteigkante.",
-        "ar": "على الرصيف 2 بيوصل دلوقتي المترو U2 في اتجاه ميسه شتات ميونخ. من فضلكم خدوا بالكم من حافة الرصيف."
+        "ar": "على الرصيف 2 بيوصل دلوقتي المترو U2 في اتجاه ميسه شتات ميونخ. من فضلكم خدوا بالكم من حافة الرصيف.",
+        "start": 6.58,
+        "end": 15.28
       },
       {
         "sp": "Durchsage",
@@ -1862,12 +2434,16 @@
       {
         "sp": "Durchsage",
         "de": "Nächster Halt: Innsbrucker Ring. Aussteigen bitte in Fahrtrichtung links.",
-        "ar": "المحطة الجاية: إنسبروكر رينج. النزول من فضلكم ناحية الشمال في اتجاه الحركة."
+        "ar": "المحطة الجاية: إنسبروكر رينج. النزول من فضلكم ناحية الشمال في اتجاه الحركة.",
+        "start": 68.62,
+        "end": 73.14
       },
       {
         "sp": "Durchsage",
         "de": "Achtung! Bitte zurückbleiben!",
-        "ar": "انتباه! من فضلكم ارجعوا لورا!"
+        "ar": "انتباه! من فضلكم ارجعوا لورا!",
+        "start": 96.94,
+        "end": 98.54
       }
     ]
   },
@@ -1880,7 +2456,9 @@
       {
         "sp": "Mann",
         "de": "Hallo? Verena? … So, jetzt bin ich zu Hause. … Was ich heute noch mache? … Ach, vielleicht kaufe ich noch was ein. … Und was machst du noch? Siehst du noch ein bisschen fern? … Hm. Rufst du mich morgen mal an? … Ja? … Das ist schön! … Also dann … Ja, bis bald! … Ja, ich hab dich auch lieb. … Tschüs!",
-        "ar": "ألو؟ فيرينا؟ … خلاص، وصلت البيت دلوقتي. … هعمل إيه النهارده تاني؟ … يمكن أشتري حاجة. … وإنتي هتعملي إيه تاني؟ هتتفرجي على التلفزيون شوية؟ … همم. تكلميني بكره؟ … أيوه؟ … حلو! … يلا إذن … أيوه، نتقابل قريب! … أيوه، وأنا كمان بحبك. … سلام!"
+        "ar": "ألو؟ فيرينا؟ … خلاص، وصلت البيت دلوقتي. … هعمل إيه النهارده تاني؟ … يمكن أشتري حاجة. … وإنتي هتعملي إيه تاني؟ هتتفرجي على التلفزيون شوية؟ … همم. تكلميني بكره؟ … أيوه؟ … حلو! … يلا إذن … أيوه، نتقابل قريب! … أيوه، وأنا كمان بحبك. … سلام!",
+        "start": 10.64,
+        "end": 42.02
       }
     ]
   },
@@ -1893,12 +2471,16 @@
       {
         "sp": "Mann",
         "de": "Ja? … Hallo Verena! … Nein, nein, ich bin noch nicht zu Hause. … Ich bin jetzt … warte … hör doch mal! … Hörst du, wo ich bin? … Ja, genau! … Ja, den Koffer hab ich … und die Tasche auch … Mach dir doch nicht immer so viele Sorgen, mein Schatz! … Ich bin schon erwachsen, weißt du? … Ich steige jetzt in die U-Bahn ein … und in vierzig Minuten komme ich zu Hause an … ja, dann rufe ich dich an. … Ja, natürlich! … Tschüs, mein Kind! …",
-        "ar": "أيوه؟ … أهلاً يا فيرينا! … لأ لأ، لسه مش في البيت. … أنا دلوقتي … استني … اسمعي! … سامعة أنا فين؟ … أيوه بالظبط! … أيوه، الشنطة معايا … والحقيبة كمان … متقلقيش عليا كده على طول يا حبيبتي! … أنا كبير خلاص، عارفة؟ … هركب المترو دلوقتي … وبعد 40 دقيقة هوصل البيت … أيوه، وبعدين هكلمك. … أيوه طبعاً! … سلام يا بنتي! …"
+        "ar": "أيوه؟ … أهلاً يا فيرينا! … لأ لأ، لسه مش في البيت. … أنا دلوقتي … استني … اسمعي! … سامعة أنا فين؟ … أيوه بالظبط! … أيوه، الشنطة معايا … والحقيبة كمان … متقلقيش عليا كده على طول يا حبيبتي! … أنا كبير خلاص، عارفة؟ … هركب المترو دلوقتي … وبعد 40 دقيقة هوصل البيت … أيوه، وبعدين هكلمك. … أيوه طبعاً! … سلام يا بنتي! …",
+        "start": 13.2,
+        "end": 62.72
       },
       {
         "sp": "Mann",
         "de": "Hallo? Verena? … So, jetzt bin ich zu Hause. … Was ich heute noch mache? … Ach, vielleicht kaufe ich noch was ein. … Und was machst du noch? Siehst du noch ein bisschen fern? … Hm. Rufst du mich morgen mal an? … Ja? … Das ist schön! … Also dann … Ja, bis bald! … Ja, ich hab dich auch lieb. … Tschüs!",
-        "ar": "ألو؟ فيرينا؟ … خلاص، وصلت البيت دلوقتي. … هعمل إيه النهارده تاني؟ … يمكن أشتري حاجة. … وإنتي هتعملي إيه تاني؟ هتتفرجي على التلفزيون شوية؟ … همم. تكلميني بكره؟ … أيوه؟ … حلو! … يلا إذن … أيوه، نتقابل قريب! … أيوه، وأنا كمان بحبك. … سلام!"
+        "ar": "ألو؟ فيرينا؟ … خلاص، وصلت البيت دلوقتي. … هعمل إيه النهارده تاني؟ … يمكن أشتري حاجة. … وإنتي هتعملي إيه تاني؟ هتتفرجي على التلفزيون شوية؟ … همم. تكلميني بكره؟ … أيوه؟ … حلو! … يلا إذن … أيوه، نتقابل قريب! … أيوه، وأنا كمان بحبك. … سلام!",
+        "start": 82.12,
+        "end": 113.14
       }
     ]
   },
@@ -1911,7 +2493,9 @@
       {
         "sp": "Mann",
         "de": "Hallo? Verena? … So, jetzt bin ich zu Hause. … Was ich heute noch mache? … Ach, vielleicht kaufe ich noch was ein. … Und was machst du noch? Siehst du noch ein bisschen fern? … Hm. Rufst du mich morgen mal an? … Ja? … Das ist schön! … Also dann … Ja, bis bald! … Ja, ich hab dich auch lieb. … Tschüs!",
-        "ar": "ألو؟ فيرينا؟ … خلاص، وصلت البيت دلوقتي. … هعمل إيه النهارده تاني؟ … يمكن أشتري حاجة. … وإنتي هتعملي إيه تاني؟ هتتفرجي على التلفزيون شوية؟ … همم. تكلميني بكره؟ … أيوه؟ … حلو! … يلا إذن … أيوه، نتقابل قريب! … أيوه، وأنا كمان بحبك. … سلام!"
+        "ar": "ألو؟ فيرينا؟ … خلاص، وصلت البيت دلوقتي. … هعمل إيه النهارده تاني؟ … يمكن أشتري حاجة. … وإنتي هتعملي إيه تاني؟ هتتفرجي على التلفزيون شوية؟ … همم. تكلميني بكره؟ … أيوه؟ … حلو! … يلا إذن … أيوه، نتقابل قريب! … أيوه، وأنا كمان بحبك. … سلام!",
+        "start": 10.28,
+        "end": 41.58
       }
     ]
   },
@@ -1924,82 +2508,114 @@
       {
         "sp": "Interviewer",
         "de": "Du heißt …?",
-        "ar": "اسمك …؟"
+        "ar": "اسمك …؟",
+        "start": 7.3,
+        "end": 8.24
       },
       {
         "sp": "Henry",
         "de": "Ich heiße Henry …",
-        "ar": "اسمي هنري …"
+        "ar": "اسمي هنري …",
+        "start": 9.08,
+        "end": 9.96
       },
       {
         "sp": "Interviewer",
         "de": "… und du kommst aus …",
-        "ar": "… وإنت جاي من …"
+        "ar": "… وإنت جاي من …",
+        "start": 10.62,
+        "end": 11.54
       },
       {
         "sp": "Henry",
         "de": "… aus Australien, aus Sydney.",
-        "ar": "… من أستراليا، من سيدني."
+        "ar": "… من أستراليا، من سيدني.",
+        "start": 12.02,
+        "end": 13.8
       },
       {
         "sp": "Interviewer",
         "de": "Aber du lebst hier?",
-        "ar": "بس إنت عايش هنا؟"
+        "ar": "بس إنت عايش هنا؟",
+        "start": 14.56,
+        "end": 15.6
       },
       {
         "sp": "Henry",
         "de": "Ja. Ich bin vor drei Monaten nach Hamburg gekommen. Ich studiere hier.",
-        "ar": "أيوه. جيت هامبورج من 3 شهور. أنا بدرس هنا."
+        "ar": "أيوه. جيت هامبورج من 3 شهور. أنا بدرس هنا.",
+        "start": 16.44,
+        "end": 21.18
       },
       {
         "sp": "Interviewer",
         "de": "Warst du vorher schon mal in Deutschland?",
-        "ar": "كنت في ألمانيا قبل كده؟"
+        "ar": "كنت في ألمانيا قبل كده؟",
+        "start": 23.16,
+        "end": 24.76
       },
       {
         "sp": "Henry",
         "de": "Ja, einmal. Letztes Jahr im September bin ich mit ein paar Freunden nach München geflogen.",
-        "ar": "أيوه، مرة. السنة اللي فاتت في سبتمبر سافرت ميونخ مع شوية أصحابي."
+        "ar": "أيوه، مرة. السنة اللي فاتت في سبتمبر سافرت ميونخ مع شوية أصحابي.",
+        "start": 25.44,
+        "end": 30.84
       },
       {
         "sp": "Interviewer",
         "de": "Ah! Zum Oktoberfest!!",
-        "ar": "آه! لمهرجان أكتوبر!!"
+        "ar": "آه! لمهرجان أكتوبر!!",
+        "start": 31.16,
+        "end": 33.26
       },
       {
         "sp": "Henry",
         "de": "Genau!",
-        "ar": "بالظبط!"
+        "ar": "بالظبط!",
+        "start": 33.8,
+        "end": 34.1
       },
       {
         "sp": "Interviewer",
         "de": "Und? Hat‘s Spaß gemacht?",
-        "ar": "وإيه؟ استمتعت؟"
+        "ar": "وإيه؟ استمتعت؟",
+        "start": 34.9,
+        "end": 36.58
       },
       {
         "sp": "Henry",
         "de": "Ja total! Ich habe tausend nette Leute getroffen. Wir haben Bier getrunken und gesungen und auf dem Tisch getanzt.",
-        "ar": "أيوه جداً! قابلت ألف شخص لطيف. شربنا بيرة وغنينا ورقصنا على الترابيزة."
+        "ar": "أيوه جداً! قابلت ألف شخص لطيف. شربنا بيرة وغنينا ورقصنا على الترابيزة.",
+        "start": 37.22,
+        "end": 44.92
       },
       {
         "sp": "Interviewer",
         "de": "Dann gehst du dieses Jahr sicher wieder zum Oktoberfest, oder?",
-        "ar": "يعني السنة دي أكيد هتروح مهرجان أكتوبر تاني، مش كده؟"
+        "ar": "يعني السنة دي أكيد هتروح مهرجان أكتوبر تاني، مش كده؟",
+        "start": 45.32,
+        "end": 48.48
       },
       {
         "sp": "Henry",
         "de": "Na klar! Aber dieses Mal ist es nicht so teuer: Von Hamburg nach München kann ich ja mit dem Zug fahren.",
-        "ar": "طبعاً! بس المرة دي مش غالي أوي: من هامبورج لميونخ أقدر أسافر بالقطر."
+        "ar": "طبعاً! بس المرة دي مش غالي أوي: من هامبورج لميونخ أقدر أسافر بالقطر.",
+        "start": 49.16,
+        "end": 55.56
       },
       {
         "sp": "Interviewer",
         "de": "Na dann: Viel Spaß, Henry!",
-        "ar": "طيب إذن: استمتع يا هنري!"
+        "ar": "طيب إذن: استمتع يا هنري!",
+        "start": 55.56,
+        "end": 58.14
       },
       {
         "sp": "Henry",
         "de": "Danke!",
-        "ar": "شكراً!"
+        "ar": "شكراً!",
+        "start": 58.94,
+        "end": 59.1
       }
     ]
   },
@@ -2012,77 +2628,107 @@
       {
         "sp": "Interviewer",
         "de": "Hallo! Woher kommt ihr?",
-        "ar": "أهلاً! إنتو جايين منين؟"
+        "ar": "أهلاً! إنتو جايين منين؟",
+        "start": 4.24,
+        "end": 6.22
       },
       {
         "sp": "Benito",
         "de": "… aus Ancona.",
-        "ar": "… من أنكونا."
+        "ar": "… من أنكونا.",
+        "start": 7.02,
+        "end": 7.16
       },
       {
         "sp": "Carmela",
         "de": "Aber wir studieren zurzeit hier in Hamburg.",
-        "ar": "بس إحنا دلوقتي بندرس هنا في هامبورج."
+        "ar": "بس إحنا دلوقتي بندرس هنا في هامبورج.",
+        "start": 8.68,
+        "end": 12.34
       },
       {
         "sp": "Interviewer",
         "de": "Eine Frage: Wart ihr in Deutschland schon mal auf einem richtig großen Fest?",
-        "ar": "سؤال: كنتوا في ألمانيا قبل كده في احتفال كبير بجد؟"
+        "ar": "سؤال: كنتوا في ألمانيا قبل كده في احتفال كبير بجد؟",
+        "start": 13.2,
+        "end": 17.18
       },
       {
         "sp": "Benito",
         "de": "Auf einem großen Fest?",
-        "ar": "احتفال كبير؟"
+        "ar": "احتفال كبير؟",
+        "start": 18.08,
+        "end": 19.3
       },
       {
         "sp": "Carmela",
         "de": "Doch! Na klar! Im Mai … bei „Rock am Ring“!",
-        "ar": "أيوه! طبعاً! في مايو … في «Rock am Ring»!"
+        "ar": "أيوه! طبعاً! في مايو … في «Rock am Ring»!",
+        "start": 20.08,
+        "end": 23.9
       },
       {
         "sp": "Interviewer",
         "de": "Und? Wie hat es euch da gefallen?",
-        "ar": "وإيه؟ عجبكم إزاي؟"
+        "ar": "وإيه؟ عجبكم إزاي؟",
+        "start": 24.78,
+        "end": 27.08
       },
       {
         "sp": "Carmela",
         "de": "Gut! Es hat Spaß gemacht!",
-        "ar": "حلو! كان ممتع!"
+        "ar": "حلو! كان ممتع!",
+        "start": 28.04,
+        "end": 30.46
       },
       {
         "sp": "Benito",
         "de": "Drei Tage lang Musik …",
-        "ar": "3 أيام موسيقى …"
+        "ar": "3 أيام موسيقى …",
+        "start": 31.18,
+        "end": 32.4
       },
       {
         "sp": "Interviewer",
         "de": "Fahrt ihr nächstes Jahr auch wieder hin?",
-        "ar": "هتروحوا السنة الجاية تاني؟"
+        "ar": "هتروحوا السنة الجاية تاني؟",
+        "start": 39.06,
+        "end": 40.38
       },
       {
         "sp": "Carmela",
         "de": "Nein, leider nicht.",
-        "ar": "لأ، للأسف لأ."
+        "ar": "لأ، للأسف لأ.",
+        "start": 41.08,
+        "end": 41.98
       },
       {
         "sp": "Benito",
         "de": "Nächstes Jahr sind wir nicht mehr in Deutschland.",
-        "ar": "السنة الجاية مش هنبقى في ألمانيا خلاص."
+        "ar": "السنة الجاية مش هنبقى في ألمانيا خلاص.",
+        "start": 42.58,
+        "end": 44.52
       },
       {
         "sp": "Carmela",
         "de": "Aber im Dezember fahren wir nach Berlin … zur Silvesterparty am Brandenburger Tor.",
-        "ar": "بس في ديسمبر هنسافر برلين … لحفلة رأس السنة عند بوابة براندنبورج."
+        "ar": "بس في ديسمبر هنسافر برلين … لحفلة رأس السنة عند بوابة براندنبورج.",
+        "start": 45.44,
+        "end": 50.5
       },
       {
         "sp": "Interviewer",
         "de": "Na dann, viel Spaß!",
-        "ar": "طيب إذن، استمتعوا!"
+        "ar": "طيب إذن، استمتعوا!",
+        "start": 52.18,
+        "end": 53.7
       },
       {
         "sp": "Benito & Carmela",
         "de": "Danke! … Ciao!",
-        "ar": "شكراً! … تشاو!"
+        "ar": "شكراً! … تشاو!",
+        "start": 54.62,
+        "end": 54.98
       }
     ]
   }
