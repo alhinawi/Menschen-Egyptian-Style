@@ -76,8 +76,10 @@ function refresh(autoplay=false){
 }
 
 const unsubscribeTranslationLanguage=subscribeTranslationLanguage(()=>{if(current)refresh();});
-// Full printed sentence for a tapped word, else the old line phrase. Never throws; a long run with no sentence punctuation is a table/box/chat merge, not a sentence.
-function fullPhrase(word: HTMLElement|null|undefined,fallback: string){try{if(!word)return fallback;const r=resolveSentence(word)?.sentence;if(!r)return fallback;const n=r.split(/\s+/).length;if(!/[.!?…]["“”)]*$/.test(r)&&(n>6||n>40))return fallback;if(n>45)return fallback;return r}catch{return fallback}}
+// Full printed sentence for a tapped word, else the clicked printed line, else the old phrase. Never throws.
+const slash=(t: string)=>t.replace(/\bPartnerin (Ihren|Mein|Dein|Seinen) Partner/g,'Partnerin / $1 Partner');
+function fullPhrase(word: HTMLElement|null|undefined,fallback: string){return slash(fullPhrase0(word,fallback))}
+function fullPhrase0(word: HTMLElement|null|undefined,fallback: string){try{if(!word)return fallback;const res=resolveSentence(word);const r=res?.sentence;if(!r)return fallback;const n=r.split(/\s+/).length;const suspect=(!/[.!?…]["“”)]*$/.test(r)&&n>6)||n>45||/\b(\S+) \1\b/.test(r);if(!suspect)return r;return res?.line&&res.line.length>=word.textContent!.trim().length?res.line:fallback}catch{return fallback}}
 function open(word: string|undefined, phrase: string, wanted: 'word'|'sentence'){activeAudio.pause();ttsStop();current={word:(word||'').replace(/^[.,:;!?…]+|[.,:;!?…]+$/g,''),phrase};mode=wanted;refresh();if(!dialog.open)dialog.showModal();play()}
 window.openBookMeaning=open;
 meaningStore.connect({retryTranslation(){refresh()},word(){mode='word';refresh(true)},sentence(){mode='sentence';refresh(true)},play,pause:()=>{activeAudio.pause();ttsStop()}});

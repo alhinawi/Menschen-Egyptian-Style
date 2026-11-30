@@ -6,12 +6,14 @@
  * column into one paragraph (undoing end-of-line hyphenation), splits the paragraph
  * into sentences and returns the sentence that holds the tapped word.
  */
-export interface ResolvedSentence {sentence: string; paragraph: string; sentences: string[]; index: number}
+export interface ResolvedSentence {sentence: string; paragraph: string; sentences: string[]; index: number; line: string}
 interface Tok {el: HTMLElement; text: string; r: DOMRect; parent: Element | null; tap: boolean}
 const HARD = '\u0001';
 const ABBR = /(?:^|[\s(„"])(?:z|d|u|o|s|v|i|b|usw|bzw|ca|Nr|Dr|Hr|Fr|Tel|Str|Mio|Std|Min|vgl|ggf|evtl|inkl|etc|St|Prof|Abb|Bsp|Jh|geb|ev)\.$|^\s*[A-Za-z]\.$/;
 const SKIP = 'button,select,option,input,textarea,.translation,.number,[aria-hidden="true"],.lnv-panelBox,.nkbListen,.meaningPopup';
 const clean = (s: string) => s.replace(/[\u00ad\u200b\u2009]/g, '').replace(/\s+/g, ' ').trim();
+// Compounds the page layout breaks across two lines without a hyphen (print boxes cut the word).
+const FRAG: Record<string, string> = {Früh: 'stück', Schoko: 'lade', Sonnen: 'schein', Wochen: 'ende'};
 const LABEL = /^(?:[a-z]|\d{1,2}[.)]?)\s+(?=[A-ZÄÖÜ„"])/;
 
 function tokens(root: Element): Tok[] {
@@ -84,6 +86,24 @@ export function resolveAll(root: Element): Map<HTMLElement, ResolvedSentence> {
       if (cy(b) < cy(a) - h * 0.45) { toks[k] = b; toks[k + 1] = a; moved = true; }
     }
   }
+  // Tokens of one visual line can sit in different containers (DOM order is not left-to-right):
+  // inside each band, cluster by line, then order each line by x.
+  {
+    const bands = new Map<number, number[]>();
+    toks.forEach((t, k) => { const b = (t as Tok & {band: number}).band; (bands.get(b) ?? bands.set(b, []).get(b)!).push(k); });
+    bands.forEach(slots => {
+      const items = slots.map(k => toks[k]).sort((a, b) => cy(a) - cy(b));
+      const out: Tok[] = [];
+      for (let q = 0; q < items.length;) {
+        let e = q + 1;
+        const h = Math.max(items[q].r.height, 8);
+        while (e < items.length && Math.abs(cy(items[e]) - cy(items[q])) < h * 0.45) e++;
+        out.push(...items.slice(q, e).sort((a, b) => a.r.left - b.r.left));
+        q = e;
+      }
+      slots.forEach((k, n) => { toks[k] = out[n]; });
+    });
+  }
   const result = new Map<HTMLElement, ResolvedSentence>();
   let i = 0;
   while (i < toks.length) {
@@ -92,6 +112,8 @@ export function resolveAll(root: Element): Map<HTMLElement, ResolvedSentence> {
     // assemble run i..j
     let text = '';
     const pos: [number, number, Tok][] = [];
+    const lineOf = new Map<Tok, number>();
+    let lineNo = 0;
     for (let k = i; k <= j; k++) {
       const t = clean(toks[k].text);
       if (!t) continue;
@@ -99,12 +121,16 @@ export function resolveAll(root: Element): Map<HTMLElement, ResolvedSentence> {
       if (/^(KB|AB)\s*\d{1,2}[a-z]?$/.test(t)) { if (text && !text.endsWith(HARD)) text += HARD; continue; }
       const prev = k > i ? toks[k - 1] : null;
       const newLine = !!prev && (toks[k].r.top + toks[k].r.height / 2) - (prev.r.top + prev.r.height / 2) > Math.max(prev.r.height, 8) * 0.45;
-      if (prev && newLine && /[A-Za-zÄÖÜäöüß]-$/.test(text) && /^[a-zäöüß]/.test(t) && !/^(und|oder|bzw)\b/.test(t)) text = text.slice(0, -1); // Sekre- + tärin
+      const fragKey = Object.keys(FRAG).find(fk => text.endsWith(fk) && !/[A-Za-zÄÖÜäöüß]$/.test(text.slice(0, text.length - fk.length)));
+      if (prev && newLine && fragKey && (t.startsWith(FRAG[fragKey]) || FRAG[fragKey].startsWith(t))) { /* join: Früh + stück */ }
+      else if (prev && newLine && /[A-Za-zÄÖÜäöüß]-$/.test(text) && /^[a-zäöüß]/.test(t) && !/^(und|oder|bzw)\b/.test(t)) text = text.slice(0, -1); // Sekre- + tärin
       else if (text) {
         const ends = /[.!?…]["“”)]*$/.test(text) && !ABBR.test(text);
         const label = newLine && /^(?:[a-z]|\d{1,2}[.)]?)$/.test(t) && !!toks[k + 1] && /^[A-ZÄÖÜ„"]/.test(clean(toks[k + 1].text));
         text += newLine && (ends || label) ? HARD : ' ';
       }
+      if (newLine) lineNo++;
+      lineOf.set(toks[k], lineNo);
       const s = text.length; text += t; pos.push([s, text.length, toks[k]]);
     }
     const spans = splitSentences(text);
@@ -115,7 +141,15 @@ export function resolveAll(root: Element): Map<HTMLElement, ResolvedSentence> {
       let index = spans.findIndex(([a, b]) => s >= a && s < b);
       if (index < 0) index = 0;
       const w = clean(tok.text).replace(/-$/, '');
-      if (sentences[index] && (!w || sentences[index].includes(w))) result.set(tok.el, {sentence: sentences[index], paragraph, sentences, index});
+      const ln = lineOf.get(tok);
+      let line = clean(pos.filter(([, , o]) => lineOf.get(o) === ln).map(([a, b]) => text.slice(a, b)).join(' '));
+      const fk = Object.keys(FRAG).find(f => line.endsWith(f));
+      if (fk) {
+        const nx = pos.find(([, , o]) => lineOf.get(o) === (ln ?? -1) + 1);
+        const nt = nx && clean(nx[2].text);
+        if (nt && (nt.startsWith(FRAG[fk]) || FRAG[fk].startsWith(nt))) line += nt;
+      }
+      if (sentences[index] && (!w || sentences[index].includes(w))) result.set(tok.el, {sentence: sentences[index], paragraph, sentences, index, line});
     }
     i = j + 1;
   }
