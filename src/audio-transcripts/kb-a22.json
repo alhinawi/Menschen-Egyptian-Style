@@ -1005,5 +1005,139 @@
         "ar": "باي!"
       }
     ]
+  },
+  "assets/kb-a22-cd2-track18.mp3": {
+    "cd": 2,
+    "track": 18,
+    "aufgabe": "1",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Sascha",
+        "de": "Hi, mein Name ist Sascha. Ich trage heute ein Gedicht vor ... Es heißt: „Wo, woher, wohin?“ Wo warst du so lange? Woher kommst du so spät? Wohin gehst du schon wieder? Wo hast du deine Jacke vergessen? Woher hast du diese Blumen? Wohin hast du den Brief geschickt? Wo ist dein Lachen geblieben? Woher kommt meine Angst? Wohin ist unsere Liebe gegangen? Wo, woher, wohin? Oder sollte ich besser fragen: Wer?",
+        "ar": "أهلا، اسمي زاشا. النهارده هقول قصيدة... اسمها: «فين، ومنين، ورايح فين؟» كنت فين كل ده؟ جاي متأخر كده منين؟ رايح فين تاني؟ سبت جاكيتك فين؟ جبت الورد ده منين؟ بعت الجواب فين؟ ضحكتك راحت فين؟ خوفي جاي منين؟ حبنا راح فين؟ فين، ومنين، ورايح فين؟ ولا الأحسن أسأل: مين؟"
+      },
+      {
+        "sp": "Pit",
+        "de": "Und? Was sagt ihr?",
+        "ar": "إيه؟ رأيكم إيه؟"
+      },
+      {
+        "sp": "Bruno",
+        "de": "Wow! Das war gar nicht so schlecht.",
+        "ar": "واو! ده كان حلو خالص."
+      },
+      {
+        "sp": "Jana",
+        "de": "Ja, das war mal was anderes. Gut, dass ich mitgekommen bin.",
+        "ar": "أيوه، ده كان حاجة مختلفة. حلو إني جيت معاكم."
+      }
+    ]
+  },
+  "assets/kb-a22-cd2-track19.mp3": {
+    "cd": 2,
+    "track": 19,
+    "aufgabe": "3a und b",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Bruno",
+        "de": "Hi Pit, Hi Jana!",
+        "ar": "هاي بيت، هاي يانا!"
+      },
+      {
+        "sp": "Pit",
+        "de": "Hi Bruno. Du bist ja total außer Atem. Woher kommst du denn?",
+        "ar": "هاي برونو. انت لسه مقطوع من النفس خالص. جاي منين؟"
+      },
+      {
+        "sp": "Bruno",
+        "de": "Vom Sport. Sorry, dass ich so spät bin.",
+        "ar": "من الرياضة. آسف إني اتأخرت."
+      },
+      {
+        "sp": "Jana",
+        "de": "Und? Wohin gehen wir heute?",
+        "ar": "طيب؟ رايحين فين النهارده؟"
+      },
+      {
+        "sp": "Pit",
+        "de": "Ich habe einen tollen Vorschlag: Wie wäre es mit einem Poetry Slam?",
+        "ar": "عندي اقتراح تحفة: إيه رأيكم في «بوتري سلام»؟"
+      },
+      {
+        "sp": "Jana",
+        "de": "Ein Poetry was?",
+        "ar": "بوتري إيه؟"
+      },
+      {
+        "sp": "Bruno",
+        "de": "Slam! Das ist eine Art Wettkampf. Ein Dichter-Wettkampf. Da war ich auch schon mal.",
+        "ar": "سلام! ده نوع من المسابقات. مسابقة شعراء. أنا رحت حاجة زي كده قبل كده."
+      },
+      {
+        "sp": "Pit",
+        "de": "Da kann jeder was vortragen. Gedichte oder Texte. Und am Ende stimmt man ab, wer der beste war.",
+        "ar": "أي حد يقدر يقول حاجة. قصايد أو نصوص. وفي الآخر الناس بتصوّت مين كان الأحسن."
+      },
+      {
+        "sp": "Jana",
+        "de": "Und das ist gut?",
+        "ar": "وده حلو؟"
+      },
+      {
+        "sp": "Bruno",
+        "de": "Naja, Kommt darauf an. Manchmal ist es echt super. Aber ich fand's auch schon langweilig.",
+        "ar": "مم، على حسب. ساعات بيكون تحفة بجد. بس أنا كمان زهقت منه قبل كده."
+      },
+      {
+        "sp": "Jana",
+        "de": "Also, ich weiß nicht. Hört sich ja nicht so toll an...",
+        "ar": "بصراحة مش عارفة. مش حاسس إنه حلو أوي..."
+      },
+      {
+        "sp": "Pit",
+        "de": "Doch, glaub mir. Das ist mal was anderes. Was Neues. Interessiert dich das denn nicht?",
+        "ar": "لأ بجد، صدقيني. ده حاجة مختلفة. حاجة جديدة. مش مهتمة؟"
+      },
+      {
+        "sp": "Jana",
+        "de": "Hm... wo findet das denn statt?",
+        "ar": "مم... وهو فين؟"
+      },
+      {
+        "sp": "Pit",
+        "de": "Im Café Kurt. Gleich hier um die Ecke.",
+        "ar": "في «كافيه كورت». على طول هنا ورا الناصية."
+      },
+      {
+        "sp": "Bruno",
+        "de": "Wollen wir nicht lieber ins Kino gehen? ... Ich würde gern den neuen James Bond sehen.",
+        "ar": "ما نروح السينما أحسن؟ ... أنا عايز أشوف جيمس بوند الجديد."
+      },
+      {
+        "sp": "Pit",
+        "de": "Ach nee, da bin ich dagegen. Kino oder Essen ... Das ist doch immer das Gleiche.",
+        "ar": "لأ بقى، أنا ضد ده. سينما أو أكل... ده دايمًا نفس الحكاية."
+      },
+      {
+        "sp": "Jana",
+        "de": "Ja, Pit hat recht. Ins Kino oder zum Essen können wir jeden Tag gehen. Ein Poetry Slam ist doch wirklich mal was anderes. Lasst uns da hingehen.",
+        "ar": "أيوه، بيت معاه حق. السينما أو الأكل نقدر نروحهم أي يوم. «بوتري سلام» ده فعلًا حاجة مختلفة. يلا نروح."
+      }
+    ]
+  },
+  "assets/kb-a22-cd2-track20.mp3": {
+    "cd": 2,
+    "track": 20,
+    "aufgabe": "7a",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Sascha",
+        "de": "Hi, mein Name ist Sascha. Ich trage heute ein Gedicht vor ... Es heißt: „Wo, woher, wohin?“ Wo warst du so lange? Woher kommst du so spät? Wohin gehst du schon wieder? Wo hast du deine Jacke vergessen? Woher hast du diese Blumen? Wohin hast du den Brief geschickt? Wo ist dein Lachen geblieben? Woher kommt meine Angst? Wohin ist unsere Liebe gegangen? Wo, woher, wohin? Oder sollte ich besser fragen: Wer?",
+        "ar": "أهلا، اسمي زاشا. النهارده هقول قصيدة... اسمها: «فين، ومنين، ورايح فين؟» كنت فين كل ده؟ جاي متأخر كده منين؟ رايح فين تاني؟ سبت جاكيتك فين؟ جبت الورد ده منين؟ بعت الجواب فين؟ ضحكتك راحت فين؟ خوفي جاي منين؟ حبنا راح فين؟ فين، ومنين، ورايح فين؟ ولا الأحسن أسأل: مين؟"
+      }
+    ]
   }
 }
