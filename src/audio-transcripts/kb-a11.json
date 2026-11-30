@@ -1,0 +1,68 @@
+{
+  "assets/kb-cd1-track03.mp3": {
+    "cd": 1,
+    "track": 3,
+    "aufgabe": "2a",
+    "source": "audio",
+    "lines": [
+      {"sp": "Paco", "de": "Winfried!", "ar": "وينفريد!"},
+      {"sp": "Nicole & Paco", "de": "Winfried!", "ar": "وينفريد!"},
+      {"sp": "Paco", "de": "Hallo. Ich heiße Paco. Und wer bist du?", "ar": "أهلاً. أنا اسمي باكو. وانت اسمك إيه؟"},
+      {"sp": "Nicole", "de": "Ich heiße Nicole.", "ar": "أنا اسمي نيكول."}
+    ]
+  },
+  "assets/kb-cd1-track04.mp3": {
+    "cd": 1,
+    "track": 4,
+    "aufgabe": "3",
+    "source": "audio",
+    "lines": [
+      {"sp": "Nicole", "de": "Woher kommst du, Paco? Aus Spanien?", "ar": "انت منين يا باكو؟ من إسبانيا؟"},
+      {"sp": "Paco", "de": "Nein, ich komme aus Mexiko.", "ar": "لأ، أنا من المكسيك."},
+      {"sp": "Nicole", "de": "Aus Mexiko? Wow.", "ar": "من المكسيك؟ واو."},
+      {"sp": "Paco", "de": "Und woher kommst du?", "ar": "وانت منين؟"},
+      {"sp": "Nicole", "de": "Nein, Moment. Du kommst aus Deutschland, hm? Aus der Schweiz?", "ar": "لأ، استنى. انت من ألمانيا، صح؟ ولا من سويسرا؟"},
+      {"sp": "Paco", "de": "Nein, ich komme aus Österreich.", "ar": "لأ، أنا من النمسا."},
+      {"sp": "Nicole", "de": "Ah, aus Österreich.", "ar": "آه، من النمسا."}
+    ]
+  },
+  "assets/kb-cd1-track05.mp3": {
+    "cd": 1,
+    "track": 5,
+    "aufgabe": "4",
+    "source": "audio",
+    "lines": [
+      {"de": "Eins. Zwei. Drei. Vier. Fünf.", "ar": "واحد. اتنين. تلاتة. أربعة. خمسة."}
+    ]
+  },
+  "assets/kb-cd1-track06.mp3": {
+    "cd": 1,
+    "track": 6,
+    "aufgabe": "5",
+    "source": "audio",
+    "lines": [
+      {"sp": "Nicole", "de": "Ja, hallo.", "ar": "أيوه، أهلاً."},
+      {"sp": "Nicole", "de": "Hallo, Frau Wachter. Wie geht's?", "ar": "أهلاً يا مدام فاختر. إزيك؟"},
+      {"sp": "Frau Wachter", "de": "Gut, danke. Und wie geht's Ihnen?", "ar": "كويسة، شكراً. وانت إزيك؟"},
+      {"sp": "Nicole", "de": "Auch gut. Ähm, ach ja, das ist Paco und das ist Frau Wachter.", "ar": "كويسة برضه. أمم، آه صح، ده باكو ودي مدام فاختر."},
+      {"sp": "Paco", "de": "Guten Tag, Frau Wachter.", "ar": "نهارك سعيد يا مدام فاختر."},
+      {"sp": "Frau Wachter", "de": "Guten Tag, Herr ... ähm Rodriguez.", "ar": "نهارك سعيد يا أستاذ... أمم رودريجيز."},
+      {"sp": "Paco", "de": "Rodriguez?", "ar": "رودريجيز؟"},
+      {"sp": "Frau Wachter", "de": "Woher kommen Sie? Aus Spanien?", "ar": "انت منين؟ من إسبانيا؟"},
+      {"sp": "Nicole", "de": "Nein, er kommt aus Mexiko.", "ar": "لأ، هو من المكسيك."},
+      {"sp": "Frau Wachter", "de": "Ah, aus Mexiko. Ja. Tja, also dann auf Wiedersehen, Herr Rodriguez.", "ar": "آه، من المكسيك. أيوه. طيب، يبقى مع السلامة يا أستاذ رودريجيز."},
+      {"sp": "Paco", "de": "Auf Wiedersehen, Frau Wachter. Tschüss.", "ar": "مع السلامة يا مدام فاختر. باي."},
+      {"sp": "Frau Wachter", "de": "Tschüss.", "ar": "باي."}
+    ]
+  },
+  "assets/kb-cd1-track09.mp3": {
+    "cd": 1,
+    "track": 9,
+    "aufgabe": "9a",
+    "source": "audio",
+    "lines": [
+      {"de": "A B C D E F G H I J K L M N O P Q R S T U V W X Y Z", "ar": "الحروف الألمانية من A لـ Z."},
+      {"de": "Ä, Ö, Ü, ß", "ar": "وبعدين ä و ö و ü و ß."}
+    ]
+  }
+}

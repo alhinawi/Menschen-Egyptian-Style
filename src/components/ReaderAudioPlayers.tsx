@@ -2,6 +2,8 @@ import {isFeedbackAudio,noteLessonAudio} from './audio-feedback-coordination';
 import {useEffect,useRef,useState} from 'react';
 import {createPortal} from 'react-dom';
 import './reader-audio-players.css';
+import {loadTranscript,transcriptFor} from '../audio-transcripts';
+import type {AudioTranscript} from '../audio-transcripts';
 const time=(n:number)=>Number.isFinite(n)?`${Math.floor(n/60)}:${String(Math.floor(n%60)).padStart(2,'0')}`:'0:00';
 function Player({audio}:{audio:HTMLAudioElement}){
  const [state,setState]=useState({time:audio.currentTime,duration:audio.duration,paused:audio.paused});
@@ -10,14 +12,27 @@ function Player({audio}:{audio:HTMLAudioElement}){
  // comes from the original file path kept on the element.
  const src=audio.dataset.originalSrc||audio.getAttribute('src')||audio.querySelector('source')?.getAttribute('src')||'';
  const track=src.match(/cd(\d+)-track(\d+)/i);
- // The printed exercise id (stamped on the element when a listen marker started
- // playback) outranks the file-name label; neither is ever guessed.
+ const bareTrack=track?null:src.match(/track(\d+)\.(?:mp3|wav|ogg)$/i);
+ // The printed CD and track number come from the file name; the exercise
+ // number from the page. Both are shown, so the reader can always tell which
+ // CD track is playing, not only the exercise.
+ const cdLabel=track?`CD${track[1]} · Track ${track[2]}`:bareTrack?`Track ${bareTrack[1]}`:null;
  const aufgabe=audio.getAttribute('data-aufgabe');
- const label=aufgabe?`Aufgabe ${aufgabe}`:track?`CD${track[1]} · Track ${track[2]}`:audio.getAttribute('aria-label')||'Audio player';
+ const label=aufgabe?(cdLabel?`Aufgabe ${aufgabe} · ${cdLabel}`:`Aufgabe ${aufgabe}`):cdLabel||audio.getAttribute('aria-label')||'Audio player';
  const duration=Number.isFinite(state.duration)?state.duration:0;
+ const [transcript,setTranscript]=useState<AudioTranscript|null|undefined>(()=>transcriptFor(src));
+ useEffect(()=>{let live=true;const known=transcriptFor(src);setTranscript(known);if(!known)void loadTranscript(src).then(t=>{if(live)setTranscript(t||null)});return()=>{live=false}},[src]);
  return <section className="readerAudioPlayer" aria-label={label}>
   <div className="readerAudioHeading"><strong>{label}</strong><output aria-label="Playback time">{time(state.time)} / {time(duration)}</output></div>
   <div className="readerAudioTransport"><button type="button" disabled={!src} aria-label={state.paused?'Play '+label:'Pause '+label} onClick={()=>{if(audio.paused){document.querySelectorAll('audio').forEach(a=>{if(a!==audio)a.pause()});void audio.play()}else audio.pause()}}>{state.paused?'▶':'Ⅱ'}</button><input type="range" aria-label={'Seek '+label} min={0} max={duration||1} step={0.1} value={Math.min(state.time,duration||1)} disabled={!duration} onChange={e=>{audio.currentTime=Number(e.target.value);setState(s=>({...s,time:Number(e.target.value)}))}}/></div>
+  {transcript&&<div className="readerAudioTranscript">
+   <p className="readerAudioTranscriptHead">Transkription</p>
+   <ol className="readerAudioTranscriptLines">{transcript.lines.map((line,i)=><li key={i}>
+    {line.sp&&<b className="readerAudioSpeaker">{line.sp}</b>}
+    <span className="readerAudioGerman" lang="de">{line.de}</span>
+    <span className="readerAudioArabic" lang="ar" dir="rtl">{line.ar}</span>
+   </li>)}</ol>
+  </div>}
  </section>;
 }
 const listenSelector='.nkbListen,.mListen,.naAudio,.nkAudio,.nabListen,.npListen,.hybridAudio,.nativeAudioMarker,.listen';
