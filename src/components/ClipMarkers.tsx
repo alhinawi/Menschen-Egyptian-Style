@@ -1,10 +1,10 @@
 import {useRef,useState} from 'react';
 import {createPortal} from 'react-dom';
 import {DESKTOP,localClipUrl} from '../desktop';
-const videos=['P69b7K-GUiM','XoPfqjbP3NE','LJtUjZuoX3w','QY7J0rqvnD0','OnUQDKJTge8','RSPFQnbfl-I','_xvMCBSuR5o','JWxvBVoA1mg','Cto7c9WmKag','iUdqE_MPW_0','pOp4nEeZfdE','rCSUliTq9-I','fi8siL2PgPE','R_zKkuFByzM','ify1e7g_Dpc','QyJQytmYVvw','C__8IoATxD8','uyeIHkUXUJo','BO8V2qGv2PY','meqN3YIpef8','iRKc-MvDTSM','4jASZLi5bhI','bklKHKViZRs','oicW9ujOHHE'];
-const titles=['Guten Tag! Grüß Gott!','Ich bin Friseurin.','Das ist meine Familie.','Beim Trödler','Das ist kein König.','Mein Drucker braucht Papier.','Mein Hobby ist Inlineskaten.','Was macht ihr heute Abend?','Mein Lieblingsrestaurant','Mein Weg ins Büro','Martins Tag','Das war so schön!','Wie komme ich zum Goetheplatz?','Die Superwohnung','Das ist meine Stadt.','Was kann ich für Sie tun?','Welche Wünsche hast du?','Das tut mir gut!','Bach war dick.','Generationen miteinander','Boote verboten!','Am besten gefällt mir sein Hut.','Blick auf Bern','Die Auer Dult'];
+export const videos=['P69b7K-GUiM','XoPfqjbP3NE','LJtUjZuoX3w','QY7J0rqvnD0','OnUQDKJTge8','RSPFQnbfl-I','_xvMCBSuR5o','JWxvBVoA1mg','Cto7c9WmKag','iUdqE_MPW_0','pOp4nEeZfdE','rCSUliTq9-I','fi8siL2PgPE','R_zKkuFByzM','ify1e7g_Dpc','QyJQytmYVvw','C__8IoATxD8','uyeIHkUXUJo','BO8V2qGv2PY','meqN3YIpef8','iRKc-MvDTSM','4jASZLi5bhI','bklKHKViZRs','oicW9ujOHHE'];
+export const titles=['Guten Tag! Grüß Gott!','Ich bin Friseurin.','Das ist meine Familie.','Beim Trödler','Das ist kein König.','Mein Drucker braucht Papier.','Mein Hobby ist Inlineskaten.','Was macht ihr heute Abend?','Mein Lieblingsrestaurant','Mein Weg ins Büro','Martins Tag','Das war so schön!','Wie komme ich zum Goetheplatz?','Die Superwohnung','Das ist meine Stadt.','Was kann ich für Sie tun?','Welche Wünsche hast du?','Das tut mir gut!','Bach war dick.','Generationen miteinander','Boote verboten!','Am besten gefällt mir sein Hut.','Blick auf Bern','Die Auer Dult'];
 // Source scan coordinates (1075 × 1521). The hot area includes the arrow and number.
-const pages:Record<string,{first:number;x:number;ys:number[]}>={
+export const pages:Record<string,{first:number;x:number;ys:number[]}>={
  'kb-a11:22':{first:1,x:78,ys:[254,746,1098]},'kb-a11:38':{first:4,x:89,ys:[240,544,886]},'kb-a11:54':{first:7,x:80,ys:[241,593,909]},'kb-a11:70':{first:10,x:90,ys:[242,470,888]},
  'kb-a12:22':{first:13,x:50,ys:[170,547,1069]},'kb-a12:38':{first:16,x:50,ys:[196,630,1090]},'kb-a12:54':{first:19,x:30,ys:[190,529,977]},'kb-a12:70':{first:22,x:30,ys:[185,619,893]}
 };
