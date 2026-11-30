@@ -1,0 +1,1617 @@
+{
+  "assets/ab-a12-cd2-track02.mp3": {
+    "cd": 2,
+    "track": 2,
+    "aufgabe": "1 und 2",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Stimme 1",
+        "de": "Entschuldigen Sie? … Können Sie mir helfen?",
+        "ar": "لو سمحت؟ … ممكن حضرتك تساعدني؟",
+        "start": 10.26,
+        "end": 13.0
+      },
+      {
+        "sp": "Stimme 2",
+        "de": "Ja, klar.",
+        "ar": "أيوه، طبعاً.",
+        "start": 13.7,
+        "end": 14.44
+      },
+      {
+        "sp": "Stimme 1",
+        "de": "Ich suche die Albachstraße? … Kennen Sie die?",
+        "ar": "أنا بدور على Albachstraße؟ … حضرتك تعرفها؟",
+        "start": 15.4,
+        "end": 18.72
+      },
+      {
+        "sp": "Stimme 2",
+        "de": "Ja, … die ist ganz in der Nähe. … ähm … Sie kommen aus dem Bahnhof und gehen nach rechts.",
+        "ar": "أيوه، … هي قريبة جداً. … أمم … حضرتك هتخرج من المحطة وتروح يمين.",
+        "start": 19.42,
+        "end": 27.7
+      },
+      {
+        "sp": "Stimme 1",
+        "de": "vor dem Bahnhof nach rechts, mhm",
+        "ar": "قدام المحطة يمين، ممم.",
+        "start": 27.7,
+        "end": 30.92
+      },
+      {
+        "sp": "Stimme 2",
+        "de": "Ja, und dann gehen Sie immer geradeaus … bis Sie zum Dom kommen.",
+        "ar": "أيوه، وبعدين تمشي على طول … لحد ما توصل الكاتدرائية.",
+        "start": 31.74,
+        "end": 37.36
+      },
+      {
+        "sp": "Stimme 1",
+        "de": "Okay, … bis zum Dom.",
+        "ar": "تمام، … لحد الكاتدرائية.",
+        "start": 38.2,
+        "end": 40.12
+      },
+      {
+        "sp": "Stimme 2",
+        "de": "Ja, genau … und nach dem Dom biegen Sie links ab. … Dann gehen Sie weiter geradeaus. … Und beim Albach kommen Sie zu einer Brücke.",
+        "ar": "أيوه بالظبط … وبعد الكاتدرائية تلف شمال. … وبعدين تكمل على طول. … وعند النهر Albach هتوصل كوبري.",
+        "start": 40.82,
+        "end": 51.28
+      },
+      {
+        "sp": "Stimme 1",
+        "de": "Wo?",
+        "ar": "فين؟",
+        "start": 51.94,
+        "end": 52.34
+      },
+      {
+        "sp": "Stimme 2",
+        "de": "Beim Albach. … Sie gehen über die Brücke …",
+        "ar": "عند النهر Albach. … حضرتك تعدّي الكوبري …",
+        "start": 53.12,
+        "end": 56.2
+      },
+      {
+        "sp": "Stimme 1",
+        "de": "über die Brücke.",
+        "ar": "أعدّي الكوبري."
+      },
+      {
+        "sp": "Stimme 2",
+        "de": "Richtig. … Und …, ach genau: Und an der nächsten Ampel gehen Sie dann nach links. … Das ist dann schon die Albachstraße.",
+        "ar": "صح. … و … آه صح: وعند الإشارة اللي بعدها تلف شمال. … وده بقى شارع Albachstraße.",
+        "start": 58.12,
+        "end": 71.36
+      },
+      {
+        "sp": "Stimme 1",
+        "de": "Sehr nett! … Vielen Dank!",
+        "ar": "لطيف جداً! … شكراً جزيلاً!",
+        "start": 72.28,
+        "end": 73.92
+      },
+      {
+        "sp": "Stimme 2",
+        "de": "Kein Problem.",
+        "ar": "مفيش مشكلة.",
+        "start": 74.58,
+        "end": 75.2
+      }
+    ]
+  },
+  "assets/ab-a12-cd2-track03.mp3": {
+    "cd": 2,
+    "track": 3,
+    "aufgabe": "1",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "",
+        "de": "nein",
+        "ar": "لأ",
+        "start": 4.66,
+        "end": 5.36
+      },
+      {
+        "sp": "",
+        "de": "beschreiben",
+        "ar": "يوصف",
+        "start": 9.42,
+        "end": 10.82
+      },
+      {
+        "sp": "",
+        "de": "Polizei",
+        "ar": "الشرطة",
+        "start": 15.32,
+        "end": 16.1
+      },
+      {
+        "sp": "",
+        "de": "beide",
+        "ar": "الاتنين",
+        "start": 21.36,
+        "end": 22.24
+      },
+      {
+        "sp": "",
+        "de": "vorbei",
+        "ar": "جنب / عدّى",
+        "start": 26.76,
+        "end": 27.46
+      },
+      {
+        "sp": "",
+        "de": "ankreuzen",
+        "ar": "يعلّم بعلامة"
+      },
+      {
+        "sp": "",
+        "de": "deutsch",
+        "ar": "ألماني",
+        "start": 39.28,
+        "end": 39.3
+      },
+      {
+        "sp": "",
+        "de": "Freund",
+        "ar": "صاحب",
+        "start": 43.82,
+        "end": 44.52
+      },
+      {
+        "sp": "",
+        "de": "neun",
+        "ar": "9"
+      },
+      {
+        "sp": "",
+        "de": "Euro",
+        "ar": "يورو",
+        "start": 54.1,
+        "end": 55.5
+      },
+      {
+        "sp": "",
+        "de": "Auto",
+        "ar": "عربية",
+        "start": 59.2,
+        "end": 60.6
+      },
+      {
+        "sp": "",
+        "de": "auch",
+        "ar": "كمان",
+        "start": 64.4,
+        "end": 65.8
+      },
+      {
+        "sp": "",
+        "de": "Frau",
+        "ar": "سيدة",
+        "start": 69.62,
+        "end": 71.02
+      },
+      {
+        "sp": "",
+        "de": "geradeaus",
+        "ar": "على طول"
+      },
+      {
+        "sp": "",
+        "de": "auf",
+        "ar": "على / فوق",
+        "start": 80.7,
+        "end": 82.1
+      }
+    ]
+  },
+  "assets/ab-a12-cd2-track07.mp3": {
+    "cd": 2,
+    "track": 7,
+    "aufgabe": "11 und 12",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Stimme 1",
+        "de": "Wow … Guck mal Dalva, hier ist das Wohnzimmer.",
+        "ar": "وااو … بصي يا Dalva، دي أوضة المعيشة.",
+        "start": 11.66,
+        "end": 16.68
+      },
+      {
+        "sp": "Stimme 2",
+        "de": "Toll, mit riesengroßen Fenstern.",
+        "ar": "تحفة، بشبابيك ضخمة.",
+        "start": 18.6,
+        "end": 20.26
+      },
+      {
+        "sp": "Stimme 1",
+        "de": "Ja, und hier neben die Fenster kannst du dein rotes Sofa stellen.",
+        "ar": "أيوه، وهنا جنب الشبابيك تقدري تحطي الكنبة الحمرا بتاعتك.",
+        "start": 23.14,
+        "end": 27.98
+      },
+      {
+        "sp": "Stimme 2",
+        "de": "Und in der Mitte kann der runde Tisch stehen.",
+        "ar": "وفي النص تبقى الترابيزة المدورة.",
+        "start": 30.0,
+        "end": 32.48
+      },
+      {
+        "sp": "Stimme 1",
+        "de": "Hast du den Balkon schon gesehen?",
+        "ar": "شوفتي البلكونة؟",
+        "start": 33.0,
+        "end": 35.58
+      },
+      {
+        "sp": "Stimme 2",
+        "de": "Oh, der ist ja super! Da kann ich morgens wunderbar frühstücken.",
+        "ar": "أوه، دي جامدة! هناك أقدر أفطر الصبح حلو أوي.",
+        "start": 38.78,
+        "end": 43.86
+      },
+      {
+        "sp": "Stimme 1",
+        "de": "Klingt gut. Bin ich auch eingeladen?",
+        "ar": "كويس. وأنا مدعو كمان؟",
+        "start": 43.86,
+        "end": 47.64
+      },
+      {
+        "sp": "Stimme 2",
+        "de": "Klar, keine Frage!",
+        "ar": "طبعاً، من غير سؤال!",
+        "start": 48.42,
+        "end": 50.32
+      },
+      {
+        "sp": "Stimme 1",
+        "de": "Und wo geht’s da hin?",
+        "ar": "وده بيودّي فين؟",
+        "start": 51.0,
+        "end": 52.9
+      },
+      {
+        "sp": "Stimme 2",
+        "de": "Das ist das Schlafzimmer.",
+        "ar": "دي أوضة النوم.",
+        "start": 56.54,
+        "end": 58.8
+      },
+      {
+        "sp": "Stimme 1",
+        "de": "Na ja. Das ist nicht sehr groß.",
+        "ar": "طيب. مش كبيرة أوي.",
+        "start": 59.4,
+        "end": 62.64
+      },
+      {
+        "sp": "Stimme 2",
+        "de": "Nö, aber das wird bestimmt trotzdem total gemütlich. Und wo sind die Küche und das Bad?",
+        "ar": "لأ، بس أكيد هتبقى مريحة جداً برضه. وفين المطبخ والحمّام؟",
+        "start": 63.78,
+        "end": 70.26
+      },
+      {
+        "sp": "Stimme 1",
+        "de": "Neben dem Wohnzimmer war doch noch ein Zimmer. … Ja, hier ist die Küche. Auch nicht schlecht.",
+        "ar": "جنب أوضة المعيشة كان فيه أوضة كمان. … أيوه، ده المطبخ. مش وحش برضه.",
+        "start": 71.12,
+        "end": 81.6
+      },
+      {
+        "sp": "Stimme 2",
+        "de": "Und hier ist das Bad. Ein bisschen klein, aber okay. Was meinst du?",
+        "ar": "وده الحمّام. صغير شوية، بس ماشي. رأيك إيه؟",
+        "start": 81.6,
+        "end": 88.32
+      }
+    ]
+  },
+  "assets/ab-a12-cd2-track09.mp3": {
+    "cd": 2,
+    "track": 9,
+    "aufgabe": "3",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "",
+        "de": "Mein Traumhaus",
+        "ar": "بيت أحلامي",
+        "start": 2.26,
+        "end": 3.8
+      },
+      {
+        "sp": "",
+        "de": "viele Räume,",
+        "ar": "أوض كتير،",
+        "start": 4.4,
+        "end": 5.18
+      },
+      {
+        "sp": "",
+        "de": "zwei Bäder",
+        "ar": "حمّامين",
+        "start": 6.18,
+        "end": 7.32
+      },
+      {
+        "sp": "",
+        "de": "und Aufzug,",
+        "ar": "وأسانسير،",
+        "start": 7.32,
+        "end": 8.82
+      },
+      {
+        "sp": "",
+        "de": "im Garten",
+        "ar": "في الجنينة",
+        "start": 9.58,
+        "end": 10.8
+      },
+      {
+        "sp": "",
+        "de": "Bäume.",
+        "ar": "شجر.",
+        "start": 11.28,
+        "end": 11.84
+      },
+      {
+        "sp": "",
+        "de": "Alles ganz neu!",
+        "ar": "كل حاجة جديدة خالص!",
+        "start": 12.66,
+        "end": 14.38
+      }
+    ]
+  },
+  "assets/ab-a12-cd2-track11.mp3": {
+    "cd": 2,
+    "track": 11,
+    "aufgabe": "5",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Marlene",
+        "de": "Liebe Leute! Ich möchte euch gern zu einem Spaziergang durch Giesing einladen – natürlich mit vielen Tipps. Giesing ist einfach toll. In unserem Viertel ist immer was los. Früher haben in Giesing viele Arbeiter gewohnt. Heute trifft man hier viele verschiedene Menschen – junge und alte Menschen, Menschen aus Deutschland, aber auch Menschen aus anderen Ländern. Die Mieten sind hier nicht so hoch. Auch Studenten können hier wohnen.",
+        "ar": "أهلاً يا جماعة! عايزة أعزمكم على مشوار في Giesing، وطبعاً مع نصايح كتير. Giesing حلوة جداً. الحي بتاعنا فيه حركة على طول. زمان كان ساكن في Giesing عمال كتير. دلوقتي بتقابل هنا ناس مختلفة، شباب وكبار، ناس من ألمانيا وناس من بلاد تانية كمان. الإيجارات هنا مش عالية أوي. حتى الطلبة يقدروا يسكنوا هنا."
+      },
+      {
+        "sp": "Marlene",
+        "de": "Giesing hat auch kulturell einiges zu bieten: Es gibt nicht nur zwei Stadtteilbibliotheken, sondern auch ein Kino und ein Theater. Am besten gefällt mir das Stadtteil-Kulturzentrum im alten Giesinger Bahnhof. Hier fahren keine Züge mehr, doch hier trifft man immer nette Menschen. Das Programm bietet Theater, Kino und Tanz. Da ist doch für jeden etwas dabei.",
+        "ar": "Giesing عندها حاجات ثقافية كتير كمان: فيه مكتبتين في الحي، وفيه سينما ومسرح. أكتر حاجة عاجباني هي المركز الثقافي في محطة Giesing القديمة. هنا مفيش قطارات بتمشي تاني، بس بتقابل ناس لطاف على طول. البرنامج فيه مسرح وسينما ورقص. يعني فيه حاجة لكل واحد.",
+        "start": 40.92,
+        "end": 69.38
+      },
+      {
+        "sp": "Marlene",
+        "de": "Schon neugierig? Dann kommt doch mal vorbei und schaut euch Giesing an.",
+        "ar": "اتشوقتوا؟ يلا تعالوا وشوفوا Giesing.",
+        "start": 70.4,
+        "end": 74.84
+      }
+    ]
+  },
+  "assets/ab-a12-cd2-track13.mp3": {
+    "cd": 2,
+    "track": 13,
+    "aufgabe": "2",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "",
+        "de": "See",
+        "ar": "بحيرة"
+      },
+      {
+        "sp": "",
+        "de": "Museum",
+        "ar": "متحف",
+        "start": 7.7,
+        "end": 9.1
+      },
+      {
+        "sp": "",
+        "de": "mehr Museum",
+        "ar": "متاحف أكتر",
+        "start": 15.54,
+        "end": 17.26
+      },
+      {
+        "sp": "",
+        "de": "das lieben wir",
+        "ar": "ده اللي بنحبه",
+        "start": 22.86,
+        "end": 25.4
+      },
+      {
+        "sp": "",
+        "de": "viel",
+        "ar": "كتير",
+        "start": 31.76,
+        "end": 33.16
+      },
+      {
+        "sp": "",
+        "de": "viele Spiele",
+        "ar": "ألعاب كتير",
+        "start": 36.48,
+        "end": 38.68
+      },
+      {
+        "sp": "",
+        "de": "viele Spiele fehlen",
+        "ar": "ألعاب كتير ناقصة",
+        "start": 44.12,
+        "end": 46.54
+      }
+    ]
+  },
+  "assets/ab-a12-cd2-track15.mp3": {
+    "cd": 2,
+    "track": 15,
+    "aufgabe": "10",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Stefan",
+        "de": "Hallo Nina!",
+        "ar": "أهلاً يا Nina!",
+        "start": 7.48,
+        "end": 8.38
+      },
+      {
+        "sp": "Nina",
+        "de": "Ach, hallo Stefan! Wie geht’s?",
+        "ar": "آه، أهلاً يا Stefan! عامل إيه؟",
+        "start": 9.0,
+        "end": 12.26
+      },
+      {
+        "sp": "Stefan",
+        "de": "Danke gut. Du, Nina, wir müssen leider unser Treffen heute um elf verschieben.",
+        "ar": "تمام الحمد لله. اسمعي يا Nina، للأسف لازم نأجّل لقاءنا النهارده الساعة 11.",
+        "start": 12.64,
+        "end": 18.62
+      },
+      {
+        "sp": "Nina",
+        "de": "Schade. Warum denn?",
+        "ar": "يا خسارة. ليه؟",
+        "start": 19.36,
+        "end": 21.48
+      },
+      {
+        "sp": "Stefan",
+        "de": "Es kommen Kollegen aus London und ich muss sie in zwei Stunden am Flughafen abholen, denn Frau Lohmann hat keine Zeit. Das tut mir sehr leid. Geht es bei dir vielleicht Donnerstagnachmittag?",
+        "ar": "جايين زمايل من لندن ولازم أستقبلهم في المطار بعد ساعتين، لأن مدام Lohmann مش فاضية. أنا آسف جداً. ينفع معاكي يوم الخميس بعد الضهر؟",
+        "start": 22.3,
+        "end": 34.2
+      },
+      {
+        "sp": "Nina",
+        "de": "Warte Stefan… ich schaue mal in meinen Terminkalender … hm … am Donnerstag haben wir um drei eine Sitzung… und nach der Sitzung muss ich einen Kollegen in USA anrufen… nein, tut mir leid, Donnerstag geht ganz schlecht.",
+        "ar": "استنى يا Stefan … هبص في مفكرة المواعيد … همم … يوم الخميس عندنا اجتماع الساعة 3 … وبعد الاجتماع لازم أكلم زميل في أمريكا … لأ، آسفة، الخميس مينفعش خالص.",
+        "start": 36.34,
+        "end": 54.62
+      },
+      {
+        "sp": "Stefan",
+        "de": "Und am Freitag? Passt es dir am Freitag?",
+        "ar": "وإيه رأيك يوم الجمعة؟ ينفع معاكي يوم الجمعة؟",
+        "start": 54.62,
+        "end": 58.68
+      },
+      {
+        "sp": "Nina",
+        "de": "Hm… ja Freitag … das geht. Nach dem Mittagessen hab ich Zeit.",
+        "ar": "همم … أيوه الجمعة … ينفع. بعد الغدا عندي وقت.",
+        "start": 61.16,
+        "end": 65.64
+      },
+      {
+        "sp": "Stefan",
+        "de": "Das passt super, vor 14 Uhr kann ich nämlich auch nicht. Dann sagen wir doch gleich um halb drei? Dann bin ich pünktlich bei dir.",
+        "ar": "ده مناسب جداً، أنا أصلاً مش هقدر قبل الساعة 2. يبقى نقول الساعة 2:30؟ وأكون عندك في الميعاد.",
+        "start": 66.74,
+        "end": 76.44
+      },
+      {
+        "sp": "Nina",
+        "de": "Ja, das passt sehr gut. Dann bis Freitag. Ich freu mich.",
+        "ar": "أيوه، ده مناسب جداً. يبقى لحد الجمعة. أنا مبسوطة.",
+        "start": 77.16,
+        "end": 81.84
+      },
+      {
+        "sp": "Stefan",
+        "de": "Ich auch. Tschüs.",
+        "ar": "وأنا كمان. سلام.",
+        "start": 81.84,
+        "end": 82.98
+      }
+    ]
+  },
+  "assets/ab-a12-track18.mp3": {
+    "cd": 2,
+    "track": 18,
+    "aufgabe": "1",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "",
+        "de": "international",
+        "ar": "دولي",
+        "start": 9.4,
+        "end": 10.34
+      },
+      {
+        "sp": "",
+        "de": "komponieren",
+        "ar": "يألّف موسيقى",
+        "start": 13.9,
+        "end": 14.9
+      },
+      {
+        "sp": "",
+        "de": "interessant",
+        "ar": "مثير للاهتمام",
+        "start": 18.1,
+        "end": 19.22
+      },
+      {
+        "sp": "",
+        "de": "Musik",
+        "ar": "موسيقى",
+        "start": 22.18,
+        "end": 22.88
+      },
+      {
+        "sp": "",
+        "de": "elegant",
+        "ar": "شيك",
+        "start": 26.7,
+        "end": 27.62
+      },
+      {
+        "sp": "",
+        "de": "Instrument",
+        "ar": "آلة",
+        "start": 32.8,
+        "end": 33.62
+      },
+      {
+        "sp": "",
+        "de": "Technik",
+        "ar": "تكنولوجيا",
+        "start": 37.2,
+        "end": 37.9
+      },
+      {
+        "sp": "",
+        "de": "studieren",
+        "ar": "يدرس",
+        "start": 39.62,
+        "end": 41.46
+      },
+      {
+        "sp": "",
+        "de": "Akademie",
+        "ar": "أكاديمية",
+        "start": 44.62,
+        "end": 45.48
+      },
+      {
+        "sp": "",
+        "de": "Familie",
+        "ar": "عيلة",
+        "start": 48.82,
+        "end": 49.72
+      },
+      {
+        "sp": "",
+        "de": "Politiker",
+        "ar": "سياسي",
+        "start": 53.22,
+        "end": 54.18
+      },
+      {
+        "sp": "",
+        "de": "Produktion",
+        "ar": "إنتاج",
+        "start": 57.18,
+        "end": 58.3
+      }
+    ]
+  },
+  "assets/ab-a12-track19.mp3": {
+    "cd": 2,
+    "track": 19,
+    "aufgabe": "1",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Klaus Schneider",
+        "de": "Guten Tag Frau Krüger. Klaus Schneider hier. Ich bin krank und kann morgen leider nicht um 10.00 Uhr zum Termin kommen. Können wir den Termin verschieben? Haben Sie am Mittwoch um 8.00 Uhr Zeit? Ich habe dann sowieso von 10.00 bis 12.00 Uhr eine Sitzung in Ihrer Firma. Ich rufe Sie morgen noch einmal an. Auf Wiederhören.",
+        "ar": "يوم سعيد يا مدام Krüger. أنا Klaus Schneider. أنا تعبان وللأسف مش هقدر آجي بكره الساعة 10 للميعاد. ممكن نأجّل الميعاد؟ عند حضرتك وقت يوم الأربعاء الساعة 8؟ أنا أصلاً عندي اجتماع من 10 لـ 12 في شركة حضرتك. هكلم حضرتك تاني بكره. مع السلامة.",
+        "start": 8.72,
+        "end": 34.52
+      }
+    ]
+  },
+  "assets/ab-a12-track20.mp3": {
+    "cd": 2,
+    "track": 20,
+    "aufgabe": "2a–d",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Melanie Huber",
+        "de": "Guten Morgen Frau Gruber. Hier ist Melanie Huber. Meine Tochter ist krank. Ich kann daher leider heute nicht kommen. Wir haben heute Nachmittag einen Termin beim Arzt. Ich rufe dann morgen Vormittag noch einmal an. Vielleicht kann ich morgen Nachmittag ein paar Stunden arbeiten.",
+        "ar": "صباح الخير يا مدام Gruber. أنا Melanie Huber. بنتي تعبانة. عشان كده للأسف مش هقدر آجي النهارده. عندنا ميعاد عند الدكتور بعد الضهر. هكلم حضرتك تاني بكره الصبح. يمكن أقدر أشتغل كام ساعة بكره بعد الضهر.",
+        "start": 3.72,
+        "end": 25.96
+      },
+      {
+        "sp": "David",
+        "de": "Hallo Lea, hier ist David. Ich bin jetzt noch an der Uni. Das Seminar war gut. Ich gehe dann jetzt ins Hotel und dann können wir uns sehen. Holst du mich ab? Ich warte in der Bar neben dem Hotel auf dich.",
+        "ar": "أهلاً يا Lea، أنا David. أنا لسه في الجامعة. المحاضرة كانت حلوة. هروح الفندق دلوقتي وبعدين نقدر نتقابل. هتيجي تاخديني؟ أنا هستناكي في البار اللي جنب الفندق.",
+        "start": 56.04,
+        "end": 71.86
+      },
+      {
+        "sp": "Anrufer",
+        "de": "Hallo Sebastian! Ich habe schon wieder ein Problem mit meinem Computer. Die Internetverbindung funktioniert wieder und nun kann ich auch wieder E-Mails verschicken. Aber nun ist mein Drucker kaputt. Ich schicke dir jetzt ein Dokument per E-Mail. Kannst du es für mich drucken? Ich komme dann später vorbei und hole es ab. Das muss heute noch zur Post.",
+        "ar": "أهلاً يا Sebastian! عندي مشكلة تانية في الكمبيوتر. النت رجع يشتغل ودلوقتي أقدر أبعت إيميلات تاني. بس دلوقتي الطابعة بايظة. هبعتلك ملف على الإيميل دلوقتي. ممكن تطبعه ليا؟ هعدّي عليك بعدين وآخده. لازم يروح البوسطة النهارده.",
+        "start": 76.94,
+        "end": 119.32
+      },
+      {
+        "sp": "Ansage",
+        "de": "Praxis Doktor Winterberg. Wir sind leider gerade nicht zu sprechen. Sie können am Montag, Dienstag, Donnerstag und Freitag am Vormittag von acht bis dreizehn Uhr in die Praxis kommen. Außerdem können Sie Montag und Dienstag sowie Donnerstag und Freitag am Nachmittag von fünfzehn bis neunzehn Uhr einen Termin vereinbaren. Wir danken für Ihren Anruf.",
+        "ar": "عيادة الدكتور Winterberg. للأسف مش بنرد دلوقتي. حضرتك تقدر تيجي العيادة يوم الاتنين والتلات والخميس والجمعة الصبح من 8 لـ 13. وكمان تقدر تحجز ميعاد يوم الاتنين والتلات وكمان الخميس والجمعة بعد الضهر من 15 لـ 19. بنشكر حضرتك على مكالمتك.",
+        "start": 150.44,
+        "end": 176.5
+      }
+    ]
+  },
+  "assets/ab-a12-track21.mp3": {
+    "cd": 2,
+    "track": 21,
+    "aufgabe": "1",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "",
+        "de": "Trinken Sie Tee?",
+        "ar": "حضرتك بتشرب شاي؟",
+        "start": 7.24,
+        "end": 8.82
+      },
+      {
+        "sp": "",
+        "de": "Nehmen Sie Vitamin C?",
+        "ar": "حضرتك بتاخد فيتامين C؟",
+        "start": 10.76,
+        "end": 12.12
+      },
+      {
+        "sp": "",
+        "de": "Trinken Sie Kaffee?",
+        "ar": "حضرتك بتشرب قهوة؟",
+        "start": 14.1,
+        "end": 15.58
+      },
+      {
+        "sp": "",
+        "de": "Arbeiten Sie viel?",
+        "ar": "حضرتك بتشتغل كتير؟",
+        "start": 17.28,
+        "end": 19.02
+      },
+      {
+        "sp": "",
+        "de": "Trinken Sie viel Tee!",
+        "ar": "اشرب شاي كتير!",
+        "start": 22.94,
+        "end": 27.32
+      },
+      {
+        "sp": "",
+        "de": "Nehmen Sie Vitamin C!",
+        "ar": "خد فيتامين C!",
+        "start": 27.32,
+        "end": 28.9
+      },
+      {
+        "sp": "",
+        "de": "Trinken Sie keinen Kaffee!",
+        "ar": "ما تشربش قهوة!",
+        "start": 30.64,
+        "end": 32.86
+      },
+      {
+        "sp": "",
+        "de": "Und arbeiten Sie nicht so viel!",
+        "ar": "وما تشتغلش كتير!",
+        "start": 34.5,
+        "end": 36.46
+      }
+    ]
+  },
+  "assets/ab-a12-track24.mp3": {
+    "cd": 2,
+    "track": 24,
+    "aufgabe": "1",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "",
+        "de": "aussehen",
+        "ar": "يبان / شكله",
+        "start": 8.0,
+        "end": 8.9
+      },
+      {
+        "sp": "",
+        "de": "bekommen",
+        "ar": "يحصل على",
+        "start": 10.32,
+        "end": 11.02
+      },
+      {
+        "sp": "",
+        "de": "entschuldigen",
+        "ar": "يعتذر",
+        "start": 12.48,
+        "end": 13.88
+      },
+      {
+        "sp": "",
+        "de": "gefallen",
+        "ar": "يعجب",
+        "start": 15.12,
+        "end": 15.82
+      },
+      {
+        "sp": "",
+        "de": "erkennen",
+        "ar": "يتعرّف على",
+        "start": 17.36,
+        "end": 18.22
+      },
+      {
+        "sp": "",
+        "de": "mitnehmen",
+        "ar": "ياخد معاه",
+        "start": 19.72,
+        "end": 20.6
+      },
+      {
+        "sp": "",
+        "de": "anmelden",
+        "ar": "يسجّل",
+        "start": 22.14,
+        "end": 23.54
+      },
+      {
+        "sp": "",
+        "de": "absagen",
+        "ar": "يلغي",
+        "start": 24.76,
+        "end": 25.72
+      },
+      {
+        "sp": "",
+        "de": "vergessen",
+        "ar": "ينسى",
+        "start": 27.16,
+        "end": 28.1
+      },
+      {
+        "sp": "",
+        "de": "einkaufen",
+        "ar": "يشتري",
+        "start": 28.1,
+        "end": 30.58
+      }
+    ]
+  },
+  "assets/ab-a12-track25.mp3": {
+    "cd": 2,
+    "track": 25,
+    "aufgabe": "4",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Stimme 1",
+        "de": "Entschuldigen Sie! Kennen wir uns nicht? Sie sind doch Susi Meier. Ich habe Sie gleich erkannt.",
+        "ar": "لو سمحتي! هو إحنا نعرف بعض؟ حضرتك سوزي ماير صح؟ أنا عرفتك على طول.",
+        "start": 2.84,
+        "end": 10.56
+      },
+      {
+        "sp": "Stimme 2",
+        "de": "Äh … ja … Wie war noch gleich Ihr Name? Ich habe ihn wohl vergessen.",
+        "ar": "أه … أيوه … هو اسم حضرتك إيه تاني؟ شكلي نسيته.",
+        "start": 11.18,
+        "end": 17.0
+      },
+      {
+        "sp": "Stimme 1",
+        "de": "Ich heiße Peter. … Susi, Sie sehen toll aus! Kann ich Sie irgendwohin mitnehmen?",
+        "ar": "اسمي بيتر. … سوزي، شكلك حلو أوي! أوصّل حضرتك في حتة؟",
+        "start": 17.82,
+        "end": 23.9
+      },
+      {
+        "sp": "Stimme 2",
+        "de": "Danke, nein. Ich muss noch einkaufen und bekomme noch Besuch.",
+        "ar": "شكراً، لأ. لازم أشتري حاجات وكمان جايلي ضيوف.",
+        "start": 24.82,
+        "end": 28.76
+      },
+      {
+        "sp": "Stimme 1",
+        "de": "Schade. Na ja, vielleicht ein anderes Mal.",
+        "ar": "للأسف. طيب، يمكن مرة تانية.",
+        "start": 29.46,
+        "end": 32.8
+      },
+      {
+        "sp": "Stimme 2",
+        "de": "Ja, gern … ein anderes Mal.",
+        "ar": "أيوه، يا ريت … مرة تانية.",
+        "start": 33.26,
+        "end": 35.68
+      }
+    ]
+  },
+  "assets/ab-a12-track26.mp3": {
+    "cd": 2,
+    "track": 26,
+    "aufgabe": "4",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Stimme 1",
+        "de": "Entschuldigen Sie! Kennen wir uns nicht? Sie sind doch Susi Meier. Ich habe Sie gleich erkannt.",
+        "ar": "لو سمحتي! هو إحنا نعرف بعض؟ حضرتك سوزي ماير صح؟ أنا عرفتك على طول.",
+        "start": 0.0,
+        "end": 21.82
+      },
+      {
+        "sp": "Stimme 2",
+        "de": "Äh … ja … Wie war noch gleich Ihr Name? Ich habe ihn wohl vergessen.",
+        "ar": "أه … أيوه … هو اسم حضرتك إيه تاني؟ شكلي نسيته.",
+        "start": 28.8,
+        "end": 40.88
+      },
+      {
+        "sp": "Stimme 1",
+        "de": "Ich heiße Peter. … Susi, Sie sehen toll aus! Kann ich Sie irgendwohin mitnehmen?",
+        "ar": "اسمي بيتر. … سوزي، شكلك حلو أوي! أوصّل حضرتك في حتة؟",
+        "start": 46.28,
+        "end": 62.7
+      },
+      {
+        "sp": "Stimme 2",
+        "de": "Danke, nein. Ich muss noch einkaufen und bekomme noch Besuch.",
+        "ar": "شكراً، لأ. لازم أشتري حاجات وكمان جايلي ضيوف.",
+        "start": 68.16,
+        "end": 72.6
+      },
+      {
+        "sp": "Stimme 1",
+        "de": "Schade. Na ja, vielleicht ein anderes Mal.",
+        "ar": "للأسف. طيب، يمكن مرة تانية.",
+        "start": 80.66,
+        "end": 84.06
+      },
+      {
+        "sp": "Stimme 2",
+        "de": "Ja, gern … ein anderes Mal.",
+        "ar": "أيوه، يا ريت … مرة تانية.",
+        "start": 91.1,
+        "end": 93.86
+      }
+    ]
+  },
+  "assets/ab-a12-track27.mp3": {
+    "cd": 2,
+    "track": 27,
+    "aufgabe": "1",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "",
+        "de": "Deckt bitte den Tisch.",
+        "ar": "جهّزوا السفرة من فضلكم.",
+        "start": 9.88,
+        "end": 11.3
+      },
+      {
+        "sp": "",
+        "de": "Deckt ihr den Tisch?",
+        "ar": "هو إنتوا بتجهزوا السفرة؟",
+        "start": 15.02,
+        "end": 16.28
+      },
+      {
+        "sp": "",
+        "de": "Wann deckt ihr den Tisch?",
+        "ar": "إمتى بتجهزوا السفرة؟",
+        "start": 19.96,
+        "end": 21.54
+      },
+      {
+        "sp": "",
+        "de": "Ihr deckt den Tisch.",
+        "ar": "إنتوا بتجهزوا السفرة.",
+        "start": 25.16,
+        "end": 26.7
+      },
+      {
+        "sp": "",
+        "de": "Ich will schlafen.",
+        "ar": "أنا عايز أنام.",
+        "start": 29.82,
+        "end": 31.88
+      },
+      {
+        "sp": "",
+        "de": "Schläfst du noch?",
+        "ar": "لسه نايم؟",
+        "start": 35.44,
+        "end": 36.74
+      },
+      {
+        "sp": "",
+        "de": "Warum schläfst du noch?",
+        "ar": "ليه لسه نايم؟",
+        "start": 40.06,
+        "end": 42.12
+      },
+      {
+        "sp": "",
+        "de": "Schlaf nicht so lange.",
+        "ar": "ما تنامش كتير.",
+        "start": 46.66,
+        "end": 47.44
+      }
+    ]
+  },
+  "assets/ab-a12-track28.mp3": {
+    "cd": 2,
+    "track": 28,
+    "aufgabe": "1",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "",
+        "de": "Deckt bitte den Tisch.",
+        "ar": "جهّزوا السفرة من فضلكم.",
+        "start": 1.6,
+        "end": 3.46
+      },
+      {
+        "sp": "",
+        "de": "Deckt ihr den Tisch?",
+        "ar": "هو إنتوا بتجهزوا السفرة؟",
+        "start": 11.12,
+        "end": 12.88
+      },
+      {
+        "sp": "",
+        "de": "Wann deckt ihr den Tisch?",
+        "ar": "إمتى بتجهزوا السفرة؟",
+        "start": 19.56,
+        "end": 21.6
+      },
+      {
+        "sp": "",
+        "de": "Ihr deckt den Tisch.",
+        "ar": "إنتوا بتجهزوا السفرة.",
+        "start": 29.84,
+        "end": 30.92
+      },
+      {
+        "sp": "",
+        "de": "Ich will schlafen.",
+        "ar": "أنا عايز أنام.",
+        "start": 37.58,
+        "end": 39.64
+      },
+      {
+        "sp": "",
+        "de": "Schläfst du noch?",
+        "ar": "لسه نايم؟",
+        "start": 48.64,
+        "end": 48.92
+      },
+      {
+        "sp": "",
+        "de": "Warum schläfst du noch?",
+        "ar": "ليه لسه نايم؟",
+        "start": 56.2,
+        "end": 57.9
+      },
+      {
+        "sp": "",
+        "de": "Schlaf nicht so lange.",
+        "ar": "ما تنامش كتير.",
+        "start": 65.5,
+        "end": 67.18
+      }
+    ]
+  },
+  "assets/ab-a12-track29.mp3": {
+    "cd": 2,
+    "track": 29,
+    "aufgabe": "2",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "",
+        "de": "Räum auf,",
+        "ar": "رتّب،",
+        "start": 2.18,
+        "end": 3.84
+      },
+      {
+        "sp": "",
+        "de": "wasch ab,",
+        "ar": "اغسل المواعين،",
+        "start": 5.2,
+        "end": 6.1
+      },
+      {
+        "sp": "",
+        "de": "putz das Bad!",
+        "ar": "نضّف الحمّام!",
+        "start": 7.5,
+        "end": 8.66
+      },
+      {
+        "sp": "",
+        "de": "So geht das den ganzen Tag.",
+        "ar": "كده طول اليوم.",
+        "start": 10.26,
+        "end": 12.66
+      },
+      {
+        "sp": "",
+        "de": "Was willst du noch?",
+        "ar": "عايز إيه تاني؟",
+        "start": 14.82,
+        "end": 16.02
+      },
+      {
+        "sp": "",
+        "de": "Hast du noch nicht genug?",
+        "ar": "لسه ما كفاكش؟",
+        "start": 18.1,
+        "end": 19.46
+      },
+      {
+        "sp": "",
+        "de": "Hör endlich auf!",
+        "ar": "بطّل بقى!",
+        "start": 21.18,
+        "end": 22.58
+      },
+      {
+        "sp": "",
+        "de": "Ich kann nicht mehr.",
+        "ar": "أنا ما بقتش قادر.",
+        "start": 23.86,
+        "end": 25.56
+      }
+    ]
+  },
+  "assets/ab-cd2-track30.mp3": {
+    "cd": 2,
+    "track": 30,
+    "aufgabe": "11 und 12",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Interviewer",
+        "de": "Hallo. An unserer Fachhochschule sind Handys verboten. Viele beschweren sich über diese Regel. Wie findest du die Regel?",
+        "ar": "أهلاً. في كليتنا الموبايلات ممنوعة. ناس كتير بتشتكي من القاعدة دي. رأيك إيه فيها؟",
+        "start": 11.68,
+        "end": 19.86
+      },
+      {
+        "sp": "Person 1",
+        "de": "Ich finde die Regel in Ordnung. Irgendein Handy klingelt sonst immer. Das finde ich nicht so gut. Dann kann man nicht arbeiten.",
+        "ar": "أنا شايف القاعدة كويسة. من غيرها فيه موبايل بيرن على طول. ده مش حلو. ومبنقدرش نشتغل.",
+        "start": 20.28,
+        "end": 29.8
+      },
+      {
+        "sp": "Interviewer",
+        "de": "Und du? Was sagst du zu dem Handyverbot?",
+        "ar": "وإنت؟ رأيك إيه في منع الموبايل؟",
+        "start": 31.02,
+        "end": 33.78
+      },
+      {
+        "sp": "Person 2",
+        "de": "Na, ja. Ich finde es nicht so schlimm, wenn mal ein Handy klingelt. Außerdem kann man das Klingeln ja ausmachen. Ich bin gegen die vielen Regeln an dieser Schule.",
+        "ar": "طيب. أنا مش شايفه وحش لو موبايل رنّ مرة. وبعدين نقدر نقفل الرنين. أنا ضد القواعد الكتير دي في المدرسة.",
+        "start": 34.74,
+        "end": 45.6
+      },
+      {
+        "sp": "Interviewer",
+        "de": "Hallo! Wie findest du das Handyverbot?",
+        "ar": "أهلاً! رأيك إيه في منع الموبايل؟",
+        "start": 48.02,
+        "end": 50.9
+      },
+      {
+        "sp": "Person 3",
+        "de": "Also, ich finde das falsch. Warum muss es immer Regeln geben? Ich mache mein Handy auf jeden Fall nicht aus.",
+        "ar": "أنا شايفه غلط. ليه لازم يبقى فيه قواعد على طول؟ أنا مستحيل أقفل موبايلي.",
+        "start": 51.68,
+        "end": 59.08
+      },
+      {
+        "sp": "Person 4",
+        "de": "Das kann ich gut verstehen. Ich habe das Handy auch immer an. Ich bin sonst oft für Regeln, aber ich habe eine kleine Tochter. Die geht in den Kindergarten. Wenn die mal krank ist, muss der Kindergarten mich anrufen können.",
+        "ar": "أنا فاهمك كويس. أنا كمان موبايلي مفتوح على طول. أنا عادةً مع القواعد، بس عندي بنت صغيرة. هي في الحضانة. لو تعبت، لازم الحضانة تقدر تكلمني.",
+        "start": 59.8,
+        "end": 74.64
+      }
+    ]
+  },
+  "assets/ab-cd2-track33.mp3": {
+    "cd": 2,
+    "track": 33,
+    "aufgabe": "3",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "",
+        "de": "Das Leben ist voller Regeln:",
+        "ar": "الحياة مليانة قواعد:",
+        "start": 2.41,
+        "end": 5.12
+      },
+      {
+        "sp": "",
+        "de": "An der Ampel stehen,",
+        "ar": "تقف عند الإشارة،",
+        "start": 5.68,
+        "end": 7.06
+      },
+      {
+        "sp": "",
+        "de": "ohne Hund in Geschäfte gehen",
+        "ar": "تدخل المحلات من غير كلب",
+        "start": 7.88,
+        "end": 9.96
+      },
+      {
+        "sp": "",
+        "de": "und im Park nur auf den Wegen.",
+        "ar": "وفي الحديقة تمشي في الممرات بس.",
+        "start": 10.35,
+        "end": 13.48
+      },
+      {
+        "sp": "",
+        "de": "Keinen Helm tragen,",
+        "ar": "من غير خوذة،",
+        "start": 15.46,
+        "end": 17.16
+      },
+      {
+        "sp": "",
+        "de": "das ist gefährlich,",
+        "ar": "ده خطر،",
+        "start": 17.76,
+        "end": 18.98
+      },
+      {
+        "sp": "",
+        "de": "aber mal ehrlich,",
+        "ar": "بس بصراحة،",
+        "start": 19.7,
+        "end": 20.68
+      },
+      {
+        "sp": "",
+        "de": "Fußgänger sagen:",
+        "ar": "المشاة بيقولوا:",
+        "start": 21.4,
+        "end": 22.38
+      },
+      {
+        "sp": "",
+        "de": "Es geht auch ohne!",
+        "ar": "ينفع من غيرها!",
+        "start": 22.96,
+        "end": 24.32
+      }
+    ]
+  },
+  "assets/ab-cd2-track34.mp3": {
+    "cd": 2,
+    "track": 34,
+    "aufgabe": "1",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "",
+        "de": "Gürtel",
+        "ar": "حزام",
+        "start": 8.48,
+        "end": 9.34
+      },
+      {
+        "sp": "",
+        "de": "Schuhe",
+        "ar": "جزمة",
+        "start": 10.4,
+        "end": 11.26
+      },
+      {
+        "sp": "",
+        "de": "dunkel",
+        "ar": "غامق",
+        "start": 12.4,
+        "end": 13.2
+      },
+      {
+        "sp": "",
+        "de": "golden",
+        "ar": "دهبي",
+        "start": 14.28,
+        "end": 15.68
+      },
+      {
+        "sp": "",
+        "de": "Hose",
+        "ar": "بنطلون",
+        "start": 15.68,
+        "end": 16.96
+      },
+      {
+        "sp": "",
+        "de": "getragen",
+        "ar": "لبست",
+        "start": 18.08,
+        "end": 19.06
+      },
+      {
+        "sp": "",
+        "de": "Mantel",
+        "ar": "معطف",
+        "start": 20.52,
+        "end": 21.7
+      },
+      {
+        "sp": "",
+        "de": "am besten",
+        "ar": "الأحسن",
+        "start": 22.36,
+        "end": 23.58
+      },
+      {
+        "sp": "",
+        "de": "Bluse",
+        "ar": "بلوزة",
+        "start": 24.64,
+        "end": 25.38
+      },
+      {
+        "sp": "",
+        "de": "danke",
+        "ar": "شكراً",
+        "start": 26.38,
+        "end": 27.08
+      },
+      {
+        "sp": "",
+        "de": "bitte",
+        "ar": "من فضلك",
+        "start": 27.08,
+        "end": 28.82
+      }
+    ]
+  },
+  "assets/ab-cd2-track35.mp3": {
+    "cd": 2,
+    "track": 35,
+    "aufgabe": "3",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "",
+        "de": "Meine Schuhe sind dunkelbraun.",
+        "ar": "جزمتي بني غامق.",
+        "start": 3.81,
+        "end": 6.18
+      },
+      {
+        "sp": "",
+        "de": "Ich habe noch nie einen Gürtel getragen.",
+        "ar": "أنا عمري ما لبست حزام.",
+        "start": 15.67,
+        "end": 18.46
+      },
+      {
+        "sp": "",
+        "de": "Die Bluse hier gefällt mir am besten.",
+        "ar": "البلوزة دي أحلى حاجة عندي.",
+        "start": 26.66,
+        "end": 30.4
+      },
+      {
+        "sp": "",
+        "de": "Alles ist golden: seine Schuhe, seine Hose, sein Hemd und sein Mantel.",
+        "ar": "كل حاجة دهبي: جزمته وبنطلونه وقميصه ومعطفه.",
+        "start": 38.84,
+        "end": 46.44
+      }
+    ]
+  },
+  "assets/ab-cd2-track37.mp3": {
+    "cd": 2,
+    "track": 37,
+    "aufgabe": "2",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Stimme 1",
+        "de": "Hallo Peter! Lang nicht gesehen! Hattest du einen schönen Urlaub?",
+        "ar": "أهلاً يا Peter! بقالنا كتير ما شوفناش بعض! كانت أجازتك حلوة؟",
+        "start": 6.94,
+        "end": 12.38
+      },
+      {
+        "sp": "Stimme 2",
+        "de": "Nein, ehrlich gesagt, eher nicht. Meine Frau war krank. Sie hat über eine Woche mit Fieber und Grippe im Bett gelegen.",
+        "ar": "لأ، بصراحة مش أوي. مراتي كانت تعبانة. فضلت أكتر من أسبوع في السرير بحمى وإنفلونزا.",
+        "start": 13.14,
+        "end": 21.74
+      },
+      {
+        "sp": "Stimme 1",
+        "de": "Oh, nein!",
+        "ar": "أوه، لأ!",
+        "start": 22.2,
+        "end": 23.28
+      },
+      {
+        "sp": "Stimme 2",
+        "de": "Und das Hotelzimmer war nicht besonders schön. Es war schmutzig und ziemlich laut. Also gesund kann man da nicht werden.",
+        "ar": "وأوضة الفندق مكانتش حلوة أوي. كانت وسخة وعالية الدوشة. يعني مستحيل حد يبقى كويس هناك.",
+        "start": 24.0,
+        "end": 32.66
+      },
+      {
+        "sp": "Stimme 1",
+        "de": "Ach, Mensch! Das tut mir leid!",
+        "ar": "يا ساتر! أنا آسف!",
+        "start": 33.3,
+        "end": 35.96
+      },
+      {
+        "sp": "Stimme 2",
+        "de": "In der letzten Woche war sie dann fast wieder gesund. Aber viel gemacht haben wir nicht. Das Wetter war total schlecht. Es hat fast nur geregnet und zu kalt für die Jahreszeit war es auch noch.",
+        "ar": "في الأسبوع الأخير بقت كويسة تقريباً. بس معملناش حاجة كتير. الجو كان وحش خالص. تقريباً كانت بتمطر بس، وكمان كان بارد أكتر من اللازم على الفصل.",
+        "start": 36.62,
+        "end": 50.74
+      },
+      {
+        "sp": "Stimme 1",
+        "de": "Oh, nein! Da hattet ihr ja richtig viel Pech.",
+        "ar": "أوه، لأ! يعني حظكم كان وحش أوي.",
+        "start": 51.64,
+        "end": 55.0
+      },
+      {
+        "sp": "Stimme 2",
+        "de": "Ja, wir waren schon oft in Italien am Gardasee. Das Wetter war immer super. Nicht zu heiß, aber warm und sonnig. Doch dieses Jahr… Meine Frau sagt: Das war das letzte Mal. Sie fährt nie wieder nach Italien.",
+        "ar": "أيوه، روحنا إيطاليا عند بحيرة Gardasee مرات كتير. الجو كان دايماً حلو. مش حر أوي، بس دافي ومشمس. بس السنة دي … مراتي بتقول: ده كان آخر مرة. مش هتروح إيطاليا تاني أبداً.",
+        "start": 55.0,
+        "end": 73.4
+      },
+      {
+        "sp": "Stimme 1",
+        "de": "Das kann ich gut verstehen.",
+        "ar": "أنا فاهمك كويس.",
+        "start": 74.12,
+        "end": 75.76
+      },
+      {
+        "sp": "Stimme 2",
+        "de": "Aber wie war dein Urlaub? Du siehst gut aus.",
+        "ar": "بس أجازتك كانت عاملة إزاي؟ شكلك حلو.",
+        "start": 76.76,
+        "end": 79.72
+      },
+      {
+        "sp": "Stimme 1",
+        "de": "Ja, wir hatten Glück. Unser Urlaub war einfach super! Das Wetter war wunderbar. Das Hotel auch. Und das Essen war total lecker. Und viele interessante Menschen haben wir auch getroffen. Also wenn du noch einen Tipp für den nächsten Urlaub brauchst: Portugal ist klasse. Also, ich kann dir da ganz viele Tipps geben. Oh … schon halb zwei. Ich muss dann mal los. Wir haben gleich eine Sitzung.",
+        "ar": "أيوه، كان عندنا حظ. أجازتنا كانت جامدة! الجو كان رائع. والفندق كمان. والأكل كان لذيذ أوي. وقابلنا ناس مثيرة للاهتمام كتير كمان. يعني لو محتاج نصيحة للأجازة الجاية: البرتغال تحفة. أقدر أديك نصايح كتير هناك. أوه … الساعة بقت 1:30 خلاص. لازم أمشي. عندنا اجتماع دلوقتي.",
+        "start": 80.6,
+        "end": 105.04
+      }
+    ]
+  },
+  "assets/ab-cd2-track39.mp3": {
+    "cd": 2,
+    "track": 39,
+    "aufgabe": "2",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "",
+        "de": "Wetter",
+        "ar": "طقس",
+        "start": 4.02,
+        "end": 4.72
+      },
+      {
+        "sp": "",
+        "de": "Wort",
+        "ar": "كلمة"
+      },
+      {
+        "sp": "",
+        "de": "macht: Wetterwörter",
+        "ar": "نطلّع: كلمات الطقس",
+        "start": 7.16,
+        "end": 9.44
+      },
+      {
+        "sp": "",
+        "de": "Mädchen",
+        "ar": "بنت",
+        "start": 13.54,
+        "end": 14.36
+      },
+      {
+        "sp": "",
+        "de": "Brötchen",
+        "ar": "عيش صغير",
+        "start": 14.72,
+        "end": 16.12
+      },
+      {
+        "sp": "",
+        "de": "Mädchen möchten Brötchen.",
+        "ar": "البنات عايزين عيش صغير.",
+        "start": 16.9,
+        "end": 20.04
+      },
+      {
+        "sp": "",
+        "de": "Fan",
+        "ar": "مروحة / مشجّع",
+        "start": 23.78,
+        "end": 24.4
+      },
+      {
+        "sp": "",
+        "de": "Föhn",
+        "ar": "سشوار"
+      },
+      {
+        "sp": "",
+        "de": "Ein Föhn vom Fan",
+        "ar": "سشوار من المشجّع",
+        "start": 26.85,
+        "end": 29.32
+      },
+      {
+        "sp": "",
+        "de": "Kellner",
+        "ar": "جرسون"
+      },
+      {
+        "sp": "",
+        "de": "Köln",
+        "ar": "كولن",
+        "start": 34.4,
+        "end": 35.26
+      },
+      {
+        "sp": "",
+        "de": "Ein Kölner Kellner ist ein Kellner aus Köln.",
+        "ar": "جرسون كولني هو جرسون من كولن.",
+        "start": 35.85,
+        "end": 42.5
+      },
+      {
+        "sp": "",
+        "de": "sonnig",
+        "ar": "مشمس"
+      },
+      {
+        "sp": "",
+        "de": "bewölkt",
+        "ar": "غايم"
+      },
+      {
+        "sp": "",
+        "de": "im Norden sonnig, im Osten bewölkt",
+        "ar": "في الشمال مشمس وفي الشرق غايم",
+        "start": 47.4,
+        "end": 50.36
+      }
+    ]
+  },
+  "assets/ab-cd2-track40.mp3": {
+    "cd": 2,
+    "track": 40,
+    "aufgabe": "5a",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Anrufbeantworter",
+        "de": "Praxis Dr. Steinmeyer. Die Praxis ist zurzeit leider geschlossen. Vom 3. August bis zum 23. August sind wir im Urlaub. In Notfällen wenden Sie sich bitte an Dr. Kleinert in der Bergstraße 12. Ab dem 24. August sind wir wieder für Sie da. Wir danken für Ihren Anruf.",
+        "ar": "عيادة الدكتور Steinmeyer. العيادة مقفولة دلوقتي للأسف. من 3 أغسطس لحد 23 أغسطس إحنا في أجازة. في الحالات الطارئة اتفضلوا اتصلوا بالدكتور Kleinert في Bergstraße 12. من 24 أغسطس هنكون موجودين تاني. بنشكركم على مكالمتكم.",
+        "start": 7.26,
+        "end": 34.72
+      }
+    ]
+  },
+  "assets/ab-cd2-track41.mp3": {
+    "cd": 2,
+    "track": 41,
+    "aufgabe": "5b",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Luisa",
+        "de": "Hallo Isabella, Luisa hier. Ich schaffe es heute nicht pünktlich. Vielleicht schaffe ich es bis 15.00 Uhr bei dir zu sein. Aber um halb vier bin ich da! Ganz sicher!",
+        "ar": "أهلاً يا Isabella، أنا Luisa. مش هلحق أوصل في الميعاد النهارده. يمكن أوصلك لحد الساعة 3. بس الساعة 3:30 هكون عندك! أكيد!",
+        "start": 2.04,
+        "end": 14.02
+      }
+    ]
+  },
+  "assets/ab-cd2-track42.mp3": {
+    "cd": 2,
+    "track": 42,
+    "aufgabe": "5c",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Mailbox-Nachricht",
+        "de": "Hallo Jan. Wo bist du? Ich warte nun schon zwanzig Minuten vor dem Kino auf dich. Der Film fängt gleich an. Ich warte nicht mehr lange. In 10 Minuten gehe ich ins Kino. Dein Ticket musst du dann an der Kasse abholen.",
+        "ar": "أهلاً يا Jan. إنت فين؟ أنا مستنياك قدام السينما بقالي 20 دقيقة. الفيلم هيبدأ دلوقتي. مش هستنى كتير. بعد 10 دقايق هدخل السينما. تذكرتك هتاخدها من الشباك.",
+        "start": 1.94,
+        "end": 18.24
+      }
+    ]
+  },
+  "assets/ab-cd2-track43.mp3": {
+    "cd": 2,
+    "track": 43,
+    "aufgabe": "5d",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Michi",
+        "de": "Hallo Katrin. Hier ist Michi. Ich habe am Wochenende noch nichts vor. Hast du Zeit? Ich würde am Sonntag gern in die Picasso-Ausstellung gehen. Vielleicht so um 15.00 Uhr? Hast du Lust? Dann ruf doch mal an.",
+        "ar": "أهلاً يا Katrin. أنا Michi. معنديش حاجة في الويك إند. عندك وقت؟ كنت عايز أروح معرض Picasso يوم الأحد. يمكن الساعة 3؟ نفسك؟ طيب كلميني.",
+        "start": 1.92,
+        "end": 18.02
+      }
+    ]
+  }
+}
