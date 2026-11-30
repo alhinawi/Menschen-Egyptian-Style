@@ -32,7 +32,7 @@ export function NativeAB12P81({page}:{page:string}){
  const dot=(id:string,value:string,x:number,y:number,label:string)=><ChoiceInput type="radio" className="naDot naDot81" name={key+'-'+id} aria-label={label} data-native-field={id} value={value} style={{left:x,top:y}} checked={values[id]===value} onChange={()=>set(id,value)}/>;
  const check=(id:string,x:number,y:number,answers:Record<string,string>)=><div className="naCheck" data-check={id} data-ok-fields={okf(id in results,answers,values,normalize)} style={{left:x,top:y}}><CheckButton answers={answers} onClick={()=>sr({...results,[id]:Object.entries(answers).every(([k,a])=>a.split('|').some(v=>normalize(v)===normalize(values[k]||'')))})}/><output aria-live="polite">{id in results?(results[id]?'✓ Richtig!':'Noch einmal'):''}</output></div>;
  const num=(x:number,y:number,n:string)=><div className="naNum81" style={{left:x,top:y}}>{n}</div>;
- const audio=(x:number,y:number,t:string)=><><div className="naTri81" style={{left:x,top:y}}/><div className="naAudio81" style={{left:x+9,top:y-3}}>{t}</div></>;
+ const audio=(x:number,y:number,t:string)=><button type="button" className="nativeAudioMarker" data-audio-src={'assets/ab-cd2-track'+t.trim().split(/\s+/).pop()+'.mp3'} aria-label={'Originalaudio '+t} style={{position:'absolute',left:x,top:y-3,border:0,background:'transparent',padding:0}} onClick={()=>{if(player.current){player.current.src='assets/ab-cd2-track'+t.trim().split(/\s+/).pop()+'.mp3';void player.current.play().catch(()=>{})}}}>▶ {t}</button>;
 
  // Training: Aussprache 1 — clickable vowels for marking the Wortakzent.
  // Field value = marked vowel letters in word order, space-joined (matches the answers map).

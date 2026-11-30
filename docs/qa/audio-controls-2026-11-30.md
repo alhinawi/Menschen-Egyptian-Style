@@ -28,3 +28,5 @@ Production audit at 390x800, November 30 2026. 794 rendered pages across all eig
 AB A1.1 p31 and p33 had small native controls missing from the shared large-marker selector. P31 also presented tracks16-19 through a single track16 handler; each now has a choice. KB A1.2 p22/p38 contain Film Clip buttons, intentionally excluded from original-CD markers. KB A1.1 and KB A1.2 have zero CD controls hidden by this rule.
 
 All inspected data-audio-src CD paths have a static CDN mapping. A page without a CD control is not automatically missing one: pages without CD content are normal. This audit inventories rendered controls, not an independent line-by-line scan of every printed icon.
+
+Additional data-to-render comparison found AB A1.2 p81 tracks34/35 drawn as decorative divs, not buttons. Restored real buttons. AB A1.1 p81 printed 44-46 chooser now opens with tracks44/45/46 and track44 plays after removing stale hiding rule.
