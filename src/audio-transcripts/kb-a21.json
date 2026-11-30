@@ -820,5 +820,204 @@
         "ar": "وعشان كده أقدر أقول بكل حق: أنا كنت موجود من الأول."
       }
     ]
+  },
+  "assets/kb-a21-cd1-track15.mp3": {
+    "cd": 1,
+    "track": 15,
+    "aufgabe": "2",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Oma",
+        "de": "Schaut mal, der schöne Dom! Hier im Prospekt steht: Der Dom ist 157 Meter 38 hoch und war bis 1884 das höchste Gebäude der Welt. Er ist eine der größten Kathedralen im gotischen Baustil und zählt zum UNESCO-Weltkulturerbe.",
+        "ar": "بصوا، الكاتدرائية الحلوة دي! مكتوب هنا في البروشور: الكاتدرائية ارتفاعها 157 متر و38، وكانت أعلى مبنى في العالم لحد 1884. وهي من أكبر الكاتدرائيات على الطراز القوطي، ومدرجة في قائمة اليونسكو للتراث العالمي."
+      },
+      {
+        "sp": "Mutter",
+        "de": "Lasst uns reingehen! Ich möchte unbedingt das neue Fenster von Gerhard Richter sehen. Und hinterher können wir noch in das Römisch-Germanische Museum gehen. Wenn wir Glück haben...",
+        "ar": "خلونا ندخل! أنا عايزة أشوف الشباك الجديد بتاع جيرهارد ريختر. وبعدها نقدر نروح المتحف الروماني-الجرماني كمان. لو حالفنا الحظ..."
+      },
+      {
+        "sp": "Tochter",
+        "de": "…ist das Museum heute geschlossen! Oh Mann, wirklich. Mama! Oma! Muss ich da mit? Ich finde Kirchen und Museen stinklangweilig. Können wir nicht was anderes machen? Ich dachte, wir gehen shoppen!",
+        "ar": "...يبقى المتحف مقفول النهاردة! يا نهار. ماما! تيتا! لازم أروح معاكم؟ أنا شايفة الكنايس والمتاحف حاجة مملة أوي. ما ينفعش نعمل حاجة تانية؟ أنا كنت فاكرة إحنا رايحين نتسوق!"
+      },
+      {
+        "sp": "Oma",
+        "de": "Später, mein Schatz. Ich habe extra eine Dom-Führung für uns gebucht.",
+        "ar": "بعدين يا حبيبتي. أنا حجزت لنا جولة في الكاتدرائية مخصوص."
+      },
+      {
+        "sp": "Tochter",
+        "de": "Oh nein. Auch das noch! Das glaube ich nicht. Ich habe keine Lust auf eine Führung.",
+        "ar": "لأ بقى. دي كمان! مش مصدقة. أنا مش ناقصة جولة."
+      },
+      {
+        "sp": "Mutter",
+        "de": "Charlotte! Ich kann nicht glauben, dass du lieber junge Männer fotografierst statt berühmte Bauwerke.",
+        "ar": "شارلوت! مش مصدقة إنك بتفضلي تصوري الشباب بدل المباني المشهورة."
+      },
+      {
+        "sp": "Tochter",
+        "de": "Na und? Der Typ ist süß.",
+        "ar": "وماله؟ الواد ده لطيف."
+      },
+      {
+        "sp": "Mutter",
+        "de": "Da! Jetzt kommt er auf uns zu. Wahrscheinlich beschwert er sich, weil du ihn einfach fotografierst.",
+        "ar": "بصي! هو جاي علينا دلوقتي. غالباً جاي يشتكي لأنك صورته من غير ما تسأليه."
+      },
+      {
+        "sp": "Reiseführer",
+        "de": "Entschuldigen Sie bitte? Haben Sie die Führung im Internet gebucht?",
+        "ar": "لو سمحتم؟ حضرتكم حجزتوا الجولة على النت؟"
+      },
+      {
+        "sp": "Oma",
+        "de": "Ja, ich. Aber meine Enkelin will nicht...",
+        "ar": "أيوه، أنا. بس حفيدتي مش عايزة..."
+      },
+      {
+        "sp": "Tochter",
+        "de": "Doch! Natürlich will ich. Ich habe sogar große Lust auf eine Führung! Ich hab mich schon informiert: Das ist eine der größten Kathedralen im UNESCO-Baustil und 1884 Meter hoch...",
+        "ar": "لأ بالعكس! طبعاً عايزة. أنا نفسي في جولة أصلاً! أنا سألت وعرفت: دي من أكبر الكاتدرائيات على الطراز بتاع اليونسكو وارتفاعها 1884 متر..."
+      },
+      {
+        "sp": "Reiseführer",
+        "de": "(lacht) Naja, nicht ganz...",
+        "ar": "(بيضحك) طيب، مش بالظبط كده..."
+      }
+    ]
+  },
+  "assets/kb-a21-cd1-track17.mp3": {
+    "cd": 1,
+    "track": 17,
+    "aufgabe": "5",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Tim Rastmann",
+        "de": "Hallo Anja, … Hier ist Tim …",
+        "ar": "أهلاً أنيا... أنا تيم..."
+      },
+      {
+        "sp": "Tim Rastmann",
+        "de": "Welcher Tim? … Na, Tim Rastmann …",
+        "ar": "أنهي تيم؟ ... تيم راستمان طبعاً..."
+      },
+      {
+        "sp": "Tim Rastmann",
+        "de": "Genau! … Na, wie geht’s denn so? …",
+        "ar": "بالظبط! ... إيه أخبارك؟"
+      },
+      {
+        "sp": "Tim Rastmann",
+        "de": "Ja, mir auch. … Du, ich hab mal ‘ne Frage: Möchtest du vielleicht mitkommen in die Schweiz? …",
+        "ar": "أيوه، وأنا كمان. ... اسمعي، عندي سؤال: تحبي تيجي معايا سويسرا؟"
+      },
+      {
+        "sp": "Tim Rastmann",
+        "de": "Ja zum Openair, mal wieder richtig abfeiern! … Was hältst du davon? … Hast du Lust?",
+        "ar": "أيوه على الأوبن إير، نعمل حفلة صح كده تاني! ... رأيك إيه؟ ... عندك رغبة؟"
+      },
+      {
+        "sp": "Tim Rastmann",
+        "de": "Eintrittskarte? … Brauchst du keine … Ich hab hier nämlich gleich zwei …",
+        "ar": "تذكرة؟ ... مش محتاجة تذكرة... أنا معايا اتنين أصلاً..."
+      },
+      {
+        "sp": "Tim Rastmann",
+        "de": "Sylvie? … Nee, nee, Sylvie kommt nicht mit. … Sylvie und ich, ähm … weißt du, da läuft nichts mehr …",
+        "ar": "سيلفي؟ ... لأ لأ، سيلفي مش جاية معانا. ... أنا وسيلفي، أمم... تعرفي، خلاص مفيش حاجة بينا..."
+      },
+      {
+        "sp": "Tim Rastmann",
+        "de": "H-hm! … Schon seit ein paar Wochen … Also, was ist? … Hast du an dem Wochenende Zeit?",
+        "ar": "أمم! ... من كام أسبوع كده... يبقى إيه؟ ... عندك وقت الويك إند ده؟"
+      },
+      {
+        "sp": "Tim Rastmann",
+        "de": "Das ist vom 8. bis zum 10. Juli …",
+        "ar": "ده من 8 لـ 10 يوليو..."
+      },
+      {
+        "sp": "Tim Rastmann",
+        "de": "Oh, ja! … Das ist eine gute Idee! … Du schläfst hier … dann können wir am Morgen ganz früh losfahren …",
+        "ar": "آه، أيوه! ... دي فكرة حلوة! ... تنامي هنا... وبعدين نقدر نطلع بدري أوي الصبح..."
+      },
+      {
+        "sp": "Tim Rastmann",
+        "de": "Okay, das machen wir! … Ja, super! … Bis dann!",
+        "ar": "تمام، نعمل كده! ... أيوه، جامد! ... سلام!"
+      },
+      {
+        "sp": "Tim Rastmann",
+        "de": "Jepp!",
+        "ar": "أيوه!"
+      }
+    ]
+  },
+  "assets/kb-a21-cd1-track18.mp3": {
+    "cd": 1,
+    "track": 18,
+    "aufgabe": "5",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Ludmilla Stojkovic",
+        "de": "Hallo? … Britta? … Hier ist Ludmilla.",
+        "ar": "ألو؟ ... بريتا؟ ... أنا لودميلا."
+      },
+      {
+        "sp": "Ludmilla Stojkovic",
+        "de": "Ah, Du hast gerade keine Zeit? … Du, ich hab‘ nur eine ganz kurze Frage: … Anfang September fahre ich für ein paar Tage nach Linz …",
+        "ar": "آه، مش فاضية دلوقتي؟ ... اسمعي، عندي سؤال قصير خالص: ... أول سبتمبر أنا رايحة كام يوم لينتس..."
+      },
+      {
+        "sp": "Ludmilla Stojkovic",
+        "de": "Ja, genau, … ja, da möchte ich auf jeden Fall wieder hin. … Du hast doch mal gesagt, das würde dich auch interessieren …",
+        "ar": "أيوه بالظبط... أنا عايزة أروح تاني هناك أكيد. ... انتي كنتي قلتلي مرة إن ده يهمك كمان..."
+      },
+      {
+        "sp": "Ludmilla Stojkovic",
+        "de": "Ja?! … Du, dann, lass uns doch zusammen fahren …",
+        "ar": "بجد؟! ... طيب يلا نروح مع بعض..."
+      },
+      {
+        "sp": "Ludmilla Stojkovic",
+        "de": "Nein, das ist gar nicht so teuer. … Wohnen können wir bei meiner Freundin Laura.",
+        "ar": "لأ، ده مش غالي أوي كده. ... ونقدر نقعد عند صاحبتي لورا."
+      },
+      {
+        "sp": "Ludmilla Stojkovic",
+        "de": "Die Eintrittspreise? … Auch kein Problem: … Als Studentin bekommst du Ermäßigung. …",
+        "ar": "أسعار التذاكر؟ ... دي كمان مش مشكلة: ... انتي طالبة، فهتاخدي تخفيض..."
+      },
+      {
+        "sp": "Ludmilla Stojkovic",
+        "de": "Ich glaube, für die Tageskarte zahlst Du nur 33 statt 45 Euro. …",
+        "ar": "أنا أظن تذكرة اليوم هتدفعي فيها 33 يورو بدل 45..."
+      },
+      {
+        "sp": "Ludmilla Stojkovic",
+        "de": "Wann genau? … Tja, wie wäre es denn mit dem 1. bis 4. September? …",
+        "ar": "امتى بالظبط؟ ... إيه رأيك من 1 لـ 4 سبتمبر؟"
+      },
+      {
+        "sp": "Ludmilla Stojkovic",
+        "de": "Vom 2. bis zum 5.? … Ja okay, das passt auch …",
+        "ar": "من 2 لـ 5؟ ... طيب تمام، ده ينفع كمان..."
+      },
+      {
+        "sp": "Ludmilla Stojkovic",
+        "de": "Gut, dann telefonieren wir heute Abend nochmal …",
+        "ar": "طيب، نتكلم تاني بالليل..."
+      },
+      {
+        "sp": "Ludmilla Stojkovic",
+        "de": "Gut, dann … tschüs! …",
+        "ar": "طيب، يبقى... سلام!"
+      }
+    ]
   }
 }
