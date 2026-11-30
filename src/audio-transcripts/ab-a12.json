@@ -282,7 +282,7 @@
       {
         "sp": "Stimme 2",
         "de": "Das ist das Schlafzimmer.",
-        "ar": "ده أوضة النوم.",
+        "ar": "دي أوضة النوم.",
         "start": 56.54,
         "end": 58.8
       },
@@ -303,14 +303,14 @@
       {
         "sp": "Stimme 1",
         "de": "Neben dem Wohnzimmer war doch noch ein Zimmer. … Ja, hier ist die Küche. Auch nicht schlecht.",
-        "ar": "جنب أوضة المعيشة كان فيه أوضة كمان. … أيوه، دي المطبخ. مش وحش برضه.",
+        "ar": "جنب أوضة المعيشة كان فيه أوضة كمان. … أيوه، ده المطبخ. مش وحش برضه.",
         "start": 71.12,
         "end": 81.6
       },
       {
         "sp": "Stimme 2",
         "de": "Und hier ist das Bad. Ein bisschen klein, aber okay. Was meinst du?",
-        "ar": "ودي الحمّام. صغير شوية، بس ماشي. رأيك إيه؟",
+        "ar": "وده الحمّام. صغير شوية، بس ماشي. رأيك إيه؟",
         "start": 81.6,
         "end": 88.32
       }
@@ -382,12 +382,12 @@
       {
         "sp": "Marlene",
         "de": "Liebe Leute! Ich möchte euch gern zu einem Spaziergang durch Giesing einladen – natürlich mit vielen Tipps. Giesing ist einfach toll. In unserem Viertel ist immer was los. Früher haben in Giesing viele Arbeiter gewohnt. Heute trifft man hier viele verschiedene Menschen – junge und alte Menschen, Menschen aus Deutschland, aber auch Menschen aus anderen Ländern. Die Mieten sind hier nicht so hoch. Auch Studenten können hier wohnen.",
-        "ar": "أهلاً يا جماعة! عايزة أدعيكم على مشوار في Giesing، وطبعاً مع نصايح كتير. Giesing حلوة جداً. الحي بتاعنا فيه حركة على طول. زمان كان ساكن في Giesing عمال كتير. دلوقتي بتقابل هنا ناس مختلفة، شباب وكبار، ناس من ألمانيا وناس من بلاد تانية كمان. الإيجارات هنا مش عالية أوي. حتى الطلبة يقدروا يسكنوا هنا."
+        "ar": "أهلاً يا جماعة! عايزة أعزمكم على مشوار في Giesing، وطبعاً مع نصايح كتير. Giesing حلوة جداً. الحي بتاعنا فيه حركة على طول. زمان كان ساكن في Giesing عمال كتير. دلوقتي بتقابل هنا ناس مختلفة، شباب وكبار، ناس من ألمانيا وناس من بلاد تانية كمان. الإيجارات هنا مش عالية أوي. حتى الطلبة يقدروا يسكنوا هنا."
       },
       {
         "sp": "Marlene",
         "de": "Giesing hat auch kulturell einiges zu bieten: Es gibt nicht nur zwei Stadtteilbibliotheken, sondern auch ein Kino und ein Theater. Am besten gefällt mir das Stadtteil-Kulturzentrum im alten Giesinger Bahnhof. Hier fahren keine Züge mehr, doch hier trifft man immer nette Menschen. Das Programm bietet Theater, Kino und Tanz. Da ist doch für jeden etwas dabei.",
-        "ar": "Giesing عندها حاجات ثقافية كتير كمان: فيه مكتبتين في الحي، وفيه سينما ومسرح. أكتر حاجة عاجباني هي المركز الثقافي في محطة Giesing القديمة. هنا مفيش قطرات بتمشي تاني، بس بتقابل ناس لطاف على طول. البرنامج فيه مسرح وسينما ورقص. يعني فيه حاجة لكل واحد.",
+        "ar": "Giesing عندها حاجات ثقافية كتير كمان: فيه مكتبتين في الحي، وفيه سينما ومسرح. أكتر حاجة عاجباني هي المركز الثقافي في محطة Giesing القديمة. هنا مفيش قطارات بتمشي تاني، بس بتقابل ناس لطاف على طول. البرنامج فيه مسرح وسينما ورقص. يعني فيه حاجة لكل واحد.",
         "start": 40.92,
         "end": 69.38
       },
@@ -669,7 +669,7 @@
       },
       {
         "sp": "Anrufer",
-        "de": "Hallo Sebastian! Ich habe schon wieder ein Problem mit meinem Computer. Die Internetverbindung funktioniert wieder und nun kann ich auch wieder E-Mails verschicken. Aber nun ist mein Drucker ist kaputt. Ich schicke dir jetzt ein Dokument per E-Mail. Kannst du es für mich drucken? Ich komme dann später vorbei und hole es ab. Das muss heute noch zur Post.",
+        "de": "Hallo Sebastian! Ich habe schon wieder ein Problem mit meinem Computer. Die Internetverbindung funktioniert wieder und nun kann ich auch wieder E-Mails verschicken. Aber nun ist mein Drucker kaputt. Ich schicke dir jetzt ein Dokument per E-Mail. Kannst du es für mich drucken? Ich komme dann später vorbei und hole es ab. Das muss heute noch zur Post.",
         "ar": "أهلاً يا Sebastian! عندي مشكلة تانية في الكمبيوتر. النت رجع يشتغل ودلوقتي أقدر أبعت إيميلات تاني. بس دلوقتي الطابعة بايظة. هبعتلك ملف على الإيميل دلوقتي. ممكن تطبعه ليا؟ هعدّي عليك بعدين وآخده. لازم يروح البوسطة النهارده.",
         "start": 76.94,
         "end": 119.32
@@ -1147,7 +1147,7 @@
       {
         "sp": "Person 2",
         "de": "Na, ja. Ich finde es nicht so schlimm, wenn mal ein Handy klingelt. Außerdem kann man das Klingeln ja ausmachen. Ich bin gegen die vielen Regeln an dieser Schule.",
-        "ar": "طيب. أنا مش شايفه وحش لو موبايل رنّ مرة. وبعدين نقدر نقفل الرنين. أنا ضد القواعد الكتير دي في المدرسة.",
+        "ar": "طيب. أنا مش شايفه وحش لو موبايل رنّ مرة. وبعدين نقدر نقفل الرنين. أنا ضد القواعد الكتير دي في الكلية.",
         "start": 34.74,
         "end": 45.6
       },
@@ -1445,7 +1445,7 @@
       {
         "sp": "Stimme 1",
         "de": "Ja, wir hatten Glück. Unser Urlaub war einfach super! Das Wetter war wunderbar. Das Hotel auch. Und das Essen war total lecker. Und viele interessante Menschen haben wir auch getroffen. Also wenn du noch einen Tipp für den nächsten Urlaub brauchst: Portugal ist klasse. Also, ich kann dir da ganz viele Tipps geben. Oh … schon halb zwei. Ich muss dann mal los. Wir haben gleich eine Sitzung.",
-        "ar": "أيوه، كان عندنا حظ. أجازتنا كانت جامدة! الجو كان رائع. والفندق كمان. والأكل كان لذيذ أوي. وقابلنا ناس مهمة كتير كمان. يعني لو محتاج نصيحة للأجازة الجاية: البرتغال تحفة. أقدر أديك نصايح كتير هناك. أوه … الساعة بقت 1:30 خلاص. لازم أمشي. عندنا اجتماع دلوقتي.",
+        "ar": "أيوه، كان عندنا حظ. أجازتنا كانت جامدة! الجو كان رائع. والفندق كمان. والأكل كان لذيذ أوي. وقابلنا ناس مثيرة للاهتمام كتير كمان. يعني لو محتاج نصيحة للأجازة الجاية: البرتغال تحفة. أقدر أديك نصايح كتير هناك. أوه … الساعة بقت 1:30 خلاص. لازم أمشي. عندنا اجتماع دلوقتي.",
         "start": 80.6,
         "end": 105.04
       }
