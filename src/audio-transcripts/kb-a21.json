@@ -1,0 +1,225 @@
+{
+  "assets/kb-a21-cd1-track02.mp3": {
+    "cd": 1,
+    "track": 2,
+    "aufgabe": "1",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Franka",
+        "de": "Ist das richtig so, Opa?",
+        "ar": "كده صح يا جدو؟"
+      },
+      {
+        "sp": "Opa",
+        "de": "Ja, das machst du sogar sehr gut, Franka. Und jetzt die Enden auf die Brezel drücken.",
+        "ar": "أيوه، ده انتي بتعمليها حلو أوي يا فرانكا. ودلوقتي اضغطي على أطراف البريتزل."
+      },
+      {
+        "sp": "Paul",
+        "de": "Opa?",
+        "ar": "جدو؟"
+      },
+      {
+        "sp": "Opa",
+        "de": "Ja Paul...",
+        "ar": "أيوه يا بول..."
+      },
+      {
+        "sp": "Paul",
+        "de": "Wie viele Brezeln können wir aus dem Teig machen?",
+        "ar": "نقدر نعمل كام بريتزل من العجينة دي؟"
+      },
+      {
+        "sp": "Opa",
+        "de": "Hm... Das sind 2 Kilogramm. Also ungefähr 30.",
+        "ar": "أمم... دي ٢ كيلو. يعني حوالي ٣٠."
+      },
+      {
+        "sp": "Paul",
+        "de": "Mist! Ich kann das nicht. Das ist zu kompliziert.",
+        "ar": "يخربيت! أنا مش قادر. دي معقدة أوي."
+      },
+      {
+        "sp": "Franka",
+        "de": "Aber natürlich. Das kannst du auch, Paul. Schau, es ist ganz einfach...",
+        "ar": "لأ طبعاً. انت تقدر تعملها يا بول. بص، دي سهلة خالص..."
+      },
+      {
+        "sp": "Paul",
+        "de": "Es geht aber nicht. Kannst du mir bitte mal helfen, Opa?",
+        "ar": "بس مش عارف. ممكن تساعدني يا جدو؟"
+      },
+      {
+        "sp": "Opa",
+        "de": "Na klar. Ich helf' dir. Komm, wir machen das zusammen.",
+        "ar": "طبعاً. أنا هساعدك. تعال نعملها مع بعض."
+      },
+      {
+        "sp": "Paul",
+        "de": "Juhu, es klappt! Das ist ja ganz einfach.",
+        "ar": "ياه، نجحت! دي سهلة خالص."
+      },
+      {
+        "sp": "Opa",
+        "de": "Siehst du? Und das wiederholen wir jetzt 30 mal.",
+        "ar": "شفت؟ ودلوقتي هنكررها ٣٠ مرة."
+      }
+    ]
+  },
+  "assets/kb-a21-cd1-track05.mp3": {
+    "cd": 1,
+    "track": 5,
+    "aufgabe": "5 und 7",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Opa",
+        "de": "Na gut. Also passt auf: Onkel Willi war nicht sehr fleißig. Er hat nicht gern gearbeitet. Er ist lieber mit den Mädchen tanzen gegangen.",
+        "ar": "طيب. يبقى اسمعوا: عم ويللي ما كانش مجتهد أوي. ما كانش بيحب يشتغل. كان يفضل يروح يرقص مع البنات."
+      },
+      {
+        "sp": "Opa",
+        "de": "Einmal war sein Vater sehr krank. Er konnte nicht in die Bäckerei gehen und backen. Also hat er Onkel Willi darum gebeten. Aber Onkel Willi ist zu spät aus dem Bett gekommen.",
+        "ar": "مرة أبوه كان تعبان جداً. ما قدرش يروح المخبز يعجن. فطلب من عم ويللي يعمله الشغل. بس عم ويللي صحى متأخر."
+      },
+      {
+        "sp": "Opa",
+        "de": "Keiner hat Brezeln gebacken. Niemand hatte Brötchen zum Frühstück. Die Bäckerei hatte den ganzen Tag geschlossen. Sein Vater war sehr wütend.",
+        "ar": "محدش عمل بريتزل. ولا حد لقى عيش للفطار. المخبز قفل اليوم كله. وأبوه اتغظ جداً."
+      },
+      {
+        "sp": "Opa",
+        "de": "Sie haben gestritten. Großvater hat gerufen: „Nie machst du, was ich sage. Geh doch dahin, wo der Pfeffer wächst“.",
+        "ar": "اتخانقوا. الجد صرخ: «عمرك ما هتعمل اللي أقوله. روح بقى عند اللي بيطلع فيه الفلفل»."
+      },
+      {
+        "sp": "Opa",
+        "de": "Und wisst ihr, was dann passiert ist? Am nächsten Tag hat Onkel Willi sich ein Motorrad gekauft und ist dorthin gefahren, wo der Pfeffer wächst. Nach Indien! Er war schon verrückt, mein Onkel Willi!",
+        "ar": "وتعرفوا إيه اللي حصل بعد كده؟ تاني يوم عم ويللي اشترى موتوسيكل وراح عند اللي بيطلع فيه الفلفل. الهند! كان مجنون فعلاً، عم ويللي بتاعي!"
+      }
+    ]
+  },
+  "assets/kb-a21-cd1-track06.mp3": {
+    "cd": 1,
+    "track": 6,
+    "aufgabe": "2",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Möbelpacker",
+        "de": "Wohin mit der Kommode?",
+        "ar": "نحط الكومودينو فين؟"
+      },
+      {
+        "sp": "Stefan",
+        "de": "Gleich neben die Tür.",
+        "ar": "على طول جنب الباب."
+      },
+      {
+        "sp": "Jasmin",
+        "de": "Nein, Stefan. Nicht neben die Tür. Lieber unter das Fenster. Das sieht besser aus.",
+        "ar": "لأ يا شتيفان. مش جنب الباب. أحسن تحت الشباك. ده شكله أحلى."
+      },
+      {
+        "sp": "Stefan",
+        "de": "Stopp. Nicht unter das Fenster. Das finde ich blöd. Dann lieber neben den Fernseher. Was meinst du, Jasmin?",
+        "ar": "استني. مش تحت الشباك. ده أنا مش حابه. يبقى أحسن جنب التلفزيون. رأيك إيه يا ياسمين؟"
+      },
+      {
+        "sp": "Jasmin",
+        "de": "Oder zwischen den Fernseher und die Stehlampe...",
+        "ar": "أو بين التلفزيون واللمبة اللي واقفة..."
+      },
+      {
+        "sp": "Stefan",
+        "de": "Ja, auch eine gute Idee.",
+        "ar": "أيوه، دي فكرة حلوة برضه."
+      },
+      {
+        "sp": "Möbelpacker",
+        "de": "Entschuldigen Sie... Wie lange wollen Sie noch diskutieren? Das Ding hier ist schwer!",
+        "ar": "لو سمحتوا... هتفضلوا تتناقشوا لحد امتى؟ الحاجة دي تقيلة!"
+      }
+    ]
+  },
+  "assets/kb-a21-cd1-track07.mp3": {
+    "cd": 1,
+    "track": 7,
+    "aufgabe": "3",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "1 Stefan",
+        "de": "Wenn ich in eine Wohnung einziehe, stelle ich zuerst das Sofa in das Wohnzimmer. Dann stelle ich das Fernsehgerät vor das Sofa. Das Fernsehgerät muss vor dem Sofa stehen. Sonst ist es nicht gemütlich.",
+        "ar": "لما أدخل شقة جديدة، أول حاجة أحط الكنبة في الصالة. بعدين أحط التلفزيون قدام الكنبة. التلفزيون لازم يبقى قدام الكنبة، وإلا مش هيبقى فيه دفا."
+      },
+      {
+        "sp": "1 Stefan",
+        "de": "Alles andere ist unwichtig. Ob nun die Lampe neben dem Schrank steht, der Schrank in der Ecke oder neben dem Sofa, ist egal. Hauptsache ich fühle mich in meiner Wohnung wohl.",
+        "ar": "أي حاجة تانية مش مهمة. سواء اللمبة جنب الدولاب، أو الدولاب في الركن ولا جنب الكنبة، مش فارقة. المهم إني أرتاح في شقتي."
+      },
+      {
+        "sp": "2 Jasmin",
+        "de": "Wenn ich in eine Wohnung einziehe, renoviere ich erst alles. Wohnzimmer, Küche und Bad müssen besonders ordentlich sein. Denn dort sitzen auch mal Gäste.",
+        "ar": "لما أدخل شقة جديدة، الأول بجدد كل حاجة. الصالة والمطبخ والحمام لازم يكونوا نضاف جداً. عشان الضيوف بيقعدوا فيهم برضه."
+      },
+      {
+        "sp": "2 Jasmin",
+        "de": "Auch unter dem Sofa muss es sauber sein. Auf dem Sofa liegen ein paar hübsche Kissen. Das Fernsehgerät verstecke ich im Schrank. An der Wand hängen Bilder und auf der Kommode stehen Blumen.",
+        "ar": "حتى تحت الكنبة لازم يكون نضيف. على الكنبة بحط كام خدة حلوة. والتلفزيون بخبيه في الدولاب. على الحيطة بحط صور، وعلى الكومودينو بحط ورد."
+      },
+      {
+        "sp": "2 Jasmin",
+        "de": "Ich möchte, dass alles sauber und ordentlich aussieht. Hauptsache, die Gäste fühlen sich in meiner Wohnung wohl.",
+        "ar": "عايزة كل حاجة تبان نضيفة ومرتبة. المهم إن الضيوف يرتاحوا في شقتي."
+      }
+    ]
+  },
+  "assets/kb-a21-cd1-track08.mp3": {
+    "cd": 1,
+    "track": 8,
+    "aufgabe": "2",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "a Rostocker",
+        "de": "Tach ... Willkommen in Rostock. Rostock ist die größte Stadt in Mecklenburg-Vorpommern. Mecklenburg-Vorpommern ist ein deutsches Bundesland und liegt im Norden, an der Ostsee.",
+        "ar": "أهلاً... أهلاً بيكم في روستوك. روستوك أكبر مدينة في مكلنبورج-فوربومرن. ومكلنبورج-فوربومرن ولاية ألمانية في الشمال على بحر البلطيق."
+      },
+      {
+        "sp": "b Innsbrucker",
+        "de": "Grüß Gott und herzlich willkommen hier in Österreich, im herrlichen Bundesland Tirol und in der Landeshauptstadt Innsbruck.",
+        "ar": "أهلاً وسهلاً بيكم هنا في النمسا، في ولاية تيرول الجميلة، وفي عاصمة الولاية إنسبروك."
+      },
+      {
+        "sp": "c St. Gallenerin",
+        "de": "Grüezi mitenand im Schweizer Kanton St. Gallen. Der Kanton und sein Hauptort, die Stadt St. Gallen, liegen in der Nordostschweiz.",
+        "ar": "أهلاً بيكم في كانتون سانت جالين السويسري. الكانتون وعاصمته مدينة سانت جالين في شمال شرق سويسرا."
+      }
+    ]
+  },
+  "assets/kb-a21-cd1-track29.mp3": {
+    "cd": 1,
+    "track": 29,
+    "aufgabe": "1",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Luisa Bauer",
+        "de": "Hey Leute, vielen Dank! … Also … das ist total lieb von Euch … Und weil ich weiß, dass Ihr alle Hunger habt … und weil das warme Buffet nicht kalt werden soll, … deshalb sag ich jetzt auch nur einen Satz:",
+        "ar": "يا جماعة، شكراً جزيلاً! ... يعني... ده لطف كبير منكم... وعشان عارفة إنكم كلكم جعانين... وعشان البوفيه السخن ما يبردش... عشان كده هقول جملة واحدة بس:"
+      },
+      {
+        "sp": "Luisa Bauer",
+        "de": "Ich freue mich so über unsere tolle Arbeit in den letzten 10 Jahren … und ich bin auch restlos glücklich … mit Euch!",
+        "ar": "أنا مبسوطة جداً بالشغل الحلو اللي عملناه في العشر سنين اللي فاتوا... وأنا مبسوطة تماماً... معاكم!"
+      },
+      {
+        "sp": "Luisa Bauer",
+        "de": "Danke! … Das Buffet ist eröffnet!",
+        "ar": "شكراً! ... البوفيه اتفتح!"
+      }
+    ]
+  }
+}
