@@ -4,7 +4,7 @@ import './audio-marker-buttons.css';
 
 type Track={el:HTMLElement;label:string;track:string;y:number;cx:number;page:string};
 type Marker={x:number;y:number;tracks:Track[]};
-export const audioMarkerSelector='.hybridAudio,.nativeAudioMarker,.nkbListen,.nkAudio,.npListen,.nabListen,.mListen,.listen';
+export const audioMarkerSelector='.hybridAudio,.nativeAudioMarker,.p31Audio,.mP33Audio,.naAudio,.nkbListen,.nkAudio,.npListen,.nabListen,.mListen,.listen';
 const Play=()=> <svg width="16" height="16" viewBox="0 0 20 20" aria-hidden="true"><path d="M6 3 17 10 6 17Z" fill="currentColor"/></svg>;
 
 type Obstacle={left:number;right:number;top:number;bottom:number};

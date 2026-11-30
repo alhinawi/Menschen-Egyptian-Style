@@ -56,7 +56,7 @@ function Player({audio}:{audio:HTMLAudioElement}){
   </div>}
  </section>;
 }
-const listenSelector='.nkbListen,.mListen,.naAudio,.nkAudio,.nabListen,.npListen,.hybridAudio,.nativeAudioMarker,.listen';
+const listenSelector='.nkbListen,.mListen,.naAudio,.nkAudio,.nabListen,.npListen,.hybridAudio,.nativeAudioMarker,.p31Audio,.mP33Audio,.listen';
 // The printed exercise id next to a listen marker comes only from real page
 // data: a data-task attribute on the marker, or the exercise-number element the
 // native renderers paint (.mNumber, .naTitle>b, .nkTitle>b) plus a same-row
