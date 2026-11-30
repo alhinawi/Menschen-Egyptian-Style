@@ -8,62 +8,86 @@
       {
         "sp": "Stimme 1",
         "de": "Mein Name ist Lothar Müller.",
-        "ar": "اسمي Lothar Müller."
+        "ar": "اسمي Lothar Müller.",
+        "start": 7.84,
+        "end": 9.18
       },
       {
         "sp": "Stimme 2",
         "de": "Wie bitte?",
-        "ar": "إيه؟ ممكن تعيد؟"
+        "ar": "إيه؟ ممكن تعيد؟",
+        "start": 10.52,
+        "end": 11.6
       },
       {
         "sp": "Stimme 1",
         "de": "Ich buchstabiere: LOTHAR MÜLLER",
-        "ar": "هقولك الحروف: LOTHAR MÜLLER"
+        "ar": "هقولك الحروف: LOTHAR MÜLLER",
+        "start": 12.56,
+        "end": 13.38
       },
       {
         "sp": "Stimme 1",
         "de": "Mein Name ist Lena Egger",
-        "ar": "اسمي Lena Egger"
+        "ar": "اسمي Lena Egger",
+        "start": 26.24,
+        "end": 30.1
       },
       {
         "sp": "Stimme 2",
         "de": "Wie bitte?",
-        "ar": "إيه؟ ممكن تعيد؟"
+        "ar": "إيه؟ ممكن تعيد؟",
+        "start": 30.1,
+        "end": 31.32
       },
       {
         "sp": "Stimme 1",
         "de": "Warten Sie, ich buchstabiere: LENA EGGER",
-        "ar": "استنى لحظة، هقولك الحروف: LENA EGGER"
+        "ar": "استنى لحظة، هقولك الحروف: LENA EGGER",
+        "start": 32.28,
+        "end": 33.82
       },
       {
         "sp": "Stimme 1",
         "de": "Mein Name ist Yvonne Schuster.",
-        "ar": "اسمي Yvonne Schuster."
+        "ar": "اسمي Yvonne Schuster.",
+        "start": 45.76,
+        "end": 49.82
       },
       {
         "sp": "Stimme 2",
         "de": "Wie bitte?",
-        "ar": "إيه؟ ممكن تعيد؟"
+        "ar": "إيه؟ ممكن تعيد؟",
+        "start": 49.82,
+        "end": 51.26
       },
       {
         "sp": "Stimme 1",
         "de": "Ich buchstabiere: YVONNE SCHUSTER",
-        "ar": "هقولك الحروف: YVONNE SCHUSTER"
+        "ar": "هقولك الحروف: YVONNE SCHUSTER",
+        "start": 52.16,
+        "end": 53.08
       },
       {
         "sp": "Stimme 1",
         "de": "Mein Name ist Sebastian Wimmer",
-        "ar": "اسمي Sebastian Wimmer"
+        "ar": "اسمي Sebastian Wimmer",
+        "start": 72.52,
+        "end": 75.1
       },
       {
         "sp": "Stimme 2",
         "de": "Wie bitte?",
-        "ar": "إيه؟ ممكن تعيد؟"
+        "ar": "إيه؟ ممكن تعيد؟",
+        "start": 75.62,
+        "end": 76.56
       },
       {
         "sp": "Stimme 1",
         "de": "Moment, ich buchstabiere: SEBASTIAN WIMMER",
-        "ar": "لحظة، هقولك الحروف: SEBASTIAN WIMMER"
+        "ar": "لحظة، هقولك الحروف: SEBASTIAN WIMMER",
+        "start": 77.62,
+        "end": 79.38
       }
     ]
   },
@@ -76,22 +100,30 @@
       {
         "sp": "Ramon",
         "de": "Guten Morgen, mein Name ist Barnuevo, Ramon Barnuevo.",
-        "ar": "صباح الخير، اسمي Barnuevo، Ramon Barnuevo."
+        "ar": "صباح الخير، اسمي Barnuevo، Ramon Barnuevo.",
+        "start": 7.18,
+        "end": 11.26
       },
       {
         "sp": "Maria",
         "de": "Guten Tag. Ich bin Maria Talipa. Woher kommen Sie, Herr Barnuevo?",
-        "ar": "يوم سعيد. أنا Maria Talipa. حضرتك منين يا أستاذ Barnuevo؟"
+        "ar": "يوم سعيد. أنا Maria Talipa. حضرتك منين يا أستاذ Barnuevo؟",
+        "start": 12.8,
+        "end": 18.22
       },
       {
         "sp": "Ramon",
         "de": "Ich komme aus Spanien. Und Sie?",
-        "ar": "أنا من إسبانيا. وحضرتك؟"
+        "ar": "أنا من إسبانيا. وحضرتك؟",
+        "start": 19.76,
+        "end": 21.84
       },
       {
         "sp": "Maria",
         "de": "Aus Österreich. …. Ah, da kommt mein Kollege. Das ist Herr Zubenko. Er kommt aus Russland.",
-        "ar": "من النمسا. … آه، زميلي جاي. ده أستاذ Zubenko. هو من روسيا."
+        "ar": "من النمسا. … آه، زميلي جاي. ده أستاذ Zubenko. هو من روسيا.",
+        "start": 22.68,
+        "end": 32.3
       }
     ]
   },
@@ -104,27 +136,37 @@
       {
         "sp": "Laura",
         "de": "Hallo Paul. Wie geht es dir?",
-        "ar": "أهلاً يا Paul. عامل إيه؟"
+        "ar": "أهلاً يا Paul. عامل إيه؟",
+        "start": 1.88,
+        "end": 4.8
       },
       {
         "sp": "Paul",
         "de": "Danke, sehr gut. Und dir, Laura?",
-        "ar": "الحمد لله، تمام جداً. وإنتي يا Laura؟"
+        "ar": "الحمد لله، تمام جداً. وإنتي يا Laura؟",
+        "start": 5.64,
+        "end": 7.7
       },
       {
         "sp": "Laura",
         "de": "Danke, es geht.",
-        "ar": "الحمد لله، ماشي الحال."
+        "ar": "الحمد لله، ماشي الحال.",
+        "start": 8.88,
+        "end": 10.28
       },
       {
         "sp": "Paul",
         "de": "Was ist denn los …",
-        "ar": "في إيه بقى …"
+        "ar": "في إيه بقى …",
+        "start": 10.84,
+        "end": 11.8
       },
       {
         "sp": "Laura",
         "de": "Ach, weißt du ...",
-        "ar": "آه، تعرف …"
+        "ar": "آه، تعرف …",
+        "start": 12.78,
+        "end": 13.88
       }
     ]
   },
@@ -137,27 +179,66 @@
       {
         "sp": "Lehrerin",
         "de": "Und wie heißen Sie bitte?",
-        "ar": "وحضرتك اسمك إيه لو سمحت؟"
+        "ar": "وحضرتك اسمك إيه لو سمحت؟",
+        "start": 2.96,
+        "end": 4.78
       },
       {
         "sp": "Aljoscha",
         "de": "Ich heiße Aljoscha.",
-        "ar": "اسمي Aljoscha."
+        "ar": "اسمي Aljoscha.",
+        "start": 5.6,
+        "end": 6.38
       },
       {
         "sp": "Lehrerin",
         "de": "Wie bitte?",
-        "ar": "نعم؟ ممكن تعيد؟"
+        "ar": "نعم؟ ممكن تعيد؟",
+        "start": 7.38,
+        "end": 7.86
       },
       {
         "sp": "Aljoscha",
         "de": "Aljoscha. Ich buchstabiere: A L J O S C H A.",
-        "ar": "Aljoscha. هقولك الحروف: A L J O S C H A."
+        "ar": "Aljoscha. هقولك الحروف: A L J O S C H A.",
+        "start": 10.46,
+        "end": 18.22
       },
       {
         "sp": "Lehrerin",
         "de": "Ach ja, Aljoscha. Und woher kommen Sie, Herr Aljoscha?",
-        "ar": "آه أيوه، Aljoscha. وحضرتك منين يا أستاذ Aljoscha؟"
+        "ar": "آه أيوه، Aljoscha. وحضرتك منين يا أستاذ Aljoscha؟",
+        "start": 20.6,
+        "end": 28.22
+      }
+    ]
+  },
+  "assets/ab-cd1-track06.mp3": {
+    "cd": 1,
+    "track": 6,
+    "aufgabe": "1",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Stimme 1",
+        "de": "Wie heißt du?",
+        "ar": "اسمك إيه؟",
+        "start": 5.08,
+        "end": 6.38
+      },
+      {
+        "sp": "Stimme 2",
+        "de": "Ich heiße Paco. Und wer bist du?",
+        "ar": "اسمي Paco. وإنتي مين؟",
+        "start": 7.42,
+        "end": 10.12
+      },
+      {
+        "sp": "Stimme 1",
+        "de": "Ich bin Nicole.",
+        "ar": "أنا Nicole.",
+        "start": 10.96,
+        "end": 11.76
       }
     ]
   },
@@ -170,22 +251,60 @@
       {
         "sp": "",
         "de": "Die Nummer lautet: 030/52 79 91 63",
-        "ar": "الرقم هو: 030/52 79 91 63"
+        "ar": "الرقم هو: 030/52 79 91 63",
+        "start": 7.68,
+        "end": 18.46
       },
       {
         "sp": "",
         "de": "Meine Nummer ist: 0171/ 85 67 03 25",
-        "ar": "رقمي هو: 0171/ 85 67 03 25"
+        "ar": "رقمي هو: 0171/ 85 67 03 25",
+        "start": 21.92,
+        "end": 32.6
       },
       {
         "sp": "",
         "de": "Die Telefonnummer ist: 06391/ 32 44 57",
-        "ar": "رقم التليفون هو: 06391/ 32 44 57"
+        "ar": "رقم التليفون هو: 06391/ 32 44 57",
+        "start": 35.86,
+        "end": 46.54
       },
       {
         "sp": "",
         "de": "Die Telefonnummer lautet: 08233/ 52 36 59",
-        "ar": "رقم التليفون هو: 08233/ 52 36 59"
+        "ar": "رقم التليفون هو: 08233/ 52 36 59",
+        "start": 48.86,
+        "end": 51.88
+      }
+    ]
+  },
+  "assets/ab-cd1-track09.mp3": {
+    "cd": 1,
+    "track": 9,
+    "aufgabe": "1",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "",
+        "de": "Student – Journalist – Ingenieur – Schauspieler – Arzt – Lehrer – Verkäufer – Kellner – Friseur – Schüler – Krankenschwester",
+        "ar": "طالب – صحفي – مهندس – ممثل – دكتور – مدرس – بائع – جرسون – كوافير – تلميذ – ممرضة",
+        "start": 5.7,
+        "end": 32.54
+      }
+    ]
+  },
+  "assets/ab-cd1-track10.mp3": {
+    "cd": 1,
+    "track": 10,
+    "aufgabe": "3",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "",
+        "de": "Student – Journalist – Ingenieur – Schauspieler – Arzt – Lehrer – Verkäufer – Kellner – Friseur – Schüler – Krankenschwester",
+        "ar": "طالب – صحفي – مهندس – ممثل – دكتور – مدرس – بائع – جرسون – كوافير – تلميذ – ممرضة",
+        "start": 2.5,
+        "end": 57.4
       }
     ]
   },
@@ -198,12 +317,16 @@
       {
         "sp": "",
         "de": "332 (dreihundertzweiunddreißig)",
-        "ar": "332"
+        "ar": "332",
+        "start": 10.02,
+        "end": 11.42
       },
       {
         "sp": "",
         "de": "17 000 (siebzehntausend)",
-        "ar": "17,000"
+        "ar": "17,000",
+        "start": 15.16,
+        "end": 17.28
       },
       {
         "sp": "",
@@ -218,12 +341,16 @@
       {
         "sp": "",
         "de": "64 200 (vierundsechzigtausendzweihundert)",
-        "ar": "64,200"
+        "ar": "64,200",
+        "start": 32.76,
+        "end": 35.2
       },
       {
         "sp": "",
         "de": "1 000 000 (eine Million)",
-        "ar": "1,000,000 (مليون)"
+        "ar": "1,000,000 (مليون)",
+        "start": 37.54,
+        "end": 41.54
       }
     ]
   },
@@ -236,17 +363,23 @@
       {
         "sp": "",
         "de": "332 (dreihundertzweiunddreißig)",
-        "ar": "332"
+        "ar": "332",
+        "start": 5.44,
+        "end": 6.84
       },
       {
         "sp": "",
         "de": "17 000 (siebzehntausend)",
-        "ar": "17,000"
+        "ar": "17,000",
+        "start": 14.6,
+        "end": 16.72
       },
       {
         "sp": "",
         "de": "355 000 (dreihundertfünfundfünfzigtausend)",
-        "ar": "355,000"
+        "ar": "355,000",
+        "start": 24.78,
+        "end": 26.7
       },
       {
         "sp": "",
@@ -256,12 +389,16 @@
       {
         "sp": "",
         "de": "64 200 (vierundsechzigtausendzweihundert)",
-        "ar": "64,200"
+        "ar": "64,200",
+        "start": 43.76,
+        "end": 47.76
       },
       {
         "sp": "",
         "de": "1 000 000 (eine Million)",
-        "ar": "1,000,000 (مليون)"
+        "ar": "1,000,000 (مليون)",
+        "start": 56.7,
+        "end": 57.84
       }
     ]
   },
@@ -274,7 +411,9 @@
       {
         "sp": "Durchsage",
         "de": "Liebe Kunden, wir haben heute ein Sonderangebot für Sie: Designer-Lampen für 89 Euro, hier bei uns in der Lampenabteilung …",
-        "ar": "عملاءنا الأعزاء، النهارده عندنا عرض خاص ليكم: لمبات ديزاين بـ 89 يورو، هنا عندنا في قسم اللمبات …"
+        "ar": "عملاءنا الأعزاء، النهارده عندنا عرض خاص ليكم: لمبات ديزاين بـ 89 يورو، هنا عندنا في قسم اللمبات …",
+        "start": 5.06,
+        "end": 17.08
       }
     ]
   },
@@ -287,37 +426,51 @@
       {
         "sp": "Kundin",
         "de": "Entschuldigung, bitte, was kostet die Couch?",
-        "ar": "لو سمحت، الكنبة دي بكام؟"
+        "ar": "لو سمحت، الكنبة دي بكام؟",
+        "start": 0.48,
+        "end": 7.44
       },
       {
         "sp": "Verkäufer",
         "de": "Welche?",
-        "ar": "أنهي واحدة؟"
+        "ar": "أنهي واحدة؟",
+        "start": 8.88,
+        "end": 9.48
       },
       {
         "sp": "Kundin",
         "de": "Die da.",
-        "ar": "اللي هناك دي."
+        "ar": "اللي هناك دي.",
+        "start": 10.06,
+        "end": 10.72
       },
       {
         "sp": "Verkäufer",
         "de": "Ah, die – die kostet 495 Euro.",
-        "ar": "آه، دي، دي بـ 495 يورو."
+        "ar": "آه، دي، دي بـ 495 يورو.",
+        "start": 11.86,
+        "end": 17.54
       },
       {
         "sp": "Kundin",
         "de": "Vielen Dank.",
-        "ar": "شكراً جزيلاً."
+        "ar": "شكراً جزيلاً.",
+        "start": 18.42,
+        "end": 19.52
       },
       {
         "sp": "Verkäufer",
         "de": "Wenn Sie Hilfe brauchen, ich bin gleich wieder da ...",
-        "ar": "لو حضرتك محتاجة مساعدة، أنا راجع على طول …"
+        "ar": "لو حضرتك محتاجة مساعدة، أنا راجع على طول …",
+        "start": 20.32,
+        "end": 23.14
       },
       {
         "sp": "Kunde",
         "de": "Hallo, können Sie mir helfen?",
-        "ar": "ألو، ممكن حضرتك تساعدني؟"
+        "ar": "ألو، ممكن حضرتك تساعدني؟",
+        "start": 23.6,
+        "end": 25.6
       }
     ]
   },
@@ -330,22 +483,30 @@
       {
         "sp": "Kunde",
         "de": "Hier, bitte ...",
-        "ar": "اتفضل …"
+        "ar": "اتفضل …",
+        "start": 1.98,
+        "end": 3.58
       },
       {
         "sp": "Kassiererin",
         "de": "Danke, ein Tisch und vier Stühle, ist das richtig?",
-        "ar": "شكراً، ترابيزة وأربع كراسي، صح كده؟"
+        "ar": "شكراً، ترابيزة وأربع كراسي، صح كده؟",
+        "start": 4.68,
+        "end": 8.7
       },
       {
         "sp": "Kunde",
         "de": "Ja.",
-        "ar": "أيوه."
+        "ar": "أيوه.",
+        "start": 9.64,
+        "end": 9.92
       },
       {
         "sp": "Kassiererin",
         "de": "Das sind dann 749 Euro …",
-        "ar": "يبقى الحساب 749 يورو …"
+        "ar": "يبقى الحساب 749 يورو …",
+        "start": 10.9,
+        "end": 15.22
       }
     ]
   },
@@ -358,27 +519,37 @@
       {
         "sp": "Kind",
         "de": "Mama, schau mal der Teppich. Da sind Autos drauf, den will ich haben...",
-        "ar": "ماما، بصي السجادة دي. عليها عربيات، أنا عايزها …"
+        "ar": "ماما، بصي السجادة دي. عليها عربيات، أنا عايزها …",
+        "start": 2.74,
+        "end": 8.54
       },
       {
         "sp": "Mutter",
         "de": "Was kostet er denn?",
-        "ar": "طيب بكام؟"
+        "ar": "طيب بكام؟",
+        "start": 9.78,
+        "end": 10.96
       },
       {
         "sp": "Kind",
         "de": "Und? ... Mama?",
-        "ar": "وبعدين؟ … ماما؟"
+        "ar": "وبعدين؟ … ماما؟",
+        "start": 13.52,
+        "end": 15.18
       },
       {
         "sp": "Mutter",
         "de": "Was? 57,99 Euro? Nein, das ist wirklich zu teuer …",
-        "ar": "إيه؟ 57.99 يورو؟ لأ، ده غالي بجد …"
+        "ar": "إيه؟ 57.99 يورو؟ لأ، ده غالي بجد …",
+        "start": 15.96,
+        "end": 23.2
       },
       {
         "sp": "Kind",
         "de": "Mama, aber …",
-        "ar": "ماما، بس …"
+        "ar": "ماما، بس …",
+        "start": 23.78,
+        "end": 25.17
       }
     ]
   },
@@ -391,7 +562,9 @@
       {
         "sp": "",
         "de": "neunundneunzig Cent (0,99 €)",
-        "ar": "99 سنت (0.99 €)"
+        "ar": "99 سنت (0.99 €)",
+        "start": 4.58,
+        "end": 17.68
       },
       {
         "sp": "",
@@ -420,6 +593,226 @@
       }
     ]
   },
+  "assets/ab-cd1-track21.mp3": {
+    "cd": 1,
+    "track": 21,
+    "aufgabe": "1",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "",
+        "de": "aber – Lampe – lang – Italien – praktisch",
+        "ar": "لكن – لمبة – طويل – إيطاليا – عملي",
+        "start": 7.2,
+        "end": 29.8
+      },
+      {
+        "sp": "",
+        "de": "Bett – schwer – sehr – Sessel – schlecht",
+        "ar": "سرير – تقيل – جداً – كرسي مريح – وحش",
+        "start": 36.02,
+        "end": 58.22
+      },
+      {
+        "sp": "",
+        "de": "wie – viel – Tisch – billig – nicht",
+        "ar": "إزاي – كتير – ترابيزة – رخيص – مش",
+        "start": 63.52,
+        "end": 85.94
+      },
+      {
+        "sp": "",
+        "de": "Sofa – groß – kosten – Sonderangebot",
+        "ar": "كنبة – كبير – يكلّف – عرض خاص",
+        "start": 92.66,
+        "end": 110.38
+      },
+      {
+        "sp": "",
+        "de": "Stuhl – kurz – zu – gut – hundert",
+        "ar": "كرسي – قصير – أوي – كويس – مية",
+        "start": 116.8,
+        "end": 138.94
+      }
+    ]
+  },
+  "assets/ab-cd1-track22.mp3": {
+    "cd": 1,
+    "track": 22,
+    "aufgabe": "3",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "",
+        "de": "Aber die Lampe aus Italien ist praktisch.",
+        "ar": "بس اللمبة الإيطالي دي عملية.",
+        "start": 4.12,
+        "end": 8.1
+      },
+      {
+        "sp": "",
+        "de": "Das Bett ist sehr schwer.",
+        "ar": "السرير تقيل جداً.",
+        "start": 17.56,
+        "end": 20.1
+      },
+      {
+        "sp": "",
+        "de": "Wie viel? Der Tisch ist nicht billig.",
+        "ar": "بكام؟ الترابيزة مش رخيصة.",
+        "start": 28.47,
+        "end": 32.52
+      },
+      {
+        "sp": "",
+        "de": "Oh! So groß! Das Sofa ist im Sonderangebot.",
+        "ar": "أوه! كبيرة أوي! الكنبة عليها عرض خاص.",
+        "start": 43.62,
+        "end": 48.76
+      },
+      {
+        "sp": "",
+        "de": "Der Stuhl ist gut. Nur hundert Euro.",
+        "ar": "الكرسي كويس. مية يورو بس.",
+        "start": 59.53,
+        "end": 63.72
+      }
+    ]
+  },
+  "assets/ab-cd1-track23.mp3": {
+    "cd": 1,
+    "track": 23,
+    "aufgabe": "1",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Stimme 1",
+        "de": "Was ist das?",
+        "ar": "ده إيه؟",
+        "start": 9.35,
+        "end": 10.58
+      },
+      {
+        "sp": "Stimme 2",
+        "de": "Das ist eine Kette.",
+        "ar": "دي سلسلة.",
+        "start": 11.48,
+        "end": 13.16
+      },
+      {
+        "sp": "Stimme 1",
+        "de": "Wie schreibt man das?",
+        "ar": "بتتكتب إزاي؟",
+        "start": 14.22,
+        "end": 16.24
+      },
+      {
+        "sp": "Stimme 2",
+        "de": "Mit zwei Te.",
+        "ar": "بحرفين T."
+      },
+      {
+        "sp": "Stimme 1",
+        "de": "Und was ist das? Ist das eine Kette?",
+        "ar": "وده إيه؟ ده سلسلة؟",
+        "start": 22.33,
+        "end": 25.9
+      },
+      {
+        "sp": "Stimme 2",
+        "de": "Nein. Das ist keine Kette, das ist ein Ring.",
+        "ar": "لأ. ده مش سلسلة، ده خاتم.",
+        "start": 26.9,
+        "end": 31.16
+      }
+    ]
+  },
+  "assets/ab-cd1-track24.mp3": {
+    "cd": 1,
+    "track": 24,
+    "aufgabe": "2",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "",
+        "de": "Wie heißt das auf Deutsch?",
+        "ar": "اسمه إيه بالألماني؟",
+        "start": 3.88,
+        "end": 6.1
+      },
+      {
+        "sp": "",
+        "de": "Das ist eine Uhr.",
+        "ar": "دي ساعة.",
+        "start": 9.58,
+        "end": 11.24
+      },
+      {
+        "sp": "",
+        "de": "Sie ist aus Plastik.",
+        "ar": "هي من البلاستيك.",
+        "start": 14.68,
+        "end": 16.72
+      },
+      {
+        "sp": "",
+        "de": "Ist das eine Seife?",
+        "ar": "ده صابون؟",
+        "start": 18.84,
+        "end": 21.64
+      },
+      {
+        "sp": "",
+        "de": "Das ist keine Seife, das ist eine Brille.",
+        "ar": "ده مش صابون، ده نضارة.",
+        "start": 24.96,
+        "end": 28.64
+      }
+    ]
+  },
+  "assets/ab-cd1-track25.mp3": {
+    "cd": 1,
+    "track": 25,
+    "aufgabe": "2",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "",
+        "de": "Wie heißt das auf Deutsch?",
+        "ar": "اسمه إيه بالألماني؟",
+        "start": 3.89,
+        "end": 6.06
+      },
+      {
+        "sp": "",
+        "de": "Das ist eine Uhr.",
+        "ar": "دي ساعة.",
+        "start": 14.53,
+        "end": 16.08
+      },
+      {
+        "sp": "",
+        "de": "Sie ist aus Plastik.",
+        "ar": "هي من البلاستيك.",
+        "start": 22.3,
+        "end": 26.14
+      },
+      {
+        "sp": "",
+        "de": "Ist das eine Seife?",
+        "ar": "ده صابون؟",
+        "start": 33.44,
+        "end": 34.96
+      },
+      {
+        "sp": "",
+        "de": "Das ist keine Seife, das ist eine Brille.",
+        "ar": "ده مش صابون، ده نضارة.",
+        "start": 42.84,
+        "end": 46.4
+      }
+    ]
+  },
   "assets/ab-cd1-track26.mp3": {
     "cd": 1,
     "track": 26,
@@ -429,17 +822,23 @@
       {
         "sp": "Frau Lenz",
         "de": "Guten Morgen, Herr Winter.",
-        "ar": "صباح الخير يا أستاذ Winter."
+        "ar": "صباح الخير يا أستاذ Winter.",
+        "start": 17.22,
+        "end": 19.26
       },
       {
         "sp": "Herr Winter",
         "de": "Guten Tag Frau Lenz, entschuldigen Sie bitte, aber ich finde die Rechnung von der Firma HOCH nicht. Ist sie vielleicht hier in Ihrem Büro?",
-        "ar": "يوم سعيد يا مدام Lenz، معلش، بس أنا مش لاقي فاتورة شركة HOCH. يمكن تكون هنا في مكتب حضرتك؟"
+        "ar": "يوم سعيد يا مدام Lenz، معلش، بس أنا مش لاقي فاتورة شركة HOCH. يمكن تكون هنا في مكتب حضرتك؟",
+        "start": 20.52,
+        "end": 30.04
       },
       {
         "sp": "Frau Lenz",
         "de": "Nein, ich glaube nicht. … ach Herr Winter, wo Sie schon da sind… Ich habe da eine Frage ...",
-        "ar": "لأ، مش فاكرة. … آه يا أستاذ Winter، طالما حضرتك هنا … عندي سؤال …"
+        "ar": "لأ، مش فاكرة. … آه يا أستاذ Winter، طالما حضرتك هنا … عندي سؤال …",
+        "start": 30.8,
+        "end": 37.62
       }
     ]
   },
@@ -452,32 +851,44 @@
       {
         "sp": "Gabi",
         "de": "Firma Walser und Co., Leitmann, guten Tag.",
-        "ar": "شركة Walser وشركاه، Leitmann، يوم سعيد."
+        "ar": "شركة Walser وشركاه، Leitmann، يوم سعيد.",
+        "start": 9.52,
+        "end": 12.92
       },
       {
         "sp": "Sabine",
         "de": "Hallo Gabi, Sabine hier, bist du noch im Büro? Es ist doch schon 18 Uhr?",
-        "ar": "أهلاً يا Gabi، أنا Sabine، لسه في المكتب؟ الساعة بقت 6 خلاص!"
+        "ar": "أهلاً يا Gabi، أنا Sabine، لسه في المكتب؟ الساعة بقت 6 خلاص!",
+        "start": 13.52,
+        "end": 19.62
       },
       {
         "sp": "Gabi",
         "de": "Ja, ich schreibe noch E-Mails. Wie geht’s dir denn? Was machst du?",
-        "ar": "أيوه، بكتب إيميلات لسه. إنتي عاملة إيه؟ بتعملي إيه؟"
+        "ar": "أيوه، بكتب إيميلات لسه. إنتي عاملة إيه؟ بتعملي إيه؟",
+        "start": 20.48,
+        "end": 25.48
       },
       {
         "sp": "Sabine",
         "de": "Ach, ich gehe jetzt ins Möbelhaus BILLER. Du weißt doch, ich brauche einen Teppich. Kommst du mit? Bitte!",
-        "ar": "آه، أنا رايحة دلوقتي محل الأثاث BILLER. إنتي عارفة، أنا محتاجة سجادة. تيجي معايا؟ لو سمحتي!"
+        "ar": "آه، أنا رايحة دلوقتي محل الأثاث BILLER. إنتي عارفة، أنا محتاجة سجادة. تيجي معايا؟ لو سمحتي!",
+        "start": 26.22,
+        "end": 34.38
       },
       {
         "sp": "Gabi",
         "de": "Nein, Sabine, tut mir leid, ich habe noch so viel Arbeit.",
-        "ar": "لأ يا Sabine، آسفة، عندي شغل كتير لسه."
+        "ar": "لأ يا Sabine، آسفة، عندي شغل كتير لسه.",
+        "start": 35.46,
+        "end": 39.34
       },
       {
         "sp": "Sabine",
         "de": "Ach, schade. Dann gehe ich jetzt allein. Tschüs Gabi und …. arbeite nicht so viel!",
-        "ar": "يا خسارة. يبقى هروح لوحدي. باي يا Gabi و … ما تشتغليش كتير!"
+        "ar": "يا خسارة. يبقى هروح لوحدي. باي يا Gabi و … ما تشتغليش كتير!",
+        "start": 40.4,
+        "end": 47.92
       }
     ]
   },
@@ -490,37 +901,143 @@
       {
         "sp": "Peter",
         "de": "Hey Susi, wie geht’s dir?",
-        "ar": "إزيك يا Susi، عاملة إيه؟"
+        "ar": "إزيك يا Susi، عاملة إيه؟",
+        "start": 3.86,
+        "end": 6.34
       },
       {
         "sp": "Susi",
         "de": "Hallo Peter, danke gut, und dir?",
-        "ar": "أهلاً يا Peter، تمام الحمد لله، وإنت؟"
+        "ar": "أهلاً يا Peter، تمام الحمد لله، وإنت؟",
+        "start": 7.28,
+        "end": 10.52
       },
       {
         "sp": "Peter",
         "de": "Sehr gut. Susi … das ist meine Freundin Clara.",
-        "ar": "تمام جداً. Susi … دي صاحبتي Clara."
+        "ar": "تمام جداً. Susi … دي صاحبتي Clara.",
+        "start": 11.2,
+        "end": 14.6
       },
       {
         "sp": "Susi",
         "de": "Hallo Clara. Ich bin Susi. Und was studierst du denn?",
-        "ar": "أهلاً يا Clara. أنا Susi. وإنتي بتدرسي إيه؟"
+        "ar": "أهلاً يا Clara. أنا Susi. وإنتي بتدرسي إيه؟",
+        "start": 15.5,
+        "end": 20.0
       },
       {
         "sp": "Clara",
         "de": "Ich studiere nicht, ich arbeite als Sekretärin hier an der Universität.",
-        "ar": "أنا مش بدرس، أنا بشتغل سكرتيرة هنا في الجامعة."
+        "ar": "أنا مش بدرس، أنا بشتغل سكرتيرة هنا في الجامعة.",
+        "start": 20.52,
+        "end": 25.96
       },
       {
         "sp": "Peter",
         "de": "Wir gehen noch einen Kaffee trinken, kommst du auch mit?",
-        "ar": "هنروح نشرب قهوة، تيجي معانا؟"
+        "ar": "هنروح نشرب قهوة، تيجي معانا؟",
+        "start": 26.5,
+        "end": 29.62
       },
       {
         "sp": "Susi",
         "de": "Oh ja gern. Ich habe aber leider nicht viel Zeit …",
-        "ar": "أيوه بكل سرور. بس للأسف معييش وقت كتير …"
+        "ar": "أيوه بكل سرور. بس للأسف معييش وقت كتير …",
+        "start": 30.36,
+        "end": 33.92
+      }
+    ]
+  },
+  "assets/ab-cd1-track30.mp3": {
+    "cd": 1,
+    "track": 30,
+    "aufgabe": "2",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "",
+        "de": "Grüße – Schlüssel – Stühle – fünf – grün – tschüs – Büro",
+        "ar": "تحيات – مفتاح – كراسي – خمسة – أخضر – باي – مكتب",
+        "start": 2.64,
+        "end": 21.26
+      }
+    ]
+  },
+  "assets/ab-cd1-track31.mp3": {
+    "cd": 1,
+    "track": 31,
+    "aufgabe": "2",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "",
+        "de": "Grüße – Schlüssel – Stühle – fünf – grün – tschüs – Büro",
+        "ar": "تحيات – مفتاح – كراسي – خمسة – أخضر – باي – مكتب",
+        "start": 8.44,
+        "end": 38.18
+      }
+    ]
+  },
+  "assets/ab-cd1-track32.mp3": {
+    "cd": 1,
+    "track": 32,
+    "aufgabe": "3",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "",
+        "de": "Termine",
+        "ar": "مواعيد",
+        "start": 2.36,
+        "end": 3.32
+      },
+      {
+        "sp": "",
+        "de": "Um vier Uhr im Büro.",
+        "ar": "الساعة 4 في المكتب.",
+        "start": 5.15,
+        "end": 7.46
+      },
+      {
+        "sp": "",
+        "de": "Nicht um fünf?",
+        "ar": "مش الساعة 5؟",
+        "start": 10.59,
+        "end": 11.44
+      },
+      {
+        "sp": "",
+        "de": "Nein, um sieben.",
+        "ar": "لأ، الساعة 7.",
+        "start": 14.63,
+        "end": 15.78
+      },
+      {
+        "sp": "",
+        "de": "E-Mail",
+        "ar": "إيميل"
+      },
+      {
+        "sp": "",
+        "de": "Viele Grüße und tschüs!",
+        "ar": "تحياتي وباي!",
+        "start": 22.25,
+        "end": 23.8
+      },
+      {
+        "sp": "",
+        "de": "Sonderangebot",
+        "ar": "عرض خاص",
+        "start": 27.76,
+        "end": 29.16
+      },
+      {
+        "sp": "",
+        "de": "Fünf Stühle, grün und günstig, für Sie zum Sonderpreis!",
+        "ar": "خمس كراسي، خضرا ورخيصة، ليكم بسعر خاص!",
+        "start": 31.72,
+        "end": 41.1
       }
     ]
   },
@@ -533,27 +1050,208 @@
       {
         "sp": "",
         "de": "890 777 (achthundertneunzigtausendsiebenhundertsiebenundsiebzig)",
-        "ar": "890,777"
+        "ar": "890,777",
+        "start": 8.68,
+        "end": 11.48
       },
       {
         "sp": "",
         "de": "68 678 (achtundsechzigtausendsechshundertachtundsiebzig)",
-        "ar": "68,678"
+        "ar": "68,678",
+        "start": 19.32,
+        "end": 22.12
       },
       {
         "sp": "",
         "de": "4 567 (viertausendfünfhundertsiebenundsechzig)",
-        "ar": "4,567"
+        "ar": "4,567",
+        "start": 22.12,
+        "end": 24.98
       },
       {
         "sp": "",
         "de": "120 712 (einhundertzwanzigtausendsiebenhundertzwölf)",
-        "ar": "120,712"
+        "ar": "120,712",
+        "start": 29.36,
+        "end": 32.3
       },
       {
         "sp": "",
         "de": "333 910 (dreihundertdreiunddreißigtausendneunhundertzehn)",
-        "ar": "333,910"
+        "ar": "333,910",
+        "start": 36.7,
+        "end": 39.5
+      }
+    ]
+  },
+  "assets/ab-cd1-track34.mp3": {
+    "cd": 1,
+    "track": 34,
+    "aufgabe": "1",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "",
+        "de": "Spielen",
+        "ar": "يلعب",
+        "start": 7.4,
+        "end": 8.26
+      },
+      {
+        "sp": "",
+        "de": "Schach spielen",
+        "ar": "يلعب شطرنج",
+        "start": 13.5,
+        "end": 14.8
+      },
+      {
+        "sp": "",
+        "de": "Ich kann Schach spielen.",
+        "ar": "أنا بعرف ألعب شطرنج.",
+        "start": 19.64,
+        "end": 21.66
+      },
+      {
+        "sp": "",
+        "de": "Ich kann gut Schach spielen.",
+        "ar": "أنا بعرف ألعب شطرنج كويس.",
+        "start": 27.0,
+        "end": 29.62
+      },
+      {
+        "sp": "",
+        "de": "Ich kann sehr gut Schach spielen.",
+        "ar": "أنا بعرف ألعب شطرنج كويس جداً.",
+        "start": 34.5,
+        "end": 38.06
+      }
+    ]
+  },
+  "assets/ab-cd1-track35.mp3": {
+    "cd": 1,
+    "track": 35,
+    "aufgabe": "3",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Stimme 1",
+        "de": "Was machst du in der Freizeit?",
+        "ar": "بتعمل إيه في وقت فراغك؟",
+        "start": 4.2,
+        "end": 5.6
+      },
+      {
+        "sp": "Stimme 2",
+        "de": "Ich höre gern Musik.",
+        "ar": "بحب أسمع موسيقى.",
+        "start": 6.14,
+        "end": 7.32
+      },
+      {
+        "sp": "Stimme 1",
+        "de": "Hörst du gern Musik?",
+        "ar": "بتحب تسمع موسيقى؟",
+        "start": 11.3,
+        "end": 12.5
+      },
+      {
+        "sp": "Stimme 2",
+        "de": "Oh ja. Ich liebe Musik.",
+        "ar": "أوه أيوه. بموت في الموسيقى.",
+        "start": 14.38,
+        "end": 15.52
+      },
+      {
+        "sp": "Stimme 1",
+        "de": "Singst du gern?",
+        "ar": "بتحب تغني؟",
+        "start": 19.98,
+        "end": 20.32
+      },
+      {
+        "sp": "Stimme 2",
+        "de": "Oh ja. Singen macht Spaß!",
+        "ar": "أوه أيوه. الغنا ممتع!",
+        "start": 22.42,
+        "end": 23.28
+      },
+      {
+        "sp": "Stimme 1",
+        "de": "Und kannst du auch singen?",
+        "ar": "وتعرف تغني كمان؟",
+        "start": 24.4,
+        "end": 26.0
+      },
+      {
+        "sp": "Stimme 2",
+        "de": "Natürlich kann ich singen! Hör zu: …",
+        "ar": "طبعاً أعرف أغني! اسمع: …",
+        "start": 26.0,
+        "end": 28.92
+      }
+    ]
+  },
+  "assets/ab-cd1-track36.mp3": {
+    "cd": 1,
+    "track": 36,
+    "aufgabe": "3",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Stimme 1",
+        "de": "Was machst du in der Freizeit?",
+        "ar": "بتعمل إيه في وقت فراغك؟",
+        "start": 3.72,
+        "end": 5.58
+      },
+      {
+        "sp": "Stimme 2",
+        "de": "Ich höre gern Musik.",
+        "ar": "بحب أسمع موسيقى.",
+        "start": 11.4,
+        "end": 12.74
+      },
+      {
+        "sp": "Stimme 1",
+        "de": "Hörst du gern Musik?",
+        "ar": "بتحب تسمع موسيقى؟",
+        "start": 21.18,
+        "end": 22.82
+      },
+      {
+        "sp": "Stimme 2",
+        "de": "Oh ja. Ich liebe Musik.",
+        "ar": "أوه أيوه. بموت في الموسيقى.",
+        "start": 30.1,
+        "end": 31.54
+      },
+      {
+        "sp": "Stimme 1",
+        "de": "Singst du gern?",
+        "ar": "بتحب تغني؟",
+        "start": 40.54,
+        "end": 40.88
+      },
+      {
+        "sp": "Stimme 2",
+        "de": "Oh ja. Singen macht Spaß!",
+        "ar": "أوه أيوه. الغنا ممتع!",
+        "start": 47.24,
+        "end": 48.1
+      },
+      {
+        "sp": "Stimme 1",
+        "de": "Und kannst du auch singen?",
+        "ar": "وتعرف تغني كمان؟",
+        "start": 54.62,
+        "end": 56.68
+      },
+      {
+        "sp": "Stimme 2",
+        "de": "Natürlich kann ich singen! Hör zu: …",
+        "ar": "طبعاً أعرف أغني! اسمع: …",
+        "start": 61.98,
+        "end": 64.3
       }
     ]
   },
@@ -566,77 +1264,326 @@
       {
         "sp": "Susanna",
         "de": "Hi Lukas! Was machst du denn hier? Was für eine Überraschung!",
-        "ar": "هاي يا Lukas! بتعمل إيه هنا؟ يا لها من مفاجأة!"
+        "ar": "هاي يا Lukas! بتعمل إيه هنا؟ يا لها من مفاجأة!",
+        "start": 11.04,
+        "end": 16.34
       },
       {
         "sp": "Lukas",
         "de": "Hallo Susanna. Schön dich zu sehen. Wie geht‘s dir?",
-        "ar": "أهلاً يا Susanna. حلو إني شوفتك. عاملة إيه؟"
+        "ar": "أهلاً يا Susanna. حلو إني شوفتك. عاملة إيه؟",
+        "start": 17.06,
+        "end": 20.74
       },
       {
         "sp": "Susanna",
         "de": "Danke, gut.",
-        "ar": "الحمد لله، تمام."
+        "ar": "الحمد لله، تمام.",
+        "start": 21.58,
+        "end": 22.54
       },
       {
         "sp": "Lukas",
-        "de": "Das freut mich…. Du siehst gut aus!",
-        "ar": "ده يفرحني … شكلك حلو!"
+        "de": "Das freut mich … Du siehst gut aus!",
+        "ar": "ده يفرحني … شكلك حلو!",
+        "start": 23.24,
+        "end": 25.68
       },
       {
         "sp": "Susanna",
         "de": "Danke!",
-        "ar": "شكراً!"
+        "ar": "شكراً!",
+        "start": 26.56,
+        "end": 27.04
       },
       {
         "sp": "Lukas",
         "de": "Äh … Du, Susanna, ich habe da eine Idee. Du gehst doch gern ins Theater, oder?",
-        "ar": "إ … اسمعي يا Susanna، عندي فكرة. إنتي بتحبي تروحي المسرح، مش كده؟"
+        "ar": "إ … اسمعي يا Susanna، عندي فكرة. إنتي بتحبي تروحي المسرح، مش كده؟",
+        "start": 27.04,
+        "end": 35.86
       },
       {
         "sp": "Susanna",
         "de": "Ins Theater? Ja, warum?",
-        "ar": "المسرح؟ أيوه، ليه؟"
+        "ar": "المسرح؟ أيوه، ليه؟",
+        "start": 36.82,
+        "end": 39.12
       },
       {
         "sp": "Lukas",
         "de": "Ich hab nämlich zwei Karten fürs Stadttheater. Hast du Lust?",
-        "ar": "أصل معايا تذكرتين لمسرح المدينة. نفسك؟"
+        "ar": "أصل معايا تذكرتين لمسرح المدينة. نفسك؟",
+        "start": 40.26,
+        "end": 44.1
       },
       {
         "sp": "Susanna",
         "de": "Na klar. Wann denn?",
-        "ar": "طبعاً. إمتى؟"
+        "ar": "طبعاً. إمتى؟",
+        "start": 45.12,
+        "end": 45.66
       },
       {
         "sp": "Lukas",
         "de": "Am Samstag.",
-        "ar": "يوم السبت."
+        "ar": "يوم السبت.",
+        "start": 47.72,
+        "end": 48.46
       },
       {
         "sp": "Susanna",
         "de": "Samstag … hm … ja, ich glaube, da hab ich Zeit. Da gehe ich um vier ins Kino, aber am Abend … ja … das geht.",
-        "ar": "السبت … همم … أيوه، أظن عندي وقت. هروح السينما الساعة 4، بس بالليل … أيوه … ينفع."
+        "ar": "السبت … همم … أيوه، أظن عندي وقت. هروح السينما الساعة 4، بس بالليل … أيوه … ينفع.",
+        "start": 49.58,
+        "end": 60.36
       },
       {
         "sp": "Lukas",
         "de": "Super! Treffen wir uns um Viertel vor acht vor dem Stadttheater?",
-        "ar": "تمام! نتقابل الساعة 7:45 قدام مسرح المدينة؟"
+        "ar": "تمام! نتقابل الساعة 7:45 قدام مسرح المدينة؟",
+        "start": 61.06,
+        "end": 65.42
       },
       {
         "sp": "Susanna",
         "de": "Hm ja … Warum treffen wir uns nicht einfach um sieben in der Bar im Theater und trinken noch einen Kaffee? Was meinst du?",
-        "ar": "همم أيوه … ليه منتقابلش الساعة 7 في البار اللي في المسرح ونشرب قهوة؟ رأيك إيه؟"
+        "ar": "همم أيوه … ليه منتقابلش الساعة 7 في البار اللي في المسرح ونشرب قهوة؟ رأيك إيه؟",
+        "start": 69.14,
+        "end": 77.18
       },
       {
         "sp": "Lukas",
         "de": "Gute Idee. Das machen wir.",
-        "ar": "فكرة حلوة. نعمل كده."
+        "ar": "فكرة حلوة. نعمل كده.",
+        "start": 77.18,
+        "end": 79.68
       },
       {
         "sp": "Susanna",
         "de": "Gut … Also dann bis Samstag. Ich freu mich.",
-        "ar": "تمام … يبقى نتقابل السبت. أنا مبسوطة."
+        "ar": "تمام … يبقى نتقابل السبت. أنا مبسوطة.",
+        "start": 80.72,
+        "end": 84.52
+      }
+    ]
+  },
+  "assets/ab-cd1-track38.mp3": {
+    "cd": 1,
+    "track": 38,
+    "aufgabe": "1",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "",
+        "de": "Morgen – Abend – Essen – Viertel – sieben – Museum – gehen",
+        "ar": "صبح – مساء – أكل – ربع – سبعة – متحف – يروح",
+        "start": 5.02,
+        "end": 17.92
+      }
+    ]
+  },
+  "assets/ab-cd1-track39.mp3": {
+    "cd": 1,
+    "track": 39,
+    "aufgabe": "3",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Stimme 2",
+        "de": "Gehen wir morgen Abend essen?",
+        "ar": "نروح ناكل بكره بالليل؟",
+        "start": 3.7,
+        "end": 4.82
+      },
+      {
+        "sp": "Stimme 1",
+        "de": "Wann?",
+        "ar": "إمتى؟",
+        "start": 6.6,
+        "end": 7.12
+      },
+      {
+        "sp": "Stimme 2",
+        "de": "Um Viertel vor sieben.",
+        "ar": "الساعة 6:45.",
+        "start": 8.22,
+        "end": 9.16
+      },
+      {
+        "sp": "Stimme 1",
+        "de": "Gute Idee.",
+        "ar": "فكرة حلوة.",
+        "start": 10.26,
+        "end": 11.26
+      },
+      {
+        "sp": "Stimme 2",
+        "de": "Wie spät ist es?",
+        "ar": "الساعة كام؟",
+        "start": 15.68,
+        "end": 17.0
+      },
+      {
+        "sp": "Stimme 1",
+        "de": "Viertel vor zehn. Warum?",
+        "ar": "9:45. ليه؟",
+        "start": 17.9,
+        "end": 20.04
+      },
+      {
+        "sp": "Stimme 2",
+        "de": "Dann können wir ins Museum gehen. Um zehn!",
+        "ar": "يبقى نقدر نروح المتحف. الساعة 10!",
+        "start": 20.88,
+        "end": 23.6
+      },
+      {
+        "sp": "Stimme 1",
+        "de": "Ach nein. Keine Lust.",
+        "ar": "آه لأ. مش عايز.",
+        "start": 24.9,
+        "end": 27.24
+      }
+    ]
+  },
+  "assets/ab-cd1-track40.mp3": {
+    "cd": 1,
+    "track": 40,
+    "aufgabe": "3",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Stimme 2",
+        "de": "Gehen wir morgen Abend essen?",
+        "ar": "نروح ناكل بكره بالليل؟",
+        "start": 3.68,
+        "end": 4.68
+      },
+      {
+        "sp": "Stimme 1",
+        "de": "Wann?",
+        "ar": "إمتى؟",
+        "start": 11.49,
+        "end": 12.12
+      },
+      {
+        "sp": "Stimme 2",
+        "de": "Um Viertel vor sieben.",
+        "ar": "الساعة 6:45.",
+        "start": 15.83,
+        "end": 17.68
+      },
+      {
+        "sp": "Stimme 1",
+        "de": "Gute Idee.",
+        "ar": "فكرة حلوة.",
+        "start": 22.5,
+        "end": 23.64
+      },
+      {
+        "sp": "Stimme 2",
+        "de": "Wie spät ist es?",
+        "ar": "الساعة كام؟",
+        "start": 29.78,
+        "end": 31.66
+      },
+      {
+        "sp": "Stimme 1",
+        "de": "Viertel vor zehn. Warum?",
+        "ar": "9:45. ليه؟",
+        "start": 37.44,
+        "end": 39.92
+      },
+      {
+        "sp": "Stimme 2",
+        "de": "Dann können wir ins Museum gehen. Um zehn!",
+        "ar": "يبقى نقدر نروح المتحف. الساعة 10!",
+        "start": 45.86,
+        "end": 49.54
+      },
+      {
+        "sp": "Stimme 1",
+        "de": "Ach nein. Keine Lust.",
+        "ar": "آه لأ. مش عايز.",
+        "start": 56.64,
+        "end": 59.64
+      }
+    ]
+  },
+  "assets/ab-cd1-track41.mp3": {
+    "cd": 1,
+    "track": 41,
+    "aufgabe": "1",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "",
+        "de": "Kartoffel – Salat – Kartoffelsalat",
+        "ar": "بطاطس – سلطة – سلطة بطاطس",
+        "start": 8.52,
+        "end": 14.52
+      },
+      {
+        "sp": "",
+        "de": "Käse – Brötchen – Käsebrötchen",
+        "ar": "جبنة – عيش صغير – عيش صغير بالجبنة",
+        "start": 18.06,
+        "end": 24.08
+      },
+      {
+        "sp": "",
+        "de": "Zwiebel – Suppe – Zwiebelsuppe",
+        "ar": "بصل – شوربة – شوربة بصل"
+      },
+      {
+        "sp": "",
+        "de": "Obst – Kuchen – Obstkuchen",
+        "ar": "فاكهة – كيك – كيك فاكهة",
+        "start": 37.5,
+        "end": 43.5
+      },
+      {
+        "sp": "",
+        "de": "Zitrone – Eis – Zitroneneis",
+        "ar": "ليمون – آيس كريم – آيس كريم ليمون",
+        "start": 45.38,
+        "end": 50.04
+      }
+    ]
+  },
+  "assets/ab-cd1-track42.mp3": {
+    "cd": 1,
+    "track": 42,
+    "aufgabe": "1",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "",
+        "de": "Kartoffel – Salat – Kartoffelsalat",
+        "ar": "بطاطس – سلطة – سلطة بطاطس",
+        "start": 9.06,
+        "end": 11.6
+      },
+      {
+        "sp": "",
+        "de": "Käse – Brötchen – Käsebrötchen",
+        "ar": "جبنة – عيش صغير – عيش صغير بالجبنة"
+      },
+      {
+        "sp": "",
+        "de": "Zwiebel – Suppe – Zwiebelsuppe",
+        "ar": "بصل – شوربة – شوربة بصل"
+      },
+      {
+        "sp": "",
+        "de": "Obst – Kuchen – Obstkuchen",
+        "ar": "فاكهة – كيك – كيك فاكهة"
+      },
+      {
+        "sp": "",
+        "de": "Zitrone – Eis – Zitroneneis",
+        "ar": "ليمون – آيس كريم – آيس كريم ليمون"
       }
     ]
   },
@@ -649,62 +1596,86 @@
       {
         "sp": "Mike",
         "de": "Hallo Tom, hier ist Mike – du, ich bin schon in München.",
-        "ar": "أهلاً يا Tom، أنا Mike، أنا وصلت ميونخ خلاص."
+        "ar": "أهلاً يا Tom، أنا Mike، أنا وصلت ميونخ خلاص.",
+        "start": 8.78,
+        "end": 13.38
       },
       {
         "sp": "Tom",
         "de": "Was – jetzt schon? Es ist doch erst halb sieben!",
-        "ar": "إيه؟ دلوقتي؟ الساعة لسه 6:30 بس!"
+        "ar": "إيه؟ دلوقتي؟ الساعة لسه 6:30 بس!",
+        "start": 14.14,
+        "end": 18.3
       },
       {
         "sp": "Mike",
         "de": "Ja, ich weiß ... Sag mal, kannst du mich vielleicht abholen?",
-        "ar": "أيوه عارف … قولي، ممكن تيجي تاخدني؟"
+        "ar": "أيوه عارف … قولي، ممكن تيجي تاخدني؟",
+        "start": 19.16,
+        "end": 24.18
       },
       {
         "sp": "Tom",
         "de": "Das geht leider nicht, ich arbeite noch bis 20 Uhr. Aber du kannst auch ein Taxi nehmen. Ich wohne in der Daglfinger Straße 34. Meine Freundin ist zu Hause.",
-        "ar": "للأسف مينفعش، أنا بشتغل لحد 8 بالليل. بس ممكن تاخد تاكسي. أنا ساكن في Daglfinger Straße 34. صاحبتي في البيت."
+        "ar": "للأسف مينفعش، أنا بشتغل لحد 8 بالليل. بس ممكن تاخد تاكسي. أنا ساكن في Daglfinger Straße 34. صاحبتي في البيت.",
+        "start": 24.18,
+        "end": 36.96
       },
       {
         "sp": "Mike",
         "de": "Du, kein Problem, ich kann auch U-Bahn fahren. Ist das die U4?",
-        "ar": "مفيش مشكلة، أقدر أركب المترو كمان. هو ده خط U4؟"
+        "ar": "مفيش مشكلة، أقدر أركب المترو كمان. هو ده خط U4؟",
+        "start": 37.84,
+        "end": 42.5
       },
       {
         "sp": "Tom",
         "de": "Nein, da fährt nur die S-Bahn, die S8 zum Flughafen. Die Haltestelle heißt Dagfling.",
-        "ar": "لأ، هناك بيمشي القطار السريع بس، S8 للمطار. المحطة اسمها Dagfling."
+        "ar": "لأ، هناك بيمشي القطار السريع بس، S8 للمطار. المحطة اسمها Dagfling.",
+        "start": 43.72,
+        "end": 49.98
       },
       {
         "sp": "Mike",
         "de": "Und wie oft fährt die S-Bahn?",
-        "ar": "وكل قد إيه بيمشي القطار؟"
+        "ar": "وكل قد إيه بيمشي القطار؟",
+        "start": 51.72,
+        "end": 53.72
       },
       {
         "sp": "Tom",
         "de": "Ach – oft! Alle 20 Minuten. Bis Daglfing sind es nur 7 Minuten.",
-        "ar": "آه، كتير! كل 20 دقيقة. لحد Daglfing 7 دقايق بس."
+        "ar": "آه، كتير! كل 20 دقيقة. لحد Daglfing 7 دقايق بس.",
+        "start": 54.3,
+        "end": 60.08
       },
       {
         "sp": "Mike",
         "de": "Super, dann nehme ich die S-Bahn. Kann ich noch etwas zum Essen mitbringen? Wurst? Käse?",
-        "ar": "تمام، يبقى هاخد القطار. أجيب حاجة ناكلها؟ سجق؟ جبنة؟"
+        "ar": "تمام، يبقى هاخد القطار. أجيب حاجة ناكلها؟ سجق؟ جبنة؟",
+        "start": 60.92,
+        "end": 66.66
       },
       {
         "sp": "Tom",
         "de": "Wurst und Käse haben wir. Vielleicht etwas Brot? Aber ich kann auch einkaufen.",
-        "ar": "السجق والجبنة عندنا. يمكن شوية عيش؟ بس أقدر أشتري أنا كمان."
+        "ar": "السجق والجبنة عندنا. يمكن شوية عيش؟ بس أقدر أشتري أنا كمان.",
+        "start": 69.58,
+        "end": 74.8
       },
       {
         "sp": "Mike",
         "de": "Nein, nein. Ich kaufe ein. Ich hab ja Zeit. – Also dann, tschüs, bis später.",
-        "ar": "لأ لأ. أنا هشتري. معايا وقت. … يبقى سلام، أشوفك بعدين."
+        "ar": "لأ لأ. أنا هشتري. معايا وقت. … يبقى سلام، أشوفك بعدين.",
+        "start": 74.8,
+        "end": 81.64
       },
       {
         "sp": "Tom",
         "de": "Danke! Mach‘s gut und bis später.",
-        "ar": "شكراً! خلي بالك من نفسك وأشوفك بعدين."
+        "ar": "شكراً! خلي بالك من نفسك وأشوفك بعدين.",
+        "start": 82.08,
+        "end": 85.08
       }
     ]
   },
@@ -717,7 +1688,9 @@
       {
         "sp": "Durchsage",
         "de": "Guten Morgen meine Damen und Herren, der Flug Nummer 243 nach London-Gatwick ist nun zum Einsteigen bereit. Und noch eine Information für die Passagiere von Flug Nummer 134 nach Manchester: Ihr Abflug verspätet sich um 50 Minuten. Wir bitten Sie um Verständnis.",
-        "ar": "صباح الخير سيداتي سادتي، رحلة رقم 243 إلى لندن جاتويك جاهزة للصعود دلوقتي. ومعلومة كمان لركاب رحلة رقم 134 إلى مانشستر: إقلاعكم اتأخر 50 دقيقة. بنرجو تفهّمكم."
+        "ar": "صباح الخير سيداتي سادتي، رحلة رقم 243 إلى لندن جاتويك جاهزة للصعود دلوقتي. ومعلومة كمان لركاب رحلة رقم 134 إلى مانشستر: إقلاعكم اتأخر 50 دقيقة. بنرجو تفهّمكم.",
+        "start": 12.66,
+        "end": 36.2
       }
     ]
   },
@@ -743,7 +1716,240 @@
       {
         "sp": "Durchsage",
         "de": "Eine wichtige Durchsage für alle Reisenden nach Hamburg: Der Intercity Express 245 von Basel nach Hamburg, Abfahrt 13.27 Uhr, über Köln, Düsseldorf, Essen fährt heute ausnahmsweise von Gleis 11 ab. Ich wiederhole: der Intercity Express von Basel nach Hamburg fährt heute von Gleis 11. Der Intercity Express 756 aus Hamburg, Ankunft 13.30 Uhr, hat voraussichtlich 20 Minuten Verspätung. Ich wiederhole, der Intercity Express 756 aus Hamburg kommt heute erst um 13:50 Uhr an.",
-        "ar": "إعلان مهم لكل المسافرين إلى هامبورج: قطار Intercity Express 245 من بازل إلى هامبورج، الإقلاع 13:27، عن طريق كولن ودوسلدورف وإيسن، هيمشي النهارده استثنائي من رصيف 11. بكرر: القطار هيمشي من رصيف 11. وقطار Intercity Express 756 من هامبورج، وصوله 13:30، متوقع يتأخر 20 دقيقة. بكرر، القطار 756 من هامبورج هيوصل النهارده الساعة 13:50 بس."
+        "ar": "إعلان مهم لكل المسافرين إلى هامبورج: قطار Intercity Express 245 من بازل إلى هامبورج، الإقلاع 13:27، عن طريق كولن ودوسلدورف وإيسن، هيمشي النهارده استثنائي من رصيف 11. بكرر: القطار هيمشي من رصيف 11. وقطار Intercity Express 756 من هامبورج، وصوله 13:30، متوقع يتأخر 20 دقيقة. بكرر، القطار 756 من هامبورج هيوصل النهارده الساعة 13:50 بس.",
+        "start": 7.18,
+        "end": 62.6
+      }
+    ]
+  },
+  "assets/ab-cd1-track47.mp3": {
+    "cd": 1,
+    "track": 47,
+    "aufgabe": "1",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "",
+        "de": "fahren – abfahren",
+        "ar": "يسوق – يمشي (يغادر)",
+        "start": 5.8,
+        "end": 9.12
+      },
+      {
+        "sp": "",
+        "de": "kommen – ankommen",
+        "ar": "يجي – يوصل",
+        "start": 11.0,
+        "end": 14.16
+      },
+      {
+        "sp": "",
+        "de": "kaufen – einkaufen",
+        "ar": "يشتري – يتسوق",
+        "start": 15.62,
+        "end": 20.74
+      },
+      {
+        "sp": "",
+        "de": "sehen – fernsehen",
+        "ar": "يشوف – يتفرج على التليفزيون",
+        "start": 21.5,
+        "end": 25.26
+      },
+      {
+        "sp": "",
+        "de": "bringen – mitbringen",
+        "ar": "يجيب – يجيب معاه",
+        "start": 26.9,
+        "end": 30.04
+      }
+    ]
+  },
+  "assets/ab-cd1-track48.mp3": {
+    "cd": 1,
+    "track": 48,
+    "aufgabe": "1",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "",
+        "de": "fahren – abfahren",
+        "ar": "يسوق – يمشي (يغادر)",
+        "start": 5.96,
+        "end": 9.5
+      },
+      {
+        "sp": "",
+        "de": "kommen – ankommen",
+        "ar": "يجي – يوصل",
+        "start": 15.64,
+        "end": 22.06
+      },
+      {
+        "sp": "",
+        "de": "kaufen – einkaufen",
+        "ar": "يشتري – يتسوق",
+        "start": 25.16,
+        "end": 34.94
+      },
+      {
+        "sp": "",
+        "de": "sehen – fernsehen",
+        "ar": "يشوف – يتفرج على التليفزيون"
+      },
+      {
+        "sp": "",
+        "de": "bringen – mitbringen",
+        "ar": "يجيب – يجيب معاه",
+        "start": 46.06,
+        "end": 49.12
+      }
+    ]
+  },
+  "assets/ab-cd1-track49.mp3": {
+    "cd": 1,
+    "track": 49,
+    "aufgabe": "3",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "",
+        "de": "Ich nehme heut' den Zug.",
+        "ar": "أنا هاخد القطر النهارده.",
+        "start": 6.56,
+        "end": 8.64
+      },
+      {
+        "sp": "",
+        "de": "Einsteigen",
+        "ar": "اركب",
+        "start": 10.96,
+        "end": 12.28
+      },
+      {
+        "sp": "",
+        "de": "Aussteigen",
+        "ar": "انزل",
+        "start": 12.96,
+        "end": 14.28
+      },
+      {
+        "sp": "",
+        "de": "Umsteigen",
+        "ar": "غيّر",
+        "start": 15.02,
+        "end": 16.34
+      },
+      {
+        "sp": "",
+        "de": "Vorsicht an Gleis sieben!",
+        "ar": "حاسب عند رصيف 7!"
+      },
+      {
+        "sp": "",
+        "de": "Ich nehme heut' den Zug.",
+        "ar": "أنا هاخد القطر النهارده.",
+        "start": 23.08,
+        "end": 24.62
+      },
+      {
+        "sp": "",
+        "de": "Abfahren",
+        "ar": "يمشي",
+        "start": 26.84,
+        "end": 28.24
+      },
+      {
+        "sp": "",
+        "de": "Ankommen",
+        "ar": "يوصل",
+        "start": 28.9,
+        "end": 30.06
+      },
+      {
+        "sp": "",
+        "de": "Anrufen",
+        "ar": "يتصل",
+        "start": 31.08,
+        "end": 32.26
+      },
+      {
+        "sp": "",
+        "de": "Holst du mich bitte ab?",
+        "ar": "ممكن تيجي تاخدني؟",
+        "start": 33.0,
+        "end": 34.52
+      }
+    ]
+  },
+  "assets/ab-cd1-track50.mp3": {
+    "cd": 1,
+    "track": 50,
+    "aufgabe": "1",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "",
+        "de": "Am Abend",
+        "ar": "بالليل",
+        "start": 7.62,
+        "end": 9.12
+      },
+      {
+        "sp": "Stimme 1",
+        "de": "Was hast du heute gemacht?",
+        "ar": "عملتي إيه النهارده؟",
+        "start": 9.92,
+        "end": 11.86
+      },
+      {
+        "sp": "Stimme 2",
+        "de": "Heute? Nicht viel. Ich habe gelesen.",
+        "ar": "النهارده؟ مش كتير. أنا قريت.",
+        "start": 17.56,
+        "end": 21.48
+      },
+      {
+        "sp": "Stimme 1",
+        "de": "Gelesen? Was denn?",
+        "ar": "قريتي؟ إيه بقى؟",
+        "start": 27.98,
+        "end": 30.58
+      },
+      {
+        "sp": "Stimme 2",
+        "de": "Ich habe ein Buch gelesen. Und ich habe aufgeräumt.",
+        "ar": "قريت كتاب. ورتّبت.",
+        "start": 36.92,
+        "end": 43.52
+      },
+      {
+        "sp": "Stimme 1",
+        "de": "Aufgeräumt? Das Bad?",
+        "ar": "رتبتي؟ الحمّام؟",
+        "start": 50.0,
+        "end": 52.3
+      },
+      {
+        "sp": "Stimme 2",
+        "de": "Nein. Nicht das Bad. Ich habe die Küche aufgeräumt. Und ich habe ein bisschen gelernt.",
+        "ar": "لأ. مش الحمّام. رتبت المطبخ. وذاكرت شوية.",
+        "start": 58.84,
+        "end": 66.5
+      },
+      {
+        "sp": "Stimme 1",
+        "de": "Gelernt? Was denn?",
+        "ar": "ذاكرتي؟ إيه بقى؟",
+        "start": 78.36,
+        "end": 80.7
+      },
+      {
+        "sp": "Stimme 2",
+        "de": "Ich habe natürlich Deutsch gelernt.",
+        "ar": "ذاكرت ألماني طبعاً.",
+        "start": 86.08,
+        "end": 88.52
       }
     ]
   },
@@ -756,7 +1962,9 @@
       {
         "sp": "",
         "de": "1789 (siebzehnhundertneunundachtzig)",
-        "ar": "1789"
+        "ar": "1789",
+        "start": 9.48,
+        "end": 10.88
       },
       {
         "sp": "",
@@ -766,12 +1974,16 @@
       {
         "sp": "",
         "de": "1918 (neunzehnhundertachtzehn)",
-        "ar": "1918"
+        "ar": "1918",
+        "start": 21.6,
+        "end": 23.0
       },
       {
         "sp": "",
         "de": "1576 (fünfzehnhundertsechsundsiebzig)",
-        "ar": "1576"
+        "ar": "1576",
+        "start": 27.1,
+        "end": 28.5
       },
       {
         "sp": "",
@@ -781,7 +1993,9 @@
       {
         "sp": "",
         "de": "313 (dreihundertdreizehn)",
-        "ar": "313"
+        "ar": "313",
+        "start": 38.02,
+        "end": 39.42
       }
     ]
   },
@@ -799,22 +2013,101 @@
       {
         "sp": "",
         "de": "1255 (zwölfhundertfünfundfünfzig)",
-        "ar": "1255"
+        "ar": "1255",
+        "start": 11.26,
+        "end": 12.66
       },
       {
         "sp": "",
         "de": "1966 (neunzehnhundertsechsundsechzig)",
-        "ar": "1966"
+        "ar": "1966",
+        "start": 17.06,
+        "end": 18.46
       },
       {
         "sp": "",
         "de": "1832 (achtzehnhundertzweiunddreißig)",
-        "ar": "1832"
+        "ar": "1832",
+        "start": 23.28,
+        "end": 24.68
       },
       {
         "sp": "",
         "de": "2001 (zweitausendeins)",
-        "ar": "2001"
+        "ar": "2001",
+        "start": 28.62,
+        "end": 29.32
+      }
+    ]
+  },
+  "assets/ab-cd1-track55.mp3": {
+    "cd": 1,
+    "track": 55,
+    "aufgabe": "2",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "",
+        "de": "Das deutsche Jahr",
+        "ar": "السنة الألمانية",
+        "start": 2.28,
+        "end": 3.92
+      },
+      {
+        "sp": "",
+        "de": "Frühling",
+        "ar": "الربيع",
+        "start": 4.32,
+        "end": 5.7
+      },
+      {
+        "sp": "",
+        "de": "März, April, Mai, Rock am Ring",
+        "ar": "مارس، أبريل، مايو، Rock am Ring",
+        "start": 6.62,
+        "end": 10.0
+      },
+      {
+        "sp": "",
+        "de": "Sommer",
+        "ar": "الصيف",
+        "start": 11.7,
+        "end": 12.32
+      },
+      {
+        "sp": "",
+        "de": "Juni, Juli, August, Geburtstagsparty",
+        "ar": "يونيو، يوليو، أغسطس، حفلة عيد ميلاد",
+        "start": 13.34,
+        "end": 17.94
+      },
+      {
+        "sp": "",
+        "de": "Herbst",
+        "ar": "الخريف",
+        "start": 19.2,
+        "end": 19.98
+      },
+      {
+        "sp": "",
+        "de": "September, Bier in München, Oktober, November",
+        "ar": "سبتمبر، بيرة في ميونخ، أكتوبر، نوفمبر",
+        "start": 20.7,
+        "end": 25.36
+      },
+      {
+        "sp": "",
+        "de": "Winter",
+        "ar": "الشتا",
+        "start": 25.36,
+        "end": 27.76
+      },
+      {
+        "sp": "",
+        "de": "Dezember, Neujahr, Januar, Februar – Karneval",
+        "ar": "ديسمبر، رأس السنة، يناير، فبراير – كرنفال",
+        "start": 28.38,
+        "end": 34.04
       }
     ]
   }
