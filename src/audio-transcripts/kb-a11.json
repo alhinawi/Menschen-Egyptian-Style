@@ -3,67 +3,2087 @@
     "cd": 1,
     "track": 3,
     "aufgabe": "2a",
-    "source": "audio",
+    "source": "printed",
     "lines": [
-      {"de": "Winfried!", "ar": "وينفريد!"},
-      {"de": "Winfried!", "ar": "وينفريد!"},
-      {"de": "Winfried!", "ar": "وينفريد!"},
-      {"sp": "Paco", "de": "Hallo. Ich heiße Paco. Und wer bist du?", "ar": "أهلاً. أنا اسمي باكو. وانت اسمك إيه؟"},
-      {"sp": "Nicole", "de": "Ich heiße Nicole.", "ar": "أنا اسمي نيكول."}
+      {
+        "sp": "Paco",
+        "de": "WINFRIED!! … Baramm … baraaa-aaah!",
+        "ar": "وينفريد!! … باراااام … بااا-ااااه!"
+      },
+      {
+        "sp": "Nicole & Paco",
+        "de": "WINFRIED!! … Baramm … bampam … bampam … baraaa-aaah!",
+        "ar": "وينفريد!! … بارام … بامبام … بامبام … باراااا-اااه!"
+      },
+      {
+        "sp": "Paco",
+        "de": "Hmh?",
+        "ar": "همم؟"
+      },
+      {
+        "sp": "Nicole",
+        "de": "WINFRIED!",
+        "ar": "وينفريد!"
+      },
+      {
+        "sp": "Paco",
+        "de": "Hallo! Ich heiße Paco und wer bist du?",
+        "ar": "أهلاً! أنا اسمي باكو، وإنتي اسمك إيه؟"
+      },
+      {
+        "sp": "Nicole",
+        "de": "Ich heiße Nicole. … Baramm … bampam …",
+        "ar": "أنا اسمي نيكول. … بارام … بامبام …"
+      },
+      {
+        "sp": "Nicole & Paco",
+        "de": "bampam … baraaa-aaah!",
+        "ar": "بامبام … باراااا-اااه!"
+      }
     ]
   },
   "assets/kb-cd1-track04.mp3": {
     "cd": 1,
     "track": 4,
     "aufgabe": "3",
-    "source": "audio",
+    "source": "printed",
     "lines": [
-      {"sp": "Nicole", "de": "Woher kommst du, Paco? Aus Spanien?", "ar": "انت منين يا باكو؟ من إسبانيا؟"},
-      {"sp": "Paco", "de": "Nein, ich komme aus Mexiko.", "ar": "لأ، أنا من المكسيك."},
-      {"sp": "Nicole", "de": "Aus Mexiko? Wow.", "ar": "من المكسيك؟ واو."},
-      {"sp": "Paco", "de": "Und woher kommst du?", "ar": "وانت منين؟"},
-      {"sp": "Nicole", "de": "Nein, Moment. Du kommst aus Deutschland, hm? Aus der Schweiz?", "ar": "لأ، استنى. انت من ألمانيا، صح؟ ولا من سويسرا؟"},
-      {"sp": "Paco", "de": "Nein, ich komme aus Österreich.", "ar": "لأ، أنا من النمسا."},
-      {"sp": "Nicole", "de": "Ah, aus Österreich.", "ar": "آه، من النمسا."}
-    ]
-  },
-  "assets/kb-cd1-track05.mp3": {
-    "cd": 1,
-    "track": 5,
-    "aufgabe": "4",
-    "source": "audio",
-    "lines": [
-      {"de": "Eins. Zwei. Drei. Vier. Fünf.", "ar": "واحد. اتنين. تلاتة. أربعة. خمسة."}
+      {
+        "sp": "Nicole",
+        "de": "Woher kommst du, Paco? Aus Spanien?",
+        "ar": "إنت منين يا باكو؟ من إسبانيا؟"
+      },
+      {
+        "sp": "Paco",
+        "de": "Nein, ich komme aus Mexiko.",
+        "ar": "لأ، أنا من المكسيك."
+      },
+      {
+        "sp": "Nicole",
+        "de": "Aus Mexiko? Wow!",
+        "ar": "من المكسيك؟ يا سلام!"
+      },
+      {
+        "sp": "Paco",
+        "de": "Und woher kommst du? Nein, Moment! Du kommst aus Deutschland, hm?",
+        "ar": "وإنتي منين؟ لأ، استني! إنتي من ألمانيا، صح؟"
+      },
+      {
+        "sp": "Nicole",
+        "de": "Nn-nn!",
+        "ar": "لأ!"
+      },
+      {
+        "sp": "Paco",
+        "de": "Aus der Schweiz?",
+        "ar": "من سويسرا؟"
+      },
+      {
+        "sp": "Nicole",
+        "de": "Nein, ich komme aus Österreich.",
+        "ar": "لأ، أنا من النمسا."
+      },
+      {
+        "sp": "Paco",
+        "de": "Ah, aus Österreich.",
+        "ar": "آه، من النمسا."
+      },
+      {
+        "sp": "Nicole",
+        "de": "Baramm … bampam … bampam … baraaa-aaah! …",
+        "ar": "بارام … بامبام … بامبام … باراااا-اااه! …"
+      }
     ]
   },
   "assets/kb-cd1-track06.mp3": {
     "cd": 1,
     "track": 6,
     "aufgabe": "5",
-    "source": "audio",
+    "source": "printed",
     "lines": [
-      {"sp": "Nicole", "de": "Ja, hallo.", "ar": "أيوه، أهلاً."},
-      {"sp": "Nicole", "de": "Hallo, Frau Wachter. Wie geht's?", "ar": "أهلاً يا فراو فاختر. إزيك؟"},
-      {"sp": "Frau Wachter", "de": "Gut, danke. Und wie geht's Ihnen?", "ar": "كويسة، شكراً. وانت إزيك؟"},
-      {"sp": "Nicole", "de": "Auch gut. Ähm, ach ja, das ist Paco und das ist Frau Wachter.", "ar": "كويسة برضه. أمم، آه صح، ده باكو ودي فراو فاختر."},
-      {"sp": "Paco", "de": "Guten Tag, Frau Wachter.", "ar": "أهلاً يا فراو فاختر."},
-      {"sp": "Frau Wachter", "de": "Guten Tag, Herr ... ähm Rodriguez.", "ar": "أهلاً يا هير... أمم رودريجيز."},
-      {"sp": "Paco", "de": "Rodriguez?", "ar": "رودريجيز؟"},
-      {"sp": "Frau Wachter", "de": "Woher kommen Sie? Aus Spanien?", "ar": "انت منين؟ من إسبانيا؟"},
-      {"sp": "Nicole", "de": "Nein, er kommt aus Mexiko.", "ar": "لأ، هو من المكسيك."},
-      {"sp": "Frau Wachter", "de": "Ah, aus Mexiko. Ja. Tja, also dann auf Wiedersehen, Herr Rodriguez.", "ar": "آه، من المكسيك. أيوه. طيب، يبقى مع السلامة يا هير رودريجيز."},
-      {"sp": "Paco", "de": "Auf Wiedersehen, Frau Wachter. Tschüss.", "ar": "مع السلامة يا فراو فاختر. باي."},
-      {"sp": "Frau Wachter", "de": "Tschüss.", "ar": "باي."}
+      {
+        "sp": "Nicole & Paco",
+        "de": "WINFRIED!! … Baramm … bampam … bampam … baraaa-aaah! …",
+        "ar": "وينفريد!! … بارام … بامبام … بامبام … باراااا-اااه! …"
+      },
+      {
+        "sp": "Frau Wachter",
+        "de": "Ja, hallo!",
+        "ar": "أيوه، ألو!"
+      },
+      {
+        "sp": "Nicole",
+        "de": "Hallo, Frau Wachter! Wie geht’s?",
+        "ar": "أهلاً يا فراو فاختر! عاملة إيه؟"
+      },
+      {
+        "sp": "Frau Wachter",
+        "de": "Gut, danke! Und wie geht’s Ihnen?",
+        "ar": "كويسة، شكراً! وحضرتك عامل إيه؟"
+      },
+      {
+        "sp": "Nicole",
+        "de": "Auch gut. Ähm, ach ja: Das ist Paco. Und das ist Frau Wachter.",
+        "ar": "كويسة برضه. أمم، آه صح: ده باكو. ودي فراو فاختر."
+      },
+      {
+        "sp": "Paco",
+        "de": "Guten Tag, Frau Wachter.",
+        "ar": "أهلاً بحضرتك يا فراو فاختر."
+      },
+      {
+        "sp": "Frau Wachter",
+        "de": "Guten Tag, Herr ... ähm ...",
+        "ar": "أهلاً بيك يا هير ... أمم ..."
+      },
+      {
+        "sp": "Paco",
+        "de": "Rodriguez",
+        "ar": "رودريجيز"
+      },
+      {
+        "sp": "Frau Wachter",
+        "de": "Rodriguez? Woher kommen Sie? Aus Spanien?",
+        "ar": "رودريجيز؟ حضرتك منين؟ من إسبانيا؟"
+      },
+      {
+        "sp": "Paco",
+        "de": "Nein, ich …",
+        "ar": "لأ، أنا …"
+      },
+      {
+        "sp": "Nicole",
+        "de": "Er kommt aus Mexiko.",
+        "ar": "هو من المكسيك."
+      },
+      {
+        "sp": "Frau Wachter",
+        "de": "Aah! Aus Mexiko!",
+        "ar": "آه! من المكسيك!"
+      },
+      {
+        "sp": "Paco",
+        "de": "Ja.",
+        "ar": "أيوه."
+      },
+      {
+        "sp": "Frau Wachter",
+        "de": "Tja, also dann. Auf Wiedersehen, Herr Rodriguez!",
+        "ar": "طيب إذن. مع السلامة يا هير رودريجيز!"
+      },
+      {
+        "sp": "Paco",
+        "de": "Auf Wiedersehen, Frau Wachter!",
+        "ar": "مع السلامة يا فراو فاختر!"
+      },
+      {
+        "sp": "Frau Wachter",
+        "de": "Tschüs!",
+        "ar": "سلام!"
+      },
+      {
+        "sp": "Nicole",
+        "de": "Tschüs!",
+        "ar": "سلام!"
+      }
     ]
   },
-  "assets/kb-cd1-track09.mp3": {
+  "assets/kb-cd1-track07.mp3": {
     "cd": 1,
-    "track": 9,
-    "aufgabe": "9a",
-    "source": "audio",
+    "track": 7,
+    "aufgabe": "6c",
+    "source": "printed",
     "lines": [
-      {"de": "A B C D E F G H I J K L M N O P Q R S T U V W X Y Z", "ar": "نطق الحروف الألمانية من A إلى Z"},
-      {"de": "Ä, Ö, Ü, ß", "ar": "ä (إيه أوملاوت)، ö (أو أوملاوت)، ü (أو أوملاوت)، ß (إس تسيت)"}
+      {
+        "sp": "Nicole",
+        "de": "Ähm, ach ja: Das ist Paco. Und das ist Frau Wachter.",
+        "ar": "أمم، آه صح: ده باكو. ودي فراو فاختر."
+      },
+      {
+        "sp": "Paco",
+        "de": "Guten Tag, Frau Wachter!",
+        "ar": "أهلاً بحضرتك يا فراو فاختر!"
+      },
+      {
+        "sp": "Frau Wachter",
+        "de": "Guten Tag, Herr ... ähm ...",
+        "ar": "أهلاً بيك يا هير ... أمم ..."
+      },
+      {
+        "sp": "Paco",
+        "de": "Rodriguez",
+        "ar": "رودريجيز"
+      },
+      {
+        "sp": "Frau Wachter",
+        "de": "Rodriguez? Woher kommen Sie? Aus Spanien?",
+        "ar": "رودريجيز؟ حضرتك منين؟ من إسبانيا؟"
+      },
+      {
+        "sp": "Paco",
+        "de": "Nein, ich …",
+        "ar": "لأ، أنا …"
+      },
+      {
+        "sp": "Nicole",
+        "de": "Er kommt aus Mexiko.",
+        "ar": "هو من المكسيك."
+      },
+      {
+        "sp": "Frau Wachter",
+        "de": "Aah! Aus Mexiko!",
+        "ar": "آه! من المكسيك!"
+      },
+      {
+        "sp": "Paco",
+        "de": "Ja.",
+        "ar": "أيوه."
+      }
+    ]
+  },
+  "assets/kb-cd1-track08.mp3": {
+    "cd": 1,
+    "track": 8,
+    "aufgabe": "7",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Frau Wachter",
+        "de": "Ja, hallo!",
+        "ar": "أيوه، ألو!"
+      },
+      {
+        "sp": "Nicole",
+        "de": "Hallo, Frau Wachter! Wie geht’s?",
+        "ar": "أهلاً يا فراو فاختر! عاملة إيه؟"
+      },
+      {
+        "sp": "Frau Wachter",
+        "de": "Gut, danke! Und wie geht’s Ihnen?",
+        "ar": "كويسة، شكراً! وحضرتك عامل إيه؟"
+      },
+      {
+        "sp": "Nicole",
+        "de": "Auch gut.",
+        "ar": "كويسة برضه."
+      }
+    ]
+  },
+  "assets/kb-cd1-track10.mp3": {
+    "cd": 1,
+    "track": 10,
+    "aufgabe": "10",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "",
+        "de": "Hallo",
+        "ar": "أهلاً"
+      },
+      {
+        "sp": "",
+        "de": "Guten Tag",
+        "ar": "نهارك سعيد"
+      },
+      {
+        "sp": "",
+        "de": "Guten Morgen",
+        "ar": "صباح الخير"
+      },
+      {
+        "sp": "",
+        "de": "Guten Abend",
+        "ar": "مساء الخير"
+      },
+      {
+        "sp": "",
+        "de": "Gute Nacht",
+        "ar": "تصبح على خير"
+      },
+      {
+        "sp": "",
+        "de": "Tschüs",
+        "ar": "سلام"
+      },
+      {
+        "sp": "",
+        "de": "Auf Wiedersehen",
+        "ar": "مع السلامة"
+      }
+    ]
+  },
+  "assets/kb-cd1-track11.mp3": {
+    "cd": 1,
+    "track": 11,
+    "aufgabe": "1b",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "",
+        "de": "Ich bin 38. Ich lebe in Bonn. Ich bin verheiratet. Ich habe zwei Kinder. Ich bin Architekt.",
+        "ar": "أنا عندي 38 سنة. عايش في بون. متجوز. عندي طفلين. أنا مهندس معماري."
+      },
+      {
+        "sp": "",
+        "de": "Ich bin 32 und komme aus der Schweiz. Ich wohne in Köln. Ich lebe getrennt. Ich habe zwei Kinder. Ich arbeite als Journalistin bei X-Media.",
+        "ar": "أنا عندي 32 سنة وجاية من سويسرا. ساكنة في كولن. أنا منفصلة. عندي طفلين. بشتغل صحفية في X-Media."
+      },
+      {
+        "sp": "",
+        "de": "Ich wohne in Berlin. Ich bin 25. Ich bin nicht verheiratet. Ich bin Diplom-Informatiker und arbeite als IT-Spezialist bei Galaxsyst.",
+        "ar": "أنا ساكن في برلين. عندي 25 سنة. مش متجوز. أنا خريج علوم كمبيوتر وبشتغل متخصص IT في Galaxsyst."
+      },
+      {
+        "sp": "",
+        "de": "Ich komme aus Belgien und wohne in Berlin. Ich bin 25 und nicht verheiratet. Ich studiere ‚Marketing Management‘ und ich mache ein Praktikum bei NeXtrom.",
+        "ar": "أنا من بلجيكا وساكن في برلين. عندي 25 سنة ومش متجوز. بدرس «ماركتينج مانجمنت» وبعمل تدريب في NeXtrom."
+      }
+    ]
+  },
+  "assets/kb-cd1-track12.mp3": {
+    "cd": 1,
+    "track": 12,
+    "aufgabe": "2a",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "",
+        "de": "Hallo! Ich heiße Barbara Meinhardt. Ich komme aus der Schweiz und lebe in Köln. Ich bin Historikerin und arbeite als Journalistin bei X-Media.",
+        "ar": "أهلاً! اسمي باربرا ماينهارت. أنا من سويسرا وعايشة في كولن. أنا مؤرخة وبشتغل صحفية في X-Media."
+      }
+    ]
+  },
+  "assets/kb-cd1-track13.mp3": {
+    "cd": 1,
+    "track": 13,
+    "aufgabe": "3b",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Interviewer",
+        "de": "Test … Test… So! … Bitte!",
+        "ar": "تست … تست … كده! … اتفضل!"
+      },
+      {
+        "sp": "Markus Bäuerlein",
+        "de": "Hallo! Mein Name ist Markus Bäuerlein …",
+        "ar": "أهلاً! اسمي ماركوس بويرلاين …"
+      },
+      {
+        "sp": "B. Meinhardt-B.",
+        "de": "Ich heiße Barbara Meinhardt.",
+        "ar": "أنا اسمي باربرا ماينهارت."
+      },
+      {
+        "sp": "Markus Bäuerlein",
+        "de": "Meinhardt-Bäuerlein.",
+        "ar": "ماينهارت-بويرلاين."
+      },
+      {
+        "sp": "Interviewer",
+        "de": "Wie bitte?",
+        "ar": "نعم؟"
+      },
+      {
+        "sp": "Markus Bäuerlein",
+        "de": "Barbara Meinhardt-Bäuerlein. Sie heißt Meinhardt-Bäuerlein. Wir sind verheiratet.",
+        "ar": "باربرا ماينهارت-بويرلاين. اسمها ماينهارت-بويرلاين. إحنا متجوزين."
+      },
+      {
+        "sp": "B. Meinhardt-B.",
+        "de": "Wir leben nicht zusammen.",
+        "ar": "إحنا مش عايشين مع بعض."
+      },
+      {
+        "sp": "Markus Bäuerlein",
+        "de": "Wir sind nicht geschieden und wir haben zwei Kinder.",
+        "ar": "إحنا مش مطلقين وعندنا طفلين."
+      },
+      {
+        "sp": "B. Meinhardt-B.",
+        "de": "Wir leben getrennt. Die Kinder und ich, wir leben in Köln. Er wohnt in Bonn.",
+        "ar": "إحنا منفصلين. الأولاد وأنا عايشين في كولن. وهو ساكن في بون."
+      },
+      {
+        "sp": "Interviewer",
+        "de": "Aha! … Danke! … Vielen Dank!",
+        "ar": "آها! … شكراً! … متشكر جداً!"
+      }
+    ]
+  },
+  "assets/kb-cd1-track14.mp3": {
+    "cd": 1,
+    "track": 14,
+    "aufgabe": "3c",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "",
+        "de": "Ich bin 38. Ich lebe in Bonn. Ich bin verheiratet. Ich habe zwei Kinder. Ich bin Architekt.",
+        "ar": "أنا عندي 38 سنة. عايش في بون. متجوز. عندي طفلين. أنا مهندس معماري."
+      },
+      {
+        "sp": "",
+        "de": "Ich bin 32 und komme aus der Schweiz. Ich wohne in Köln. Ich lebe getrennt. Ich habe zwei Kinder. Ich arbeite als Journalistin bei X-Media.",
+        "ar": "أنا عندي 32 سنة وجاية من سويسرا. ساكنة في كولن. أنا منفصلة. عندي طفلين. بشتغل صحفية في X-Media."
+      },
+      {
+        "sp": "",
+        "de": "Ich wohne in Berlin. Ich bin 25. Ich bin nicht verheiratet. Ich bin Diplom-Informatiker und arbeite als IT-Spezialist bei Galaxsyst.",
+        "ar": "أنا ساكن في برلين. عندي 25 سنة. مش متجوز. أنا خريج علوم كمبيوتر وبشتغل متخصص IT في Galaxsyst."
+      },
+      {
+        "sp": "",
+        "de": "Ich komme aus Belgien und wohne in Berlin. Ich bin 25 und nicht verheiratet. Ich studiere ‚Marketing Management‘ und ich mache ein Praktikum bei NeXtrom.",
+        "ar": "أنا من بلجيكا وساكن في برلين. عندي 25 سنة ومش متجوز. بدرس «ماركتينج مانجمنت» وبعمل تدريب في NeXtrom."
+      }
+    ]
+  },
+  "assets/kb-cd1-track16.mp3": {
+    "cd": 1,
+    "track": 16,
+    "aufgabe": "5a",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Sven",
+        "de": "Hallo! … Supermusik, was? Ähm, wie heißt du? … Ähm, wie alt bist du?",
+        "ar": "أهلاً! … موسيقى جامدة، صح؟ أمم، اسمك إيه؟ … أمم، عندك كام سنة؟"
+      },
+      {
+        "sp": "Nadine",
+        "de": "Ich bin 25.",
+        "ar": "أنا عندي 25 سنة."
+      },
+      {
+        "sp": "Sven",
+        "de": "Hey super! Ich bin auch 25!",
+        "ar": "يا سلام! وأنا كمان 25!"
+      },
+      {
+        "sp": "Nadine",
+        "de": "So?",
+        "ar": "بجد؟"
+      },
+      {
+        "sp": "Sven",
+        "de": "Ja! Und wo wohnst du?",
+        "ar": "أيوه! وإنتي ساكنة فين؟"
+      },
+      {
+        "sp": "Nadine",
+        "de": "Ich wohne in Berlin.",
+        "ar": "أنا ساكنة في برلين."
+      },
+      {
+        "sp": "Sven",
+        "de": "Hey wow! Ich wohne auch in Berlin!",
+        "ar": "يا سلام! وأنا كمان ساكن في برلين!"
+      },
+      {
+        "sp": "Nadine",
+        "de": "Ach ja?",
+        "ar": "بجد؟"
+      },
+      {
+        "sp": "Sven",
+        "de": "Ja! Ich bin 25 und lebe in Berlin.",
+        "ar": "أيوه! أنا عندي 25 سنة وعايش في برلين."
+      },
+      {
+        "sp": "Nadine",
+        "de": "Und wie heißt du?",
+        "ar": "واسمك إيه؟"
+      },
+      {
+        "sp": "Sven",
+        "de": "Ich heiße Sven Henkenjohann.",
+        "ar": "أنا اسمي سفين هنكنيوهان."
+      },
+      {
+        "sp": "Nadine",
+        "de": "Hey toll! Ich heiße auch Sven Henkenjohann!",
+        "ar": "يا سلام! وأنا كمان اسمي سفين هنكنيوهان!"
+      },
+      {
+        "sp": "Sven",
+        "de": "Was?!",
+        "ar": "إيه؟!"
+      }
+    ]
+  },
+  "assets/kb-cd1-track17.mp3": {
+    "cd": 1,
+    "track": 17,
+    "aufgabe": "1",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Herbert",
+        "de": "Elvira!",
+        "ar": "إلفيرا!"
+      },
+      {
+        "sp": "Elvira",
+        "de": "Herbert!",
+        "ar": "هيربرت!"
+      },
+      {
+        "sp": "Herbert",
+        "de": "Elvira!",
+        "ar": "إلفيرا!"
+      },
+      {
+        "sp": "Elvira",
+        "de": "Wer ist das? … Ist das deine Frau?",
+        "ar": "مين دي؟ … دي مراتك؟"
+      },
+      {
+        "sp": "Herbert",
+        "de": "Nein. Das ist meine Mutter.",
+        "ar": "لأ. دي أمي."
+      },
+      {
+        "sp": "Elvira",
+        "de": "Deine Mutter? Das ist nicht deine Mutter.",
+        "ar": "أمك؟ دي مش أمك."
+      },
+      {
+        "sp": "Herbert",
+        "de": "Doch.",
+        "ar": "لأ، هي أمي."
+      },
+      {
+        "sp": "Elvira",
+        "de": "Sie ist nicht sehr alt, hm?",
+        "ar": "هي مش كبيرة أوي، صح؟"
+      },
+      {
+        "sp": "Herbert",
+        "de": "Doch. Sie ist 74.",
+        "ar": "لأ، كبيرة. عندها 74 سنة."
+      },
+      {
+        "sp": "Elvira",
+        "de": "Ach Herbert! Ist das deine Frau?",
+        "ar": "يا هيربرت! دي مراتك؟"
+      },
+      {
+        "sp": "Herbert",
+        "de": "Elvira! Bitte!",
+        "ar": "إلفيرا! لو سمحتي!"
+      },
+      {
+        "sp": "Elvira",
+        "de": "Bist du verheiratet?",
+        "ar": "إنت متجوز؟"
+      },
+      {
+        "sp": "Herbert",
+        "de": "Nein, Elvira. Ich bin nicht verheiratet.",
+        "ar": "لأ يا إلفيرا. أنا مش متجوز."
+      },
+      {
+        "sp": "Elvira",
+        "de": "Nein?",
+        "ar": "لأ؟"
+      },
+      {
+        "sp": "Herbert",
+        "de": "Nein!",
+        "ar": "لأ!"
+      },
+      {
+        "sp": "Elvira",
+        "de": "Oh Herbert! …",
+        "ar": "يا هيربرت! …"
+      }
+    ]
+  },
+  "assets/kb-cd1-track18.mp3": {
+    "cd": 1,
+    "track": 18,
+    "aufgabe": "2",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "",
+        "de": "Hallo! Ich bin Mark. Und das sind meine Eltern: Berndt und Olga Poppenreuther. Sie leben in Freiburg und arbeiten als Schauspieler. Mein Opa Carl und meine Schwester Angelica sind auch Schauspieler. Ich nicht. Ich studiere Physik in Stuttgart.",
+        "ar": "أهلاً! أنا مارك. وده أهلي: برند وأولجا بوبنرويتر. عايشين في فرايبورج وبيشتغلوا ممثلين. جدي كارل وأختي أنجليكا كمان ممثلين. أنا لأ. أنا بدرس فيزياء في شتوتجارت."
+      }
+    ]
+  },
+  "assets/kb-cd1-track20.mp3": {
+    "cd": 1,
+    "track": 20,
+    "aufgabe": "6a",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "",
+        "de": "Vater – Mutter – Eltern – Sohn – Tochter – Bruder – Schwester – Geschwister – Großvater/Opa – Großmutter/Oma – Großeltern – Enkelin – Enkel – Ehemann – Ehefrau",
+        "ar": "أب – أم – أهل – ابن – بنت – أخ – أخت – إخوات – جد/جدو – جدة/تيتة – الأجداد – حفيدة – حفيد – زوج – زوجة"
+      }
+    ]
+  },
+  "assets/kb-cd1-track22.mp3": {
+    "cd": 1,
+    "track": 22,
+    "aufgabe": "2",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Ansage Möbelhaus",
+        "de": "Na? Wie ist das Bett? Möbel Stegmann – das Bett … der Tisch … die Lampe – Möbel Stegmann …",
+        "ar": "طيب؟ السرير عامل إزاي؟ موبل شتيجمان – السرير … الترابيزة … اللمبة – موبل شتيجمان …"
+      },
+      {
+        "sp": "Sibylle",
+        "de": "Oh Artur! Guck mal! Der Tisch ist schön.",
+        "ar": "أوه آرتور! بص! الترابيزة حلوة."
+      },
+      {
+        "sp": "Artur",
+        "de": "Naja … Der Tisch ist zu groß. Findest du nicht?",
+        "ar": "يعني … الترابيزة كبيرة أوي. مش شايفة كده؟"
+      },
+      {
+        "sp": "Sibylle",
+        "de": "Nein, das finde ich nicht. Der Tisch ist modern. Modern und praktisch.",
+        "ar": "لأ، مش شايفة كده. الترابيزة مودرن. مودرن وعملية."
+      },
+      {
+        "sp": "Artur",
+        "de": "Soso. ... Hey, Sibylle! Das Bett ist nicht schlecht!",
+        "ar": "طيب. ... يا سيبيل! السرير مش وحش!"
+      }
+    ]
+  },
+  "assets/kb-cd1-track23.mp3": {
+    "cd": 1,
+    "track": 23,
+    "aufgabe": "3",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Sibylle",
+        "de": "Der Tisch ist modern. Modern und praktisch.",
+        "ar": "الترابيزة مودرن. مودرن وعملية."
+      },
+      {
+        "sp": "Artur",
+        "de": "Soso. ... Hey, Sibylle! Das Bett ist nicht schlecht!",
+        "ar": "طيب. ... يا سيبيل! السرير مش وحش!"
+      },
+      {
+        "sp": "Verkäufer",
+        "de": "Hallo! Brauchen Sie Hilfe?",
+        "ar": "أهلاً! تحتاجوا مساعدة؟"
+      },
+      {
+        "sp": "Sibylle",
+        "de": "Ja, bitte. Wie viel kostet denn der Tisch?",
+        "ar": "أيوه، لو سمحت. الترابيزة بكام؟"
+      },
+      {
+        "sp": "Verkäufer",
+        "de": "Der Tisch kostet … ähh … 1478 Euro.",
+        "ar": "الترابيزة بـ … أمم … 1478 يورو."
+      },
+      {
+        "sp": "Sibylle",
+        "de": "Was? 1478 Euro. Das ist aber sehr teuer!",
+        "ar": "إيه؟ 1478 يورو. ده غالي أوي!"
+      },
+      {
+        "sp": "Verkäufer",
+        "de": "Finden Sie?",
+        "ar": "حضرتك شايفة كده؟"
+      },
+      {
+        "sp": "Sibylle",
+        "de": "Ja, das ist zu teuer.",
+        "ar": "أيوه، ده غالي أوي."
+      },
+      {
+        "sp": "Verkäufer",
+        "de": "Tja …",
+        "ar": "يعني …"
+      },
+      {
+        "sp": "Sibylle",
+        "de": "Ähh … und die Lampe? Was kostet die Lampe?",
+        "ar": "أمم … واللمبة؟ بكام اللمبة؟"
+      },
+      {
+        "sp": "Verkäufer",
+        "de": "Die Lampe kostet nur 119 Euro. Das ist sehr günstig. Ein Sonderangebot.",
+        "ar": "اللمبة بـ 119 يورو بس. ده سعر كويس جداً. عرض خاص."
+      },
+      {
+        "sp": "Sibylle",
+        "de": "So?",
+        "ar": "بجد؟"
+      },
+      {
+        "sp": "Verkäufer",
+        "de": "Sie kommt aus Italien. Der Designer heißt Enzo Carotti.",
+        "ar": "جاية من إيطاليا. والمصمم اسمه إنزو كاروتي."
+      },
+      {
+        "sp": "Sibylle",
+        "de": "Ach! Wirklich?! Vielen Dank!",
+        "ar": "آه! بجد؟! متشكرة جداً!"
+      },
+      {
+        "sp": "Verkäufer",
+        "de": "Bitte, bitte!",
+        "ar": "العفو!"
+      },
+      {
+        "sp": "Sibylle",
+        "de": "Hmm? Enzo Carotti? Die Lampe ist wirklich sehr schön und nicht teuer! … Du Artur? … Artur?? … ARTUR!!",
+        "ar": "همم؟ إنزو كاروتي؟ اللمبة حلوة بجد ومش غالية! … يا آرتور؟ … آرتور؟؟ … آرتور!!"
+      },
+      {
+        "sp": "Ansage Möbelhaus",
+        "de": "Möbel Stegmann – das Bett … der Tisch … die Lampe – Möbel Stegmann …",
+        "ar": "موبل شتيجمان – السرير … الترابيزة … اللمبة – موبل شتيجمان …"
+      }
+    ]
+  },
+  "assets/kb-cd1-track26.mp3": {
+    "cd": 1,
+    "track": 26,
+    "aufgabe": "6a",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Kunde",
+        "de": "Ähm, Entschuldigung?",
+        "ar": "أمم، لو سمحت؟"
+      },
+      {
+        "sp": "Verkäuferin",
+        "de": "Ja, bitte?",
+        "ar": "أيوه، اتفضل؟"
+      },
+      {
+        "sp": "Kunde",
+        "de": "Wie viel kostet denn das Bett, bitte?",
+        "ar": "السرير بكام لو سمحتي؟"
+      },
+      {
+        "sp": "Verkäuferin",
+        "de": "Das Bett? Das kostet 99 Euro.",
+        "ar": "السرير؟ بـ 99 يورو."
+      },
+      {
+        "sp": "Kunde",
+        "de": "Ah, vielen Dank.",
+        "ar": "آه، متشكر جداً."
+      },
+      {
+        "sp": "Verkäuferin",
+        "de": "Bitte, gern.",
+        "ar": "العفو، بكل سرور."
+      }
+    ]
+  },
+  "assets/kb-cd1-track27.mp3": {
+    "cd": 1,
+    "track": 27,
+    "aufgabe": "6a",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Verkäufer",
+        "de": "Brauchen Sie Hilfe?",
+        "ar": "تحتاجي مساعدة؟"
+      },
+      {
+        "sp": "Kundin",
+        "de": "Ja, bitte. Wie viel kostet das Bild?",
+        "ar": "أيوه، لو سمحت. الصورة بكام؟"
+      },
+      {
+        "sp": "Verkäufer",
+        "de": "Einen Moment ... 50 Cent.",
+        "ar": "لحظة ... 50 سنت."
+      },
+      {
+        "sp": "Kundin",
+        "de": "Das ist aber billig!",
+        "ar": "ده رخيص أوي!"
+      }
+    ]
+  },
+  "assets/kb-cd1-track28.mp3": {
+    "cd": 1,
+    "track": 28,
+    "aufgabe": "6a",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Kundin",
+        "de": "Guten Tag. Ich habe eine Frage.",
+        "ar": "أهلاً. عندي سؤال."
+      },
+      {
+        "sp": "Verkäufer",
+        "de": "Ja, gern.",
+        "ar": "أيوه، اتفضلي."
+      },
+      {
+        "sp": "Kundin",
+        "de": "Der Teppich: Wie viel kostet der denn?",
+        "ar": "السجادة، بكام؟"
+      },
+      {
+        "sp": "Verkäufer",
+        "de": "Der Teppich kostet nur 9 Euro 98. Das ist ein Sonderangebot!",
+        "ar": "السجادة بـ 9 يورو و98 سنت بس. ده عرض خاص!"
+      },
+      {
+        "sp": "Kundin",
+        "de": "Das ist wirklich sehr günstig.",
+        "ar": "ده سعر كويس جداً بجد."
+      }
+    ]
+  },
+  "assets/kb-cd1-track29.mp3": {
+    "cd": 1,
+    "track": 29,
+    "aufgabe": "10",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Verkäuferin",
+        "de": "Brauchen Sie Hilfe?",
+        "ar": "تحتاجي مساعدة؟"
+      },
+      {
+        "sp": "Kundin",
+        "de": "Ja, bitte.",
+        "ar": "أيوه، لو سمحت."
+      },
+      {
+        "sp": "Frau 1",
+        "de": "Kaffee?",
+        "ar": "قهوة؟"
+      },
+      {
+        "sp": "Frau 2",
+        "de": "Nein, danke.",
+        "ar": "لأ، شكراً."
+      },
+      {
+        "sp": "Mann",
+        "de": "Das macht dann 9 Euro 95, bitte.",
+        "ar": "يبقى 9 يورو و95 سنت، لو سمحتي."
+      },
+      {
+        "sp": "Frau",
+        "de": "Wie bitte?",
+        "ar": "نعم؟"
+      },
+      {
+        "sp": "Frau",
+        "de": "Oh, vielen Dank!",
+        "ar": "أوه، متشكرة جداً!"
+      },
+      {
+        "sp": "Mann",
+        "de": "Bitte.",
+        "ar": "العفو."
+      }
+    ]
+  },
+  "assets/kb-cd1-track30.mp3": {
+    "cd": 1,
+    "track": 30,
+    "aufgabe": "1a",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Frau Paulig",
+        "de": "„G“ ?… „K“ … „2“ ? … Nein „Z“! … und … „L“",
+        "ar": "«G»؟ … «K» … «2»؟ … لأ «Z»! … و … «L»"
+      },
+      {
+        "sp": "Augenarzt",
+        "de": "Gut, Frau Paulig. Und jetzt bitte hier weiter.",
+        "ar": "كويس يا فراو باوليج. وكمان من هنا لو سمحتي."
+      },
+      {
+        "sp": "Frau Paulig",
+        "de": "Oh! … Das ist jetzt schwierig …",
+        "ar": "أوه! … ده صعب دلوقتي …"
+      },
+      {
+        "sp": "Augenarzt",
+        "de": "Was ist das?",
+        "ar": "إيه ده؟"
+      },
+      {
+        "sp": "Frau Paulig",
+        "de": "Das ist ein „F“. … Stimmt das?",
+        "ar": "ده «F». … صح كده؟"
+      },
+      {
+        "sp": "Augenarzt",
+        "de": "Nein, Frau Paulig. Das ist kein „F“. Es ist ein „P“.",
+        "ar": "لأ يا فراو باوليج. ده مش «F». ده «P»."
+      },
+      {
+        "sp": "Frau Paulig",
+        "de": "Ach ja, richtig! Jetzt sehe ich es auch: Es ist ein „P“.",
+        "ar": "آه صح! دلوقتي شفته أنا كمان: ده «P»."
+      },
+      {
+        "sp": "Augenarzt",
+        "de": "Und was ist das?",
+        "ar": "وإيه ده؟"
+      },
+      {
+        "sp": "Frau Paulig",
+        "de": "Das ist eine „3“. Nein, Moment! … Das ist eine ...",
+        "ar": "ده «3». لأ، استنى! … ده …"
+      }
+    ]
+  },
+  "assets/kb-cd1-track31.mp3": {
+    "cd": 1,
+    "track": 31,
+    "aufgabe": "6",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "",
+        "de": "Entschuldigung, wie heißt das auf Deutsch?",
+        "ar": "لو سمحت، اسم ده إيه بالألماني؟"
+      },
+      {
+        "sp": "",
+        "de": "Das ist eine Uhr.",
+        "ar": "دي ساعة."
+      },
+      {
+        "sp": "",
+        "de": "Wie bitte? Eine was …?",
+        "ar": "نعم؟ ساعة إيه …؟"
+      },
+      {
+        "sp": "",
+        "de": "Eine Uhr.",
+        "ar": "ساعة."
+      },
+      {
+        "sp": "",
+        "de": "Eine Uhr. Aha! Und wie schreibt man ‚Uhr‘? U-A … Ua?",
+        "ar": "ساعة. آها! وبتتكتب إزاي «Uhr»؟ U-A … Ua؟"
+      },
+      {
+        "sp": "",
+        "de": "Nein, nein, nein! U-H-R. Die Uhr.",
+        "ar": "لأ، لأ، لأ! U-H-R. الساعة."
+      },
+      {
+        "sp": "",
+        "de": "Ah! U-H-R. Vielen Dank!",
+        "ar": "آه! U-H-R. متشكر جداً!"
+      },
+      {
+        "sp": "",
+        "de": "Bitte, bitte!",
+        "ar": "العفو!"
+      }
+    ]
+  },
+  "assets/kb-cd1-track32.mp3": {
+    "cd": 1,
+    "track": 32,
+    "aufgabe": "6",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "",
+        "de": "Oh!",
+        "ar": "أوه!"
+      },
+      {
+        "sp": "",
+        "de": "Oh! Danke! Sehr praktisch, der …, das …, oder die …? Ähh … wie sagt man auf Deutsch?",
+        "ar": "أوه! شكراً! عملي جداً، «der» …، «das» …، ولا «die» …؟ أمم … يتقال إزاي بالألماني؟"
+      },
+      {
+        "sp": "",
+        "de": "Der Schirm.",
+        "ar": "الشمسية. «der Schirm»."
+      },
+      {
+        "sp": "",
+        "de": "Aha. Der Schirm. Das ist ein Schirm.",
+        "ar": "آها. «der Schirm». ده «Schirm»."
+      },
+      {
+        "sp": "",
+        "de": "Richtig.",
+        "ar": "صح."
+      },
+      {
+        "sp": "",
+        "de": "Bitte, wie schreibt man ‚Schirm‘?",
+        "ar": "لو سمحت، بتتكتب إزاي «Schirm»؟"
+      },
+      {
+        "sp": "",
+        "de": "S-C-H-I-R-M.",
+        "ar": "S-C-H-I-R-M."
+      },
+      {
+        "sp": "",
+        "de": "S-C-H-I-R-M. Schirm. Danke!",
+        "ar": "S-C-H-I-R-M. «Schirm». شكراً!"
+      },
+      {
+        "sp": "",
+        "de": "Bitteschön. Gehen wir?",
+        "ar": "العفو. نمشي؟"
+      },
+      {
+        "sp": "",
+        "de": "Ja.",
+        "ar": "أيوه."
+      }
+    ]
+  },
+  "assets/kb-cd1-track33.mp3": {
+    "cd": 1,
+    "track": 33,
+    "aufgabe": "6",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "",
+        "de": "Das ist eine Seife. Richtig?",
+        "ar": "دي «Seife». صح؟"
+      },
+      {
+        "sp": "",
+        "de": "Genau. Das ist eine Seife.",
+        "ar": "بالظبط. دي «Seife»."
+      },
+      {
+        "sp": "",
+        "de": "Und wie schreibt man ‚Seife‘?",
+        "ar": "وبتتكتب إزاي «Seife»؟"
+      },
+      {
+        "sp": "",
+        "de": "Ganz einfach: S-E-I-F-E.",
+        "ar": "سهلة جداً: S-E-I-F-E."
+      },
+      {
+        "sp": "",
+        "de": "Moment. Noch einmal bitte. S – E … und weiter?",
+        "ar": "لحظة. تاني لو سمحت. S – E … وبعدين؟"
+      },
+      {
+        "sp": "",
+        "de": "S-E-I-F-E. Haben Sie es jetzt verstanden?",
+        "ar": "S-E-I-F-E. حضرتك فهمت دلوقتي؟"
+      },
+      {
+        "sp": "",
+        "de": "Ah ja. Sehr nett! Danke!",
+        "ar": "آه أيوه. لطيف جداً! شكراً!"
+      },
+      {
+        "sp": "",
+        "de": "Bitte, gerne.",
+        "ar": "العفو، بكل سرور."
+      }
+    ]
+  },
+  "assets/kb-cd1-track34.mp3": {
+    "cd": 1,
+    "track": 34,
+    "aufgabe": "6",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "",
+        "de": "Entschuldigung, das ist ein Streichholz oder?",
+        "ar": "لو سمحت، ده «Streichholz» صح؟"
+      },
+      {
+        "sp": "",
+        "de": "Ja genau. Das ist ein Streichholz.",
+        "ar": "أيوه بالظبط. ده «Streichholz»."
+      },
+      {
+        "sp": "",
+        "de": "Ähm. Und wie schreibt man ‚Streichholz‘?",
+        "ar": "أمم. وبيتكتب إزاي «Streichholz»؟"
+      },
+      {
+        "sp": "",
+        "de": "S-T-R-E-I-C-H-H-O-L-Z. … Au!",
+        "ar": "S-T-R-E-I-C-H-H-O-L-Z. … آه!"
+      },
+      {
+        "sp": "",
+        "de": "Habe ich das richtig verstanden: S-T-R-E-I-C-H-H-O-L-Z?",
+        "ar": "أنا فهمت صح: S-T-R-E-I-C-H-H-O-L-Z؟"
+      },
+      {
+        "sp": "",
+        "de": "Ja.",
+        "ar": "أيوه."
+      },
+      {
+        "sp": "",
+        "de": "Danke!",
+        "ar": "شكراً!"
+      }
+    ]
+  },
+  "assets/kb-cd1-track35.mp3": {
+    "cd": 1,
+    "track": 35,
+    "aufgabe": "6",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "",
+        "de": "Entschuldigung, wie heißt das auf Deutsch?",
+        "ar": "لو سمحت، اسم ده إيه بالألماني؟"
+      },
+      {
+        "sp": "",
+        "de": "Was? Naja, das ist Geld.",
+        "ar": "إيه؟ يعني، ده فلوس."
+      },
+      {
+        "sp": "",
+        "de": "Nein, nein, nicht das. Das da. Wie heißt das?",
+        "ar": "لأ، لأ، مش ده. ده اللي هناك. اسمه إيه؟"
+      },
+      {
+        "sp": "",
+        "de": "Ach, das! Na, das ist eine Geldbörse.",
+        "ar": "آه، ده! ده «Geldbörse»."
+      },
+      {
+        "sp": "",
+        "de": "Eine Geld…, eine Geld… was?",
+        "ar": "«Geld…»، «Geld…» إيه؟"
+      },
+      {
+        "sp": "",
+        "de": "Eine Geldbörse.",
+        "ar": "«Geldbörse»."
+      },
+      {
+        "sp": "",
+        "de": "Aha. Und wie schreibt man das?",
+        "ar": "آها. وبيتكتب إزاي؟"
+      },
+      {
+        "sp": "",
+        "de": "G-E-L-D-B-Ö-R-S-E. Die Geldbörse. Geldbörse mit Ö.",
+        "ar": "G-E-L-D-B-Ö-R-S-E. «die Geldbörse». «Geldbörse» بحرف Ö."
+      },
+      {
+        "sp": "",
+        "de": "Richtig.",
+        "ar": "صح."
+      },
+      {
+        "sp": "",
+        "de": "Vielen Dank.",
+        "ar": "متشكر جداً."
+      },
+      {
+        "sp": "",
+        "de": "Kein Problem!",
+        "ar": "مفيش مشكلة!"
+      }
+    ]
+  },
+  "assets/kb-cd1-track36.mp3": {
+    "cd": 1,
+    "track": 36,
+    "aufgabe": "1a",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Christian Schmidt",
+        "de": "Ah! Ich habe einen Laptop und drei Handys. Ich brauche kein Büro.",
+        "ar": "آه! أنا عندي لاب توب وتلات موبايلات. مش محتاج مكتب."
+      }
+    ]
+  },
+  "assets/kb-cd1-track38.mp3": {
+    "cd": 1,
+    "track": 38,
+    "aufgabe": "3 und 4",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Christian Schmidt",
+        "de": "Brenner IT-Consulting. Guten Tag. Hier ist Christian Schmidt.",
+        "ar": "برينر IT-كونسالتينج، أهلاً بحضرتك. معاك كريستيان شميدت."
+      },
+      {
+        "sp": "Frau Feser",
+        "de": "Hallo, Herr Schmidt. Hier ist Anne Feser.",
+        "ar": "أهلاً يا هير شميدت. معاك آنه فيزر."
+      },
+      {
+        "sp": "Christian Schmidt",
+        "de": "Ah, hallo Frau Feser!",
+        "ar": "آه، أهلاً يا فراو فيزر!"
+      },
+      {
+        "sp": "Frau Feser",
+        "de": "Ich habe eine Frage, Herr Schmidt: Wo ist denn der Schlüssel?",
+        "ar": "عندي سؤال يا هير شميدت: فين المفتاح؟"
+      },
+      {
+        "sp": "Christian Schmidt",
+        "de": "Der Schlüssel?",
+        "ar": "المفتاح؟"
+      },
+      {
+        "sp": "Frau Feser",
+        "de": "Ja, der Schrankschlüssel. Ich brauche Stifte und das Briefpapier.",
+        "ar": "أيوه، مفتاح الدولاب. محتاجة أقلام وورق الرسائل."
+      },
+      {
+        "sp": "Christian Schmidt",
+        "de": "Ach bitte, Frau Feser, fragen Sie doch Frau Esebeck. Sie hat doch den Schlüssel.",
+        "ar": "لو سمحتي يا فراو فيزر، اسألي فراو إيزيبك. هي معاها المفتاح."
+      },
+      {
+        "sp": "Frau Feser",
+        "de": "Tja, Frau Esebeck ist aber heute in Frankfurt. Und Sie haben den Schlüssel doch auch.",
+        "ar": "يعني، فراو إيزيبك النهارده في فرانكفورت. وحضرتك كمان معاك المفتاح."
+      },
+      {
+        "sp": "Christian Schmidt",
+        "de": "Ach ja, richtig.",
+        "ar": "آه أيوه، صح."
+      },
+      {
+        "sp": "Christian Schmidt",
+        "de": "Äh … Moment bitte, Frau Feser!",
+        "ar": "أمم … لحظة لو سمحتي يا فراو فيزر!"
+      },
+      {
+        "sp": "Christian Schmidt",
+        "de": "Brenner IT-Consulting. Guten Tag. Hier ist Christian Schmidt.",
+        "ar": "برينر IT-كونسالتينج، أهلاً بحضرتك. معاك كريستيان شميدت."
+      },
+      {
+        "sp": "Eva",
+        "de": "Was? … IT-Consulting? … Das ist doch dein Privat-Handy, oder?",
+        "ar": "إيه؟ … IT-كونسالتينج؟ … ده موبايلك الخاص، مش كده؟"
+      },
+      {
+        "sp": "Christian Schmidt",
+        "de": "Eva!",
+        "ar": "إيفا!"
+      },
+      {
+        "sp": "Eva",
+        "de": "Wo bist du, Schatz? Was machst du?",
+        "ar": "إنت فين يا حبيبي؟ بتعمل إيه؟"
+      },
+      {
+        "sp": "Christian Schmidt",
+        "de": "Jetzt nicht, Eva. Ich habe keine Zeit.",
+        "ar": "مش دلوقتي يا إيفا. معنديش وقت."
+      },
+      {
+        "sp": "Eva",
+        "de": "Christian? Wo bist du denn?",
+        "ar": "كريستيان؟ إنت فين بقى؟"
+      },
+      {
+        "sp": "Christian Schmidt",
+        "de": "Äh … Tschüs Eva!",
+        "ar": "أمم … سلام يا إيفا!"
+      },
+      {
+        "sp": "Eva",
+        "de": "Christian?",
+        "ar": "كريستيان؟"
+      },
+      {
+        "sp": "Christian Schmidt",
+        "de": "Rechnungen? Formulare? Hach! Mann!",
+        "ar": "الفواتير؟ الاستمارات؟ آه! يا رجل!"
+      },
+      {
+        "sp": "Herr Brenner",
+        "de": "Brenner!?",
+        "ar": "برينر!؟"
+      },
+      {
+        "sp": "Christian Schmidt",
+        "de": "Hallo Chef? Hier ist Christian Schmidt.",
+        "ar": "ألو يا رئيس؟ معاك كريستيان شميدت."
+      },
+      {
+        "sp": "Herr Brenner",
+        "de": "Ah! Schmidt! Ich suche und suche hier … Sagen Sie mal: Wo sind denn die Rechnungen und die Formulare?",
+        "ar": "آه! شميدت! أنا بدور وبدور هنا … قولي بقى: فين الفواتير والاستمارات؟"
+      },
+      {
+        "sp": "Christian Schmidt",
+        "de": "Die Rechnungen? Tja, Moment … die sind, äh … Ach was, vergessen Sie’s, Herr Brenner! Ich komme. Ich komme. Bis gleich. Auf Wiederhören! Mann! So was! Das gibt‘s doch nicht!",
+        "ar": "الفواتير؟ يعني، لحظة … هي، أمم … خلاص، انسى يا هير برينر! أنا جاي. أنا جاي. نتقابل حالاً. مع السلامة! يا رجل! ده مش معقول!"
+      }
+    ]
+  },
+  "assets/kb-cd1-track39.mp3": {
+    "cd": 1,
+    "track": 39,
+    "aufgabe": "7a",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Frau Feser",
+        "de": "Ich habe eine Frage, Herr Schmidt: Wo ist denn der Schlüssel?",
+        "ar": "عندي سؤال يا هير شميدت: فين المفتاح؟"
+      },
+      {
+        "sp": "Christian Schmidt",
+        "de": "Der Schlüssel?",
+        "ar": "المفتاح؟"
+      },
+      {
+        "sp": "Frau Feser",
+        "de": "Ja, der Schrankschlüssel. Ich brauche Stifte und das Briefpapier.",
+        "ar": "أيوه، مفتاح الدولاب. محتاجة أقلام وورق الرسائل."
+      },
+      {
+        "sp": "Christian Schmidt",
+        "de": "Ach bitte, Frau Feser, fragen Sie doch Frau Esebeck. Sie hat doch den Schlüssel.",
+        "ar": "لو سمحتي يا فراو فيزر، اسألي فراو إيزيبك. هي معاها المفتاح."
+      },
+      {
+        "sp": "Frau Feser",
+        "de": "Tja, Frau Esebeck ist aber heute in Frankfurt. Und Sie haben den Schlüssel doch auch.",
+        "ar": "يعني، فراو إيزيبك النهارده في فرانكفورت. وحضرتك كمان معاك المفتاح."
+      }
+    ]
+  },
+  "assets/kb-cd2-track01.mp3": {
+    "cd": 2,
+    "track": 1,
+    "aufgabe": "2",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Fabian",
+        "de": "Wow! Du kannst ja super tanzen!",
+        "ar": "يا سلام! إنتي بترقصي حلو أوي!"
+      },
+      {
+        "sp": "Rebekka",
+        "de": "Was?",
+        "ar": "إيه؟"
+      },
+      {
+        "sp": "Fabian",
+        "de": "Du kannst super tanzen.",
+        "ar": "إنتي بترقصي حلو أوي."
+      },
+      {
+        "sp": "Rebekka",
+        "de": "Was? Ich versteh dich nicht.",
+        "ar": "إيه؟ مش سامعاك."
+      },
+      {
+        "sp": "Fabian",
+        "de": "Ich finde, du kannst super tanzen … ähh … super tanzen.",
+        "ar": "أنا شايف إنك بترقصي حلو أوي … أمم … حلو أوي."
+      },
+      {
+        "sp": "Rebekka",
+        "de": "Oh, danke! …",
+        "ar": "أوه، شكراً! …"
+      },
+      {
+        "sp": "Fabian",
+        "de": "Wie heißt du?",
+        "ar": "اسمك إيه؟"
+      },
+      {
+        "sp": "Rebekka",
+        "de": "Was?",
+        "ar": "إيه؟"
+      },
+      {
+        "sp": "Fabian",
+        "de": "Welche Farbe haben deine Augen, Rebekka?",
+        "ar": "لون عينيكي إيه يا ريبيكا؟"
+      },
+      {
+        "sp": "Rebekka",
+        "de": "Ja, welche Farbe haben sie denn, Fabian?",
+        "ar": "أيوه، وهي لونها إيه بقى يا فابيان؟"
+      },
+      {
+        "sp": "Fabian",
+        "de": "Moment, sie sind … sie sind … grün … und ein bisschen braun …",
+        "ar": "لحظة، هي … هي … خضرا … وشوية بني …"
+      },
+      {
+        "sp": "Rebekka",
+        "de": "Und grau, oder? Sind sie nicht auch ein bisschen grau?",
+        "ar": "ورمادي، مش كده؟ مش فيها شوية رمادي كمان؟"
+      },
+      {
+        "sp": "Fabian",
+        "de": "Grau? Ich weiß nicht. Deine Augen sind sehr schön!",
+        "ar": "رمادي؟ معرفش. عينيكي حلوة أوي!"
+      },
+      {
+        "sp": "Rebekka",
+        "de": "Oh. Kannst du das noch einmal sagen?",
+        "ar": "أوه. ممكن تقولها تاني؟"
+      },
+      {
+        "sp": "Fabian",
+        "de": "Du bist sehr schön, Rebekka.",
+        "ar": "إنتي حلوة أوي يا ريبيكا."
+      },
+      {
+        "sp": "Fabian",
+        "de": "Hmmm!",
+        "ar": "همممم!"
+      },
+      {
+        "sp": "Rebekka",
+        "de": "Fabian?",
+        "ar": "فابيان؟"
+      },
+      {
+        "sp": "Fabian",
+        "de": "Hmmmmmmm!",
+        "ar": "هممممممم!"
+      },
+      {
+        "sp": "Rebekka",
+        "de": "Fabian!!",
+        "ar": "فابيان!!"
+      },
+      {
+        "sp": "Fabian",
+        "de": "Ich liebe es!",
+        "ar": "أنا بحبه!"
+      },
+      {
+        "sp": "Rebekka",
+        "de": "FABIAN!!",
+        "ar": "فابيان!!"
+      },
+      {
+        "sp": "Fabian",
+        "de": "Du Rebekka, das schmeckt sehr gut.",
+        "ar": "يا ريبيكا، ده طعمه حلو أوي."
+      },
+      {
+        "sp": "Rebekka",
+        "de": "Wirklich?",
+        "ar": "بجد؟"
+      },
+      {
+        "sp": "Fabian",
+        "de": "Weißt du was? Du kannst wirklich toll kochen! …",
+        "ar": "عارفة إيه؟ إنتي بتطبخي حلو أوي بجد! …"
+      },
+      {
+        "sp": "Rebekka",
+        "de": "So? Aha! ... Hey! Fabian! NEIN!",
+        "ar": "كده؟ آها! ... يا! فابيان! لأ!"
+      },
+      {
+        "sp": "Fabian",
+        "de": "Ach komm! Bitte!",
+        "ar": "يلا بقى! لو سمحتي!"
+      },
+      {
+        "sp": "Rebekka",
+        "de": "Nein!",
+        "ar": "لأ!"
+      }
+    ]
+  },
+  "assets/kb-cd2-track02.mp3": {
+    "cd": 2,
+    "track": 2,
+    "aufgabe": "8",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Andi",
+        "de": "Hallo, ich bin der Andi. Mein Hobby ist Fußball. Das da sind meine Freunde. Wir spielen nicht im Verein. Wir sind nur eine Freizeit-Mannschaft. Aber wir können alle ganz gut Fußball spielen. Wir spielen zwei- bis dreimal im Monat hier im Park. Das macht Spaß!",
+        "ar": "أهلاً، أنا آندي. هوايتي الكورة. دول أصحابي. إحنا مش بنلعب في نادي. إحنا بس فريق هواة. بس كلنا بنلعب كورة كويس. بنلعب مرتين أو تلاتة في الشهر هنا في الحديقة. ده ممتع!"
+      },
+      {
+        "sp": "Spieler",
+        "de": "Hey, Andi! Was ist? Kommst du?",
+        "ar": "يا آندي! إيه الأخبار؟ جاي؟"
+      },
+      {
+        "sp": "Andi",
+        "de": "Ja-a! Also tschüs! … Ich komme! Hier Werner! Hier!",
+        "ar": "أيوه! يلا سلام! … جاي! هنا يا فيرنر! هنا!"
+      }
+    ]
+  },
+  "assets/kb-cd2-track03.mp3": {
+    "cd": 2,
+    "track": 3,
+    "aufgabe": "8",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Paulina",
+        "de": "Hallo, ich heiße Paulina. Ich höre gern Musik und ich mache selbst gern Musik. Ich spiele Cello. Mein Lieblingskomponist ist Johann Sebastian Bach. Aber auch Jazz finde ich toll. … Naja, ich liebe Musik.",
+        "ar": "أهلاً، اسمي باولينا. بحب أسمع موسيقى وبحب كمان أعزف موسيقى. بعزف تشيلو. المؤلف الموسيقي المفضل عندي يوهان سيباستيان باخ. بس كمان الجاز شايفاه جميل. … يعني، أنا بحب الموسيقى."
+      }
+    ]
+  },
+  "assets/kb-cd2-track05.mp3": {
+    "cd": 2,
+    "track": 5,
+    "aufgabe": "2a",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Bedienung",
+        "de": "So, Ihr Milchkaffee!",
+        "ar": "اتفضلي، قهوتك بالحليب!"
+      },
+      {
+        "sp": "Karina",
+        "de": "Vielen Dank!",
+        "ar": "متشكرة جداً!"
+      },
+      {
+        "sp": "Bedienung",
+        "de": "Bitteschön!",
+        "ar": "العفو!"
+      },
+      {
+        "sp": "Karina",
+        "de": "Hallo, Manuel! … Gut! H-hm … Ins Schwimmbad? … Heute Nachmittag? … Naja, warum nicht? … Um vier? … Ja, okay. … Ja, tschüs!",
+        "ar": "أهلاً يا مانويل! … كويسة! أيوه … في حمام السباحة؟ … النهارده بعد الضهر؟ … يعني، ليه لأ؟ … الساعة 4؟ … أيوه، ماشي. … أيوه، سلام!"
+      },
+      {
+        "sp": "Karina",
+        "de": "Hey Jonas! … Wie geht’s? … Was machst du so? … Ins Kino? Super Idee! Wann denn? … Heute Nachmittag … um vier? … Nein-nein, kein Problem! Ich habe Zeit! … H-hm. … Bis dann! Tschüs!",
+        "ar": "أهلاً يا يوناس! … عامل إيه؟ … بتعمل إيه؟ … السينما؟ فكرة حلوة! إمتى بقى؟ … النهارده بعد الضهر … الساعة 4؟ … لأ لأ، مفيش مشكلة! عندي وقت! … أيوه. … نشوفك! سلام!"
+      },
+      {
+        "sp": "Karina",
+        "de": "Hmm.",
+        "ar": "همم."
+      }
+    ]
+  },
+  "assets/kb-cd2-track06.mp3": {
+    "cd": 2,
+    "track": 6,
+    "aufgabe": "5a",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "",
+        "de": "Wie spät ist es?",
+        "ar": "الساعة كام؟"
+      },
+      {
+        "sp": "",
+        "de": "Es ist halb sechs.",
+        "ar": "الساعة 5 ونص."
+      },
+      {
+        "sp": "",
+        "de": "Wie spät ist es denn?",
+        "ar": "الساعة كام بقى؟"
+      },
+      {
+        "sp": "",
+        "de": "Es ist Viertel vor zehn.",
+        "ar": "الساعة 10 إلا ربع."
+      },
+      {
+        "sp": "",
+        "de": "Du, Anna, wie spät ist es?",
+        "ar": "يا آنا، الساعة كام؟"
+      },
+      {
+        "sp": "",
+        "de": "Es ist zwanzig nach drei.",
+        "ar": "الساعة 3 وتلت."
+      },
+      {
+        "sp": "",
+        "de": "Wie spät ist es jetzt?",
+        "ar": "الساعة كام دلوقتي؟"
+      },
+      {
+        "sp": "",
+        "de": "Es ist jetzt fünf vor halb acht.",
+        "ar": "الساعة دلوقتي 7 وخمسة وعشرين."
+      },
+      {
+        "sp": "",
+        "de": "Wie spät ist es, Jutta?",
+        "ar": "الساعة كام يا يوتا؟"
+      },
+      {
+        "sp": "",
+        "de": "Es ist fünf nach halb elf.",
+        "ar": "الساعة 10 ونص وخمسة."
+      }
+    ]
+  },
+  "assets/kb-cd2-track07.mp3": {
+    "cd": 2,
+    "track": 7,
+    "aufgabe": "2",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Onkel Harry",
+        "de": "Gute Nacht, Tim.",
+        "ar": "تصبح على خير يا تيم."
+      },
+      {
+        "sp": "Tim",
+        "de": "Gute Nacht. … Onkel Harry?",
+        "ar": "وإنت من أهله. … يا عمو هاري؟"
+      },
+      {
+        "sp": "Onkel Harry",
+        "de": "Ja?",
+        "ar": "أيوه؟"
+      },
+      {
+        "sp": "Tim",
+        "de": "Wann kommt Mama?",
+        "ar": "ماما هتيجي إمتى؟"
+      },
+      {
+        "sp": "Onkel Harry",
+        "de": "Morgen früh. So, jetzt schläfst du aber! Gute Nacht.",
+        "ar": "بكره الصبح. يلا بقى نام! تصبح على خير."
+      },
+      {
+        "sp": "Tim",
+        "de": "Gute Nacht. … Onkel Harry?",
+        "ar": "تصبح على خير. … يا عمو هاري؟"
+      },
+      {
+        "sp": "Onkel Harry",
+        "de": "Ja?",
+        "ar": "أيوه؟"
+      },
+      {
+        "sp": "Tim",
+        "de": "Ich möchte was essen.",
+        "ar": "عايز آكل حاجة."
+      },
+      {
+        "sp": "Onkel Harry",
+        "de": "Was? Jetzt noch?",
+        "ar": "إيه؟ دلوقتي؟"
+      },
+      {
+        "sp": "Tim",
+        "de": "Ja. Ich hab so Hunger.",
+        "ar": "أيوه. أنا جعان أوي."
+      },
+      {
+        "sp": "Onkel Harry",
+        "de": "Na gut, dann komm.",
+        "ar": "طيب، تعالى."
+      },
+      {
+        "sp": "Onkel Harry",
+        "de": "So, mal sehen. … Möchtest du ein Schinkenbrot?",
+        "ar": "طيب، نشوف. … تحب ساندوتش لحمة مدخنة؟"
+      },
+      {
+        "sp": "Tim",
+        "de": "Nein, Schinken mag ich nicht.",
+        "ar": "لأ، مبحبش اللحمة المدخنة."
+      },
+      {
+        "sp": "Onkel Harry",
+        "de": "Hm. Möchtest du ein Käsebrot?",
+        "ar": "همم. تحب ساندوتش جبنة؟"
+      },
+      {
+        "sp": "Tim",
+        "de": "Wäh! Käse! Käse mag ich auch nicht.",
+        "ar": "أيه! جبنة! الجبنة كمان مبحبهاش."
+      },
+      {
+        "sp": "Onkel Harry",
+        "de": "Käse magst du auch nicht? Ja, was magst du denn?",
+        "ar": "الجبنة كمان مبتحبهاش؟ طيب، بتحب إيه بقى؟"
+      },
+      {
+        "sp": "Tim",
+        "de": "Schokolade.",
+        "ar": "الشوكولاتة."
+      },
+      {
+        "sp": "Onkel Harry",
+        "de": "Tut mir leid. Ich hab keine Schokolade.",
+        "ar": "آسف. معنديش شوكولاتة."
+      },
+      {
+        "sp": "Tim",
+        "de": "Ich möchte aber Schokolade!",
+        "ar": "بس أنا عايز شوكولاتة!"
+      },
+      {
+        "sp": "Onkel Harry",
+        "de": "Du, warte mal Tim, hier ist noch ein Stück Kuchen. Möchtest du das haben?",
+        "ar": "استنى يا تيم، هنا لسه حتة كيكة. تحبها؟"
+      },
+      {
+        "sp": "Tim",
+        "de": "Ja! Ich liebe Kuchen!",
+        "ar": "أيوه! أنا بحب الكيك!"
+      },
+      {
+        "sp": "Onkel Harry",
+        "de": "Na, so ein Glück!",
+        "ar": "يا سلام، الحمد لله!"
+      }
+    ]
+  },
+  "assets/kb-cd2-track10.mp3": {
+    "cd": 2,
+    "track": 10,
+    "aufgabe": "2",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Durchsage",
+        "de": "Achtung: Auf Gleis 22 fährt der Intercity-Express 621 aus Essen über Köln – Frankfurt – Würzburg – Nürnberg ein. Planmäßige Ankunft 14 Uhr 04. Bitte nicht einsteigen. Dieser Zug endet hier.",
+        "ar": "انتباه: على الرصيف 22 هيوصل قطار الإنتر سيتي إكسبريس 621 من إيسن عن طريق كولن – فرانكفورت – فورتسبورج – نورنبرج. الوصول المقرر الساعة 14:04. من فضلكم متركبوش. القطر ده بينتهي هنا."
+      }
+    ]
+  },
+  "assets/kb-cd2-track11.mp3": {
+    "cd": 2,
+    "track": 11,
+    "aufgabe": "3",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Durchsage",
+        "de": "Achtung: Auf Gleis 22 fährt der Intercity-Express 621 aus Essen über Köln – Frankfurt – Würzburg – Nürnberg ein. Planmäßige Ankunft 14 Uhr 04. Bitte nicht einsteigen. Dieser Zug endet hier.",
+        "ar": "انتباه: على الرصيف 22 هيوصل قطار الإنتر سيتي إكسبريس 621 من إيسن عن طريق كولن – فرانكفورت – فورتسبورج – نورنبرج. الوصول المقرر الساعة 14:04. من فضلكم متركبوش. القطر ده بينتهي هنا."
+      },
+      {
+        "sp": "Mann",
+        "de": "Ja? … Hallo Verena! … Nein, nein, ich bin noch nicht zu Hause. … Ich bin jetzt … warte … hör doch mal! … Hörst du, wo ich bin? … Ja, genau! … Ja, den Koffer hab ich … und die Tasche auch … Mach dir doch nicht immer so viele Sorgen, mein Schatz! … Ich bin schon erwachsen, weißt du? … Ich steige jetzt in die U-Bahn ein … und in vierzig Minuten komme ich zu Hause an … ja, dann rufe ich dich an. … Ja, natürlich! … Tschüs, mein Kind! …",
+        "ar": "أيوه؟ … أهلاً يا فيرينا! … لأ لأ، لسه مش في البيت. … أنا دلوقتي … استني … اسمعي! … سامعة أنا فين؟ … أيوه بالظبط! … أيوه، الشنطة معايا … والحقيبة كمان … متقلقيش عليا كده على طول يا حبيبتي! … أنا كبير خلاص، عارفة؟ … هركب المترو دلوقتي … وبعد 40 دقيقة هوصل البيت … أيوه، وبعدين هكلمك. … أيوه طبعاً! … سلام يا بنتي! …"
+      },
+      {
+        "sp": "Durchsage",
+        "de": "Am Bahnsteig zwei fährt gerade die U2, Richtung Messestadt München ein. Bitte Vorsicht an der Bahnsteigkante.",
+        "ar": "على الرصيف 2 بيوصل دلوقتي المترو U2 في اتجاه ميسه شتات ميونخ. من فضلكم خدوا بالكم من حافة الرصيف."
+      },
+      {
+        "sp": "Durchsage",
+        "de": "Achtung! Bitte zurückbleiben!",
+        "ar": "انتباه! من فضلكم ارجعوا لورا!"
+      },
+      {
+        "sp": "Durchsage",
+        "de": "Nächster Halt: Innsbrucker Ring. Aussteigen bitte in Fahrtrichtung links.",
+        "ar": "المحطة الجاية: إنسبروكر رينج. النزول من فضلكم ناحية الشمال في اتجاه الحركة."
+      },
+      {
+        "sp": "Durchsage",
+        "de": "Achtung! Bitte zurückbleiben!",
+        "ar": "انتباه! من فضلكم ارجعوا لورا!"
+      },
+      {
+        "sp": "Mann",
+        "de": "Hallo? Verena? … So, jetzt bin ich zu Hause. … Was ich heute noch mache? … Ach, vielleicht kaufe ich noch was ein. … Und was machst du noch? Siehst du noch ein bisschen fern? … Hm. Rufst du mich morgen mal an? … Ja? … Das ist schön! … Also dann … Ja, bis bald! … Ja, ich hab dich auch lieb. … Tschüs!",
+        "ar": "ألو؟ فيرينا؟ … خلاص، وصلت البيت دلوقتي. … هعمل إيه النهارده تاني؟ … يمكن أشتري حاجة. … وإنتي هتعملي إيه تاني؟ هتتفرجي على التلفزيون شوية؟ … همم. تكلميني بكره؟ … أيوه؟ … حلو! … يلا إذن … أيوه، نتقابل قريب! … أيوه، وأنا كمان بحبك. … سلام!"
+      }
+    ]
+  },
+  "assets/kb-cd2-track12.mp3": {
+    "cd": 2,
+    "track": 12,
+    "aufgabe": "4a",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Mann",
+        "de": "Ja? … Hallo Verena! … Nein, nein, ich bin noch nicht zu Hause. … Ich bin jetzt … warte … hör doch mal! … Hörst du, wo ich bin? … Ja, genau! … Ja, den Koffer hab ich … und die Tasche auch … Mach dir doch nicht immer so viele Sorgen, mein Schatz! … Ich bin schon erwachsen, weißt du? … Ich steige jetzt in die U-Bahn ein … und in vierzig Minuten komme ich zu Hause an … ja, dann rufe ich dich an. … Ja, natürlich! … Tschüs, mein Kind! …",
+        "ar": "أيوه؟ … أهلاً يا فيرينا! … لأ لأ، لسه مش في البيت. … أنا دلوقتي … استني … اسمعي! … سامعة أنا فين؟ … أيوه بالظبط! … أيوه، الشنطة معايا … والحقيبة كمان … متقلقيش عليا كده على طول يا حبيبتي! … أنا كبير خلاص، عارفة؟ … هركب المترو دلوقتي … وبعد 40 دقيقة هوصل البيت … أيوه، وبعدين هكلمك. … أيوه طبعاً! … سلام يا بنتي! …"
+      }
+    ]
+  },
+  "assets/kb-cd2-track13.mp3": {
+    "cd": 2,
+    "track": 13,
+    "aufgabe": "4b",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Durchsage",
+        "de": "Am Bahnsteig zwei fährt gerade die U2, Richtung Messestadt München ein. Bitte Vorsicht an der Bahnsteigkante.",
+        "ar": "على الرصيف 2 بيوصل دلوقتي المترو U2 في اتجاه ميسه شتات ميونخ. من فضلكم خدوا بالكم من حافة الرصيف."
+      },
+      {
+        "sp": "Durchsage",
+        "de": "Achtung! Bitte zurückbleiben!",
+        "ar": "انتباه! من فضلكم ارجعوا لورا!"
+      },
+      {
+        "sp": "Durchsage",
+        "de": "Nächster Halt: Innsbrucker Ring. Aussteigen bitte in Fahrtrichtung links.",
+        "ar": "المحطة الجاية: إنسبروكر رينج. النزول من فضلكم ناحية الشمال في اتجاه الحركة."
+      },
+      {
+        "sp": "Durchsage",
+        "de": "Achtung! Bitte zurückbleiben!",
+        "ar": "انتباه! من فضلكم ارجعوا لورا!"
+      }
+    ]
+  },
+  "assets/kb-cd2-track14.mp3": {
+    "cd": 2,
+    "track": 14,
+    "aufgabe": "4c",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Mann",
+        "de": "Hallo? Verena? … So, jetzt bin ich zu Hause. … Was ich heute noch mache? … Ach, vielleicht kaufe ich noch was ein. … Und was machst du noch? Siehst du noch ein bisschen fern? … Hm. Rufst du mich morgen mal an? … Ja? … Das ist schön! … Also dann … Ja, bis bald! … Ja, ich hab dich auch lieb. … Tschüs!",
+        "ar": "ألو؟ فيرينا؟ … خلاص، وصلت البيت دلوقتي. … هعمل إيه النهارده تاني؟ … يمكن أشتري حاجة. … وإنتي هتعملي إيه تاني؟ هتتفرجي على التلفزيون شوية؟ … همم. تكلميني بكره؟ … أيوه؟ … حلو! … يلا إذن … أيوه، نتقابل قريب! … أيوه، وأنا كمان بحبك. … سلام!"
+      }
+    ]
+  },
+  "assets/kb-cd2-track15.mp3": {
+    "cd": 2,
+    "track": 15,
+    "aufgabe": "5",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Mann",
+        "de": "Ja? … Hallo Verena! … Nein, nein, ich bin noch nicht zu Hause. … Ich bin jetzt … warte … hör doch mal! … Hörst du, wo ich bin? … Ja, genau! … Ja, den Koffer hab ich … und die Tasche auch … Mach dir doch nicht immer so viele Sorgen, mein Schatz! … Ich bin schon erwachsen, weißt du? … Ich steige jetzt in die U-Bahn ein … und in vierzig Minuten komme ich zu Hause an … ja, dann rufe ich dich an. … Ja, natürlich! … Tschüs, mein Kind! …",
+        "ar": "أيوه؟ … أهلاً يا فيرينا! … لأ لأ، لسه مش في البيت. … أنا دلوقتي … استني … اسمعي! … سامعة أنا فين؟ … أيوه بالظبط! … أيوه، الشنطة معايا … والحقيبة كمان … متقلقيش عليا كده على طول يا حبيبتي! … أنا كبير خلاص، عارفة؟ … هركب المترو دلوقتي … وبعد 40 دقيقة هوصل البيت … أيوه، وبعدين هكلمك. … أيوه طبعاً! … سلام يا بنتي! …"
+      },
+      {
+        "sp": "Mann",
+        "de": "Hallo? Verena? … So, jetzt bin ich zu Hause. … Was ich heute noch mache? … Ach, vielleicht kaufe ich noch was ein. … Und was machst du noch? Siehst du noch ein bisschen fern? … Hm. Rufst du mich morgen mal an? … Ja? … Das ist schön! … Also dann … Ja, bis bald! … Ja, ich hab dich auch lieb. … Tschüs!",
+        "ar": "ألو؟ فيرينا؟ … خلاص، وصلت البيت دلوقتي. … هعمل إيه النهارده تاني؟ … يمكن أشتري حاجة. … وإنتي هتعملي إيه تاني؟ هتتفرجي على التلفزيون شوية؟ … همم. تكلميني بكره؟ … أيوه؟ … حلو! … يلا إذن … أيوه، نتقابل قريب! … أيوه، وأنا كمان بحبك. … سلام!"
+      }
+    ]
+  },
+  "assets/kb-cd2-track16.mp3": {
+    "cd": 2,
+    "track": 16,
+    "aufgabe": "10",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Mann",
+        "de": "Hallo? Verena? … So, jetzt bin ich zu Hause. … Was ich heute noch mache? … Ach, vielleicht kaufe ich noch was ein. … Und was machst du noch? Siehst du noch ein bisschen fern? … Hm. Rufst du mich morgen mal an? … Ja? … Das ist schön! … Also dann … Ja, bis bald! … Ja, ich hab dich auch lieb. … Tschüs!",
+        "ar": "ألو؟ فيرينا؟ … خلاص، وصلت البيت دلوقتي. … هعمل إيه النهارده تاني؟ … يمكن أشتري حاجة. … وإنتي هتعملي إيه تاني؟ هتتفرجي على التلفزيون شوية؟ … همم. تكلميني بكره؟ … أيوه؟ … حلو! … يلا إذن … أيوه، نتقابل قريب! … أيوه، وأنا كمان بحبك. … سلام!"
+      }
+    ]
+  },
+  "assets/kb-cd2-track20.mp3": {
+    "cd": 2,
+    "track": 20,
+    "aufgabe": "4a",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Interviewer",
+        "de": "Du heißt …?",
+        "ar": "اسمك …؟"
+      },
+      {
+        "sp": "Henry",
+        "de": "Ich heiße Henry …",
+        "ar": "اسمي هنري …"
+      },
+      {
+        "sp": "Interviewer",
+        "de": "… und du kommst aus …",
+        "ar": "… وإنت جاي من …"
+      },
+      {
+        "sp": "Henry",
+        "de": "… aus Australien, aus Sydney.",
+        "ar": "… من أستراليا، من سيدني."
+      },
+      {
+        "sp": "Interviewer",
+        "de": "Aber du lebst hier?",
+        "ar": "بس إنت عايش هنا؟"
+      },
+      {
+        "sp": "Henry",
+        "de": "Ja. Ich bin vor drei Monaten nach Hamburg gekommen. Ich studiere hier.",
+        "ar": "أيوه. جيت هامبورج من 3 شهور. أنا بدرس هنا."
+      },
+      {
+        "sp": "Interviewer",
+        "de": "Warst du vorher schon mal in Deutschland?",
+        "ar": "كنت في ألمانيا قبل كده؟"
+      },
+      {
+        "sp": "Henry",
+        "de": "Ja, einmal. Letztes Jahr im September bin ich mit ein paar Freunden nach München geflogen.",
+        "ar": "أيوه، مرة. السنة اللي فاتت في سبتمبر سافرت ميونخ مع شوية أصحابي."
+      },
+      {
+        "sp": "Interviewer",
+        "de": "Ah! Zum Oktoberfest!!",
+        "ar": "آه! لمهرجان أكتوبر!!"
+      },
+      {
+        "sp": "Henry",
+        "de": "Genau!",
+        "ar": "بالظبط!"
+      },
+      {
+        "sp": "Interviewer",
+        "de": "Und? Hat‘s Spaß gemacht?",
+        "ar": "وإيه؟ استمتعت؟"
+      },
+      {
+        "sp": "Henry",
+        "de": "Ja total! Ich habe tausend nette Leute getroffen. Wir haben Bier getrunken und gesungen und auf dem Tisch getanzt.",
+        "ar": "أيوه جداً! قابلت ألف شخص لطيف. شربنا بيرة وغنينا ورقصنا على الترابيزة."
+      },
+      {
+        "sp": "Interviewer",
+        "de": "Dann gehst du dieses Jahr sicher wieder zum Oktoberfest, oder?",
+        "ar": "يعني السنة دي أكيد هتروح مهرجان أكتوبر تاني، مش كده؟"
+      },
+      {
+        "sp": "Henry",
+        "de": "Na klar! Aber dieses Mal ist es nicht so teuer: Von Hamburg nach München kann ich ja mit dem Zug fahren.",
+        "ar": "طبعاً! بس المرة دي مش غالي أوي: من هامبورج لميونخ أقدر أسافر بالقطر."
+      },
+      {
+        "sp": "Interviewer",
+        "de": "Na dann: Viel Spaß, Henry!",
+        "ar": "طيب إذن: استمتع يا هنري!"
+      },
+      {
+        "sp": "Henry",
+        "de": "Danke!",
+        "ar": "شكراً!"
+      }
+    ]
+  },
+  "assets/kb-cd2-track21.mp3": {
+    "cd": 2,
+    "track": 21,
+    "aufgabe": "4a",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Interviewer",
+        "de": "Hallo! Woher kommt ihr?",
+        "ar": "أهلاً! إنتو جايين منين؟"
+      },
+      {
+        "sp": "Benito",
+        "de": "… aus Ancona.",
+        "ar": "… من أنكونا."
+      },
+      {
+        "sp": "Carmela",
+        "de": "Aber wir studieren zurzeit hier in Hamburg.",
+        "ar": "بس إحنا دلوقتي بندرس هنا في هامبورج."
+      },
+      {
+        "sp": "Interviewer",
+        "de": "Eine Frage: Wart ihr in Deutschland schon mal auf einem richtig großen Fest?",
+        "ar": "سؤال: كنتوا في ألمانيا قبل كده في احتفال كبير بجد؟"
+      },
+      {
+        "sp": "Benito",
+        "de": "Auf einem großen Fest?",
+        "ar": "احتفال كبير؟"
+      },
+      {
+        "sp": "Carmela",
+        "de": "Doch! Na klar! Im Mai … bei „Rock am Ring“!",
+        "ar": "أيوه! طبعاً! في مايو … في «Rock am Ring»!"
+      },
+      {
+        "sp": "Interviewer",
+        "de": "Und? Wie hat es euch da gefallen?",
+        "ar": "وإيه؟ عجبكم إزاي؟"
+      },
+      {
+        "sp": "Carmela",
+        "de": "Gut! Es hat Spaß gemacht!",
+        "ar": "حلو! كان ممتع!"
+      },
+      {
+        "sp": "Benito",
+        "de": "Drei Tage lang Musik …",
+        "ar": "3 أيام موسيقى …"
+      },
+      {
+        "sp": "Interviewer",
+        "de": "Fahrt ihr nächstes Jahr auch wieder hin?",
+        "ar": "هتروحوا السنة الجاية تاني؟"
+      },
+      {
+        "sp": "Carmela",
+        "de": "Nein, leider nicht.",
+        "ar": "لأ، للأسف لأ."
+      },
+      {
+        "sp": "Benito",
+        "de": "Nächstes Jahr sind wir nicht mehr in Deutschland.",
+        "ar": "السنة الجاية مش هنبقى في ألمانيا خلاص."
+      },
+      {
+        "sp": "Carmela",
+        "de": "Aber im Dezember fahren wir nach Berlin … zur Silvesterparty am Brandenburger Tor.",
+        "ar": "بس في ديسمبر هنسافر برلين … لحفلة رأس السنة عند بوابة براندنبورج."
+      },
+      {
+        "sp": "Interviewer",
+        "de": "Na dann, viel Spaß!",
+        "ar": "طيب إذن، استمتعوا!"
+      },
+      {
+        "sp": "Benito & Carmela",
+        "de": "Danke! … Ciao!",
+        "ar": "شكراً! … تشاو!"
+      }
     ]
   }
 }
