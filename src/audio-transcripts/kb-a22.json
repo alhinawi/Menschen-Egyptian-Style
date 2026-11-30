@@ -1362,5 +1362,102 @@
         "ar": "إذا كان ده هيحصل فعلًا، إحنا لسه مش عارفين… بس التطور في السنين اللي فاتت بيأكد كلام مدام راديتش:… في المدن المتوسطة والكبيرة، مشاركة العربيات بقى ليها مكان ثابت في المواصلات النهارده."
       }
     ]
+  },
+  "assets/kb-a22-cd2-track29.mp3": {
+    "cd": 2,
+    "track": 29,
+    "aufgabe": "5a und b",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Auszubildende",
+        "de": "Ich bin gar nicht zufrieden mit meiner Ausbildung. Immer muss ich kopieren und Kaffee kochen. Das ist langweilig und das ärgert mich. Ich habe wirklich genug. Am liebsten würde ich eine neue Ausbildung anfangen.",
+        "ar": "أنا مش مبسوطة خالص من تدريبي. كل شوية لازم أصوّر ورق وأعمل قهوة. ده ممل وبيضايقني. أنا بجد كفاية عليّا. نفسي أبدأ تدريب جديد."
+      }
+    ]
+  },
+  "assets/kb-a22-cd2-track30.mp3": {
+    "cd": 2,
+    "track": 30,
+    "aufgabe": "5a und b",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Frau Mitte 30",
+        "de": "Ich bin Architektin von Beruf. Damit bin ich super zufrieden. Meine Arbeit ist interessant und das Betriebsklima in unserer Firma ist prima. So macht arbeiten Spaß.",
+        "ar": "أنا مهندسة معمارية. وأنا مبسوطة جدًا بكده. شغلي ممتع وجو الشركة عندنا تحفة. كده الشغل بيبقى حلو."
+      }
+    ]
+  },
+  "assets/kb-a22-cd2-track31.mp3": {
+    "cd": 2,
+    "track": 31,
+    "aufgabe": "5a und b",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Frau Mitte 20",
+        "de": "Eigentlich bin ich Ingenieurin, aber zurzeit arbeite ich als Verkäuferin. Der Job ist nicht toll, aber okay. Ich kann hier Teilzeit arbeiten und mich um meine kleine Tochter kümmern.",
+        "ar": "أنا أصلًا مهندسة، بس دلوقتي بشتغل بياعة. الشغل مش تحفة، بس كويس. أقدر أشتغل هنا بارت تايم وأخد بالي من بنتي الصغيرة."
+      }
+    ]
+  },
+  "assets/kb-a22-cd2-track32.mp3": {
+    "cd": 2,
+    "track": 32,
+    "aufgabe": "1",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Mutter",
+        "de": "Ich bin ganz schön aufgeregt.",
+        "ar": "أنا متوترة خالص."
+      },
+      {
+        "sp": "Freundin",
+        "de": "Ich auch. Sechs Monate ist echt eine lange Zeit...",
+        "ar": "وأنا كمان. ست شهور مدة طويلة بجد..."
+      },
+      {
+        "sp": "Vater",
+        "de": "Schnell, haltet die Schilder hoch!",
+        "ar": "بسرعة، ارفعوا اللافتات!"
+      },
+      {
+        "sp": "Mutter",
+        "de": "Was?",
+        "ar": "إيه؟"
+      },
+      {
+        "sp": "Vater",
+        "de": "...schnell... sie kommt!",
+        "ar": "...بسرعة... هي جاية!"
+      },
+      {
+        "sp": "Bruder",
+        "de": "Ist sie das?",
+        "ar": "دي هي؟"
+      },
+      {
+        "sp": "Schwester",
+        "de": "Ja, da ist sie!",
+        "ar": "أيوه، اهي!"
+      },
+      {
+        "sp": "Mutter",
+        "de": "Patricia! Huhu!",
+        "ar": "باتريشيا! هوهو!"
+      },
+      {
+        "sp": "Patricia",
+        "de": "Hey, ihr seid ja verrückt!",
+        "ar": "هي، انتوا اتجننتوا!"
+      },
+      {
+        "sp": "Alle zusammen",
+        "de": "Willkommen zu Hause, Patricia!",
+        "ar": "أهلا بيكي في البيت يا باتريشيا!"
+      }
+    ]
   }
 }
