@@ -26,23 +26,21 @@ function Player({audio}:{audio:HTMLAudioElement}){
  const exWord=/(?:^|\/)ab-/.test(src)?'Übung':'Aufgabe';
  const label=aufgabe?(cdLabel?`${exWord} ${aufgabe} · ${cdLabel}`:`${exWord} ${aufgabe}`):cdLabel||audio.getAttribute('aria-label')||'Audio player';
  const duration=Number.isFinite(state.duration)?state.duration:0;
- // The line being spoken: the last line whose start has passed, until its end
- // (or, with no end, the next start). Lines without a start are never marked.
+ // The line being spoken: the last line whose start has passed. Lines without
+ // a start are never marked.
  const activeLine=(()=>{
   const lines=transcript?.lines;if(!lines||state.paused&&state.time===0)return -1;
   let idx=-1;
   for(let i=0;i<lines.length;i++){const st=lines[i].start;if(typeof st!=='number')continue;if(st<=state.time+0.05)idx=i;else break}
-  if(idx<0)return -1;
-  const l=lines[idx];const next=lines.slice(idx+1).find(x=>typeof x.start==='number');
-  const end=typeof l.end==='number'?l.end:next?.start;
-  return typeof end==='number'&&state.time>end+0.6?-1:idx;
+  // Keep the last line lit through the short gaps between sentences.
+  return idx;
  })();
  const listRef=useRef<HTMLOListElement|null>(null);
  // Scroll inside the transcript box only (never the page), smoothly.
  useEffect(()=>{
   const list=listRef.current;if(!list||activeLine<0)return;
   const el=list.children[activeLine] as HTMLElement|undefined;if(!el)return;
-  const top=el.offsetTop-list.offsetTop-(list.clientHeight-el.offsetHeight)/2;
+  const top=el.offsetTop-(list.clientHeight-el.offsetHeight)/2;
   list.scrollTo({top:Math.max(0,top),behavior:'smooth'});
  },[activeLine]);
  return <section className="readerAudioPlayer" aria-label={label}>
