@@ -18,6 +18,7 @@ const LABEL = /^(?:[a-z]|\d{1,2}[.)]?)\s+(?=[A-ZÄÖÜ„"])/;
 
 function tokens(root: Element): Tok[] {
   const out: Tok[] = [];
+  const dups: [HTMLElement, Tok][] = [];
   root.querySelectorAll<HTMLElement>('*').forEach(el => {
     const tap = el.classList.contains('tapWord');
     if (!tap) {
@@ -28,8 +29,11 @@ function tokens(root: Element): Tok[] {
     const text = el.textContent || '';
     const r = el.getBoundingClientRect();
     if (!text.trim() || (!r.width && !r.height)) return;
+    const tw = out.find(o => o.text.trim() === text.trim() && Math.abs(o.r.left - r.left) < 2 && Math.abs(o.r.top - r.top) < 2 && Math.abs(o.r.width - r.width) < 3);
+    if (tw) { dups.push([el, tw]); return; } // the page carries the same word twice at one spot (overlay layers)
     out.push({el, text, r, parent: el.parentElement, tap});
   });
+  (out as Tok[] & {dups?: [HTMLElement, Tok][]}).dups = dups;
   return out;
 }
 
@@ -113,7 +117,8 @@ function blocks(toks: Tok[]): Tok[][] {
 
 /** Every tapWord under `root` mapped to its full sentence. One pass per page. */
 export function resolveAll(root: Element): Map<HTMLElement, ResolvedSentence> {
-  const runs = blocks(tokens(root));
+  const tk = tokens(root);
+  const runs = blocks(tk);
   const result = new Map<HTMLElement, ResolvedSentence>();
   for (const run of runs) {
     const toks = run;
@@ -151,7 +156,16 @@ export function resolveAll(root: Element): Map<HTMLElement, ResolvedSentence> {
       if (index < 0) index = 0;
       const w = clean(tok.text).replace(/-$/, '');
       const ln = lineOf.get(tok);
-      let line = clean(pos.filter(([, , o]) => lineOf.get(o) === ln).map(([a, b]) => text.slice(a, b)).join(' '));
+      const lt = pos.filter(([, , o]) => lineOf.get(o) === ln).map(([a, b, o]) => ({o, t: text.slice(a, b)}));
+      let from = 0, to = lt.length;
+      const me = lt.findIndex(x => x.o === tok);
+      // Punctuation-less print lines: a capitalised question word or "Verb Sie" after a word starts a new sentence.
+      if (me >= 0) {
+        const starts = lt.map((x, q) => q > 0 && (/[.!?…]["“”)]*$/.test(lt[q - 1].t) ? !ABBR.test(lt[q - 1].t) : (!/[,:;\-–]$/.test(lt[q - 1].t) && !/^(und|oder|aber|dann|bitte|wenn|ob|dass|Sie|ich|du|er|sie|wir|ihr|mit|zu|von|für|auf|in|an|bei)$/i.test(lt[q - 1].t) && (/^(Was|Wer|Wie|Wo|Woher|Wohin|Warum|Wann|Welche[rnms]?|Wieviel|Wie viele)$/.test(x.t) || (/^[A-ZÄÖÜ][a-zäöüß]+en$/.test(x.t) && lt[q + 1]?.t === 'Sie')))));
+        for (let q = me; q >= 0; q--) if (starts[q]) { from = q; break; }
+        for (let q = me + 1; q < lt.length; q++) if (starts[q]) { to = q; break; }
+      }
+      let line = clean(lt.slice(from, to).map(x => x.t).join(' '));
       const fk = Object.keys(FRAG).find(f => line.endsWith(f));
       if (fk) {
         const nx = pos.find(([, , o]) => lineOf.get(o) === (ln ?? -1) + 1);
@@ -161,6 +175,7 @@ export function resolveAll(root: Element): Map<HTMLElement, ResolvedSentence> {
       if (sentences[index] && (!w || sentences[index].includes(w))) result.set(tok.el, {sentence: sentences[index], paragraph, sentences, index, line});
     }
   }
+  for (const [el, tw] of (tk as Tok[] & {dups?: [HTMLElement, Tok][]}).dups ?? []) { const rs = result.get(tw.el); if (rs && !result.has(el)) result.set(el, rs); }
   return result;
 }
 
