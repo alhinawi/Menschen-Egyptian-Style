@@ -93,13 +93,28 @@
       },
       {
         "sp": "Herr Brehm",
-        "de": "Nicht so toll. Mein Kopf tut immer noch weh. Aber das Fieber ist nicht mehr so hoch.",
-        "ar": "مش أوي. راسي لسه بتوجعني. بس الحمى مبقتش عالية زي الأول."
+        "de": "Nicht so toll. Mein Kopf tut immer noch weh.",
+        "ar": "مش أوي. راسي لسه بتوجعني."
       },
       {
         "sp": "Frau Brehm",
-        "de": "Das ist gut. Warst du bei Schwester Angelika?",
-        "ar": "ده كويس. كنت عند الممرضة أنجليكا؟"
+        "de": "Hm …",
+        "ar": "همم …"
+      },
+      {
+        "sp": "Herr Brehm",
+        "de": "Aber das Fieber ist nicht mehr so hoch.",
+        "ar": "بس الحمى مبقتش عالية زي الأول."
+      },
+      {
+        "sp": "Frau Brehm",
+        "de": "Das ist gut.",
+        "ar": "ده كويس."
+      },
+      {
+        "sp": "Herr Brehm",
+        "de": "Warst du bei Schwester Angelika?",
+        "ar": "كنت عند الممرضة أنجليكا؟"
       },
       {
         "sp": "Frau Brehm",
