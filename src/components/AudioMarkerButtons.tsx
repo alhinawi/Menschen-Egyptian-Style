@@ -104,13 +104,13 @@ export function AudioMarkerButtons(){
      // keeps its circle beside its own printed exercise: try the small ink-free
      // gap around the anchor before sliding to a page margin, so it cannot take
      // the left-margin slot that belongs to a left-hand marker on the same row.
-     if(location.pathname.endsWith('/ab4-6.html')&&m.tracks.every(t=>t.page==='45')&&x0-minX>60&&maxX-x0>60){
+     if(/\/ab4-6(?:\.html)?$/.test(location.pathname)&&m.tracks.every(t=>t.page==='45')&&x0-minX>60&&maxX-x0>60){
       const near:{x:number;y:number;d:number}[]=[];
       for(let dx=-28;dx<=28;dx+=4)for(let dy=-28;dy<=28;dy+=4)if(dx||dy)near.push({x:x0+dx,y:m.y+dy,d:Math.hypot(dx,dy)});
       near.sort((a,b)=>a.d-b.d);candidates.push(...near);
      }
      for(const x of [minX,maxX])for(let d=0;d<=220;d+=4)for(const dy of d?[d,-d]:[0])candidates.push({x,y:m.y+dy});
-     const ownP45=location.pathname.endsWith('/ab4-6.html')&&m.tracks.every(t=>t.page==='45'&&['29','30','31','32'].includes(t.track));
+     const ownP45=/\/ab4-6(?:\.html)?$/.test(location.pathname)&&m.tracks.every(t=>t.page==='45'&&['29','30','31','32'].includes(t.track));
      // On this tight two-column pair the visible faces may be close while
      // the invisible 44px wrappers overlap. Keep both printed cues inside
      // their own wrapper, with clear faces and neither cue in the other.
