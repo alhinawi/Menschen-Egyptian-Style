@@ -33,15 +33,6 @@ function tokens(root: Element): Tok[] {
   return out;
 }
 
-/** True when `b` continues the text run that ends at `a` (same line, or the line right below in the same column). */
-function continues(a: Tok, b: Tok, colLeft: number): boolean {
-  const h = Math.max(a.r.height, b.r.height, 8);
-  const dy = (b.r.top + b.r.height / 2) - (a.r.top + a.r.height / 2);
-  if (Math.abs(dy) < h * 0.45) return b.r.left >= a.r.right - h * 0.3 && b.r.left - a.r.right < h * 2.6; // same line
-  if (dy > 0 && dy < h * 2.1) return Math.abs(b.r.left - colLeft) < h * 1.6 && b.r.left < a.r.right; // next line, same column
-  return false;
-}
-
 function splitSentences(text: string): [number, number][] {
   const spans: [number, number][] = [];
   let start = 0;
@@ -55,60 +46,78 @@ function splitSentences(text: string): [number, number][] {
   return spans;
 }
 
+const cyOf = (t: Tok) => t.r.top + t.r.height / 2;
+interface Seg {toks: Tok[]; left: number; right: number; cy: number; h: number}
+
+/**
+ * Column model. Words are placed by geometry only (DOM order is unreliable: one printed
+ * line can live in several containers, side-by-side columns interleave).
+ * 1. cluster words into visual lines, 2. cut each line into segments wherever a wide
+ * horizontal gap separates columns or chat bubbles, 3. stack segments into blocks when
+ * the next segment sits on the line right below and is left-aligned and overlapping.
+ */
+function blocks(toks: Tok[]): Tok[][] {
+  const sorted = [...toks].sort((a, b) => cyOf(a) - cyOf(b) || a.r.left - b.r.left);
+  const lines: Tok[][] = [];
+  for (const t of sorted) {
+    const cur = lines[lines.length - 1];
+    if (cur) {
+      const mean = cur.reduce((n, x) => n + cyOf(x), 0) / cur.length;
+      const hAvg = cur.reduce((n, x) => n + x.r.height, 0) / cur.length;
+      if (Math.abs(cyOf(t) - mean) < Math.max(2.5, 0.5 * Math.min(hAvg, t.r.height))) { cur.push(t); continue; }
+    }
+    lines.push([t]);
+  }
+  const segs: Seg[] = [];
+  for (const line of lines) {
+    line.sort((a, b) => a.r.left - b.r.left);
+    let cur: Tok[] = [];
+    let right = -Infinity;
+    const flush = () => {
+      if (!cur.length) return;
+      segs.push({toks: cur, left: Math.min(...cur.map(x => x.r.left)), right: Math.max(...cur.map(x => x.r.right)), cy: cur.reduce((n, x) => n + cyOf(x), 0) / cur.length, h: Math.max(...cur.map(x => x.r.height), 4)});
+      cur = [];
+    };
+    for (const t of line) {
+      const h = Math.max(t.r.height, cur.length ? cur[cur.length - 1].r.height : 0, 4);
+      if (cur.length && t.r.left - right > Math.max(2.2 * h, 8)) flush();
+      cur.push(t);
+      right = cur.length === 1 ? t.r.right : Math.max(right, t.r.right);
+    }
+    flush();
+  }
+  segs.sort((a, b) => a.cy - b.cy || a.left - b.left);
+  const out: {segs: Seg[]; open: boolean}[] = [];
+  for (const sg of segs) {
+    let best: {segs: Seg[]; open: boolean} | null = null, bestScore = Infinity;
+    for (const bl of out) {
+      if (!bl.open) continue;
+      const last = bl.segs[bl.segs.length - 1];
+      const h = Math.max(sg.h, last.h);
+      const dy = sg.cy - last.cy;
+      if (dy <= h * 0.45 || dy > h * 3.0) continue;
+      const first = bl.segs[0];
+      // A wrapped line runs to the column's right margin; a short line (heading, label, list item) ends its block.
+      let colRight = last.right;
+      for (const o of segs) if (Math.abs(o.left - last.left) < Math.max(h * 2.5, 10) && Math.abs(o.cy - last.cy) < h * 8) colRight = Math.max(colRight, o.right);
+      if (last.right < colRight - h * 14) continue;
+      if (Math.abs(sg.left - first.left) > Math.max(h * 2.5, 10)) continue;
+      if (Math.min(sg.right, last.right) - Math.max(sg.left, last.left) <= 0) continue;
+      const score = dy + Math.abs(sg.left - first.left);
+      if (score < bestScore) { best = bl; bestScore = score; }
+    }
+    if (best) { best.segs.push(sg); } else out.push({segs: [sg], open: true});
+  }
+  return out.map(bl => bl.segs.flatMap(sg => sg.toks));
+}
+
 /** Every tapWord under `root` mapped to its full sentence. One pass per page. */
 export function resolveAll(root: Element): Map<HTMLElement, ResolvedSentence> {
-  const toks = tokens(root);
-  // Repair DOM order into visual reading order: some renderers emit a wrapped
-  // line's pieces out of order, so a token printing ABOVE its DOM successor in
-  // the same column must move up first. Bubble-swap adjacent out-of-order pairs
-  // (x-ranges overlap -> same column; clear vertical gap -> different lines).
-  const cy = (t: Tok) => t.r.top + t.r.height / 2;
-  // Column bands: union-find over tokens on nearby lines whose x-ranges overlap.
-  // A wrapped line's pieces can be out of order within the band; bands keep
-  // side-by-side columns separate so repairs never jump across columns.
-  const parent = toks.map((_, i) => i);
-  const find = (x: number): number => { while (parent[x] !== x) { parent[x] = parent[parent[x]]; x = parent[x]; } return x; };
-  for (let k = 0; k < toks.length; k++) for (let l = k + 1; l < toks.length; l++) {
-    const a = toks[k], b = toks[l];
-    const h = Math.max(a.r.height, b.r.height, 8);
-    if (Math.abs(cy(b) - cy(a)) > h * 2.1) continue;
-    if (a.r.left < b.r.right - h * 0.3 && b.r.left < a.r.right - h * 0.3) parent[find(k)] = find(l);
-  }
-  toks.forEach((t, k) => { (t as Tok & {band: number}).band = find(k); });
-  // Bubble-swap adjacent out-of-order pairs inside the same band.
-  let moved = true, guard = 0;
-  while (moved && guard++ < toks.length * 2) {
-    moved = false;
-    for (let k = 0; k + 1 < toks.length; k++) {
-      const a = toks[k], b = toks[k + 1];
-      if ((a as Tok & {band: number}).band !== (b as Tok & {band: number}).band) continue;
-      const h = Math.max(a.r.height, b.r.height, 8);
-      if (cy(b) < cy(a) - h * 0.45) { toks[k] = b; toks[k + 1] = a; moved = true; }
-    }
-  }
-  // Tokens of one visual line can sit in different containers (DOM order is not left-to-right):
-  // inside each band, cluster by line, then order each line by x.
-  {
-    const bands = new Map<number, number[]>();
-    toks.forEach((t, k) => { const b = (t as Tok & {band: number}).band; (bands.get(b) ?? bands.set(b, []).get(b)!).push(k); });
-    bands.forEach(slots => {
-      const items = slots.map(k => toks[k]).sort((a, b) => cy(a) - cy(b));
-      const out: Tok[] = [];
-      for (let q = 0; q < items.length;) {
-        let e = q + 1;
-        const h = Math.max(items[q].r.height, 8);
-        while (e < items.length && Math.abs(cy(items[e]) - cy(items[q])) < h * 0.45) e++;
-        out.push(...items.slice(q, e).sort((a, b) => a.r.left - b.r.left));
-        q = e;
-      }
-      slots.forEach((k, n) => { toks[k] = out[n]; });
-    });
-  }
+  const runs = blocks(tokens(root));
   const result = new Map<HTMLElement, ResolvedSentence>();
-  let i = 0;
-  while (i < toks.length) {
-    let j = i, colLeft = toks[i].r.left;
-    while (j + 1 < toks.length && continues(toks[j], toks[j + 1], colLeft)) { j++; colLeft = Math.min(colLeft, toks[j].r.left); }
+  for (const run of runs) {
+    const toks = run;
+    const i = 0, j = run.length - 1;
     // assemble run i..j
     let text = '';
     const pos: [number, number, Tok][] = [];
@@ -151,7 +160,6 @@ export function resolveAll(root: Element): Map<HTMLElement, ResolvedSentence> {
       }
       if (sentences[index] && (!w || sentences[index].includes(w))) result.set(tok.el, {sentence: sentences[index], paragraph, sentences, index, line});
     }
-    i = j + 1;
   }
   return result;
 }
