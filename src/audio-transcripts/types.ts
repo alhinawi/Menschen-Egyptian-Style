@@ -1,7 +1,9 @@
 // One spoken line of a book audio track: the printed German text and the
 // Egyptian Arabic meaning shown beneath it. `sp` is the speaker label printed
 // in the book, kept only where the recording makes the speaker certain.
-export interface TranscriptLine {sp?:string;de:string;ar:string}
+export interface TranscriptLine {sp?:string;de:string;ar:string;
+  /** Seconds into the track when the line starts/ends. A line without start is never highlighted. */
+  start?:number;end?:number}
 export interface AudioTranscript {
   cd?:number;
   track?:number;
