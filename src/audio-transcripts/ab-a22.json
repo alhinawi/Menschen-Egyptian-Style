@@ -8,7 +8,9 @@
       {
         "sp": "",
         "de": "möglich – fertig – höflich – freundlich – wichtig – richtig",
-        "ar": "ممكن – خلصان – مؤدب – ودود – مهم – صح"
+        "ar": "ممكن – خلصان – مؤدب – ودود – مهم – صح",
+        "start": 7.2,
+        "end": 19.94
       }
     ]
   },
@@ -21,7 +23,9 @@
       {
         "sp": "",
         "de": "Sprechen, so viel wie möglich. Nachrichten hören, das ist wichtig. Auch Fehler korrigieren, ja, richtig!",
-        "ar": "اتكلم قد ما تقدر. اسمع الأخبار، ده مهم. وصحح أخطاءك كمان، أيوه، صح!"
+        "ar": "اتكلم قد ما تقدر. اسمع الأخبار، ده مهم. وصحح أخطاءك كمان، أيوه، صح!",
+        "start": 2.8,
+        "end": 14.3
       }
     ]
   },
@@ -34,17 +38,23 @@
       {
         "sp": "",
         "de": "Wörter lernen, aber bitte die richtigen! Denn das sind die wichtigen.",
-        "ar": "اتعلم كلمات، بس الكلمات الصح! لأن دي اللي مهمة."
+        "ar": "اتعلم كلمات، بس الكلمات الصح! لأن دي اللي مهمة.",
+        "start": 2.9,
+        "end": 8.74
       },
       {
         "sp": "",
         "de": "Aber welche sind wichtig? Wichtige Wörter kommen häufig vor.",
-        "ar": "بس إيه اللي مهم؟ الكلمات المهمة بتتكرر كتير."
+        "ar": "بس إيه اللي مهم؟ الكلمات المهمة بتتكرر كتير.",
+        "start": 9.7,
+        "end": 15.3
       },
       {
         "sp": "",
         "de": "Üben Sie richtig wichtige Wörter – fertig!",
-        "ar": "اتمرن على الكلمات المهمة بجد، وخلاص!"
+        "ar": "اتمرن على الكلمات المهمة بجد، وخلاص!",
+        "start": 16.6,
+        "end": 19.9
       }
     ]
   },
@@ -57,17 +67,23 @@
       {
         "sp": "",
         "de": "Wörter lernen, aber bitte die richtigen! Denn das sind die wichtigen.",
-        "ar": "اتعلم كلمات، بس الكلمات الصح! لأن دي اللي مهمة."
+        "ar": "اتعلم كلمات، بس الكلمات الصح! لأن دي اللي مهمة.",
+        "start": 2.88,
+        "end": 14.94
       },
       {
         "sp": "",
         "de": "Aber welche sind wichtig? Wichtige Wörter kommen häufig vor.",
-        "ar": "بس إيه اللي مهم؟ الكلمات المهمة بتتكرر كتير."
+        "ar": "بس إيه اللي مهم؟ الكلمات المهمة بتتكرر كتير.",
+        "start": 20.4,
+        "end": 30.48
       },
       {
         "sp": "",
         "de": "Üben Sie richtig wichtige Wörter – fertig!",
-        "ar": "اتمرن على الكلمات المهمة بجد، وخلاص!"
+        "ar": "اتمرن على الكلمات المهمة بجد، وخلاص!",
+        "start": 36.31,
+        "end": 39.98
       }
     ]
   },
@@ -80,67 +96,93 @@
       {
         "sp": "Reporter",
         "de": "Guten Tag, meine Damen und Herren. Schön, dass Sie sich Zeit nehmen und zuhören. So kurz vor Weihnachten haben Sie sicher viel zu tun. Die meisten von uns sind ja ziemlich im Stress.",
-        "ar": "صباح الخير يا سيداتي وسادتي. شكراً إن حضراتكم خدتوا وقتكم وسمعتونا. قبل الكريسماس بشوية أكيد عندكم حاجات كتير تعملوها. معظمنا تحت ضغط كبير."
+        "ar": "صباح الخير يا سيداتي وسادتي. شكراً إن حضراتكم خدتوا وقتكم وسمعتونا. قبل الكريسماس بشوية أكيد عندكم حاجات كتير تعملوها. معظمنا تحت ضغط كبير.",
+        "start": 12.68,
+        "end": 24.94
       },
       {
         "sp": "Reporter",
         "de": "Wir kaufen teure Geschenke für unsere Familie, Freunde und andere liebe Menschen. Aber vielleicht sollten wir auch mal an Menschen in anderen Ländern denken. Nicht allen geht es so gut wie uns.",
-        "ar": "بنشتري هدايا غالية لعيلتنا وأصحابنا وناس عزيزة علينا. بس يمكن لازم نفتكر كمان ناس في بلاد تانية. مش كل الناس ظروفهم حلوة زينا."
+        "ar": "بنشتري هدايا غالية لعيلتنا وأصحابنا وناس عزيزة علينا. بس يمكن لازم نفتكر كمان ناس في بلاد تانية. مش كل الناس ظروفهم حلوة زينا.",
+        "start": 25.75,
+        "end": 38.56
       },
       {
         "sp": "Reporter",
         "de": "50 Mädchen und Jungen aus der Schubert-Grundschule haben das gemacht. Sie haben beim Projekt „Kinder helfen Kindern“ mitgemacht. Die Schüler haben Päckchen mit Geschenken für ukrainische Kinder gepackt.",
-        "ar": "50 بنت وولد من مدرسة شوبرت الابتدائية عملوا ده. شاركوا في مشروع «أطفال بيساعدوا أطفال». التلاميذ جهزوا طرود فيها هدايا لأطفال أوكرانيين."
+        "ar": "50 بنت وولد من مدرسة شوبرت الابتدائية عملوا ده. شاركوا في مشروع «أطفال بيساعدوا أطفال». التلاميذ جهزوا طرود فيها هدايا لأطفال أوكرانيين.",
+        "start": 39.74,
+        "end": 52.6
       },
       {
         "sp": "Reporter",
         "de": "Schon in den nächsten Tagen werden die Pakete mit einem LKW in die Ukraine transportiert. Wir haben ein paar Schüler gefragt:",
-        "ar": "في الأيام الجاية القريبة هتتنقل الطرود بشاحنة لأوكرانيا. سألنا شوية تلاميذ:"
+        "ar": "في الأيام الجاية القريبة هتتنقل الطرود بشاحنة لأوكرانيا. سألنا شوية تلاميذ:",
+        "start": 52.6,
+        "end": 60.78
       },
       {
         "sp": "Reporter",
         "de": "Was hast du denn in dein Päckchen gepackt?",
-        "ar": "حطيتي إيه في طردك؟"
+        "ar": "حطيتي إيه في طردك؟",
+        "start": 62.58,
+        "end": 64.8
       },
       {
         "sp": "Mädchen",
         "de": "Also, eine Puppe, Stifte, Hefte und einen Notizblock.",
-        "ar": "يعني عروسة وأقلام وكراريس ودفتر ملاحظات."
+        "ar": "يعني عروسة وأقلام وكراريس ودفتر ملاحظات.",
+        "start": 65.4,
+        "end": 69.44
       },
       {
         "sp": "Reporter",
         "de": "Weißt du denn, für wen das Paket ist?",
-        "ar": "وعارفة الطرد ده لمين؟"
+        "ar": "وعارفة الطرد ده لمين؟",
+        "start": 70.22,
+        "end": 72.26
       },
       {
         "sp": "Mädchen",
         "de": "Ja, für ein kleines Mädchen. Es hat keine Eltern mehr. Ich habe ihm auch eine Karte geschrieben.",
-        "ar": "أيوه، لبنت صغيرة. ملهاش أهل خلاص. أنا كمان كتبتلها كارت."
+        "ar": "أيوه، لبنت صغيرة. ملهاش أهل خلاص. أنا كمان كتبتلها كارت.",
+        "start": 72.92,
+        "end": 78.2
       },
       {
         "sp": "Reporter",
         "de": "Spricht das Mädchen denn Deutsch?",
-        "ar": "وهي بتتكلم ألماني؟"
+        "ar": "وهي بتتكلم ألماني؟",
+        "start": 79.56,
+        "end": 80.74
       },
       {
         "sp": "Mädchen",
         "de": "Nein, aber eine Lehrerin von unserer Schule kann Ukrainisch. Sie übersetzt die Karten.",
-        "ar": "لأ، بس فيه مدرسة من مدرستنا بتعرف أوكراني. هي بتترجم الكروت."
+        "ar": "لأ، بس فيه مدرسة من مدرستنا بتعرف أوكراني. هي بتترجم الكروت.",
+        "start": 81.28,
+        "end": 86.18
       },
       {
         "sp": "Reporter",
         "de": "Das ist ja toll. Und du? Was hast du denn eingepackt?",
-        "ar": "ده جميل أوي. وإنت؟ حطيت إيه في الطرد؟"
+        "ar": "ده جميل أوي. وإنت؟ حطيت إيه في الطرد؟",
+        "start": 86.76,
+        "end": 91.22
       },
       {
         "sp": "Junge",
         "de": "Ich? Ein paar Tafeln Schokolade, Bonbons und einen Fußball. Mein Päckchen ist für einen Jungen. Er spielt gern Fußball.",
-        "ar": "أنا؟ شوية ألواح شوكولاتة وحلويات وكورة. طردي لولد. هو بيحب الكورة."
+        "ar": "أنا؟ شوية ألواح شوكولاتة وحلويات وكورة. طردي لولد. هو بيحب الكورة.",
+        "start": 91.56,
+        "end": 100.92
       },
       {
         "sp": "Reporter",
         "de": "Na, dann kann er den Fußball sicher sehr gut gebrauchen. So, das waren Mädchen und Jungen aus der Klasse 4c der Schubert-Grundschule. Ich wünsche allen Hörerinnen und Hörern eine besinnliche Weihnachtszeit.",
-        "ar": "طيب، أكيد الكورة هتنفعه جداً. كده كانت دي بنات وأولاد من فصل 4c في مدرسة شوبرت الابتدائية. بتمنى لكل المستمعين والمستمعات فترة كريسماس هادية."
+        "ar": "طيب، أكيد الكورة هتنفعه جداً. كده كانت دي بنات وأولاد من فصل 4c في مدرسة شوبرت الابتدائية. بتمنى لكل المستمعين والمستمعات فترة كريسماس هادية.",
+        "start": 101.86,
+        "end": 115.98
       }
     ]
   },
@@ -158,17 +200,23 @@
       {
         "sp": "",
         "de": "Weihnachtskarten werden geschrieben.",
-        "ar": "كروت الكريسماس بتتكتب."
+        "ar": "كروت الكريسماس بتتكتب.",
+        "start": 18.06,
+        "end": 20.62
       },
       {
         "sp": "",
         "de": "E-Mails werden verschickt.",
-        "ar": "الإيميلات بتتبعت."
+        "ar": "الإيميلات بتتبعت.",
+        "start": 26.1,
+        "end": 29.18
       },
       {
         "sp": "",
         "de": "Geschenke werden verteilt.",
-        "ar": "الهدايا بتتوزع."
+        "ar": "الهدايا بتتوزع.",
+        "start": 34.88,
+        "end": 37.9
       }
     ]
   },
@@ -181,22 +229,30 @@
       {
         "sp": "",
         "de": "Schon im November werden fleißig Päckchen gepackt.",
-        "ar": "من نوفمبر الطرود بتتجهز بنشاط."
+        "ar": "من نوفمبر الطرود بتتجهز بنشاط.",
+        "start": 5.34,
+        "end": 9.78
       },
       {
         "sp": "",
         "de": "Es werden viele Weihnachtskarten geschrieben.",
-        "ar": "كروت كريسماس كتير بتتكتب."
+        "ar": "كروت كريسماس كتير بتتكتب.",
+        "start": 15.78,
+        "end": 18.76
       },
       {
         "sp": "",
         "de": "E-Mails werden in alle Welt verschickt.",
-        "ar": "الإيميلات بتتبعت لكل العالم."
+        "ar": "الإيميلات بتتبعت لكل العالم.",
+        "start": 25.56,
+        "end": 28.7
       },
       {
         "sp": "",
         "de": "Von wem werden die Geschenke verteilt?",
-        "ar": "مين اللي بيوزع الهدايا؟"
+        "ar": "مين اللي بيوزع الهدايا؟",
+        "start": 35.64,
+        "end": 38.54
       }
     ]
   },
@@ -209,67 +265,93 @@
       {
         "sp": "Tim",
         "de": "Guten Morgen Sandra! Wie war dein Wochenende?",
-        "ar": "صباح الخير يا ساندرا! عاملة إيه في الويك إند؟"
+        "ar": "صباح الخير يا ساندرا! عاملة إيه في الويك إند؟",
+        "start": 13.74,
+        "end": 16.86
       },
       {
         "sp": "Sandra",
         "de": "Total super, ich war bei meinen Eltern und habe mich verwöhnen lassen und viele alte Freunde getroffen.",
-        "ar": "حلو أوي، كنت عند أهلي ودلعوني وقابلت أصحاب قدام كتير."
+        "ar": "حلو أوي، كنت عند أهلي ودلعوني وقابلت أصحاب قدام كتير.",
+        "start": 17.52,
+        "end": 23.82
       },
       {
         "sp": "Tim",
         "de": "Oh, das klingt gut. Und wie hat dir der Tatort gestern gefallen?",
-        "ar": "يا سلام، حلو. وإيه رأيك في التاتورت إمبارح؟"
+        "ar": "يا سلام، حلو. وإيه رأيك في التاتورت إمبارح؟",
+        "start": 24.72,
+        "end": 29.06
       },
       {
         "sp": "Sandra",
         "de": "Den habe ich leider gar nicht gesehen. Der Zug hatte Verspätung. Deshalb war ich erst um zehn zu Hause. Habe ich etwas verpasst? War er gut?",
-        "ar": "ملحقتش أشوفه للأسف. القطر اتأخر. فوصلت البيت الساعة 10. فاتني حاجة؟ كان حلو؟"
+        "ar": "ملحقتش أشوفه للأسف. القطر اتأخر. فوصلت البيت الساعة 10. فاتني حاجة؟ كان حلو؟",
+        "start": 29.06,
+        "end": 38.8
       },
       {
         "sp": "Tim",
         "de": "Ja, er war ziemlich gut. Echt spannend.",
-        "ar": "أيوه، كان حلو أوي. مشوق بجد."
+        "ar": "أيوه، كان حلو أوي. مشوق بجد.",
+        "start": 39.8,
+        "end": 42.76
       },
       {
         "sp": "Sandra",
         "de": "Wo hat er denn gespielt?",
-        "ar": "هو اتصور فين؟"
+        "ar": "هو اتصور فين؟",
+        "start": 43.4,
+        "end": 44.52
       },
       {
         "sp": "Tim",
         "de": "In Kiel.",
-        "ar": "في كيل."
+        "ar": "في كيل.",
+        "start": 45.38,
+        "end": 45.86
       },
       {
         "sp": "Sandra",
         "de": "In Kiel? Ach, mit Borowski und Sarah Brand? Und der war wirklich gut? Aber die Geschichte ist doch beim Kieler Tatort oft ein bisschen langweilig.",
-        "ar": "في كيل؟ آه، مع بوروفسكي وسارة براند؟ وكان حلو بجد؟ بس القصة في تاتورت كيل غالباً مملة شوية."
+        "ar": "في كيل؟ آه، مع بوروفسكي وسارة براند؟ وكان حلو بجد؟ بس القصة في تاتورت كيل غالباً مملة شوية.",
+        "start": 46.44,
+        "end": 57.96
       },
       {
         "sp": "Tim",
         "de": "Nö. Also, der Tatort gestern war auf jeden Fall überhaupt nicht langweilig. Im Gegenteil, er war total spannend und interessant. Außerdem haben die Schauspieler Axel Milberg und Sibel Kekilli wieder super gespielt.",
-        "ar": "لأ. على العموم حلقة إمبارح مكانتش مملة خالص. بالعكس، كانت مشوقة جداً ومثيرة. وكمان الممثلين أكسل ميلبرج وسيبل كيكيلي مثلوا حلو تاني."
+        "ar": "لأ. على العموم حلقة إمبارح مكانتش مملة خالص. بالعكس، كانت مشوقة جداً ومثيرة. وكمان الممثلين أكسل ميلبرج وسيبل كيكيلي مثلوا حلو تاني.",
+        "start": 57.96,
+        "end": 73.22
       },
       {
         "sp": "Sandra",
         "de": "Ja, das kann ich mir vorstellen. Sibel Kekilli ist ja auch total sympathisch. Mit ihr gefallen mir die Tatorte viel besser.",
-        "ar": "أيوه، أقدر أتخيل. سيبل كيكيلي لطيفة جداً كمان. معاها بحب التاتورت أكتر بكتير."
+        "ar": "أيوه، أقدر أتخيل. سيبل كيكيلي لطيفة جداً كمان. معاها بحب التاتورت أكتر بكتير.",
+        "start": 73.82,
+        "end": 81.2
       },
       {
         "sp": "Tim",
         "de": "Ja, die beiden haben super zusammengespielt und die Dialoge waren witzig. Also, wenn du mal einen spannenden Tatort aus Kiel sehen möchtest – Du kannst ihn dir ja noch sieben Tage in der Mediathek angucken.",
-        "ar": "أيوه، الاتنين مثلوا مع بعض حلو والحوارات كانت ظريفة. فلو عايزة تتفرجي على تاتورت مشوق من كيل، تقدري تشوفيه لسه 7 أيام في المكتبة الإلكترونية."
+        "ar": "أيوه، الاتنين مثلوا مع بعض حلو والحوارات كانت ظريفة. فلو عايزة تتفرجي على تاتورت مشوق من كيل، تقدري تشوفيه لسه 7 أيام في المكتبة الإلكترونية.",
+        "start": 81.96,
+        "end": 93.74
       },
       {
         "sp": "Sandra",
         "de": "Ja, mal sehen. Ich weiß‘ noch nicht. Ich gucke den Tatort ja sonst immer in der Kneipe. Zu Hause macht es ja nur halb so viel Spaß. So, ich muss leider weitermachen. Wir sehen uns später in der Kantine, oder?",
-        "ar": "أيوه، هشوف. لسه مش عارفة. أنا عادةً بتفرج على التاتورت في الكافيه. في البيت مش ممتع غير للنص. المهم لازم أكمل شغل. هنتقابل بعدين في الكانتين، صح؟"
+        "ar": "أيوه، هشوف. لسه مش عارفة. أنا عادةً بتفرج على التاتورت في الكافيه. في البيت مش ممتع غير للنص. المهم لازم أكمل شغل. هنتقابل بعدين في الكانتين، صح؟",
+        "start": 94.42,
+        "end": 108.62
       },
       {
         "sp": "Tim",
         "de": "Ja, bis dann.",
-        "ar": "أيوه، لبعدين."
+        "ar": "أيوه، لبعدين.",
+        "start": 109.36,
+        "end": 110.48
       }
     ]
   },
@@ -282,7 +364,9 @@
       {
         "sp": "",
         "de": "die ARD – das ZDF – die SMS – die DVD – die CD – der CD-Spieler – der MP3-Player",
-        "ar": "ARD – ZDF – رسالة SMS – DVD – CD – مشغل CD – مشغل MP3"
+        "ar": "ARD – ZDF – رسالة SMS – DVD – CD – مشغل CD – مشغل MP3",
+        "start": 12.12,
+        "end": 44.64
       }
     ]
   },
@@ -295,27 +379,37 @@
       {
         "sp": "",
         "de": "Am Wochenende gucke ich mit Freunden gern DVDs.",
-        "ar": "في الويك إند بحب أتفرج على أفلام DVD مع أصحابي."
+        "ar": "في الويك إند بحب أتفرج على أفلام DVD مع أصحابي.",
+        "start": 3.22,
+        "end": 7.98
       },
       {
         "sp": "",
         "de": "ARD und ZDF sind öffentlich-rechtliche Sender.",
-        "ar": "ARD و ZDF قنوات حكومية."
+        "ar": "ARD و ZDF قنوات حكومية.",
+        "start": 18.6,
+        "end": 22.94
       },
       {
         "sp": "",
         "de": "Ich schreibe täglich hundert SMS.",
-        "ar": "بكتب 100 رسالة SMS كل يوم."
+        "ar": "بكتب 100 رسالة SMS كل يوم.",
+        "start": 34.5,
+        "end": 37.08
       },
       {
         "sp": "",
         "de": "Wer hört denn noch CDs?",
-        "ar": "وفيه حد لسه بيسمع CD؟"
+        "ar": "وفيه حد لسه بيسمع CD؟",
+        "start": 46.0,
+        "end": 48.64
       },
       {
         "sp": "",
         "de": "Heute hat man einen MP3-Player.",
-        "ar": "النهارده الواحد عنده مشغل MP3."
+        "ar": "النهارده الواحد عنده مشغل MP3.",
+        "start": 56.16,
+        "end": 60.56
       }
     ]
   },
@@ -328,17 +422,23 @@
       {
         "sp": "",
         "de": "Auf dem Land – südliche Länder",
-        "ar": "في الريف – بلاد جنوبية"
+        "ar": "في الريف – بلاد جنوبية",
+        "start": 8.88,
+        "end": 14.26
       },
       {
         "sp": "",
         "de": "Ein hoher Berg – in die Berge",
-        "ar": "جبل عالي – في الجبال"
+        "ar": "جبل عالي – في الجبال",
+        "start": 18.58,
+        "end": 23.56
       },
       {
         "sp": "",
         "de": "Im Urlaub – viele schöne Urlaube",
-        "ar": "في الأجازة – أجازات حلوة كتير"
+        "ar": "في الأجازة – أجازات حلوة كتير",
+        "start": 27.48,
+        "end": 33.0
       }
     ]
   },
@@ -351,12 +451,16 @@
       {
         "sp": "",
         "de": "Wir haben viele schöne Urlaube auf dem Land verbracht.",
-        "ar": "قضينا أجازات حلوة كتير في الريف."
+        "ar": "قضينا أجازات حلوة كتير في الريف.",
+        "start": 4.02,
+        "end": 8.08
       },
       {
         "sp": "",
         "de": "Im Urlaub fahren wir gern in südliche Länder oder in die Berge.",
-        "ar": "في الأجازة بنحب نسافر بلاد جنوبية أو الجبال."
+        "ar": "في الأجازة بنحب نسافر بلاد جنوبية أو الجبال.",
+        "start": 19.02,
+        "end": 23.66
       }
     ]
   },
@@ -369,12 +473,16 @@
       {
         "sp": "",
         "de": "Und nun zum Wetter. Bis heute Nachmittag ist es im ganzen Land noch sonnig. Dann ziehen von Westen her Wolken auf. Am Abend gibt es schon erste Schauer. Morgen gibt es im ganzen Land verbreitet Niederschläge.",
-        "ar": "ودلوقتي للطقس. لحد بعد الضهر النهارده الجو مشمس في البلد كلها. بعدين بتيجي سحب من الغرب. بالليل فيه أول زخات مطر. بكره فيه أمطار منتشرة في البلد كلها."
+        "ar": "ودلوقتي للطقس. لحد بعد الضهر النهارده الجو مشمس في البلد كلها. بعدين بتيجي سحب من الغرب. بالليل فيه أول زخات مطر. بكره فيه أمطار منتشرة في البلد كلها.",
+        "start": 11.86,
+        "end": 29.86
       },
       {
         "sp": "",
         "de": "Erst zum späten Abend lockert es von Westen her wieder langsam auf. Die Tageshöchsttemperaturen liegen bei 13 Grad und nachts um 5 Grad.",
-        "ar": "وفي آخر الليل بس الجو بيصفى تدريجياً من الغرب. أعلى درجات الحرارة في النهار 13 درجة، وبالليل حوالي 5 درجات."
+        "ar": "وفي آخر الليل بس الجو بيصفى تدريجياً من الغرب. أعلى درجات الحرارة في النهار 13 درجة، وبالليل حوالي 5 درجات.",
+        "start": 30.78,
+        "end": 42.16
       }
     ]
   },
@@ -387,17 +495,23 @@
       {
         "sp": "",
         "de": "Und hier noch eine wichtige Durchsage für alle Besucher des Uwe Bürgens-Konzerts am Freitagabend. Uwe Bürgens ist krank und kann nicht wie geplant spielen. Das Konzert findet leider nicht statt und wird verschoben.",
-        "ar": "وفيه إعلان مهم لكل زوار حفلة أوفه بورجنز يوم الجمعة بالليل. أوفه بورجنز تعبان ومش هيقدر يغني زي المخطط. الحفلة للأسف مش هتتعمل وهتتأجل."
+        "ar": "وفيه إعلان مهم لكل زوار حفلة أوفه بورجنز يوم الجمعة بالليل. أوفه بورجنز تعبان ومش هيقدر يغني زي المخطط. الحفلة للأسف مش هتتعمل وهتتأجل.",
+        "start": 3.58,
+        "end": 16.92
       },
       {
         "sp": "",
         "de": "Ein neuer Termin steht noch nicht fest. Den neuen Termin finden Sie nächste Woche auf der Webseite der Konzertagentur. Alle Karten sind auch für den neuen Termin gültig.",
-        "ar": "لسه مفيش موعد جديد. هتلاقوا الموعد الجديد الأسبوع الجاي على موقع وكالة الحفلات. كل التذاكر شغالة للموعد الجديد."
+        "ar": "لسه مفيش موعد جديد. هتلاقوا الموعد الجديد الأسبوع الجاي على موقع وكالة الحفلات. كل التذاكر شغالة للموعد الجديد.",
+        "start": 17.56,
+        "end": 27.34
       },
       {
         "sp": "",
         "de": "Sie können Ihre Karte aber auch an den bekannten Vorverkaufsstellen zurückgeben.",
-        "ar": "وتقدروا كمان ترجعوا التذكرة في أماكن بيع التذاكر المعروفة."
+        "ar": "وتقدروا كمان ترجعوا التذكرة في أماكن بيع التذاكر المعروفة.",
+        "start": 27.34,
+        "end": 31.96
       }
     ]
   },
@@ -410,12 +524,16 @@
       {
         "sp": "",
         "de": "Und nun zum heutigen Abendprogramm. Nach den Nachrichten und dem Wetter hören Sie wie immer unseren Radiokrimi. Ab 22.03 Uhr gibt es Live-Konzerte – unsere beliebte Musiksendung am Samstagabend.",
-        "ar": "ودلوقتي برنامج الليلة. بعد الأخبار والطقس هتسمعوا زي دايماً مسلسل الإذاعة البوليسي. ومن الساعة 22.03 فيه حفلات لايف، برنامجنا الموسيقي المحبوب بتاع ليلة السبت."
+        "ar": "ودلوقتي برنامج الليلة. بعد الأخبار والطقس هتسمعوا زي دايماً مسلسل الإذاعة البوليسي. ومن الساعة 22.03 فيه حفلات لايف، برنامجنا الموسيقي المحبوب بتاع ليلة السبت.",
+        "start": 1.66,
+        "end": 17.2
       },
       {
         "sp": "",
         "de": "Auch diese Woche können unsere Hörerinnen und Hörer wieder abstimmen, welches Konzert sie hören wollen. Besuchen Sie unsere Website unter www.radio-hit/live-konzerte.de und suchen Sie Ihr Lieblingskonzert aus.",
-        "ar": "الأسبوع ده كمان المستمعين والمستمعات يقدروا يصوتوا على الحفلة اللي عايزين يسمعوها. زوروا موقعنا www.radio-hit/live-konzerte.de واختاروا حفلتكم المفضلة."
+        "ar": "الأسبوع ده كمان المستمعين والمستمعات يقدروا يصوتوا على الحفلة اللي عايزين يسمعوها. زوروا موقعنا www.radio-hit/live-konzerte.de واختاروا حفلتكم المفضلة.",
+        "start": 17.92,
+        "end": 34.42
       }
     ]
   },
@@ -428,12 +546,16 @@
       {
         "sp": "",
         "de": "Eine Meldung für alle Autofahrer. Morgen ist die Innenstadt wegen einer Veranstaltung gesperrt. Bitte fahren Sie nicht mit dem Auto ins Zentrum.",
-        "ar": "إعلان لكل السواقين. بكره وسط المدينة هيتقفل بسبب فعالية. لو سمحتوا متروحوش وسط البلد بالعربية."
+        "ar": "إعلان لكل السواقين. بكره وسط المدينة هيتقفل بسبب فعالية. لو سمحتوا متروحوش وسط البلد بالعربية.",
+        "start": 10.08,
+        "end": 21.28
       },
       {
         "sp": "",
         "de": "Parken Sie Ihr Auto an den Park&Ride-Parkplätzen und nutzen Sie öffentliche Transportmittel. Für Besucher des Zentrums fahren die öffentlichen Verkehrsmittel morgen den ganzen Tag im Fünf-Minuten-Takt.",
-        "ar": "اركنوا عربيتكم في مواقف الركن والركوب واستخدموا المواصلات العامة. وللزوار، المواصلات العامة هتشتغل بكره طول اليوم كل 5 دقايق."
+        "ar": "اركنوا عربيتكم في مواقف الركن والركوب واستخدموا المواصلات العامة. وللزوار، المواصلات العامة هتشتغل بكره طول اليوم كل 5 دقايق.",
+        "start": 22.34,
+        "end": 36.56
       }
     ]
   },
@@ -446,12 +568,16 @@
       {
         "sp": "",
         "de": "Eis – heiß, ach – hoch, aus – Haus",
-        "ar": "تلج – سخن، آه – عالي، خارج – بيت"
+        "ar": "تلج – سخن، آه – عالي، خارج – بيت",
+        "start": 6.0,
+        "end": 15.04
       },
       {
         "sp": "",
         "de": "Glühwein, Jahreszeit, fahren, Oh!",
-        "ar": "نبيذ ساخن، فصل، يسافر/يسوق، أوه!"
+        "ar": "نبيذ ساخن، فصل، يسافر/يسوق، أوه!",
+        "start": 18.6,
+        "end": 23.62
       }
     ]
   },
@@ -469,7 +595,9 @@
       {
         "sp": "",
         "de": "Glühwein, Jahreszeit, fahren, Oh!",
-        "ar": "نبيذ ساخن، فصل، يسافر/يسوق، أوه!"
+        "ar": "نبيذ ساخن، فصل، يسافر/يسوق، أوه!",
+        "start": 33.82,
+        "end": 44.4
       }
     ]
   },
@@ -482,42 +610,58 @@
       {
         "sp": "Radiosprecherin",
         "de": "Wo ist dieses Wochenende in unserer Stadt was los? Meine Damen und Herren, wir haben heute für Sie wieder interessante Veranstaltungen ausgesucht. Theaterfreunde aufgepasst!",
-        "ar": "فين فيه حاجة حلوة في مدينتنا في الويك إند ده؟ سيداتي وسادتي، اخترنالكم النهارده تاني فعاليات مهمة. يا محبي المسرح، انتبهوا!"
+        "ar": "فين فيه حاجة حلوة في مدينتنا في الويك إند ده؟ سيداتي وسادتي، اخترنالكم النهارده تاني فعاليات مهمة. يا محبي المسرح، انتبهوا!",
+        "start": 14.74,
+        "end": 27.82
       },
       {
         "sp": "Radiosprecherin",
         "de": "Im Stadttheater wird heute „Carmen“ von Georges Bizet gezeigt. Es gibt noch Karten. Beginn ist um 20 Uhr. „Blaues Land“, so hat Franz Marc seine Lieblingslandschaft in Bayern genannt.",
-        "ar": "في المسرح البلدي هيتعرض النهارده «كارمن» لجورج بيزيه. لسه فيه تذاكر. البداية الساعة 8 بالليل. «الأرض الزرقا»، هو اسم فرانتس مارك لمنظره المفضل في بافاريا."
+        "ar": "في المسرح البلدي هيتعرض النهارده «كارمن» لجورج بيزيه. لسه فيه تذاكر. البداية الساعة 8 بالليل. «الأرض الزرقا»، هو اسم فرانتس مارك لمنظره المفضل في بافاريا.",
+        "start": 28.28,
+        "end": 47.16
       },
       {
         "sp": "Radiosprecherin",
         "de": "Wie er, Gabriele Münter, Wassily Kandinsky und andere Künstler diese Gegend gemalt haben, können Sie noch zwei Wochen länger sehen. Denn die Ausstellung in der Kunsthalle wird bis zum 30. August verlängert.",
-        "ar": "تقدروا تشوفوا لمدة أسبوعين كمان إزاي هو وجابرييلي مونتر وفاسيلي كاندينسكي وفنانين تانيين رسموا المنطقة دي. لأن المعرض في قاعة الفنون اتمدد لحد 30 أغسطس."
+        "ar": "تقدروا تشوفوا لمدة أسبوعين كمان إزاي هو وجابرييلي مونتر وفاسيلي كاندينسكي وفنانين تانيين رسموا المنطقة دي. لأن المعرض في قاعة الفنون اتمدد لحد 30 أغسطس.",
+        "start": 47.98,
+        "end": 62.36
       },
       {
         "sp": "Radiosprecherin",
         "de": "Morgen wird in der Galerie Kettel eine interessante Fotoausstellung über das Thema „Grenzen“ eröffnet. Beginn ist um 18 Uhr. Die Fotos kann man noch bis 13. August sehen.",
-        "ar": "بكره هيتفتح في جاليري كيتل معرض صور مثير عن موضوع «الحدود». البداية الساعة 6 المسا. الصور تقدروا تشوفوها لحد 13 أغسطس."
+        "ar": "بكره هيتفتح في جاليري كيتل معرض صور مثير عن موضوع «الحدود». البداية الساعة 6 المسا. الصور تقدروا تشوفوها لحد 13 أغسطس.",
+        "start": 66.94,
+        "end": 80.46
       },
       {
         "sp": "Radiosprecherin",
         "de": "Das kulturelle Highlight an diesem Wochenende ist die Musiknacht am Samstag. Das sollten Sie nicht verpassen. Egal, ob klassische Musik, Rock, Pop, Jazz oder Hip-Hop, bei dieser Veranstaltung ist für jeden etwas dabei.",
-        "ar": "أهم حدث ثقافي في الويك إند ده هو ليلة الموسيقى يوم السبت. متفوتوهاش. سواء موسيقى كلاسيك أو روك أو بوب أو جاز أو هيب هوب، في الفعالية دي فيه حاجة للكل."
+        "ar": "أهم حدث ثقافي في الويك إند ده هو ليلة الموسيقى يوم السبت. متفوتوهاش. سواء موسيقى كلاسيك أو روك أو بوب أو جاز أو هيب هوب، في الفعالية دي فيه حاجة للكل.",
+        "start": 85.4,
+        "end": 101.38
       },
       {
         "sp": "Radiosprecherin",
         "de": "An über 50 Veranstaltungsorten finden Konzerte und Workshops statt. Der Eintritt mit Ticket für den Shuttle-Bus zu den verschiedenen Veranstaltungsorten kostet 15 Euro.",
-        "ar": "في أكتر من 50 مكان بتتعمل حفلات وورش. الدخول مع تذكرة أتوبيس الشاتل للأماكن المختلفة بـ 15 يورو."
+        "ar": "في أكتر من 50 مكان بتتعمل حفلات وورش. الدخول مع تذكرة أتوبيس الشاتل للأماكن المختلفة بـ 15 يورو.",
+        "start": 102.1,
+        "end": 114.2
       },
       {
         "sp": "Radiosprecherin",
         "de": "Und hier noch ein interessanter Tipp, wenn Sie unsere Stadt besser kennenlernen wollen: Am Sonntag findet ein kultureller Stadtspaziergang durch das Zentrum statt. Beginn ist um 15 Uhr an der Stadtmauer.",
-        "ar": "وفيه كمان نصيحة حلوة لو عايزين تتعرفوا على مدينتنا أكتر: يوم الأحد فيه جولة مشي ثقافية في وسط المدينة. البداية الساعة 3 العصر عند سور المدينة."
+        "ar": "وفيه كمان نصيحة حلوة لو عايزين تتعرفوا على مدينتنا أكتر: يوم الأحد فيه جولة مشي ثقافية في وسط المدينة. البداية الساعة 3 العصر عند سور المدينة.",
+        "start": 118.58,
+        "end": 132.86
       },
       {
         "sp": "Radiosprecherin",
         "de": "Das waren unsere Wochenendtipps. Da ist doch sicher für jeden etwas dabei! Und jetzt wünsche ich allen ein wunderschönes Wochenende!",
-        "ar": "دي كانت نصايحنا لنهاية الأسبوع. أكيد فيه حاجة للكل! وأتمنى لكم ويك إند جميل جداً!"
+        "ar": "دي كانت نصايحنا لنهاية الأسبوع. أكيد فيه حاجة للكل! وأتمنى لكم ويك إند جميل جداً!",
+        "start": 136.54,
+        "end": 145.36
       }
     ]
   },
@@ -530,27 +674,37 @@
       {
         "sp": "",
         "de": "Ah! Ich liebe Gedichte. Interessierst du dich auch dafür?",
-        "ar": "آه! أنا بحب الشعر. إنت كمان مهتم بيه؟"
+        "ar": "آه! أنا بحب الشعر. إنت كمان مهتم بيه؟",
+        "start": 8.54,
+        "end": 14.48
       },
       {
         "sp": "",
         "de": "Na ja, es geht. Aber Gedichte sind doch toll! Ich mag auch Märchen. Und du?",
-        "ar": "يعني، عادي. بس الشعر حلو أوي! وأنا بحب الحواديت كمان. وإنت؟"
+        "ar": "يعني، عادي. بس الشعر حلو أوي! وأنا بحب الحواديت كمان. وإنت؟",
+        "start": 15.72,
+        "end": 24.4
       },
       {
         "sp": "",
         "de": "Märchen finde ich furchtbar.",
-        "ar": "الحواديت شايفها وحشة جداً."
+        "ar": "الحواديت شايفها وحشة جداً.",
+        "start": 25.36,
+        "end": 27.26
       },
       {
         "sp": "",
         "de": "Warum keine Märchen? Ich glaube, du liest nicht besonders gern.",
-        "ar": "ليه لأ الحواديت؟ أعتقد إنك مش بتحب القراية أوي."
+        "ar": "ليه لأ الحواديت؟ أعتقد إنك مش بتحب القراية أوي.",
+        "start": 28.5,
+        "end": 34.08
       },
       {
         "sp": "",
         "de": "Nein. Lesen finde ich ehrlich gesagt langweilig. Ich mache lieber Sport.",
-        "ar": "لأ. القراية بصراحة شايفها مملة. أنا بفضل الرياضة."
+        "ar": "لأ. القراية بصراحة شايفها مملة. أنا بفضل الرياضة.",
+        "start": 34.88,
+        "end": 40.08
       }
     ]
   },
@@ -563,22 +717,30 @@
       {
         "sp": "Radiosprecher",
         "de": "Tauschringe werden in Deutschland immer beliebter. Es gibt mittlerweile weit über 300 Tauschringe und jedes Jahr werden es mehr. In einem Tauschring helfen sich Nachbarn gegenseitig.",
-        "ar": "نوادي المقايضة بقت مشهورة أكتر في ألمانيا. دلوقتي فيه أكتر من 300 نادي مقايضة والعدد بيزيد كل سنة. في نادي المقايضة الجيران بيساعدوا بعض."
+        "ar": "نوادي المقايضة بقت مشهورة أكتر في ألمانيا. دلوقتي فيه أكتر من 300 نادي مقايضة والعدد بيزيد كل سنة. في نادي المقايضة الجيران بيساعدوا بعض.",
+        "start": 6.54,
+        "end": 22.62
       },
       {
         "sp": "Radiosprecher",
         "de": "Sie wollen mal wieder mit Ihrem Mann schön essen gehen? Haben aber keinen Babysitter? Und das ist zu teuer? Kein Problem! In der Nachbarschaft finden Sie sicher einen Babysitter.",
-        "ar": "حضرتك عايزة تخرجي مع جوزك تاكلوا حاجة حلوة تاني؟ بس مفيش بيبي سيتر؟ وغالي أوي؟ مفيش مشكلة! في الحي أكيد هتلاقي بيبي سيتر."
+        "ar": "حضرتك عايزة تخرجي مع جوزك تاكلوا حاجة حلوة تاني؟ بس مفيش بيبي سيتر؟ وغالي أوي؟ مفيش مشكلة! في الحي أكيد هتلاقي بيبي سيتر.",
+        "start": 22.62,
+        "end": 35.52
       },
       {
         "sp": "Radiosprecher",
         "de": "Und dafür gehen Sie dann ein anderes Mal für Ihre Nachbarin einkaufen. Sie tauschen Zeit mit Ihren Nachbarn. Jeder kann anbieten, was ihm Spaß macht und was er machen kann. Und alles ist kostenlos.",
-        "ar": "وبدل كده تروحي مرة تانية تشتري لجارتك. حضرتك بتبادلي الوقت مع جيرانك. كل واحد يقدر يقدم اللي بيحبه واللي بيعرف يعمله. وكله بلا مقابل."
+        "ar": "وبدل كده تروحي مرة تانية تشتري لجارتك. حضرتك بتبادلي الوقت مع جيرانك. كل واحد يقدر يقدم اللي بيحبه واللي بيعرف يعمله. وكله بلا مقابل.",
+        "start": 35.52,
+        "end": 53.06
       },
       {
         "sp": "Radiosprecher",
         "de": "Wir sind hier heute beim Tauschring „Nord“ und sprechen mit Tauschern über ihre Erfahrungen:",
-        "ar": "إحنا النهارده في نادي المقايضة «نورد» وبنتكلم مع المشاركين عن تجاربهم:"
+        "ar": "إحنا النهارده في نادي المقايضة «نورد» وبنتكلم مع المشاركين عن تجاربهم:",
+        "start": 53.06,
+        "end": 60.14
       }
     ]
   },
@@ -591,52 +753,72 @@
       {
         "sp": "Radiosprecher",
         "de": "Wie lange sind Sie schon dabei?",
-        "ar": "بقالك قد إيه هنا؟"
+        "ar": "بقالك قد إيه هنا؟",
+        "start": 2.68,
+        "end": 4.24
       },
       {
         "sp": "Frau",
         "de": "Seit zwei Jahren. Ich finde es toll, dass ich hier Hilfe bekomme und nichts bezahlen muss. Wenn das Licht nicht mehr brennt, hole ich immer meinen Nachbarn Herrn Müller.",
-        "ar": "بقالي سنتين. شايفة إنه حلو أوي إني باخد مساعدة هنا ومش لازم أدفع حاجة. لما النور مبيشتغلش، بنادي دايماً جاري أستاذ مولر."
+        "ar": "بقالي سنتين. شايفة إنه حلو أوي إني باخد مساعدة هنا ومش لازم أدفع حاجة. لما النور مبيشتغلش، بنادي دايماً جاري أستاذ مولر.",
+        "start": 6.08,
+        "end": 17.1
       },
       {
         "sp": "Frau",
         "de": "Also, Glühbirnen und Steckdosen fasse ich nicht an, weil ich bei Strom so ängstlich bin. Herr Müller wechselt dann meine Glühbirnen und repariert auch mal meinen Computer. Da kenne ich mich nämlich gar nicht aus.",
-        "ar": "يعني أنا مبلمسش اللمبات والفيشات لأني خايفة أوي من الكهربا. أستاذ مولر بيغير لي اللمبات وبيصلح كمان الكمبيوتر أحياناً. أنا مبفهمش فيه خالص."
+        "ar": "يعني أنا مبلمسش اللمبات والفيشات لأني خايفة أوي من الكهربا. أستاذ مولر بيغير لي اللمبات وبيصلح كمان الكمبيوتر أحياناً. أنا مبفهمش فيه خالص.",
+        "start": 18.62,
+        "end": 32.22
       },
       {
         "sp": "Radiosprecher",
         "de": "Und Sie selbst. Was bieten Sie an?",
-        "ar": "وحضرتك نفسك. بتقدمي إيه؟"
+        "ar": "وحضرتك نفسك. بتقدمي إيه؟",
+        "start": 33.12,
+        "end": 35.42
       },
       {
         "sp": "Frau",
         "de": "Ich passe manchmal abends auf Kinder auf. Außerdem nähe ich gern und kann Kleidung ändern.",
-        "ar": "أنا أحياناً بقعد مع الأطفال بالليل. وكمان بحب الخياطة وبقدر أعدل الهدوم."
+        "ar": "أنا أحياناً بقعد مع الأطفال بالليل. وكمان بحب الخياطة وبقدر أعدل الهدوم.",
+        "start": 36.42,
+        "end": 42.02
       },
       {
         "sp": "Radiosprecher",
         "de": "Und Sie, was bieten Sie an?",
-        "ar": "وحضرتك، بتقدم إيه؟"
+        "ar": "وحضرتك، بتقدم إيه؟",
+        "start": 43.3,
+        "end": 45.1
       },
       {
         "sp": "Mann",
         "de": "Ich repariere und wasche Autos und Fahrräder. Dafür putzt dann eine Nachbarin meine Wohnung. Das wäre mir als Student sonst zu teuer. Aber hier kostet es ja nichts. Wir tauschen Arbeitszeit. Das finde ich super.",
-        "ar": "أنا بصلح وبغسل عربيات وعجل. وفي المقابل جارة بتنضف شقتي. ده كان غالي عليا كطالب. بس هنا مفيش حاجة بتتدفع. بنتبادل وقت الشغل. ده حلو أوي."
+        "ar": "أنا بصلح وبغسل عربيات وعجل. وفي المقابل جارة بتنضف شقتي. ده كان غالي عليا كطالب. بس هنا مفيش حاجة بتتدفع. بنتبادل وقت الشغل. ده حلو أوي.",
+        "start": 45.98,
+        "end": 61.18
       },
       {
         "sp": "Mann",
         "de": "Aber wichtig ist mir auch der Kontakt zu den Nachbarn hier im Viertel.",
-        "ar": "وكمان التواصل مع الجيران هنا في الحي مهم عندي."
+        "ar": "وكمان التواصل مع الجيران هنا في الحي مهم عندي.",
+        "start": 62.52,
+        "end": 65.66
       },
       {
         "sp": "Radiosprecher",
         "de": "Das waren ein paar Stimmen vom Tauschring „Nord“. Wenn Sie jetzt neugierig geworden sind und noch mehr über Tauschringe wissen möchten, dann besuchen Sie einfach unsere Website.",
-        "ar": "دي كانت كام صوت من نادي المقايضة «نورد». لو بقيتوا فضوليين وعايزين تعرفوا أكتر عن نوادي المقايضة، زوروا موقعنا ببساطة."
+        "ar": "دي كانت كام صوت من نادي المقايضة «نورد». لو بقيتوا فضوليين وعايزين تعرفوا أكتر عن نوادي المقايضة، زوروا موقعنا ببساطة.",
+        "start": 67.22,
+        "end": 78.58
       },
       {
         "sp": "Radiosprecher",
         "de": "Dort finden Sie weitere Informationen und Listen zu Tauschringen auch in Ihrer Nähe. Und nun zum Sport. Borussia Dortmund ...",
-        "ar": "هتلاقوا هناك معلومات تانية وقوايم نوادي مقايضة قريبة منكم. ودلوقتي للرياضة. بوروسيا دورتموند ..."
+        "ar": "هتلاقوا هناك معلومات تانية وقوايم نوادي مقايضة قريبة منكم. ودلوقتي للرياضة. بوروسيا دورتموند ...",
+        "start": 78.58,
+        "end": 87.68
       }
     ]
   },
@@ -649,17 +831,23 @@
       {
         "sp": "",
         "de": "ä: Täter – Verdächtige – nähen – ängstlich – erzählen",
-        "ar": "ä: الجاني – المشتبه فيهم – يخيط – خايف – يحكي"
+        "ar": "ä: الجاني – المشتبه فيهم – يخيط – خايف – يحكي",
+        "start": 8.68,
+        "end": 21.3
       },
       {
         "sp": "",
         "de": "ö: Geldbörse – Wohnungsschlösser – hören – öffnen – können",
-        "ar": "ö: المحفظة – أقفال الشقق – يسمع – يفتح – يقدر"
+        "ar": "ö: المحفظة – أقفال الشقق – يسمع – يفتح – يقدر",
+        "start": 23.5,
+        "end": 39.54
       },
       {
         "sp": "",
         "de": "ü: Schlüssel – Glühbirne – bügeln – Führerschein",
-        "ar": "ü: المفتاح – لمبة – يكوي – رخصة السواقة"
+        "ar": "ü: المفتاح – لمبة – يكوي – رخصة السواقة",
+        "start": 40.56,
+        "end": 53.28
       }
     ]
   },
@@ -672,17 +860,23 @@
       {
         "sp": "",
         "de": "ä: Täter – Verdächtige – nähen – ängstlich – erzählen",
-        "ar": "ä: الجاني – المشتبه فيهم – يخيط – خايف – يحكي"
+        "ar": "ä: الجاني – المشتبه فيهم – يخيط – خايف – يحكي",
+        "start": 3.62,
+        "end": 28.1
       },
       {
         "sp": "",
         "de": "ö: Geldbörse – Wohnungsschlösser – hören – öffnen – können",
-        "ar": "ö: المحفظة – أقفال الشقق – يسمع – يفتح – يقدر"
+        "ar": "ö: المحفظة – أقفال الشقق – يسمع – يفتح – يقدر",
+        "start": 32.46,
+        "end": 58.38
       },
       {
         "sp": "",
         "de": "ü: Schlüssel – Glühbirne – bügeln – Führerschein",
-        "ar": "ü: المفتاح – لمبة – يكوي – رخصة السواقة"
+        "ar": "ü: المفتاح – لمبة – يكوي – رخصة السواقة",
+        "start": 64.48,
+        "end": 82.42
       }
     ]
   },
@@ -695,7 +889,9 @@
       {
         "sp": "",
         "de": "Der ängstliche Verdächtige erzählt: „Ich habe keinen Führerschein, könnte Schlösser ohne Schlüssel nicht öffnen, würde nie eine Glühbirne selbst wechseln, kann nicht nähen, nicht bügeln. Hören Sie: Der Täter war ich nicht! Aber wer ist so blöd und lässt eine Geldbörse offen liegen?“",
-        "ar": "المشتبه فيه الخايف بيحكي: «معنديش رخصة سواقة، ومقدرش أفتح أقفال من غير مفتاح، ومستحيل أغير لمبة بنفسي، ومبعرفش أخيط ولا أكوي. اسمع يا حضرة: أنا مش الجاني! بس مين الغبي اللي يسيب محفظة مفتوحة؟»"
+        "ar": "المشتبه فيه الخايف بيحكي: «معنديش رخصة سواقة، ومقدرش أفتح أقفال من غير مفتاح، ومستحيل أغير لمبة بنفسي، ومبعرفش أخيط ولا أكوي. اسمع يا حضرة: أنا مش الجاني! بس مين الغبي اللي يسيب محفظة مفتوحة؟»",
+        "start": 2.6,
+        "end": 26.84
       }
     ]
   },
@@ -708,12 +904,16 @@
       {
         "sp": "",
         "de": "Guten Abend. Mein Name ist Cordula Riemer. Ich war heute Nachmittag in ihrer MC-Filiale und habe meine Chipkarte abgeholt. Nun kann ich meinen Führerschein nicht mehr finden. Habe ich ihn vielleicht bei Ihnen vergessen?",
-        "ar": "مساء الخير. اسمي كوردولا ريمر. كنت النهارده بعد الضهر في فرعكم بتاع إم سي واستلمت كارت الشريحة. دلوقتي مش لاقية رخصة السواقة. يمكن نسيتها عندكم؟"
+        "ar": "مساء الخير. اسمي كوردولا ريمر. كنت النهارده بعد الضهر في فرعكم بتاع إم سي واستلمت كارت الشريحة. دلوقتي مش لاقية رخصة السواقة. يمكن نسيتها عندكم؟",
+        "start": 8.84,
+        "end": 24.28
       },
       {
         "sp": "",
         "de": "Bitte geben Sie mir doch so schnell wie möglich Bescheid. Sie erreichen mich unter der Rufnummer 689 76 54. Danke!",
-        "ar": "لو سمحتوا ردوا عليا بأسرع وقت ممكن. تقدروا توصلوا لي على رقم 689 76 54. شكراً!"
+        "ar": "لو سمحتوا ردوا عليا بأسرع وقت ممكن. تقدروا توصلوا لي على رقم 689 76 54. شكراً!",
+        "start": 25.24,
+        "end": 36.48
       }
     ]
   },
@@ -726,12 +926,16 @@
       {
         "sp": "",
         "de": "Hallo Luisa, Ella hier. Ich schaffe es heute Abend leider doch nicht. Wir hatten heute den ganzen Tag Sitzungen und ich muss im Büro dringend noch etwas für morgen fertig machen. Morgen Abend gehe ich zum Sport.",
-        "ar": "ألو لويزا، أنا إيلا. للأسف مش هقدر الليلة. كان عندنا النهارده اجتماعات طول اليوم ولازم أخلص حاجة مهمة في المكتب لبكره. بكره بالليل رايحة الرياضة."
+        "ar": "ألو لويزا، أنا إيلا. للأسف مش هقدر الليلة. كان عندنا النهارده اجتماعات طول اليوم ولازم أخلص حاجة مهمة في المكتب لبكره. بكره بالليل رايحة الرياضة.",
+        "start": 31.46,
+        "end": 45.14
       },
       {
         "sp": "",
         "de": "Aber in zwei Tagen habe ich Zeit. Wie sieht es bei dir aus? Ruf mich doch bitte zurück. Tschüs!",
-        "ar": "بس بعد يومين عندي وقت. إنتي أخبارك إيه؟ كلميني من فضلك. باي!"
+        "ar": "بس بعد يومين عندي وقت. إنتي أخبارك إيه؟ كلميني من فضلك. باي!",
+        "start": 46.06,
+        "end": 51.42
       }
     ]
   },
@@ -744,12 +948,16 @@
       {
         "sp": "",
         "de": "Hallo Claudio, ich komme morgen um 15.32 Uhr mit dem Zug in Kassel an. Meine Schwester holt mich ab. Ich schlage vor, wir treffen uns um 19.00 Uhr bei unserem Lieblingsitaliener. Oder was meinst du?",
-        "ar": "ألو كلاوديو، هوصل بكره الساعة 15.32 بالقطر في كاسل. أختي هتاخدني. أقترح نتقابل الساعة 19.00 عند مطعمنا الإيطالي المفضل. ولا إنت رأيك إيه؟"
+        "ar": "ألو كلاوديو، هوصل بكره الساعة 15.32 بالقطر في كاسل. أختي هتاخدني. أقترح نتقابل الساعة 19.00 عند مطعمنا الإيطالي المفضل. ولا إنت رأيك إيه؟",
+        "start": 2.74,
+        "end": 16.82
       },
       {
         "sp": "",
         "de": "Ruf mich doch bitte auf dem Handy an, ich bin heute den ganzen Tag unterwegs. Ciao!",
-        "ar": "كلمني على الموبايل من فضلك، أنا طول النهارده برة. تشاو!"
+        "ar": "كلمني على الموبايل من فضلك، أنا طول النهارده برة. تشاو!",
+        "start": 17.68,
+        "end": 22.48
       }
     ]
   },
@@ -762,12 +970,16 @@
       {
         "sp": "",
         "de": "Guten Tag, Frau Strunge. Werkstatt Winterfeld, hier. Wir haben gute Nachrichten: Das Ersatzteil ist endlich gekommen und Ihr Auto ist fertig. Sie können Ihren Wagen also morgen abholen. Die Werkstatt ist ab 6.30 Uhr geöffnet.",
-        "ar": "مساء الخير يا مدام شترونجه. ورشة فينترفيلد معاكي. عندنا أخبار حلوة: قطعة الغيار وصلت أخيراً وعربيتك جاهزة. تقدري تاخدي عربيتك بكره. الورشة بتفتح من الساعة 6.30."
+        "ar": "مساء الخير يا مدام شترونجه. ورشة فينترفيلد معاكي. عندنا أخبار حلوة: قطعة الغيار وصلت أخيراً وعربيتك جاهزة. تقدري تاخدي عربيتك بكره. الورشة بتفتح من الساعة 6.30.",
+        "start": 2.66,
+        "end": 20.66
       },
       {
         "sp": "",
         "de": "Außerdem war der Einbau weniger zeitaufwendig als erwartet. Die Reparatur kostet also rund 100 Euro weniger und liegt jetzt bei 254 Euro. Bis morgen dann. Auf Wiederhören.",
-        "ar": "وكمان التركيب خد وقت أقل من المتوقع. فالتصليح بقى أرخص بحوالي 100 يورو وبقى 254 يورو. نشوفك بكره. مع السلامة."
+        "ar": "وكمان التركيب خد وقت أقل من المتوقع. فالتصليح بقى أرخص بحوالي 100 يورو وبقى 254 يورو. نشوفك بكره. مع السلامة.",
+        "start": 21.52,
+        "end": 35.22
       }
     ]
   },
@@ -780,7 +992,9 @@
       {
         "sp": "",
         "de": "Zugangsdaten – Zahl – Organisation – funktionieren – besitzen – Benutzername",
-        "ar": "بيانات الدخول – رقم – منظمة – يشتغل – يمتلك – اسم المستخدم"
+        "ar": "بيانات الدخول – رقم – منظمة – يشتغل – يمتلك – اسم المستخدم",
+        "start": 9.04,
+        "end": 20.78
       }
     ]
   },
@@ -793,7 +1007,9 @@
       {
         "sp": "",
         "de": "Zugangsdaten – Zahl – Organisation – funktionieren – besitzen – Benutzername",
-        "ar": "بيانات الدخول – رقم – منظمة – يشتغل – يمتلك – اسم المستخدم"
+        "ar": "بيانات الدخول – رقم – منظمة – يشتغل – يمتلك – اسم المستخدم",
+        "start": 9.3,
+        "end": 28.94
       }
     ]
   },
@@ -806,7 +1022,9 @@
       {
         "sp": "",
         "de": "Im Zentrum: Zuerst mit dem Auto, kein Parkplatz. Miet-Fahrrad: Ja! Zugangsdaten? Benutzername? Zahl eingeben? Können Sie mir sagen, wie das funktioniert? Nein? Oje! Wieder zurück. Jetzt leider zu Fuß.",
-        "ar": "في وسط البلد: في الأول بالعربية، مفيش ركنة. عجلة بالإيجار: أيوه! بيانات الدخول؟ اسم المستخدم؟ أدخل الرقم؟ ممكن حضرتك تقولي ده بيشتغل إزاي؟ لأ؟ يا ساتر! أرجع تاني. وللأسف دلوقتي أمشي على رجلي."
+        "ar": "في وسط البلد: في الأول بالعربية، مفيش ركنة. عجلة بالإيجار: أيوه! بيانات الدخول؟ اسم المستخدم؟ أدخل الرقم؟ ممكن حضرتك تقولي ده بيشتغل إزاي؟ لأ؟ يا ساتر! أرجع تاني. وللأسف دلوقتي أمشي على رجلي.",
+        "start": 2.46,
+        "end": 29.54
       }
     ]
   },
@@ -819,7 +1037,9 @@
       {
         "sp": "",
         "de": "schriftlich – Studium – Schulabschluss – Fachhochschule – Berufsschule – Spaß – Architekt – glücklich",
-        "ar": "كتابي – دراسة – شهادة المدرسة – معهد عالي – مدرسة مهنية – متعة – مهندس معماري – سعيد"
+        "ar": "كتابي – دراسة – شهادة المدرسة – معهد عالي – مدرسة مهنية – متعة – مهندس معماري – سعيد",
+        "start": 7.76,
+        "end": 46.6
       }
     ]
   },
@@ -832,7 +1052,9 @@
       {
         "sp": "",
         "de": "Schule: Gymnasium – Schulabschluss: Abitur – Studium: Elektrotechnik – Bewerbung: schriftlich – Arbeitsstelle: super – glücklich!",
-        "ar": "المدرسة: ثانوي – الشهادة: الثانوية العامة – الدراسة: هندسة كهرباء – التقديم: كتابي – الشغل: ممتاز – سعيد!"
+        "ar": "المدرسة: ثانوي – الشهادة: الثانوية العامة – الدراسة: هندسة كهرباء – التقديم: كتابي – الشغل: ممتاز – سعيد!",
+        "start": 6.5,
+        "end": 26.2
       }
     ]
   },
@@ -845,7 +1067,9 @@
       {
         "sp": "",
         "de": "Zuerst Gesamtschule, dann Schreinerlehre und Berufsschule, schließlich Fachhochschule mit Diplom, zuletzt als Architekt viel Spaß!",
-        "ar": "في الأول مدرسة شاملة، بعدين تدريب نجارة ومدرسة مهنية، وفي الآخر معهد عالي بدبلوم، وأخيراً كمهندس معماري استمتع جداً!"
+        "ar": "في الأول مدرسة شاملة، بعدين تدريب نجارة ومدرسة مهنية، وفي الآخر معهد عالي بدبلوم، وأخيراً كمهندس معماري استمتع جداً!",
+        "start": 1.62,
+        "end": 13.7
       }
     ]
   },
@@ -858,122 +1082,170 @@
       {
         "sp": "Radiomoderatorin",
         "de": "Hallo und herzlich willkommen. Hier ist wieder Eure Jana von Radio FM. Ihr wollt billig verreisen? Dann haben wir heute eine sehr interessante Idee für Euch. Ich bin hier auf einem Bauernhof in der Nähe vom Bodensee.",
-        "ar": "أهلاً وسهلاً بيكم. أنا جانا تاني معاكم من راديو إف إم. عايزين تسافروا بفلوس قليلة؟ عندنا النهارده فكرة مثيرة جداً ليكم. أنا هنا في مزرعة قريبة من بحيرة بودن."
+        "ar": "أهلاً وسهلاً بيكم. أنا جانا تاني معاكم من راديو إف إم. عايزين تسافروا بفلوس قليلة؟ عندنا النهارده فكرة مثيرة جداً ليكم. أنا هنا في مزرعة قريبة من بحيرة بودن.",
+        "start": 6.8,
+        "end": 22.24
       },
       {
         "sp": "Radiomoderatorin",
         "de": "Auf diesem Hof kann man arbeiten und bekommt dafür kostenlos Unterkunft und Essen. Man bezahlt also nichts. Und das kann man nicht nur in Deutschland, sondern fast überall auf der Welt machen.",
-        "ar": "في المزرعة دي ممكن تشتغلوا وتاخدوا في المقابل سكن وأكل ببلاش. يعني مش بتدفعوا حاجة. وده ممكن مش بس في ألمانيا، ده تقريباً في أي مكان في العالم."
+        "ar": "في المزرعة دي ممكن تشتغلوا وتاخدوا في المقابل سكن وأكل ببلاش. يعني مش بتدفعوا حاجة. وده ممكن مش بس في ألمانيا، ده تقريباً في أي مكان في العالم.",
+        "start": 22.72,
+        "end": 34.76
       },
       {
         "sp": "Radiomoderatorin",
         "de": "Wie findet man Bauernhöfe, die freiwillige Helfer suchen? Auf der Webseite von AAB (Arbeit auf dem Bauernhof) könnt ihr Bauernhöfe auf der ganzen Welt finden. Mehr erfahrt ihr aber jetzt von Dan.",
-        "ar": "إزاي تلاقوا مزارع بتدور على متطوعين؟ على موقع AAB (الشغل في المزرعة) تقدروا تلاقوا مزارع في العالم كله. بس هتعرفوا أكتر دلوقتي من دان."
+        "ar": "إزاي تلاقوا مزارع بتدور على متطوعين؟ على موقع AAB (الشغل في المزرعة) تقدروا تلاقوا مزارع في العالم كله. بس هتعرفوا أكتر دلوقتي من دان.",
+        "start": 35.84,
+        "end": 48.9
       },
       {
         "sp": "Radiomoderatorin",
         "de": "Ihn habe ich hier auf dem Hof am Bodensee getroffen. Hallo Dan, kannst du dich kurz vorstellen?",
-        "ar": "قابلته هنا في المزرعة عند بحيرة بودن. أهلاً يا دان، ممكن تعرّف بنفسك بسرعة؟"
+        "ar": "قابلته هنا في المزرعة عند بحيرة بودن. أهلاً يا دان، ممكن تعرّف بنفسك بسرعة؟",
+        "start": 49.86,
+        "end": 56.96
       },
       {
         "sp": "Dan",
         "de": "Ja klar, ich heiße Dan, bin 20 Jahre alt und komme aus den USA. Ich arbeite seit 3 Wochen hier auf dem Hof von Familie Günther.",
-        "ar": "أيوه طبعاً، اسمي دان، عندي 20 سنة وجاي من أمريكا. بشتغل من 3 أسابيع هنا في مزرعة عيلة جونتر."
+        "ar": "أيوه طبعاً، اسمي دان، عندي 20 سنة وجاي من أمريكا. بشتغل من 3 أسابيع هنا في مزرعة عيلة جونتر.",
+        "start": 58.04,
+        "end": 67.3
       },
       {
         "sp": "Radiomoderatorin",
         "de": "Dan, warum bist du eigentlich hierhergekommen?",
-        "ar": "يا دان، إنت جيت هنا ليه بالظبط؟"
+        "ar": "يا دان، إنت جيت هنا ليه بالظبط؟",
+        "start": 68.3,
+        "end": 69.72
       },
       {
         "sp": "Dan",
         "de": "Na ja. Natürlich weil man für wenig Geld reisen kann, aber auch weil man hier wirklich interessante Erfahrungen machen kann. Und ich will mein Deutsch verbessern.",
-        "ar": "يعني طبعاً عشان تقدر تسافر بفلوس قليلة، بس كمان عشان هنا تقدر تاخد تجارب مهمة بجد. وعايز أحسن لغتي الألمانية."
+        "ar": "يعني طبعاً عشان تقدر تسافر بفلوس قليلة، بس كمان عشان هنا تقدر تاخد تجارب مهمة بجد. وعايز أحسن لغتي الألمانية.",
+        "start": 71.7,
+        "end": 80.72
       },
       {
         "sp": "Radiomoderatorin",
         "de": "Und Dan, was machst du so den ganzen Tag? Wie sieht eigentlich dein Alltag aus?",
-        "ar": "وإيه يا دان، بتعمل إيه طول اليوم؟ يومك بيبقى عامل إزاي؟"
+        "ar": "وإيه يا دان، بتعمل إيه طول اليوم؟ يومك بيبقى عامل إزاي؟",
+        "start": 81.46,
+        "end": 86.14
       },
       {
         "sp": "Dan",
         "de": "Ich stehe um halb acht auf. Dann kümmere ich mich um die Schweine und um die Hühner. Danach frühstücke ich. Später arbeite ich meistens auf dem Feld. Letzte Woche haben wir ein Zimmer renoviert.",
-        "ar": "بصحى الساعة 7 ونص. بعدين باهتم بالخنازير والفراخ. بعد كده بفطر. وبعدين بشتغل غالباً في الغيط. الأسبوع اللي فات جددنا أوضة."
+        "ar": "بصحى الساعة 7 ونص. بعدين باهتم بالخنازير والفراخ. بعد كده بفطر. وبعدين بشتغل غالباً في الغيط. الأسبوع اللي فات جددنا أوضة.",
+        "start": 87.36,
+        "end": 101.66
       },
       {
         "sp": "Dan",
         "de": "Manchmal helfe ich auch bei der Reparatur von Maschinen.",
-        "ar": "وأحياناً بساعد كمان في تصليح الماكينات."
+        "ar": "وأحياناً بساعد كمان في تصليح الماكينات.",
+        "start": 102.4,
+        "end": 105.06
       },
       {
         "sp": "Radiomoderatorin",
         "de": "Das hört sich ja schon anstrengend an! Die Helfer arbeiten normalerweise ungefähr sechs Stunden pro Tag und haben mindestens einen Tag pro Woche frei. Waren die Vorbereitungen kompliziert?",
-        "ar": "ده شكله متعب! المساعدين بيشتغلوا عادةً حوالي 6 ساعات في اليوم وليهم على الأقل يوم أجازة في الأسبوع. التحضيرات كانت معقدة؟"
+        "ar": "ده شكله متعب! المساعدين بيشتغلوا عادةً حوالي 6 ساعات في اليوم وليهم على الأقل يوم أجازة في الأسبوع. التحضيرات كانت معقدة؟",
+        "start": 105.64,
+        "end": 118.26
       },
       {
         "sp": "Dan",
         "de": "Nicht besonders. Ich habe mir im Internet über die Webseite von AAB einen Bauernhof in Deutschland ausgesucht, die Reise geplant, ein Visum beantragt und den Flug gebucht.",
-        "ar": "مش أوي. أنا دورت على مزرعة في ألمانيا على موقع AAB من النت، ونظمت الرحلة وقدمت على تأشيرة وحجزت الطيارة."
+        "ar": "مش أوي. أنا دورت على مزرعة في ألمانيا على موقع AAB من النت، ونظمت الرحلة وقدمت على تأشيرة وحجزت الطيارة.",
+        "start": 119.04,
+        "end": 129.58
       },
       {
         "sp": "Radiomoderatorin",
         "de": "Aha! Du hast also alles selbst organisiert, oder?",
-        "ar": "آه! يعني إنت نظمت كل حاجة بنفسك، صح؟"
+        "ar": "آه! يعني إنت نظمت كل حاجة بنفسك، صح؟",
+        "start": 130.04,
+        "end": 133.66
       },
       {
         "sp": "Dan",
         "de": "Ja. AAB organisiert keine Reisen. Das muss man selbst machen und auch die Kosten dafür übernehmen. Das Visum und das Flugticket musste ich selbst bezahlen.",
-        "ar": "أيوه. AAB مبتنظمش رحلات. لازم الواحد يعملها بنفسه ويدفع تكاليفها. التأشيرة وتذكرة الطيران دفعتهم بنفسي."
+        "ar": "أيوه. AAB مبتنظمش رحلات. لازم الواحد يعملها بنفسه ويدفع تكاليفها. التأشيرة وتذكرة الطيران دفعتهم بنفسي.",
+        "start": 134.4,
+        "end": 144.56
       },
       {
         "sp": "Radiomoderatorin",
         "de": "Was machst du eigentlich in deiner Freizeit?",
-        "ar": "وبتعمل إيه في وقت فراغك؟"
+        "ar": "وبتعمل إيه في وقت فراغك؟",
+        "start": 145.42,
+        "end": 147.66
       },
       {
         "sp": "Dan",
         "de": "Manchmal treffe ich mich mit Freunden aus dem Dorf. Ich lese, lerne Deutsch oder unternehme etwas mit meiner Gastfamilie.",
-        "ar": "أحياناً بقابل أصحاب من القرية. بقرا وبتعلم ألماني أو بعمل حاجة مع عيلتي المضيفة."
+        "ar": "أحياناً بقابل أصحاب من القرية. بقرا وبتعلم ألماني أو بعمل حاجة مع عيلتي المضيفة.",
+        "start": 148.52,
+        "end": 155.72
       },
       {
         "sp": "Radiomoderatorin",
         "de": "Was vermisst du eigentlich am meisten?",
-        "ar": "وإنت واحشك إيه أكتر حاجة؟"
+        "ar": "وإنت واحشك إيه أكتر حاجة؟",
+        "start": 155.72,
+        "end": 158.26
       },
       {
         "sp": "Dan",
         "de": "Am meisten … na, meine Freundin. Sie musste leider zu Hause bleiben und ihr Studium fertig machen.",
-        "ar": "أكتر حاجة... حبيبتي. للأسف اضطرت تفضل في البيت وتخلص دراستها."
+        "ar": "أكتر حاجة... حبيبتي. للأسف اضطرت تفضل في البيت وتخلص دراستها.",
+        "start": 159.28,
+        "end": 165.24
       },
       {
         "sp": "Radiomoderatorin",
         "de": "Hast du schon einmal etwas Ähnliches gemacht?",
-        "ar": "عملت حاجة زي دي قبل كده؟"
+        "ar": "عملت حاجة زي دي قبل كده؟",
+        "start": 165.98,
+        "end": 168.3
       },
       {
         "sp": "Dan",
         "de": "Nein, noch nie. Aber ich würde das sofort wieder machen und würde es jedem empfehlen.",
-        "ar": "لأ، أبداً. بس هعملها تاني على طول وهنصح بيها أي حد."
+        "ar": "لأ، أبداً. بس هعملها تاني على طول وهنصح بيها أي حد.",
+        "start": 169.0,
+        "end": 174.34
       },
       {
         "sp": "Radiomoderatorin",
         "de": "Welche Pläne hast du für die Zukunft?",
-        "ar": "إيه خططك للمستقبل؟"
+        "ar": "إيه خططك للمستقبل؟",
+        "start": 174.96,
+        "end": 176.78
       },
       {
         "sp": "Dan",
         "de": "Am liebsten möchte ich in Deutschland studieren, vielleicht Tiermedizin. Ich möchte auf jeden Fall später mal etwas Sinnvolles machen.",
-        "ar": "أحب أدرس في ألمانيا، يمكن الطب البيطري. وعايز بعد كده أعمل حاجة ليها معنى."
+        "ar": "أحب أدرس في ألمانيا، يمكن الطب البيطري. وعايز بعد كده أعمل حاجة ليها معنى.",
+        "start": 178.1,
+        "end": 184.82
       },
       {
         "sp": "Radiomoderatorin",
         "de": "Das klingt gut. So, Dan ... Das war wirklich interessant. Ich wünsche dir alles Gute für die Zukunft, noch viel Spaß auf dem Bauernhof. Und vor allem noch viele schöne Reisen!",
-        "ar": "حلو. يا دان... ده كان ممتع بجد. بتمنالك كل خير في المستقبل، وتستمتع أكتر في المزرعة. وفوق كل ده رحلات حلوة كتير!"
+        "ar": "حلو. يا دان... ده كان ممتع بجد. بتمنالك كل خير في المستقبل، وتستمتع أكتر في المزرعة. وفوق كل ده رحلات حلوة كتير!",
+        "start": 185.78,
+        "end": 196.94
       },
       {
         "sp": "Dan",
         "de": "Danke!",
-        "ar": "شكراً!"
+        "ar": "شكراً!",
+        "start": 197.48,
+        "end": 197.86
       }
     ]
   },
@@ -986,22 +1258,30 @@
       {
         "sp": "",
         "de": "Pass – Visum",
-        "ar": "جواز سفر – تأشيرة"
+        "ar": "جواز سفر – تأشيرة",
+        "start": 7.14,
+        "end": 7.84
       },
       {
         "sp": "",
         "de": "Erlebnis – Anschluss",
-        "ar": "تجربة – توصيلة/مواصلة"
+        "ar": "تجربة – توصيلة/مواصلة",
+        "start": 14.12,
+        "end": 18.08
       },
       {
         "sp": "",
         "de": "Spaß – Semester",
-        "ar": "متعة – فصل دراسي"
+        "ar": "متعة – فصل دراسي",
+        "start": 21.6,
+        "end": 24.46
       },
       {
         "sp": "",
         "de": "Ausland – außerdem",
-        "ar": "الخارج – كمان"
+        "ar": "الخارج – كمان",
+        "start": 28.16,
+        "end": 31.36
       }
     ]
   },
@@ -1014,12 +1294,16 @@
       {
         "sp": "",
         "de": "Sandra hat ein Semester im Ausland studiert. Das war ein tolles Erlebnis und sie konnte ihre Englischkenntnisse gut verbessern. Besonders gefallen hat ihr, dass sie so viele neue Leute kennengelernt hat.",
-        "ar": "ساندرا درست فصل دراسي في الخارج. كانت تجربة حلوة وقدرت تحسن معلوماتها في الإنجليزي. وأكتر حاجة عجبتها إنها تعرفت على ناس جدد كتير."
+        "ar": "ساندرا درست فصل دراسي في الخارج. كانت تجربة حلوة وقدرت تحسن معلوماتها في الإنجليزي. وأكتر حاجة عجبتها إنها تعرفت على ناس جدد كتير.",
+        "start": 2.28,
+        "end": 20.94
       },
       {
         "sp": "",
         "de": "Schade war nur, dass das Studentenwohnheim nicht sauber war. Sandra musste immer alles allein putzen. Außerdem war das Wohnheim an einer lauten Straße. Trotzdem hatte Sandra viel Spaß.",
-        "ar": "والوحش بس إن السكن الجامعي مكانش نضيف. ساندرا كانت لازم تنضف كل حاجة لوحدها. وكمان السكن كان على شارع دوشة. ومع كده ساندرا استمتعت جداً."
+        "ar": "والوحش بس إن السكن الجامعي مكانش نضيف. ساندرا كانت لازم تنضف كل حاجة لوحدها. وكمان السكن كان على شارع دوشة. ومع كده ساندرا استمتعت جداً.",
+        "start": 21.84,
+        "end": 38.58
       }
     ]
   }
