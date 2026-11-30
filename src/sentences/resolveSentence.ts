@@ -16,6 +16,12 @@ const clean = (s: string) => s.replace(/[\u00ad\u200b\u2009]/g, '').replace(/\s+
 const FRAG: Record<string, string> = {Früh: 'stück', Schoko: 'lade', Sonnen: 'schein', Wochen: 'ende'};
 const LABEL = /^(?:[a-z]|\d{1,2}[.)]?)\s+(?=[A-ZÄÖÜ„"])/;
 
+/** Share of the smaller rectangle covered by the other one: two copies of one word overlap, neighbours do not. */
+function overlapMin(a: DOMRect, b: DOMRect) {
+  const w = Math.min(a.right, b.right) - Math.max(a.left, b.left), h = Math.min(a.bottom, b.bottom) - Math.max(a.top, b.top);
+  return w > 0 && h > 0 ? (w * h) / Math.min(a.width * a.height, b.width * b.height) : 0;
+}
+
 function tokens(root: Element): Tok[] {
   const out: Tok[] = [];
   const dups: [HTMLElement, Tok][] = [];
@@ -29,7 +35,7 @@ function tokens(root: Element): Tok[] {
     const text = el.textContent || '';
     const r = el.getBoundingClientRect();
     if (!text.trim() || (!r.width && !r.height)) return;
-    const tw = out.find(o => o.text.trim() === text.trim() && Math.abs(o.r.left - r.left) < 2 && Math.abs(o.r.top - r.top) < 2 && Math.abs(o.r.width - r.width) < 3);
+    const tw = out.find(o => o.text.trim() === text.trim() && ((Math.abs(o.r.left - r.left) < 2 && Math.abs(o.r.top - r.top) < 2 && Math.abs(o.r.width - r.width) < 3) || overlapMin(o.r, r) > 0.5));
     if (tw) { dups.push([el, tw]); return; } // the page carries the same word twice at one spot (overlay layers)
     out.push({el, text, r, parent: el.parentElement, tap});
   });
