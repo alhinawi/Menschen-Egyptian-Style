@@ -843,7 +843,7 @@
       {
         "sp": "Trainerin",
         "de": "Dann sollten wir mal über Ihren Fitnessplan sprechen. Wir könnten montags und mittwochs joggen gehen.",
-        "ar": "يبقى لازم نتكلم عن خطة التمرين بتاعتك. نقدر نجري الاتنين والأربع.",
+        "ar": "يبقى لازم نتكلم عن خطة التمرين بتاعة حضرتك. نقدر نجري الاتنين والأربع.",
         "start": 17.56,
         "end": 24.12
       },
@@ -857,7 +857,7 @@
       {
         "sp": "Trainerin",
         "de": "Dienstags und donnerstags könnten wir schwimmen gehen. Wir treffen uns zwischen sieben und Viertel nach sieben vor dem Schwimmbad. Einverstanden?",
-        "ar": "الثلاثا والخميس نقدر نروح نعوم. نتقابل بين سبعة وسبعة وربع قدام حمام السباحة. موافق؟",
+        "ar": "الثلاثا والخميس نقدر نروح نعوم. نتقابل بين سبعة وسبعة وربع قدام حمام السباحة. حضرتك موافق؟",
         "start": 30.0,
         "end": 38.92
       },
@@ -935,7 +935,7 @@
       {
         "sp": "Dr. Watzeck",
         "de": "Frau … ähh … ähh … Frau Charlotte Brudler, bitte ins Sprechzimmer. Guten Tag Frau Brudler! … Bitte, nehmen Sie Platz!",
-        "ar": "مدام... إحم... إحم... مدام شارلوت برودلر، تفضلي في غرفة الكشف. أهلاً يا مدام برودلر! ... تفضلي اقعدي!",
+        "ar": "مدام... إحم... إحم... مدام شارلوت برودلر، تفضلي في غرفة الكشف. أهلاً يا مدام برودلر! ... اتفضلي حضرتك اقعدي!",
         "start": 24.68,
         "end": 39.56
       },
@@ -1033,7 +1033,7 @@
       {
         "sp": "Dr. Watzeck",
         "de": "So, aus dem Internet haben Sie das? … Na, dann kommen Sie doch mal mit ins Untersuchungszimmer. …",
-        "ar": "آها، يعني جبتيها من النت؟ ... طيب، يبقى تتفضلي معايا غرفة الفحص...",
+        "ar": "آها، يعني حضرتك جبتيها من النت؟ ... طيب، يبقى اتفضلي معايا غرفة الفحص...",
         "start": 106.1,
         "end": 115.16
       },
@@ -1515,7 +1515,7 @@
       {
         "sp": "Wurstfachverkäuferin",
         "de": "Gern. … Soll‘s ein roher Schinken sein … oder ein gekochter Schinken? …",
-        "ar": "حاضر. ... عايزه نيّ ولا مطبوخ؟ ...",
+        "ar": "حاضر. ... حضرتك تحب الهام نيّ ولا مطبوخ؟ ...",
         "start": 8.88,
         "end": 14.04
       },
@@ -1527,7 +1527,7 @@
       {
         "sp": "Wurstfachverkäuferin",
         "de": "Hier, sehen Sie mal: Die sind heute beide im Angebot.",
-        "ar": "اتفضل شوف: الاتنين النهاردة في العرض.",
+        "ar": "اتفضل حضرتك شوف: الاتنين النهاردة في العرض.",
         "start": 15.1,
         "end": 19.96
       },
