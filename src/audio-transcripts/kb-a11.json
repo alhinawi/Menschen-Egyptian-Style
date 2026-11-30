@@ -5,8 +5,9 @@
     "aufgabe": "2a",
     "source": "audio",
     "lines": [
-      {"sp": "Paco", "de": "Winfried!", "ar": "وينفريد!"},
-      {"sp": "Nicole & Paco", "de": "Winfried!", "ar": "وينفريد!"},
+      {"de": "Winfried!", "ar": "وينفريد!"},
+      {"de": "Winfried!", "ar": "وينفريد!"},
+      {"de": "Winfried!", "ar": "وينفريد!"},
       {"sp": "Paco", "de": "Hallo. Ich heiße Paco. Und wer bist du?", "ar": "أهلاً. أنا اسمي باكو. وانت اسمك إيه؟"},
       {"sp": "Nicole", "de": "Ich heiße Nicole.", "ar": "أنا اسمي نيكول."}
     ]
@@ -42,16 +43,16 @@
     "source": "audio",
     "lines": [
       {"sp": "Nicole", "de": "Ja, hallo.", "ar": "أيوه، أهلاً."},
-      {"sp": "Nicole", "de": "Hallo, Frau Wachter. Wie geht's?", "ar": "أهلاً يا مدام فاختر. إزيك؟"},
+      {"sp": "Nicole", "de": "Hallo, Frau Wachter. Wie geht's?", "ar": "أهلاً يا فراو فاختر. إزيك؟"},
       {"sp": "Frau Wachter", "de": "Gut, danke. Und wie geht's Ihnen?", "ar": "كويسة، شكراً. وانت إزيك؟"},
-      {"sp": "Nicole", "de": "Auch gut. Ähm, ach ja, das ist Paco und das ist Frau Wachter.", "ar": "كويسة برضه. أمم، آه صح، ده باكو ودي مدام فاختر."},
-      {"sp": "Paco", "de": "Guten Tag, Frau Wachter.", "ar": "نهارك سعيد يا مدام فاختر."},
-      {"sp": "Frau Wachter", "de": "Guten Tag, Herr ... ähm Rodriguez.", "ar": "نهارك سعيد يا أستاذ... أمم رودريجيز."},
+      {"sp": "Nicole", "de": "Auch gut. Ähm, ach ja, das ist Paco und das ist Frau Wachter.", "ar": "كويسة برضه. أمم، آه صح، ده باكو ودي فراو فاختر."},
+      {"sp": "Paco", "de": "Guten Tag, Frau Wachter.", "ar": "أهلاً يا فراو فاختر."},
+      {"sp": "Frau Wachter", "de": "Guten Tag, Herr ... ähm Rodriguez.", "ar": "أهلاً يا هير... أمم رودريجيز."},
       {"sp": "Paco", "de": "Rodriguez?", "ar": "رودريجيز؟"},
       {"sp": "Frau Wachter", "de": "Woher kommen Sie? Aus Spanien?", "ar": "انت منين؟ من إسبانيا؟"},
       {"sp": "Nicole", "de": "Nein, er kommt aus Mexiko.", "ar": "لأ، هو من المكسيك."},
-      {"sp": "Frau Wachter", "de": "Ah, aus Mexiko. Ja. Tja, also dann auf Wiedersehen, Herr Rodriguez.", "ar": "آه، من المكسيك. أيوه. طيب، يبقى مع السلامة يا أستاذ رودريجيز."},
-      {"sp": "Paco", "de": "Auf Wiedersehen, Frau Wachter. Tschüss.", "ar": "مع السلامة يا مدام فاختر. باي."},
+      {"sp": "Frau Wachter", "de": "Ah, aus Mexiko. Ja. Tja, also dann auf Wiedersehen, Herr Rodriguez.", "ar": "آه، من المكسيك. أيوه. طيب، يبقى مع السلامة يا هير رودريجيز."},
+      {"sp": "Paco", "de": "Auf Wiedersehen, Frau Wachter. Tschüss.", "ar": "مع السلامة يا فراو فاختر. باي."},
       {"sp": "Frau Wachter", "de": "Tschüss.", "ar": "باي."}
     ]
   },
@@ -61,8 +62,8 @@
     "aufgabe": "9a",
     "source": "audio",
     "lines": [
-      {"de": "A B C D E F G H I J K L M N O P Q R S T U V W X Y Z", "ar": "الحروف الألمانية من A لـ Z."},
-      {"de": "Ä, Ö, Ü, ß", "ar": "وبعدين ä و ö و ü و ß."}
+      {"de": "A B C D E F G H I J K L M N O P Q R S T U V W X Y Z", "ar": "نطق الحروف الألمانية من A إلى Z"},
+      {"de": "Ä, Ö, Ü, ß", "ar": "ä (إيه أوملاوت)، ö (أو أوملاوت)، ü (أو أوملاوت)، ß (إس تسيت)"}
     ]
   }
 }
