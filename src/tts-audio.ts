@@ -37,24 +37,16 @@ export function recordPronunciationUrl(record: {id?: string; text?: string} | un
 // serves every clip at its original /assets/ path with CORS *.
 export function trackAudioUrl(src: string): string {
  if (!TTS_MODE) return src;
- if (INCLUDED!.has(src)) return src;
- const cdn = CDN_FILES[src];
+ const key = src.replace(/^\//, '');
+ if (INCLUDED!.has(key)) return key;
+ const cdn = CDN_FILES[key];
  return cdn ? AUDIO_CDN_ORIGIN + cdn : src;
 }
 
 export function installTtsMode() {
  if (!TTS_MODE) return;
  document.body.dataset.audio = 'tts';
- // Original coursebook tracks (dialogue CDs) have no transcripts, so they
- // cannot be synthesized; hide their play buttons instead of dead-ends.
- // Narrow exception: original-CD tracks this build actually packaged (e.g.
- // the AB CD1 tracks the Arbeitsbuch Lektion 5 pages need) keep their
- // controls - the files ship, so those buttons are not dead ends.
- const packagedTracks = (cfAudioManifest as string[])
-  .filter(f => /^assets\/[^/]*-(cd\d-)?track\d+\.(mp3|wav|ogg)$/i.test(f));
- const exempt = packagedTracks.map(f => `:not([data-audio-src="${f}"])`).join('');
- const style = document.createElement('style');
- style.textContent = 'body[data-audio="tts"] '
-  + `:is(.listen,.naAudio,.nativeAudioMarker,.hybridAudio)${exempt}{display:none!important}`;
- document.head.append(style);
+ // Original-CD tracks now resolve through trackAudioUrl to the static audio
+ // CDN. Do not hide their controls based on the smaller Pages package:
+ // absence from that package no longer means the recording is unavailable.
 }
