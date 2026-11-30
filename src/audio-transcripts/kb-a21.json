@@ -226,5 +226,297 @@
         "ar": "شكراً! ... البوفيه اتفتح!"
       }
     ]
+  },
+  "assets/kb-a21-cd1-track25.mp3": {
+    "cd": 1,
+    "track": 25,
+    "aufgabe": "2",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Julia",
+        "de": "Guten Tag, sind Sie...?",
+        "ar": "أهلاً، حضرتك...؟"
+      },
+      {
+        "sp": "Olli",
+        "de": "Ich glaube schon, wenn Sie...?",
+        "ar": "أعتقد أيوه، لو حضرتك...؟"
+      },
+      {
+        "sp": "Julia",
+        "de": "Wahrscheinlich, weil...wir haben die gleiche Blume...",
+        "ar": "غالباً عشان... إحنا معانا نفس الزهرة..."
+      },
+      {
+        "sp": "Olli",
+        "de": "Natürlich. Eine rosa Gerbera. War gar nicht so einfach...",
+        "ar": "طبعاً. جيربيرا وردية. ما كانتش سهلة خالص..."
+      },
+      {
+        "sp": "Julia",
+        "de": "Ich bin Julia.",
+        "ar": "أنا جوليا."
+      },
+      {
+        "sp": "Olli",
+        "de": "Freut mich. Ich heiße...",
+        "ar": "أنا سعيد. أنا اسمي..."
+      },
+      {
+        "sp": "Julia",
+        "de": "...Olli. Ich weiß. Du tanzt Tango und sammelst Frösche.",
+        "ar": "...أولي. أنا عارفة. انت بترقص تانجو وبتجمع ضفادع."
+      },
+      {
+        "sp": "Olli",
+        "de": "Ach?! Woher...",
+        "ar": "بجد؟! عرفت منين..."
+      },
+      {
+        "sp": "Julia",
+        "de": "Das habe ich doch in deinem Profil gelesen. Im Internet.",
+        "ar": "أنا قريتها في البروفايل بتاعك. على النت."
+      },
+      {
+        "sp": "Olli",
+        "de": "Natürlich. Hab ich ganz vergessen.",
+        "ar": "أيوه صح. نسيت خالص."
+      },
+      {
+        "sp": "Julia",
+        "de": "Ein nettes Restau...",
+        "ar": "مطعم جميل..."
+      },
+      {
+        "sp": "Olli",
+        "de": "Entschuldigung! Wir möchten bitte bestellen.",
+        "ar": "لو سمحت! إحنا عايزين نطلب."
+      },
+      {
+        "sp": "Ober",
+        "de": "Komme sofort zu Ihnen.",
+        "ar": "جاهي على طول."
+      }
+    ]
+  },
+  "assets/kb-a21-cd1-track26.mp3": {
+    "cd": 1,
+    "track": 26,
+    "aufgabe": "3",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Olli",
+        "de": "Schade, dass es keine Pizza gibt.",
+        "ar": "خسارة إن مفيش بيتزا."
+      },
+      {
+        "sp": "Julia",
+        "de": "Das ist ja kein italienisches Lokal.",
+        "ar": "ده مش مطعم إيطالي."
+      },
+      {
+        "sp": "Olli",
+        "de": "Und Hamburger auch nicht.",
+        "ar": "ولا فيه برجر كمان."
+      },
+      {
+        "sp": "Julia",
+        "de": "Zum Glück.",
+        "ar": "الحمد لله."
+      },
+      {
+        "sp": "Olli",
+        "de": "Was nimmst du?",
+        "ar": "هتاخدي إيه؟"
+      },
+      {
+        "sp": "Julia",
+        "de": "Ich denke, dass ich den Fisch nehme.",
+        "ar": "أنا بفكر آخد السمك."
+      },
+      {
+        "sp": "Olli",
+        "de": "Ich hasse Fisch. Ich hoffe, dass sie wenigstens Pommes haben. Entschuldigung!",
+        "ar": "أنا بكره السمك. أتمنى على الأقل يكون عندهم بطاطس محمرة. لو سمحت!"
+      },
+      {
+        "sp": "Ober",
+        "de": "Gleich!",
+        "ar": "حالاً!"
+      },
+      {
+        "sp": "Julia",
+        "de": "Gut, dass du reserviert hast. Es ist ziemlich voll hier.",
+        "ar": "حلو إنك حجزت. المكان زحمة خالص."
+      },
+      {
+        "sp": "Olli",
+        "de": "Hallo? Wir würden gern bestellen. Kann es sein, dass er uns nicht sehen will?",
+        "ar": "هالو؟ إحنا عايزين نطلب. معقولة إنه مش شايفنا؟"
+      },
+      {
+        "sp": "Julia",
+        "de": "Ja...",
+        "ar": "أيوه..."
+      }
+    ]
+  },
+  "assets/kb-a21-cd1-track27.mp3": {
+    "cd": 1,
+    "track": 27,
+    "aufgabe": "5",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Ober",
+        "de": "So...Sie bekommen?",
+        "ar": "طيب... هتاخد إيه؟"
+      },
+      {
+        "sp": "Olli",
+        "de": "Ich nehme das Steak. Aber nicht mit Kartoffeln, sondern mit Pommes Frites.",
+        "ar": "هاخد الستيك. بس مش مع بطاطس مسلوقة، مع بطاطس محمرة."
+      },
+      {
+        "sp": "Ober",
+        "de": "Gern. Wie wollen Sie das Steak?",
+        "ar": "حاضر. الستيك تحبه إزاي؟"
+      },
+      {
+        "sp": "Olli",
+        "de": "Auf einem Teller! (lacht)",
+        "ar": "على طبق! (بيضحك)"
+      },
+      {
+        "sp": "Ober",
+        "de": "Gut durch, Medium oder ...?",
+        "ar": "مستوي كويس، ولا نص نص، ولا...؟"
+      },
+      {
+        "sp": "Olli",
+        "de": "Medium.",
+        "ar": "نص نص."
+      },
+      {
+        "sp": "Ober",
+        "de": "Und Sie?",
+        "ar": "وانتي؟"
+      },
+      {
+        "sp": "Julia",
+        "de": "Ich hätte gern...",
+        "ar": "أنا عايزة..."
+      },
+      {
+        "sp": "Olli",
+        "de": "Ach warten Sie... ich nehme doch keine Pommes Frites. Bringen Sie mir lieber einen Salat...aber mit viel Öl und wenig Essig. Ich hoffe, dass er frisch ist?",
+        "ar": "آه استنى... أنا مش هاخد بطاطس محمرة. جيبلي سلطة أحسن... بس بزيت كتير وخل قليل. أتمنى إنها طازة؟"
+      },
+      {
+        "sp": "Ober",
+        "de": "Aber natürlich! Steak und Salat...",
+        "ar": "طبعاً! ستيك وسلطة..."
+      },
+      {
+        "sp": "Olli",
+        "de": "Erst den Salat, dann das Steak.",
+        "ar": "السلطة الأول، وبعدين الستيك."
+      },
+      {
+        "sp": "Julia",
+        "de": "Ich hätte gern den Fisch.",
+        "ar": "أنا عايزة السمك."
+      },
+      {
+        "sp": "Ober",
+        "de": "Hm – mit Salat oder Kartoffelpüree?",
+        "ar": "أمم — مع سلطة ولا بيوريه بطاطس؟"
+      },
+      {
+        "sp": "Julia",
+        "de": "Mit Kartoffelpüree.",
+        "ar": "مع بيوريه."
+      },
+      {
+        "sp": "Ober",
+        "de": "Irgendwelche Sonderwünsche?",
+        "ar": "فيه أي طلبات خاصة؟"
+      },
+      {
+        "sp": "Julia",
+        "de": "Nein danke. So, wie in der Karte.",
+        "ar": "لأ شكراً. زي ما هو في المنيو."
+      },
+      {
+        "sp": "Ober",
+        "de": "Danke!",
+        "ar": "شكراً!"
+      }
+    ]
+  },
+  "assets/kb-a21-cd1-track28.mp3": {
+    "cd": 1,
+    "track": 28,
+    "aufgabe": "8",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Ober",
+        "de": "Hat es geschmeckt?",
+        "ar": "الأكل عجبكم؟"
+      },
+      {
+        "sp": "Julia",
+        "de": "Wunderbar!",
+        "ar": "تحفة!"
+      },
+      {
+        "sp": "Olli",
+        "de": "Verzeihen Sie, aber Sie haben meine Pommes Frites vergessen.",
+        "ar": "لو سمحت، بس انت نسيت البطاطس المحمرة بتاعتي."
+      },
+      {
+        "sp": "Ober",
+        "de": "Sie haben doch gar keine bestellt!",
+        "ar": "بس حضرتك ما طلبتش بطاطس أصلاً!"
+      },
+      {
+        "sp": "Olli",
+        "de": "Ich weiß doch, dass ich Pommes bestellt habe. Außerdem war das Fleisch nicht durch.",
+        "ar": "أنا متأكد إني طلبت بطاطس. وكمان اللحمة ما كانتش مستوية كويس."
+      },
+      {
+        "sp": "Ober",
+        "de": "Haben Sie nicht medium gesagt?",
+        "ar": "ما قلتش نص نص؟"
+      },
+      {
+        "sp": "Olli",
+        "de": "Sicher nicht!",
+        "ar": "أكيد لأ!"
+      },
+      {
+        "sp": "Ober",
+        "de": "Ich gebe es an die Küche weiter.",
+        "ar": "هقول للمطبخ."
+      },
+      {
+        "sp": "Julia",
+        "de": "Moment, wir wollen gleich zahlen. Die Rechnung bitte.",
+        "ar": "لحظة، إحنا عايزين نحاسب. الحساب لو سمحت."
+      },
+      {
+        "sp": "Ober",
+        "de": "Zusammen oder getrennt?",
+        "ar": "مع بعض ولا كل واحد لوحده؟"
+      },
+      {
+        "sp": "Julia",
+        "de": "Getrennt!",
+        "ar": "كل واحد لوحده!"
+      }
+    ]
   }
 }
