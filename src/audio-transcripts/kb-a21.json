@@ -33,7 +33,7 @@
       {
         "sp": "Opa",
         "de": "Hm... Das sind 2 Kilogramm. Also ungefähr 30.",
-        "ar": "أمم... دي ٢ كيلو. يعني حوالي ٣٠."
+        "ar": "أمم... دي 2 كيلو. يعني حوالي 30."
       },
       {
         "sp": "Paul",
@@ -63,7 +63,7 @@
       {
         "sp": "Opa",
         "de": "Siehst du? Und das wiederholen wir jetzt 30 mal.",
-        "ar": "شفت؟ ودلوقتي هنكررها ٣٠ مرة."
+        "ar": "شفت؟ ودلوقتي هنكررها 30 مرة."
       }
     ]
   },
@@ -553,7 +553,7 @@
       {
         "sp": "Herr Peters",
         "de": "Danke für Ihre Hilfe.",
-        "ar": "شكراً على مساعدتك."
+        "ar": "شكراً على مساعدة حضرتك."
       },
       {
         "sp": "Trainerin",
@@ -681,12 +681,143 @@
       {
         "sp": "Trainerin",
         "de": "Auf Wiedersehen Herr Peters.",
-        "ar": "مع السلامة يا مستر بيترز."
+        "ar": "مع السلامة أستاذ بيترز."
       },
       {
         "sp": "Herr Peters",
         "de": "Hi Amelie! Du, sag mal, du hast mir doch von diesem Buch erzählt ... „Schlank & fit im Schlaf“... kannst du mir das mal leihen?",
         "ar": "هاي أميلي! اسمعي، انتي كنتي حكيتيلي عن الكتاب ده... «Schlank & fit im Schlaf»... ممكن تسلفيني إياه؟"
+      }
+    ]
+  },
+  "assets/kb-a21-cd1-track22.mp3": {
+    "cd": 1,
+    "track": 22,
+    "aufgabe": "1a",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Dr. Watzeck",
+        "de": "Frau … ähh … ähh … Frau Charlotte Brudler, bitte ins Sprechzimmer. Guten Tag Frau Brudler! … Bitte, nehmen Sie Platz!",
+        "ar": "مدام... إحم... إحم... مدام شارلوت برودلر، تفضلي في غرفة الكشف. أهلاً يا مدام برودلر! ... تفضلي اقعدي!"
+      },
+      {
+        "sp": "Frau Brudler",
+        "de": "Danke …",
+        "ar": "شكراً..."
+      },
+      {
+        "sp": "Dr. Watzeck",
+        "de": "Na, … was kann ich denn heute für Sie tun, Frau Brudler?",
+        "ar": "طيب... أعمللك إيه النهاردة يا مدام برودلر؟"
+      },
+      {
+        "sp": "Frau Brudler",
+        "de": "Es ist ein Notfall, Herr Doktor …",
+        "ar": "الحكاية طارئة يا دكتور..."
+      },
+      {
+        "sp": "Dr. Watzeck",
+        "de": "Ein Notfall?",
+        "ar": "طارئة؟"
+      },
+      {
+        "sp": "Frau Brudler",
+        "de": "Es ist hier … im Bauch … hier oben links …",
+        "ar": "الحكاية هنا... في البطن... هنا فوق شمال..."
+      },
+      {
+        "sp": "Dr. Watzeck",
+        "de": "Und WAS ist da?",
+        "ar": "وإيه اللي فيه بالظبط؟"
+      },
+      {
+        "sp": "Frau Brudler",
+        "de": "Schmerzen. … Ich habe Schmerzen …",
+        "ar": "وجع. ... عندي وجع..."
+      },
+      {
+        "sp": "Dr. Watzeck",
+        "de": "Starke Schmerzen?",
+        "ar": "وجع قوي؟"
+      },
+      {
+        "sp": "Frau Brudler",
+        "de": "Nein, … nicht sehr stark … es ist eigentlich mehr ein Druck.",
+        "ar": "لأ... مش قوي أوي... هو في الأول والآخر إحساس بتقل."
+      },
+      {
+        "sp": "Dr. Watzeck",
+        "de": "Und haben Sie das auch jetzt gerade?",
+        "ar": "وحضرتك حاسة بيه دلوقتي كمان؟"
+      },
+      {
+        "sp": "Frau Brudler",
+        "de": "Nein, … im Moment nicht. … aber es kommt immer wieder.",
+        "ar": "لأ... مش دلوقتي... بس بييجي كل شوية تاني."
+      },
+      {
+        "sp": "Dr. Watzeck",
+        "de": "Aha …",
+        "ar": "آها..."
+      },
+      {
+        "sp": "Frau Brudler",
+        "de": "Ich … ich habe mal ins Internet geschaut … und da steht: es muss nicht der Magen sein, … es kann auch das Herz sein. … Vielleicht ist es sogar ein Herzinfarkt!?",
+        "ar": "أنا... أنا بصيت على النت مرة... ومكتوب: مش شرط تكون المعدة... ممكن يكون القلب كمان. ... وممكن يكون حتى جلطة في القلب!؟"
+      },
+      {
+        "sp": "Dr. Watzeck",
+        "de": "So, aus dem Internet haben Sie das? … Na, dann kommen Sie doch mal mit ins Untersuchungszimmer. …",
+        "ar": "آها، يعني جبتيها من النت؟ ... طيب، يبقى تتفضلي معايا غرفة الفحص..."
+      },
+      {
+        "sp": "Frau Brudler",
+        "de": "Hach, … hoffentlich ist es nicht das Herz! …",
+        "ar": "آه... يا رب ما يكونش القلب!"
+      },
+      {
+        "sp": "Dr. Watzeck",
+        "de": "Ganz ruhig, Frau Brudler. … Wir sehen uns das jetzt einfach mal an, ja?",
+        "ar": "اطمني خالص يا مدام برودلر... إحنا هنبص عليه كده وخلاص، تمام؟"
+      }
+    ]
+  },
+  "assets/kb-a21-cd1-track23.mp3": {
+    "cd": 1,
+    "track": 23,
+    "aufgabe": "1",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Alfons Beierl",
+        "de": "Guten Tag! Ich darf mich vorstellen: Mein Name ist Alfons Beierl. Ich bin 1977 als junger Mann hierher zu Audi nach Ingolstadt gekommen.",
+        "ar": "أهلاً بيكم! أسمحولي أعرفكم بنفسي: اسمي ألفونس بايرل. أنا جيت هنا شاب سنة 1977 لأودي في إنجولشتات."
+      },
+      {
+        "sp": "Alfons Beierl",
+        "de": "Und diesen Wagen hier links, … den hab ich selbst noch mitgebaut. Das ist ein ‚Audi 80‘ aus der ersten Baureihe.",
+        "ar": "والعربية اللي على الشمال دي... أنا بنيتها بنفسي معاهم. دي «أودي 80» من أول موديل."
+      },
+      {
+        "sp": "Alfons Beierl",
+        "de": "‚Audi 80‘, das sagt Ihnen vielleicht nicht mehr viel, heute. Aber den Audi ‚A4‘ hier rechts, … den kennen Sie doch sicher?",
+        "ar": "«أودي 80»، يمكن الاسم ده ما بقاش يقولكم حاجة النهاردة. بس أودي «A4» اللي على اليمين دي... أكيد تعرفوها؟"
+      },
+      {
+        "sp": "Alfons Beierl",
+        "de": "‚A4‘, … so heißt der ‚Audi 80‘ seit 1994. Wir bauen ihn bis heute und er ist inzwischen das erfolgreichste Auto in unserer Firmengeschichte.",
+        "ar": "«A4»... ده اسم أودي 80 من سنة 1994. إحنا بنعملها لحد النهاردة، وبقت أنجح عربية في تاريخ الشركة."
+      },
+      {
+        "sp": "Alfons Beierl",
+        "de": "… Mit diesem ‚Audi 80‘ hat die Erfolgsgeschichte begonnen.",
+        "ar": "وبأودي 80 دي بدأت حكاية النجاح."
+      },
+      {
+        "sp": "Alfons Beierl",
+        "de": "… Tja, und so kann ich mit Recht sagen: Ich war von Anfang an dabei.",
+        "ar": "وعشان كده أقدر أقول بكل حق: أنا كنت موجود من الأول."
       }
     ]
   }
