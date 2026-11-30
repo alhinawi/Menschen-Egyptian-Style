@@ -107,6 +107,7 @@ export function ReaderAudioPlayers(){
   const note=(event:MouseEvent)=>{const btn=(event.target as Element|null)?.closest?.(listenSelector);if(btn)lastListen={task:exerciseOf(btn),ts:Date.now()}};
   const play=function(this:HTMLMediaElement){
    if(this instanceof HTMLAudioElement&&!isFeedbackAudio(this)){
+    document.querySelectorAll('audio').forEach(a=>{if(a!==this&&!isFeedbackAudio(a))a.pause()});
     if(lastListen&&Date.now()-lastListen.ts<2000){if(lastListen.task)this.dataset.aufgabe=lastListen.task;else delete this.dataset.aufgabe;lastListen=null}
     reveal(this);
    }

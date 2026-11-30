@@ -30,3 +30,6 @@ AB A1.1 p31 and p33 had small native controls missing from the shared large-mark
 All inspected data-audio-src CD paths have a static CDN mapping. A page without a CD control is not automatically missing one: pages without CD content are normal. This audit inventories rendered controls, not an independent line-by-line scan of every printed icon.
 
 Additional data-to-render comparison found AB A1.2 p81 tracks34/35 drawn as decorative divs, not buttons. Restored real buttons. AB A1.1 p81 printed 44-46 chooser now opens with tracks44/45/46 and track44 plays after removing stale hiding rule.
+
+## Mobile overlap review fix
+390x800, all110 previously hidden-control pages: before63 pages with140 visible-face intersections against printed word/form bounds, after0 pages and0 intersections. All110 pages captured and inspected in six contact sheets; p45 and p81 also inspected at full390px. Hybrid obstacle bounds now use full word boxes, not invisible1px glyphs. Phone collisions search ink-free margins. Desktop anchors unchanged. Track chooser sublabels normalized to CD N / Track N. Starting a lesson track pauses other lesson audio. Local touch regression: p45 swipe -> p46; pinch zoom1.23015; cross-page audio count1. AB A1.2 p9 repeats track02 intentionally for Übung1 first listen and Übung2 replay. Final preview regression follows the push.
