@@ -3,6 +3,7 @@
 import type {ExerciseRuntime, LessonDispose, LessonInitializer, PersistenceRuntime} from '../types/runtime';
 import {initReaderLayout} from './reader-layout';
 import {initPageEffects} from './page-effects';
+import {initSmoothPinch} from './smooth-pinch';
 
 type ListenerRecord = [EventTarget, string, EventListenerOrEventListenerObject | null, boolean | AddEventListenerOptions | undefined];
 
@@ -42,6 +43,9 @@ export function mountLesson(initializers: LessonInitializer[]): LessonDispose {
     // Page-turn effect chooser (Settings); no-op on standalone viewers.
     const effectsDispose = initPageEffects();
     if (effectsDispose) disposers.push(effectsDispose);
+    // Smooth pinch zoom (transform preview, one real zoom on release).
+    const pinchDispose = initSmoothPinch();
+    if (pinchDispose) disposers.push(pinchDispose);
   } finally {
     EventTarget.prototype.addEventListener = originalAdd;
     window.setTimeout = originalTimeout;
