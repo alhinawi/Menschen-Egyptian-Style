@@ -1,0 +1,821 @@
+{
+  "assets/ab-cd1-track02.mp3": {
+    "cd": 1,
+    "track": 2,
+    "aufgabe": "14",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Stimme 1",
+        "de": "Mein Name ist Lothar Müller.",
+        "ar": "اسمي Lothar Müller."
+      },
+      {
+        "sp": "Stimme 2",
+        "de": "Wie bitte?",
+        "ar": "إيه؟ ممكن تعيد؟"
+      },
+      {
+        "sp": "Stimme 1",
+        "de": "Ich buchstabiere: LOTHAR MÜLLER",
+        "ar": "هقولك الحروف: LOTHAR MÜLLER"
+      },
+      {
+        "sp": "Stimme 1",
+        "de": "Mein Name ist Lena Egger",
+        "ar": "اسمي Lena Egger"
+      },
+      {
+        "sp": "Stimme 2",
+        "de": "Wie bitte?",
+        "ar": "إيه؟ ممكن تعيد؟"
+      },
+      {
+        "sp": "Stimme 1",
+        "de": "Warten Sie, ich buchstabiere: LENA EGGER",
+        "ar": "استنى لحظة، هقولك الحروف: LENA EGGER"
+      },
+      {
+        "sp": "Stimme 1",
+        "de": "Mein Name ist Yvonne Schuster.",
+        "ar": "اسمي Yvonne Schuster."
+      },
+      {
+        "sp": "Stimme 2",
+        "de": "Wie bitte?",
+        "ar": "إيه؟ ممكن تعيد؟"
+      },
+      {
+        "sp": "Stimme 1",
+        "de": "Ich buchstabiere: YVONNE SCHUSTER",
+        "ar": "هقولك الحروف: YVONNE SCHUSTER"
+      },
+      {
+        "sp": "Stimme 1",
+        "de": "Mein Name ist Sebastian Wimmer",
+        "ar": "اسمي Sebastian Wimmer"
+      },
+      {
+        "sp": "Stimme 2",
+        "de": "Wie bitte?",
+        "ar": "إيه؟ ممكن تعيد؟"
+      },
+      {
+        "sp": "Stimme 1",
+        "de": "Moment, ich buchstabiere: SEBASTIAN WIMMER",
+        "ar": "لحظة، هقولك الحروف: SEBASTIAN WIMMER"
+      }
+    ]
+  },
+  "assets/ab-cd1-track03.mp3": {
+    "cd": 1,
+    "track": 3,
+    "aufgabe": "2a",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Ramon",
+        "de": "Guten Morgen, mein Name ist Barnuevo, Ramon Barnuevo.",
+        "ar": "صباح الخير، اسمي Barnuevo، Ramon Barnuevo."
+      },
+      {
+        "sp": "Maria",
+        "de": "Guten Tag. Ich bin Maria Talipa. Woher kommen Sie, Herr Barnuevo?",
+        "ar": "يوم سعيد. أنا Maria Talipa. حضرتك منين يا أستاذ Barnuevo؟"
+      },
+      {
+        "sp": "Ramon",
+        "de": "Ich komme aus Spanien. Und Sie?",
+        "ar": "أنا من إسبانيا. وحضرتك؟"
+      },
+      {
+        "sp": "Maria",
+        "de": "Aus Österreich. …. Ah, da kommt mein Kollege. Das ist Herr Zubenko. Er kommt aus Russland.",
+        "ar": "من النمسا. … آه، زميلي جاي. ده أستاذ Zubenko. هو من روسيا."
+      }
+    ]
+  },
+  "assets/ab-cd1-track04.mp3": {
+    "cd": 1,
+    "track": 4,
+    "aufgabe": "2b",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Laura",
+        "de": "Hallo Paul. Wie geht es dir?",
+        "ar": "أهلاً يا Paul. عامل إيه؟"
+      },
+      {
+        "sp": "Paul",
+        "de": "Danke, sehr gut. Und dir, Laura?",
+        "ar": "الحمد لله، تمام جداً. وإنتي يا Laura؟"
+      },
+      {
+        "sp": "Laura",
+        "de": "Danke, es geht.",
+        "ar": "الحمد لله، ماشي الحال."
+      },
+      {
+        "sp": "Paul",
+        "de": "Was ist denn los …",
+        "ar": "في إيه بقى …"
+      },
+      {
+        "sp": "Laura",
+        "de": "Ach, weißt du ...",
+        "ar": "آه، تعرف …"
+      }
+    ]
+  },
+  "assets/ab-cd1-track05.mp3": {
+    "cd": 1,
+    "track": 5,
+    "aufgabe": "2c",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Lehrerin",
+        "de": "Und wie heißen Sie bitte?",
+        "ar": "وحضرتك اسمك إيه لو سمحت؟"
+      },
+      {
+        "sp": "Aljoscha",
+        "de": "Ich heiße Aljoscha.",
+        "ar": "اسمي Aljoscha."
+      },
+      {
+        "sp": "Lehrerin",
+        "de": "Wie bitte?",
+        "ar": "نعم؟ ممكن تعيد؟"
+      },
+      {
+        "sp": "Aljoscha",
+        "de": "Aljoscha. Ich buchstabiere: A L J O S C H A.",
+        "ar": "Aljoscha. هقولك الحروف: A L J O S C H A."
+      },
+      {
+        "sp": "Lehrerin",
+        "de": "Ach ja, Aljoscha. Und woher kommen Sie, Herr Aljoscha?",
+        "ar": "آه أيوه، Aljoscha. وحضرتك منين يا أستاذ Aljoscha؟"
+      }
+    ]
+  },
+  "assets/ab-cd1-track08.mp3": {
+    "cd": 1,
+    "track": 8,
+    "aufgabe": "11",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "",
+        "de": "Die Nummer lautet: 030/52 79 91 63",
+        "ar": "الرقم هو: 030/52 79 91 63"
+      },
+      {
+        "sp": "",
+        "de": "Meine Nummer ist: 0171/ 85 67 03 25",
+        "ar": "رقمي هو: 0171/ 85 67 03 25"
+      },
+      {
+        "sp": "",
+        "de": "Die Telefonnummer ist: 06391/ 32 44 57",
+        "ar": "رقم التليفون هو: 06391/ 32 44 57"
+      },
+      {
+        "sp": "",
+        "de": "Die Telefonnummer lautet: 08233/ 52 36 59",
+        "ar": "رقم التليفون هو: 08233/ 52 36 59"
+      }
+    ]
+  },
+  "assets/ab-cd1-track14.mp3": {
+    "cd": 1,
+    "track": 14,
+    "aufgabe": "4a",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "",
+        "de": "332 (dreihundertzweiunddreißig)",
+        "ar": "332"
+      },
+      {
+        "sp": "",
+        "de": "17 000 (siebzehntausend)",
+        "ar": "17,000"
+      },
+      {
+        "sp": "",
+        "de": "355 000 (dreihundertfünfundfünfzigtausend)",
+        "ar": "355,000"
+      },
+      {
+        "sp": "",
+        "de": "1100 (eintausendeinhundert)",
+        "ar": "1,100"
+      },
+      {
+        "sp": "",
+        "de": "64 200 (vierundsechzigtausendzweihundert)",
+        "ar": "64,200"
+      },
+      {
+        "sp": "",
+        "de": "1 000 000 (eine Million)",
+        "ar": "1,000,000 (مليون)"
+      }
+    ]
+  },
+  "assets/ab-cd1-track15.mp3": {
+    "cd": 1,
+    "track": 15,
+    "aufgabe": "4b",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "",
+        "de": "332 (dreihundertzweiunddreißig)",
+        "ar": "332"
+      },
+      {
+        "sp": "",
+        "de": "17 000 (siebzehntausend)",
+        "ar": "17,000"
+      },
+      {
+        "sp": "",
+        "de": "355 000 (dreihundertfünfundfünfzigtausend)",
+        "ar": "355,000"
+      },
+      {
+        "sp": "",
+        "de": "1100 (eintausendeinhundert)",
+        "ar": "1,100"
+      },
+      {
+        "sp": "",
+        "de": "64 200 (vierundsechzigtausendzweihundert)",
+        "ar": "64,200"
+      },
+      {
+        "sp": "",
+        "de": "1 000 000 (eine Million)",
+        "ar": "1,000,000 (مليون)"
+      }
+    ]
+  },
+  "assets/ab-cd1-track16.mp3": {
+    "cd": 1,
+    "track": 16,
+    "aufgabe": "5a",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Durchsage",
+        "de": "Liebe Kunden, wir haben heute ein Sonderangebot für Sie: Designer-Lampen für 89 Euro, hier bei uns in der Lampenabteilung …",
+        "ar": "عملاءنا الأعزاء، النهارده عندنا عرض خاص ليكم: لمبات ديزاين بـ 89 يورو، هنا عندنا في قسم اللمبات …"
+      }
+    ]
+  },
+  "assets/ab-cd1-track17.mp3": {
+    "cd": 1,
+    "track": 17,
+    "aufgabe": "5b",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Kundin",
+        "de": "Entschuldigung, bitte, was kostet die Couch?",
+        "ar": "لو سمحت، الكنبة دي بكام؟"
+      },
+      {
+        "sp": "Verkäufer",
+        "de": "Welche?",
+        "ar": "أنهي واحدة؟"
+      },
+      {
+        "sp": "Kundin",
+        "de": "Die da.",
+        "ar": "اللي هناك دي."
+      },
+      {
+        "sp": "Verkäufer",
+        "de": "Ah, die – die kostet 495 Euro.",
+        "ar": "آه، دي، دي بـ 495 يورو."
+      },
+      {
+        "sp": "Kundin",
+        "de": "Vielen Dank.",
+        "ar": "شكراً جزيلاً."
+      },
+      {
+        "sp": "Verkäufer",
+        "de": "Wenn Sie Hilfe brauchen, ich bin gleich wieder da ...",
+        "ar": "لو حضرتك محتاجة مساعدة، أنا راجع على طول …"
+      },
+      {
+        "sp": "Kunde",
+        "de": "Hallo, können Sie mir helfen?",
+        "ar": "ألو، ممكن حضرتك تساعدني؟"
+      }
+    ]
+  },
+  "assets/ab-cd1-track18.mp3": {
+    "cd": 1,
+    "track": 18,
+    "aufgabe": "5c",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Kunde",
+        "de": "Hier, bitte ...",
+        "ar": "اتفضل …"
+      },
+      {
+        "sp": "Kassiererin",
+        "de": "Danke, ein Tisch und vier Stühle, ist das richtig?",
+        "ar": "شكراً، ترابيزة وأربع كراسي، صح كده؟"
+      },
+      {
+        "sp": "Kunde",
+        "de": "Ja.",
+        "ar": "أيوه."
+      },
+      {
+        "sp": "Kassiererin",
+        "de": "Das sind dann 749 Euro …",
+        "ar": "يبقى الحساب 749 يورو …"
+      }
+    ]
+  },
+  "assets/ab-cd1-track19.mp3": {
+    "cd": 1,
+    "track": 19,
+    "aufgabe": "5d",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Kind",
+        "de": "Mama, schau mal der Teppich. Da sind Autos drauf, den will ich haben...",
+        "ar": "ماما، بصي السجادة دي. عليها عربيات، أنا عايزها …"
+      },
+      {
+        "sp": "Mutter",
+        "de": "Was kostet er denn?",
+        "ar": "طيب بكام؟"
+      },
+      {
+        "sp": "Kind",
+        "de": "Und? ... Mama?",
+        "ar": "وبعدين؟ … ماما؟"
+      },
+      {
+        "sp": "Mutter",
+        "de": "Was? 57,99 Euro? Nein, das ist wirklich zu teuer …",
+        "ar": "إيه؟ 57.99 يورو؟ لأ، ده غالي بجد …"
+      },
+      {
+        "sp": "Kind",
+        "de": "Mama, aber …",
+        "ar": "ماما، بس …"
+      }
+    ]
+  },
+  "assets/ab-cd1-track20.mp3": {
+    "cd": 1,
+    "track": 20,
+    "aufgabe": "6",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "",
+        "de": "neunundneunzig Cent (0,99 €)",
+        "ar": "99 سنت (0.99 €)"
+      },
+      {
+        "sp": "",
+        "de": "neunundfünfzig Cent (0,59 €)",
+        "ar": "59 سنت (0.59 €)"
+      },
+      {
+        "sp": "",
+        "de": "neun Euro neunundneunzig (9,99€)",
+        "ar": "9 يورو و99 سنت (9.99€)"
+      },
+      {
+        "sp": "",
+        "de": "neunundsechzig Euro (69,00€)",
+        "ar": "69 يورو (69.00€)"
+      },
+      {
+        "sp": "",
+        "de": "siebenundsiebzig Euro siebenundsiebzig (77,77€)",
+        "ar": "77 يورو و77 سنت (77.77€)"
+      },
+      {
+        "sp": "",
+        "de": "einhundertachtundsiebzig Euro fünfundneunzig (178,95 €)",
+        "ar": "178 يورو و95 سنت (178.95 €)"
+      }
+    ]
+  },
+  "assets/ab-cd1-track26.mp3": {
+    "cd": 1,
+    "track": 26,
+    "aufgabe": "1 und 2 (Gespräch 1)",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Frau Lenz",
+        "de": "Guten Morgen, Herr Winter.",
+        "ar": "صباح الخير يا أستاذ Winter."
+      },
+      {
+        "sp": "Herr Winter",
+        "de": "Guten Tag Frau Lenz, entschuldigen Sie bitte, aber ich finde die Rechnung von der Firma HOCH nicht. Ist sie vielleicht hier in Ihrem Büro?",
+        "ar": "يوم سعيد يا مدام Lenz، معلش، بس أنا مش لاقي فاتورة شركة HOCH. يمكن تكون هنا في مكتب حضرتك؟"
+      },
+      {
+        "sp": "Frau Lenz",
+        "de": "Nein, ich glaube nicht. … ach Herr Winter, wo Sie schon da sind… Ich habe da eine Frage ...",
+        "ar": "لأ، مش فاكرة. … آه يا أستاذ Winter، طالما حضرتك هنا … عندي سؤال …"
+      }
+    ]
+  },
+  "assets/ab-cd1-track27.mp3": {
+    "cd": 1,
+    "track": 27,
+    "aufgabe": "1 und 2 (Gespräch 2)",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Gabi",
+        "de": "Firma Walser und Co., Leitmann, guten Tag.",
+        "ar": "شركة Walser وشركاه، Leitmann، يوم سعيد."
+      },
+      {
+        "sp": "Sabine",
+        "de": "Hallo Gabi, Sabine hier, bist du noch im Büro? Es ist doch schon 18 Uhr?",
+        "ar": "أهلاً يا Gabi، أنا Sabine، لسه في المكتب؟ الساعة بقت 6 خلاص!"
+      },
+      {
+        "sp": "Gabi",
+        "de": "Ja, ich schreibe noch E-Mails. Wie geht’s dir denn? Was machst du?",
+        "ar": "أيوه، بكتب إيميلات لسه. إنتي عاملة إيه؟ بتعملي إيه؟"
+      },
+      {
+        "sp": "Sabine",
+        "de": "Ach, ich gehe jetzt ins Möbelhaus BILLER. Du weißt doch, ich brauche einen Teppich. Kommst du mit? Bitte!",
+        "ar": "آه، أنا رايحة دلوقتي محل الأثاث BILLER. إنتي عارفة، أنا محتاجة سجادة. تيجي معايا؟ لو سمحتي!"
+      },
+      {
+        "sp": "Gabi",
+        "de": "Nein, Sabine, tut mir leid, ich habe noch so viel Arbeit.",
+        "ar": "لأ يا Sabine، آسفة، عندي شغل كتير لسه."
+      },
+      {
+        "sp": "Sabine",
+        "de": "Ach, schade. Dann gehe ich jetzt allein. Tschüs Gabi und …. arbeite nicht so viel!",
+        "ar": "يا خسارة. يبقى هروح لوحدي. باي يا Gabi و … ما تشتغليش كتير!"
+      }
+    ]
+  },
+  "assets/ab-cd1-track28.mp3": {
+    "cd": 1,
+    "track": 28,
+    "aufgabe": "1 und 2 (Gespräch 3)",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Peter",
+        "de": "Hey Susi, wie geht’s dir?",
+        "ar": "إزيك يا Susi، عاملة إيه؟"
+      },
+      {
+        "sp": "Susi",
+        "de": "Hallo Peter, danke gut, und dir?",
+        "ar": "أهلاً يا Peter، تمام الحمد لله، وإنت؟"
+      },
+      {
+        "sp": "Peter",
+        "de": "Sehr gut. Susi … das ist meine Freundin Clara.",
+        "ar": "تمام جداً. Susi … دي صاحبتي Clara."
+      },
+      {
+        "sp": "Susi",
+        "de": "Hallo Clara. Ich bin Susi. Und was studierst du denn?",
+        "ar": "أهلاً يا Clara. أنا Susi. وإنتي بتدرسي إيه؟"
+      },
+      {
+        "sp": "Clara",
+        "de": "Ich studiere nicht, ich arbeite als Sekretärin hier an der Universität.",
+        "ar": "أنا مش بدرس، أنا بشتغل سكرتيرة هنا في الجامعة."
+      },
+      {
+        "sp": "Peter",
+        "de": "Wir gehen noch einen Kaffee trinken, kommst du auch mit?",
+        "ar": "هنروح نشرب قهوة، تيجي معانا؟"
+      },
+      {
+        "sp": "Susi",
+        "de": "Oh ja gern. Ich habe aber leider nicht viel Zeit …",
+        "ar": "أيوه بكل سرور. بس للأسف معييش وقت كتير …"
+      }
+    ]
+  },
+  "assets/ab-cd1-track33.mp3": {
+    "cd": 1,
+    "track": 33,
+    "aufgabe": "5a",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "",
+        "de": "890 777 (achthundertneunzigtausendsiebenhundertsiebenundsiebzig)",
+        "ar": "890,777"
+      },
+      {
+        "sp": "",
+        "de": "68 678 (achtundsechzigtausendsechshundertachtundsiebzig)",
+        "ar": "68,678"
+      },
+      {
+        "sp": "",
+        "de": "4 567 (viertausendfünfhundertsiebenundsechzig)",
+        "ar": "4,567"
+      },
+      {
+        "sp": "",
+        "de": "120 712 (einhundertzwanzigtausendsiebenhundertzwölf)",
+        "ar": "120,712"
+      },
+      {
+        "sp": "",
+        "de": "333 910 (dreihundertdreiunddreißigtausendneunhundertzehn)",
+        "ar": "333,910"
+      }
+    ]
+  },
+  "assets/ab-cd1-track37.mp3": {
+    "cd": 1,
+    "track": 37,
+    "aufgabe": "10",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Susanna",
+        "de": "Hi Lukas! Was machst du denn hier? Was für eine Überraschung!",
+        "ar": "هاي يا Lukas! بتعمل إيه هنا؟ يا لها من مفاجأة!"
+      },
+      {
+        "sp": "Lukas",
+        "de": "Hallo Susanna. Schön dich zu sehen. Wie geht‘s dir?",
+        "ar": "أهلاً يا Susanna. حلو إني شوفتك. عاملة إيه؟"
+      },
+      {
+        "sp": "Susanna",
+        "de": "Danke, gut.",
+        "ar": "الحمد لله، تمام."
+      },
+      {
+        "sp": "Lukas",
+        "de": "Das freut mich…. Du siehst gut aus!",
+        "ar": "ده يفرحني … شكلك حلو!"
+      },
+      {
+        "sp": "Susanna",
+        "de": "Danke!",
+        "ar": "شكراً!"
+      },
+      {
+        "sp": "Lukas",
+        "de": "Äh … Du, Susanna, ich habe da eine Idee. Du gehst doch gern ins Theater, oder?",
+        "ar": "إ … اسمعي يا Susanna، عندي فكرة. إنتي بتحبي تروحي المسرح، مش كده؟"
+      },
+      {
+        "sp": "Susanna",
+        "de": "Ins Theater? Ja, warum?",
+        "ar": "المسرح؟ أيوه، ليه؟"
+      },
+      {
+        "sp": "Lukas",
+        "de": "Ich hab nämlich zwei Karten fürs Stadttheater. Hast du Lust?",
+        "ar": "أصل معايا تذكرتين لمسرح المدينة. نفسك؟"
+      },
+      {
+        "sp": "Susanna",
+        "de": "Na klar. Wann denn?",
+        "ar": "طبعاً. إمتى؟"
+      },
+      {
+        "sp": "Lukas",
+        "de": "Am Samstag.",
+        "ar": "يوم السبت."
+      },
+      {
+        "sp": "Susanna",
+        "de": "Samstag … hm … ja, ich glaube, da hab ich Zeit. Da gehe ich um vier ins Kino, aber am Abend … ja … das geht.",
+        "ar": "السبت … همم … أيوه، أظن عندي وقت. هروح السينما الساعة 4، بس بالليل … أيوه … ينفع."
+      },
+      {
+        "sp": "Lukas",
+        "de": "Super! Treffen wir uns um Viertel vor acht vor dem Stadttheater?",
+        "ar": "تمام! نتقابل الساعة 7:45 قدام مسرح المدينة؟"
+      },
+      {
+        "sp": "Susanna",
+        "de": "Hm ja … Warum treffen wir uns nicht einfach um sieben in der Bar im Theater und trinken noch einen Kaffee? Was meinst du?",
+        "ar": "همم أيوه … ليه منتقابلش الساعة 7 في البار اللي في المسرح ونشرب قهوة؟ رأيك إيه؟"
+      },
+      {
+        "sp": "Lukas",
+        "de": "Gute Idee. Das machen wir.",
+        "ar": "فكرة حلوة. نعمل كده."
+      },
+      {
+        "sp": "Susanna",
+        "de": "Gut … Also dann bis Samstag. Ich freu mich.",
+        "ar": "تمام … يبقى نتقابل السبت. أنا مبسوطة."
+      }
+    ]
+  },
+  "assets/ab-cd1-track43.mp3": {
+    "cd": 1,
+    "track": 43,
+    "aufgabe": "10",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Mike",
+        "de": "Hallo Tom, hier ist Mike – du, ich bin schon in München.",
+        "ar": "أهلاً يا Tom، أنا Mike، أنا وصلت ميونخ خلاص."
+      },
+      {
+        "sp": "Tom",
+        "de": "Was – jetzt schon? Es ist doch erst halb sieben!",
+        "ar": "إيه؟ دلوقتي؟ الساعة لسه 6:30 بس!"
+      },
+      {
+        "sp": "Mike",
+        "de": "Ja, ich weiß ... Sag mal, kannst du mich vielleicht abholen?",
+        "ar": "أيوه عارف … قولي، ممكن تيجي تاخدني؟"
+      },
+      {
+        "sp": "Tom",
+        "de": "Das geht leider nicht, ich arbeite noch bis 20 Uhr. Aber du kannst auch ein Taxi nehmen. Ich wohne in der Daglfinger Straße 34. Meine Freundin ist zu Hause.",
+        "ar": "للأسف مينفعش، أنا بشتغل لحد 8 بالليل. بس ممكن تاخد تاكسي. أنا ساكن في Daglfinger Straße 34. صاحبتي في البيت."
+      },
+      {
+        "sp": "Mike",
+        "de": "Du, kein Problem, ich kann auch U-Bahn fahren. Ist das die U4?",
+        "ar": "مفيش مشكلة، أقدر أركب المترو كمان. هو ده خط U4؟"
+      },
+      {
+        "sp": "Tom",
+        "de": "Nein, da fährt nur die S-Bahn, die S8 zum Flughafen. Die Haltestelle heißt Dagfling.",
+        "ar": "لأ، هناك بيمشي القطار السريع بس، S8 للمطار. المحطة اسمها Dagfling."
+      },
+      {
+        "sp": "Mike",
+        "de": "Und wie oft fährt die S-Bahn?",
+        "ar": "وكل قد إيه بيمشي القطار؟"
+      },
+      {
+        "sp": "Tom",
+        "de": "Ach – oft! Alle 20 Minuten. Bis Daglfing sind es nur 7 Minuten.",
+        "ar": "آه، كتير! كل 20 دقيقة. لحد Daglfing 7 دقايق بس."
+      },
+      {
+        "sp": "Mike",
+        "de": "Super, dann nehme ich die S-Bahn. Kann ich noch etwas zum Essen mitbringen? Wurst? Käse?",
+        "ar": "تمام، يبقى هاخد القطار. أجيب حاجة ناكلها؟ سجق؟ جبنة؟"
+      },
+      {
+        "sp": "Tom",
+        "de": "Wurst und Käse haben wir. Vielleicht etwas Brot? Aber ich kann auch einkaufen.",
+        "ar": "السجق والجبنة عندنا. يمكن شوية عيش؟ بس أقدر أشتري أنا كمان."
+      },
+      {
+        "sp": "Mike",
+        "de": "Nein, nein. Ich kaufe ein. Ich hab ja Zeit. – Also dann, tschüs, bis später.",
+        "ar": "لأ لأ. أنا هشتري. معايا وقت. … يبقى سلام، أشوفك بعدين."
+      },
+      {
+        "sp": "Tom",
+        "de": "Danke! Mach‘s gut und bis später.",
+        "ar": "شكراً! خلي بالك من نفسك وأشوفك بعدين."
+      }
+    ]
+  },
+  "assets/ab-cd1-track44.mp3": {
+    "cd": 1,
+    "track": 44,
+    "aufgabe": "1 und 2b (Durchsage 1)",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Durchsage",
+        "de": "Guten Morgen meine Damen und Herren, der Flug Nummer 243 nach London-Gatwick ist nun zum Einsteigen bereit. Und noch eine Information für die Passagiere von Flug Nummer 134 nach Manchester: Ihr Abflug verspätet sich um 50 Minuten. Wir bitten Sie um Verständnis.",
+        "ar": "صباح الخير سيداتي سادتي، رحلة رقم 243 إلى لندن جاتويك جاهزة للصعود دلوقتي. ومعلومة كمان لركاب رحلة رقم 134 إلى مانشستر: إقلاعكم اتأخر 50 دقيقة. بنرجو تفهّمكم."
+      }
+    ]
+  },
+  "assets/ab-cd1-track45.mp3": {
+    "cd": 1,
+    "track": 45,
+    "aufgabe": "1 und 2b (Durchsage 2)",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Durchsage",
+        "de": "Achtung! Eine wichtige Durchsage. Wegen Bauarbeiten fährt der Bus Nr. 58 am Montag, den 15.6. nur bis zur Haltestelle „Ostbahnhof“. Bitte steigen Sie am Ostbahnhof zur Weiterfahrt in die U 5 um.",
+        "ar": "انتباه! إعلان مهم. بسبب أعمال البناء، الأتوبيس رقم 58 يوم الاتنين 15.6 هيوصل لمحطة «Ostbahnhof» بس. بنرجو تغيّروا في Ostbahnhof وتركبوا مترو U 5 تكمّلوا."
+      }
+    ]
+  },
+  "assets/ab-cd1-track46.mp3": {
+    "cd": 1,
+    "track": 46,
+    "aufgabe": "1 und 2b (Durchsage 3)",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Durchsage",
+        "de": "Eine wichtige Durchsage für alle Reisenden nach Hamburg: Der Intercity Express 245 von Basel nach Hamburg, Abfahrt 13.27 Uhr, über Köln, Düsseldorf, Essen fährt heute ausnahmsweise von Gleis 11 ab. Ich wiederhole: der Intercity Express von Basel nach Hamburg fährt heute von Gleis 11. Der Intercity Express 756 aus Hamburg, Ankunft 13.30 Uhr, hat voraussichtlich 20 Minuten Verspätung. Ich wiederhole, der Intercity Express 756 aus Hamburg kommt heute erst um 13:50 Uhr an.",
+        "ar": "إعلان مهم لكل المسافرين إلى هامبورج: قطار Intercity Express 245 من بازل إلى هامبورج، الإقلاع 13:27، عن طريق كولن ودوسلدورف وإيسن، هيمشي النهارده استثنائي من رصيف 11. بكرر: القطار هيمشي من رصيف 11. وقطار Intercity Express 756 من هامبورج، وصوله 13:30، متوقع يتأخر 20 دقيقة. بكرر، القطار 756 من هامبورج هيوصل النهارده الساعة 13:50 بس."
+      }
+    ]
+  },
+  "assets/ab-cd1-track51.mp3": {
+    "cd": 1,
+    "track": 51,
+    "aufgabe": "2a",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "",
+        "de": "1789 (siebzehnhundertneunundachtzig)",
+        "ar": "1789"
+      },
+      {
+        "sp": "",
+        "de": "2170 (zweitausendeinhundertsiebzig)",
+        "ar": "2170"
+      },
+      {
+        "sp": "",
+        "de": "1918 (neunzehnhundertachtzehn)",
+        "ar": "1918"
+      },
+      {
+        "sp": "",
+        "de": "1576 (fünfzehnhundertsechsundsiebzig)",
+        "ar": "1576"
+      },
+      {
+        "sp": "",
+        "de": "2001 (zweitausendeins)",
+        "ar": "2001"
+      },
+      {
+        "sp": "",
+        "de": "313 (dreihundertdreizehn)",
+        "ar": "313"
+      }
+    ]
+  },
+  "assets/ab-cd1-track52.mp3": {
+    "cd": 1,
+    "track": 52,
+    "aufgabe": "2b",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "",
+        "de": "2054 (zweitausendvierundfünfzig)",
+        "ar": "2054"
+      },
+      {
+        "sp": "",
+        "de": "1255 (zwölfhundertfünfundfünfzig)",
+        "ar": "1255"
+      },
+      {
+        "sp": "",
+        "de": "1966 (neunzehnhundertsechsundsechzig)",
+        "ar": "1966"
+      },
+      {
+        "sp": "",
+        "de": "1832 (achtzehnhundertzweiunddreißig)",
+        "ar": "1832"
+      },
+      {
+        "sp": "",
+        "de": "2001 (zweitausendeins)",
+        "ar": "2001"
+      }
+    ]
+  }
+}
