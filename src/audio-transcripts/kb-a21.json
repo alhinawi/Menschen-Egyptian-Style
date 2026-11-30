@@ -1229,5 +1229,271 @@
         "ar": "للأسف أعصابه ضعيفة..."
       }
     ]
+  },
+  "assets/kb-a21-cd1-track30.mp3": {
+    "cd": 1,
+    "track": 30,
+    "aufgabe": "2",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Radioreporter",
+        "de": "Heute sind wir bei Familie Schneider zu Besuch. Die Familie bereitet alles für ein Foto vor. Eine Zeitschrift will über ihre Essgewohnheiten berichten. Was isst eine deutsche Familie innerhalb einer Woche? Familie Schneider ist eine deutsche Durchschnittsfamilie. Vater, Mutter, eine 10jährige Tochter, ein vierzehnjähriger Sohn. Gemeinsam stellen sie ihre Wocheneinkäufe auf den Tisch.",
+        "ar": "النهاردة إحنا عند عيلة شنايدر في زيارة. العيلة بتحضر كل حاجة لصورة. فيه مجلة عايزة تعمل تقرير عن عاداتهم في الأكل. أسرة ألمانية بتاكل إيه في الأسبوع؟ عيلة شنايدر عيلة ألمانية عادية. أب وأم وبنت عندها 10 سنين وابن عنده 14 سنة. مع بعض بيحطوا مشتريات الأسبوع على الطرابيزة."
+      },
+      {
+        "sp": "Sohn",
+        "de": "Wo soll das Gemüse hin?",
+        "ar": "الخضار أحطه فين؟"
+      },
+      {
+        "sp": "Mutter",
+        "de": "Leg es auf die rechte Seite. Da ist noch Platz.",
+        "ar": "حطه على الناحية اليمين. لسه فيه مكان."
+      },
+      {
+        "sp": "Tochter",
+        "de": "Ich stell den Saft auf den Tisch.",
+        "ar": "أنا هحط العصير على الطرابيزة."
+      },
+      {
+        "sp": "Vater",
+        "de": "Okay. Am besten zwischen das Bier und die Pizza.",
+        "ar": "تمام. أحسن حاجة بين البيرة والبيتزا."
+      },
+      {
+        "sp": "Mutter",
+        "de": "Prima. So sieht es gut aus.",
+        "ar": "جامد. كده شكله حلو."
+      },
+      {
+        "sp": "Vater",
+        "de": "Fertig?",
+        "ar": "خلصتوا؟"
+      },
+      {
+        "sp": "Sohn & Tochter",
+        "de": "Ja!",
+        "ar": "أيوه!"
+      },
+      {
+        "sp": "Mutter",
+        "de": "Kommt zu mir. Wir stellen uns hinter den Tisch.",
+        "ar": "تعالوا عندي. نقف ورا الطرابيزة."
+      },
+      {
+        "sp": "Sohn",
+        "de": "Wir sind die Familie Schneider und DAS essen wir alles in einer Woche",
+        "ar": "إحنا عيلة شنايدر، وده كل اللي بناكلوا في أسبوع."
+      },
+      {
+        "sp": "Radioreporter",
+        "de": "Auf dem Tisch sieht man nun 10 Liter Saft...",
+        "ar": "على الطرابيزة دلوقتي فيه 10 لتر عصير..."
+      }
+    ]
+  },
+  "assets/kb-a21-cd1-track31.mp3": {
+    "cd": 1,
+    "track": 31,
+    "aufgabe": "5",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Mutter",
+        "de": "Ich koche gern. Unter der Woche gibt es oft Gemüse, Nudeln oder Suppe. Und wenn es schnell gehen muss, auch mal Pizza.",
+        "ar": "أنا بحب أطبخ. في أيام الأسبوع بنعمل خضار أو مكرونة أو شوربة كتير. ولو محتاجين حاجة سريعة، ساعات بيتزا."
+      },
+      {
+        "sp": "Mutter",
+        "de": "Im Sommer, wenn es warm ist, essen wir meist Salat. Am Wochenende brate ich oft Fleisch und Fisch. Vor allem wenn Gäste kommen. Dann probiere ich oft neue Rezepte aus.",
+        "ar": "في الصيف، لما يكون الجو حر، بناكل سلطة أكتر حاجة. في الويك إند بشوي لحمة وسمك كتير. خصوصاً لما ييجي ضيوف. وقتها بجرب وصفات جديدة كتير."
+      }
+    ]
+  },
+  "assets/kb-a21-cd1-track32.mp3": {
+    "cd": 1,
+    "track": 32,
+    "aufgabe": "5",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Vater",
+        "de": "Ich bin fürs Frühstück zuständig. Unter der Woche frühstücken wir Müsli. Am Wochenende hole ich Brötchen, mache Spiegeleier und decke den Tisch.",
+        "ar": "أنا مسؤول عن الفطار. في أيام الأسبوع بنفطر ميزلي. في الويك إند بجيب عيش وبعمل بيض مقلي وبجهز الطرابيزة."
+      },
+      {
+        "sp": "Vater",
+        "de": "Außerdem backe ich den Kuchen, wenn jemand Geburtstag hat. Ich liebe es, wenn wir alle zusammen sitzen. Dann reden und essen wir oft zwei Stunden lang. Ab und zu gehen meine Frau und ich auch ins Restaurant.",
+        "ar": "وكمان بعمل الكيكة لما يكون فيه عيد ميلاد. أنا بحب لما نقعد كلنا مع بعض. وقتها بنتكلم ونأكل ساعتين كاملين. وساعات أنا ومراتي بنروح مطعم كمان."
+      }
+    ]
+  },
+  "assets/kb-a21-cd1-track33.mp3": {
+    "cd": 1,
+    "track": 33,
+    "aufgabe": "5",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Sohn",
+        "de": "Mama kocht viel zu oft Gemüse. Aber wenn ich Geburtstag habe, dann darf ich mir ein Essen aussuchen.",
+        "ar": "ماما بتطبخ خضار كتير أوي. بس لما يكون عيد ميلادي، أنا اللي أختار الأكل."
+      },
+      {
+        "sp": "Sohn",
+        "de": "Und dann wünsche ich mir Lasagne oder Pizza. Das sind meine Lieblingsessen. Wenn meine Freunde kommen, dann dürfen wir uns auch mal ein Eis aus dem Kühlschrank holen.",
+        "ar": "وساعتها بطلب لازانيا أو بيتزا. دول أكلي المفضل. ولما ييجي أصحابي، ينفع ناخد آيس كريم من التلاجة."
+      }
+    ]
+  },
+  "assets/kb-a21-cd1-track34.mp3": {
+    "cd": 1,
+    "track": 34,
+    "aufgabe": "5",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Tochter",
+        "de": "Ich esse gern Süßigkeiten, Bananen und Schnitzel. Aber nicht gleichzeitig.",
+        "ar": "أنا بحب آكل حلويات وموز وشنيتزل. بس مش مع بعض."
+      },
+      {
+        "sp": "Tochter",
+        "de": "Wenn wir uns abends einen Film ansehen, dann macht Mama oft einen Teller mit Obst und Schokolade. Manchmal gibt es auch Chips dazu.",
+        "ar": "لما نتفرج على فيلم بالليل، ماما بتعمل طبق فاكهة وشوكولاتة كتير. وساعات فيه شيبسي كمان."
+      }
+    ]
+  },
+  "assets/kb-a21-cd1-track03.mp3": {
+    "cd": 1,
+    "track": 3,
+    "aufgabe": "3b",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Paul",
+        "de": "Und wer ist das?",
+        "ar": "ومين ده؟"
+      },
+      {
+        "sp": "Opa",
+        "de": "Das sind meine Eltern vor ihrer Bäckerei. Das bin ich...das ist meine Schwester Lilli...und das da war unser Opa.",
+        "ar": "دول أبوي وأمي قدام المخبز بتاعهم. ده أنا... ودي أختي ليلي... وده كان جدنا."
+      },
+      {
+        "sp": "Paul",
+        "de": "Aber du bist doch unser Opa!",
+        "ar": "بس انت جدنا!"
+      },
+      {
+        "sp": "Opa",
+        "de": "Ja, ich bin euer Opa ... Aber das auf dem Foto, das war mein Opa, versteht ihr? Ich habe auch einen Opa gehabt und der war auch schon Bäcker. Mein Opa hat seine Bäckerei dann seinem Schwiegersohn übergeben. Meinem Vater.",
+        "ar": "أيوه، أنا جدكم... بس اللي في الصورة ده كان جدي، فاهمين؟ أنا كمان كان لي جد، وكان هو كمان خباز. جدي سلّم المخبز بتاعه لنسيبه. لأبويا."
+      },
+      {
+        "sp": "Paul",
+        "de": "Muss ich auch mal Bäcker werden?",
+        "ar": "وأنا كمان لازم أبقى خباز؟"
+      },
+      {
+        "sp": "Opa",
+        "de": "Nur wenn du willst.",
+        "ar": "بس لو انت عايز."
+      },
+      {
+        "sp": "Paul",
+        "de": "Lieber nicht. Sonst muss ich so früh aufstehen und ich bin morgens immer so müde.",
+        "ar": "لأ بلاش. وإلا لازم أصحى بدري أوي، وأنا الصبح دايماً تعبان."
+      },
+      {
+        "sp": "Franka",
+        "de": "Dann werde ich Bäckerin! Dann bekomme ich immer alle Brezeln kostenlos!",
+        "ar": "يبقى أنا هبقى خبازة! وساعتها هاخد كل البريتزل ببلاش!"
+      },
+      {
+        "sp": "Paul",
+        "de": "Und wer ist der Mann mit dem dicken Bauch? Der sieht lustig aus!",
+        "ar": "ومين الراجل اللي بكرش ده؟ شكله مضحك!"
+      },
+      {
+        "sp": "Opa",
+        "de": "Das ist Onkel Willi.",
+        "ar": "ده عم ويللي."
+      },
+      {
+        "sp": "Paul",
+        "de": "Ist das unser Onkel?",
+        "ar": "ده عمنا؟"
+      },
+      {
+        "sp": "Franka",
+        "de": "Nein, Paul. Unser Onkel heißt doch nicht Willi.",
+        "ar": "لأ يا بول. عمنا اسمه مش ويللي."
+      },
+      {
+        "sp": "Opa",
+        "de": "Franka hat recht. Willi war mein Onkel.",
+        "ar": "فرانكا صح. ويللي كان عمي أنا."
+      },
+      {
+        "sp": "Franka",
+        "de": "Unser Onkel heißt Albert.",
+        "ar": "عمنا اسمه ألبرت."
+      },
+      {
+        "sp": "Paul",
+        "de": "Aber dein Onkel Willi sieht viel lustiger aus als unser Onkel Albert.",
+        "ar": "بس عمك ويللي شكله مضحك أكتر من عمنا ألبرت."
+      },
+      {
+        "sp": "Opa",
+        "de": "Ja, er war auch lustig. Er hat viel Quatsch gemacht...",
+        "ar": "أيوه، كان مضحك برضه. كان بيعمل هبل كتير..."
+      },
+      {
+        "sp": "Franka",
+        "de": "Was denn? … Erzähl mal!",
+        "ar": "إيه هو؟ ... احكي لنا!"
+      },
+      {
+        "sp": "Opa",
+        "de": "Onkel Willi hat...",
+        "ar": "عم ويللي كان..."
+      },
+      {
+        "sp": "Opa",
+        "de": "Moment. Die Brezeln sind fertig. Ich erzähle euch die Geschichte später...",
+        "ar": "لحظة. البريتزل استوت. أحكيلكم الحكاية بعدين..."
+      }
+    ]
+  },
+  "assets/kb-a21-cd1-track04.mp3": {
+    "cd": 1,
+    "track": 4,
+    "aufgabe": "3c",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Paul",
+        "de": "Und wer ist das?",
+        "ar": "ومين ده؟"
+      },
+      {
+        "sp": "Opa",
+        "de": "Das sind meine Eltern vor ihrer Bäckerei. Das bin ich...das ist meine Schwester Lilli...und das da war unser Opa.",
+        "ar": "دول أبوي وأمي قدام المخبز بتاعهم. ده أنا... ودي أختي ليلي... وده كان جدنا."
+      },
+      {
+        "sp": "Paul",
+        "de": "Aber du bist doch unser Opa!",
+        "ar": "بس انت جدنا!"
+      },
+      {
+        "sp": "Opa",
+        "de": "Ja, ich bin euer Opa ... Aber das auf dem Foto, das war mein Opa, versteht ihr? Ich habe auch einen Opa gehabt und der war auch schon Bäcker. Mein Opa hat seine Bäckerei dann seinem Schwiegersohn übergeben. Meinem Vater.",
+        "ar": "أيوه، أنا جدكم... بس اللي في الصورة ده كان جدي، فاهمين؟ أنا كمان كان لي جد، وكان هو كمان خباز. جدي سلّم المخبز بتاعه لنسيبه. لأبويا."
+      }
+    ]
   }
 }
