@@ -241,7 +241,7 @@
       {
         "sp": "Olli",
         "de": "Ich glaube schon, wenn Sie...?",
-        "ar": "أعتقد أيوه، لو حضرتك...؟"
+        "ar": "أيوه أعتقد كده، لو حضرتك...؟"
       },
       {
         "sp": "Julia",
@@ -260,8 +260,8 @@
       },
       {
         "sp": "Olli",
-        "de": "Freut mich. Ich heiße...",
-        "ar": "أنا سعيد. أنا اسمي..."
+        "de": "Ich heiße...",
+        "ar": "أنا اسمي..."
       },
       {
         "sp": "Julia",
@@ -296,7 +296,7 @@
       {
         "sp": "Ober",
         "de": "Komme sofort zu Ihnen.",
-        "ar": "جاهي على طول."
+        "ar": "جاي لحضرتك على طول."
       }
     ]
   },
@@ -372,7 +372,7 @@
       {
         "sp": "Ober",
         "de": "So...Sie bekommen?",
-        "ar": "طيب... هتاخد إيه؟"
+        "ar": "طيب... حضرتك هتاخد إيه؟"
       },
       {
         "sp": "Olli",
@@ -382,7 +382,7 @@
       {
         "sp": "Ober",
         "de": "Gern. Wie wollen Sie das Steak?",
-        "ar": "حاضر. الستيك تحبه إزاي؟"
+        "ar": "حاضر. حضرتك عايز الستيك إزاي؟"
       },
       {
         "sp": "Olli",
@@ -402,7 +402,7 @@
       {
         "sp": "Ober",
         "de": "Und Sie?",
-        "ar": "وانتي؟"
+        "ar": "وحضرتك؟"
       },
       {
         "sp": "Julia",
@@ -475,7 +475,7 @@
       {
         "sp": "Olli",
         "de": "Verzeihen Sie, aber Sie haben meine Pommes Frites vergessen.",
-        "ar": "لو سمحت، بس انت نسيت البطاطس المحمرة بتاعتي."
+        "ar": "لو سمحت، بس حضرتك نسيت البطاطس المحمرة بتاعتي."
       },
       {
         "sp": "Ober",
@@ -490,7 +490,7 @@
       {
         "sp": "Ober",
         "de": "Haben Sie nicht medium gesagt?",
-        "ar": "ما قلتش نص نص؟"
+        "ar": "حضرتك ما قلتش نص نص؟"
       },
       {
         "sp": "Olli",
