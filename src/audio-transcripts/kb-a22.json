@@ -859,5 +859,151 @@
         "ar": "آسف، إحنا محجوزين بالكامل. لحظة... فيه أوضة لسه عندنا. بس لازم تتنضف الأول..."
       }
     ]
+  },
+  "assets/kb-a22-cd2-track15.mp3": {
+    "cd": 2,
+    "track": 15,
+    "aufgabe": "3a und b",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Interviewer",
+        "de": "Hallo!",
+        "ar": "أهلا!"
+      },
+      {
+        "sp": "Er",
+        "de": "Hallo!",
+        "ar": "أهلا!"
+      },
+      {
+        "sp": "Interviewer",
+        "de": "Darf ich kurz mit Ihnen über diesen wunderbaren Winter sprechen?",
+        "ar": "ممكن أتكلم مع حضرتك شوية عن الشتا الجميلة دي؟"
+      },
+      {
+        "sp": "Er",
+        "de": "Wie bitte? … Soll das ein Witz sein?",
+        "ar": "نعم؟ ... ده هزار ولا إيه؟"
+      },
+      {
+        "sp": "Interviewer",
+        "de": "Ähh, … nein! … Haben Sie denn keine Lust auf Eis und Schnee?",
+        "ar": "آآ... لأ! ... مش حضرتك بتحب التلج والجليد؟"
+      },
+      {
+        "sp": "Er",
+        "de": "Im Gegenteil: ich ärgere mich darüber.",
+        "ar": "بالعكس: أنا بتضايق منه."
+      },
+      {
+        "sp": "Interviewer",
+        "de": "Ja aber: … Wintersport, … Skifahren, … Schlittschuhlaufen, …",
+        "ar": "بس يعني: ... رياضة الشتا... التزحلق على التلج... التزحلق على الجليد..."
+      },
+      {
+        "sp": "Er",
+        "de": "Nein danke! Ich INTERESSIERE mich nicht für Wintersport.",
+        "ar": "لأ شكرًا! أنا مش مهتم برياضة الشتا."
+      },
+      {
+        "sp": "Interviewer",
+        "de": "Die meisten Menschen freuen sich aber doch auf einen heißen Tee, … auf Glühwein, … auf gemütliche Abende zu Hause …",
+        "ar": "بس أغلب الناس بيستنوا شاي سخن... ونبيت سخن... وقعدات دافية في البيت..."
+      },
+      {
+        "sp": "Er",
+        "de": "ICH nicht!",
+        "ar": "أنا لأ!"
+      },
+      {
+        "sp": "Interviewer",
+        "de": "Okay, okay! … Und worauf freuen SIE sich?",
+        "ar": "طيب طيب! ... وحضرتك بتستنى إيه؟"
+      },
+      {
+        "sp": "Er",
+        "de": "Auf Sonne, … auf Wärme, … aufs Baden, … aufs Windsurfen, … auf kurze Hosen, … auf Sandalen, … auf den SOMMER! … Ja, DARAUF freue ich mich.",
+        "ar": "الشمس... الحر... البحر... ركوب الموج... الشورت... الصنادل... الصيف! ... أيوه، ده اللي أنا مستنيه."
+      },
+      {
+        "sp": "Interviewer",
+        "de": "Dankeschön!",
+        "ar": "شكرًا جزيلًا!"
+      },
+      {
+        "sp": "Er",
+        "de": "Bitteschön!",
+        "ar": "العفو!"
+      }
+    ]
+  },
+  "assets/kb-a22-cd2-track16.mp3": {
+    "cd": 2,
+    "track": 16,
+    "aufgabe": "3a und b",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Interviewer",
+        "de": "Hallo? … Hallo?!",
+        "ar": "هالو؟ ... هالو؟!"
+      },
+      {
+        "sp": "Sie",
+        "de": "Wie bitte? … Sprechen Sie mit mir?",
+        "ar": "نعم؟ ... حضرتك بتكلمني أنا؟"
+      },
+      {
+        "sp": "Interviewer",
+        "de": "Ja. … Ich interessiere mich für Ihre Meinung zum Wetter.",
+        "ar": "أيوه... أنا مهتم أعرف رأي حضرتك في الجو."
+      },
+      {
+        "sp": "Sie",
+        "de": "So? … Na, was glauben Sie? … Welche Meinung hab' ich?",
+        "ar": "كده؟ ... طيب حضرتك فاكر إيه؟ ... رأيي إيه؟"
+      },
+      {
+        "sp": "Interviewer",
+        "de": "Ich denke, Sie mögen diesen tollen Sommer …",
+        "ar": "أنا فاكر إن حضرتك بتحب الصيف الحلو ده..."
+      },
+      {
+        "sp": "Sie",
+        "de": "Wie kommen Sie darauf? …",
+        "ar": "إزاي عرفت كده؟..."
+      },
+      {
+        "sp": "Interviewer",
+        "de": "Na, wie Sie hier sitzen, … mit geschlossenen Augen. … Ich denke, Sie sind so richtig zufrieden mit diesem schönen Sommertag …",
+        "ar": "أصلك قاعدة هنا... وعينك مقفولة... أنا فاكر إن حضرتك مبسوطة خالص من يوم الصيف الحلو ده..."
+      },
+      {
+        "sp": "Sie",
+        "de": "Quatsch! … Ich habe vom Winter geträumt.",
+        "ar": "كلام فاضي! ... أنا كنت بحلم بالشتا."
+      },
+      {
+        "sp": "Interviewer",
+        "de": "Wirklich? … Erzählen Sie mehr darüber.",
+        "ar": "بجد؟ ... احكيلي أكتر."
+      },
+      {
+        "sp": "Sie",
+        "de": "Ich hasse den Sommer und ärgere mich über die Hitze, … über den Staub … und über die vielen Insekten… Ich habe Lust auf Kälte und Schnee … und ich freue mich schon aufs Skifahren und aufs Eislaufen. … Na, zufrieden?",
+        "ar": "أنا بكره الصيف وبتضايق من الحر... ومن التراب... ومن الحشرات الكتير... أنا نفسي في البرد والتلج... ومستنية التزحلق على التلج والجليد... طيب، حضرتك راضي؟"
+      },
+      {
+        "sp": "Interviewer",
+        "de": "Erstaunlich! … Tja, vielen Dank! … Tschüs!",
+        "ar": "غريب! ... طيب، شكرًا جزيلًا! ... باي!"
+      },
+      {
+        "sp": "Sie",
+        "de": "Tschüs!",
+        "ar": "باي!"
+      }
+    ]
   }
 }
