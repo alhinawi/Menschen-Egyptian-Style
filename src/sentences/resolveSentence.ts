@@ -6,7 +6,7 @@
  * column into one paragraph (undoing end-of-line hyphenation), splits the paragraph
  * into sentences and returns the sentence that holds the tapped word.
  */
-export interface ResolvedSentence {sentence: string; paragraph: string; sentences: string[]; index: number; line: string}
+export interface ResolvedSentence {sentence: string; paragraph: string; sentences: string[]; index: number; line: string; twin?: boolean}
 interface Tok {el: HTMLElement; text: string; r: DOMRect; parent: Element | null; tap: boolean}
 const HARD = '\u0001';
 const ABBR = /(?:^|[\s(„"])(?:z|d|u|o|s|v|i|b|usw|bzw|ca|Nr|Dr|Hr|Fr|Tel|Str|Mio|Std|Min|vgl|ggf|evtl|inkl|etc|St|Prof|Abb|Bsp|Jh|geb|ev)\.$|^\s*[A-Za-z]\.$/;
@@ -15,12 +15,6 @@ const clean = (s: string) => s.replace(/[\u00ad\u200b\u2009]/g, '').replace(/\s+
 // Compounds the page layout breaks across two lines without a hyphen (print boxes cut the word).
 const FRAG: Record<string, string> = {Früh: 'stück', Schoko: 'lade', Sonnen: 'schein', Wochen: 'ende'};
 const LABEL = /^(?:[a-z]|\d{1,2}[.)]?)\s+(?=[A-ZÄÖÜ„"])/;
-
-/** Share of the smaller rectangle covered by the other one: two copies of one word overlap, neighbours do not. */
-function overlapMin(a: DOMRect, b: DOMRect) {
-  const w = Math.min(a.right, b.right) - Math.max(a.left, b.left), h = Math.min(a.bottom, b.bottom) - Math.max(a.top, b.top);
-  return w > 0 && h > 0 ? (w * h) / Math.min(a.width * a.height, b.width * b.height) : 0;
-}
 
 function tokens(root: Element): Tok[] {
   const out: Tok[] = [];
@@ -35,7 +29,7 @@ function tokens(root: Element): Tok[] {
     const text = el.textContent || '';
     const r = el.getBoundingClientRect();
     if (!text.trim() || (!r.width && !r.height)) return;
-    const tw = out.find(o => o.text.trim() === text.trim() && ((Math.abs(o.r.left - r.left) < 2 && Math.abs(o.r.top - r.top) < 2 && Math.abs(o.r.width - r.width) < 3) || overlapMin(o.r, r) > 0.5));
+    const tw = out.find(o => o.text.trim() === text.trim() && Math.abs(o.r.left - r.left) < 2 && Math.abs(o.r.top - r.top) < 2 && Math.abs(o.r.width - r.width) < 3);
     if (tw) { dups.push([el, tw]); return; } // the page carries the same word twice at one spot (overlay layers)
     out.push({el, text, r, parent: el.parentElement, tap});
   });
@@ -133,10 +127,16 @@ export function resolveAll(root: Element): Map<HTMLElement, ResolvedSentence> {
     let text = '';
     const pos: [number, number, Tok][] = [];
     const lineOf = new Map<Tok, number>();
-    let lineNo = 0;
+    let lineNo = 0; const twinAt: number[] = [];
     for (let k = i; k <= j; k++) {
       const t = clean(toks[k].text);
       if (!t) continue;
+      // Print markup can draw a word or a separator twice with a few pixels of offset: the copy adds no text.
+      const pe = pos[pos.length - 1];
+      if (pe && clean(pe[2].text).replace(/[!?.,:;]+$/, '') === t.replace(/[!?.,:;]+$/, '')) {
+        const pr = pe[2].r, cr = toks[k].r;
+        if (Math.abs(pr.left - cr.left) < Math.max(8, pr.width * 0.8) && Math.abs((pr.top + pr.height / 2) - (cr.top + cr.height / 2)) < 8 && Math.abs(pr.height - cr.height) < 5) { pos.push([pe[0], pe[1], toks[k]]); lineOf.set(toks[k], lineNo); twinAt.push(pe[0]); continue; }
+      }
       // Cross-reference labels ("KB 6c", "AB 12a") are print metadata, not sentence text.
       if (/^(KB|AB)\s*\d{1,2}[a-z]?$/.test(t)) { if (text && !text.endsWith(HARD)) text += HARD; continue; }
       const prev = k > i ? toks[k - 1] : null;
@@ -162,12 +162,12 @@ export function resolveAll(root: Element): Map<HTMLElement, ResolvedSentence> {
       if (index < 0) index = 0;
       const w = clean(tok.text).replace(/-$/, '');
       const ln = lineOf.get(tok);
-      const lt = pos.filter(([, , o]) => lineOf.get(o) === ln).map(([a, b, o]) => ({o, t: text.slice(a, b)}));
+      const lt = pos.filter(([, , o]) => lineOf.get(o) === ln).map(([a, b, o]) => ({o, t: text.slice(a, b), a})).filter((x, q, arr) => q === 0 || x.a !== arr[q - 1].a);
       let from = 0, to = lt.length;
       const me = lt.findIndex(x => x.o === tok);
       // Punctuation-less print lines: a capitalised question word or "Verb Sie" after a word starts a new sentence.
       if (me >= 0) {
-        const starts = lt.map((x, q) => q > 0 && (/[.!?…]["“”)]*$/.test(lt[q - 1].t) ? !ABBR.test(lt[q - 1].t) : (!/[,:;\-–]$/.test(lt[q - 1].t) && !/^(und|oder|aber|dann|bitte|wenn|ob|dass|Sie|ich|du|er|sie|wir|ihr|mit|zu|von|für|auf|in|an|bei)$/i.test(lt[q - 1].t) && (/^(Was|Wer|Wie|Wo|Woher|Wohin|Warum|Wann|Welche[rnms]?|Wieviel|Wie viele)$/.test(x.t) || (/^[A-ZÄÖÜ][a-zäöüß]+en$/.test(x.t) && lt[q + 1]?.t === 'Sie')))));
+        const starts = lt.map((x, q) => q > 0 && (/[.!?…]["“”)]*$/.test(lt[q - 1].t) ? !ABBR.test(lt[q - 1].t) && /^[A-ZÄÖÜ0-9„"(]/.test(x.t) : (!/[,:;\-–]$/.test(lt[q - 1].t) && !/^(und|oder|aber|dann|bitte|wenn|ob|dass|Sie|ich|du|er|sie|wir|ihr|mit|zu|von|für|auf|in|an|bei)$/i.test(lt[q - 1].t) && (/^(Was|Wer|Wie|Wo|Woher|Wohin|Warum|Wann|Welche[rnms]?|Wieviel|Wie viele)$/.test(x.t) || (/^[A-ZÄÖÜ][a-zäöüß]+en$/.test(x.t) && lt[q + 1]?.t === 'Sie')))));
         for (let q = me; q >= 0; q--) if (starts[q]) { from = q; break; }
         for (let q = me + 1; q < lt.length; q++) if (starts[q]) { to = q; break; }
       }
@@ -178,7 +178,7 @@ export function resolveAll(root: Element): Map<HTMLElement, ResolvedSentence> {
         const nt = nx && clean(nx[2].text);
         if (nt && (nt.startsWith(FRAG[fk]) || FRAG[fk].startsWith(nt))) line += nt;
       }
-      if (sentences[index] && (!w || sentences[index].includes(w))) result.set(tok.el, {sentence: sentences[index], paragraph, sentences, index, line});
+      if (sentences[index] && (!w || sentences[index].includes(w))) result.set(tok.el, {sentence: sentences[index], paragraph, sentences, index, line, twin: twinAt.some(q => spans[index] && q >= spans[index][0] && q < spans[index][1])});
     }
   }
   for (const [el, tw] of (tk as Tok[] & {dups?: [HTMLElement, Tok][]}).dups ?? []) { const rs = result.get(tw.el); if (rs && !result.has(el)) result.set(el, rs); }
