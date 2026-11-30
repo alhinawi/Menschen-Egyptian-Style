@@ -100,6 +100,15 @@ export function AudioMarkerButtons(){
      // invisible text glyphs. Never leave an unresolved overlap at the anchor.
      const x0=Math.min(Math.max(m.x,minX),Math.max(minX,maxX));
      const candidates=[{x:x0,y:m.y}];
+     // A printed marker sitting in the middle of the page (a right-hand column)
+     // keeps its circle beside its own printed exercise: try the small ink-free
+     // gap around the anchor before sliding to a page margin, so it cannot take
+     // the left-margin slot that belongs to a left-hand marker on the same row.
+     if(x0-minX>60&&maxX-x0>60){
+      const near:{x:number;y:number;d:number}[]=[];
+      for(let dx=-28;dx<=28;dx+=4)for(let dy=-28;dy<=28;dy+=4)if(dx||dy)near.push({x:x0+dx,y:m.y+dy,d:Math.hypot(dx,dy)});
+      near.sort((a,b)=>a.d-b.d);candidates.push(...near);
+     }
      for(const x of [minX,maxX])for(let d=0;d<=220;d+=4)for(const dy of d?[d,-d]:[0])candidates.push({x,y:m.y+dy});
      const safe=candidates.find(p=>p.y>=sy+58&&!blocked(p.x,p.y,placed));
      if(safe){m.x=safe.x;m.y=safe.y;placed.push({left:m.x-2,right:m.x+46,top:m.y-2,bottom:m.y+46});continue}
