@@ -97,10 +97,8 @@ function blocks(toks: Tok[]): Tok[][] {
       const dy = sg.cy - last.cy;
       if (dy <= h * 0.45 || dy > h * 3.0) continue;
       const first = bl.segs[0];
-      // A wrapped line runs to the column's right margin; a short line (heading, label, list item) ends its block.
-      let colRight = last.right;
-      for (const o of segs) if (Math.abs(o.left - last.left) < Math.max(h * 2.5, 10) && Math.abs(o.cy - last.cy) < h * 8) colRight = Math.max(colRight, o.right);
-      if (last.right < colRight - h * 14) continue;
+      // A wrapped line is not much shorter than the line below it; a short line (heading, label, list item) ends its block.
+      if (sg.right > last.right + h * 6) continue;
       if (Math.abs(sg.left - first.left) > Math.max(h * 2.5, 10)) continue;
       if (Math.min(sg.right, last.right) - Math.max(sg.left, last.left) <= 0) continue;
       const score = dy + Math.abs(sg.left - first.left);
