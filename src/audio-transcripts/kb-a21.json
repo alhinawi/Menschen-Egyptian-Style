@@ -86,7 +86,7 @@
       {
         "sp": "Opa",
         "de": "Keiner hat Brezeln gebacken. Niemand hatte Brötchen zum Frühstück. Die Bäckerei hatte den ganzen Tag geschlossen. Sein Vater war sehr wütend.",
-        "ar": "محدش عمل بريتزل. ولا حد لقى عيش للفطار. المخبز قفل اليوم كله. وأبوه اتغظ جداً."
+        "ar": "محدش عمل بريتزل. ولا حد لقى عيش للفطار. المخبز قفل اليوم كله. وأبوه اتنرفز جداً."
       },
       {
         "sp": "Opa",
@@ -196,6 +196,11 @@
         "sp": "c St. Gallenerin",
         "de": "Grüezi mitenand im Schweizer Kanton St. Gallen. Der Kanton und sein Hauptort, die Stadt St. Gallen, liegen in der Nordostschweiz.",
         "ar": "أهلاً بيكم في كانتون سانت جالين السويسري. الكانتون وعاصمته مدينة سانت جالين في شمال شرق سويسرا."
+      },
+      {
+        "sp": "d Berlinerin",
+        "de": "Guten Tag und willkommen in Berlin. … Berlin ist eines der deutschen Bundesländer … und zugleich die Hauptstadt von Deutschland.",
+        "ar": "أهلاً بيكم في برلين. برلين واحدة من الولايات الألمانية، وفي نفس الوقت عاصمة ألمانيا."
       }
     ]
   },
