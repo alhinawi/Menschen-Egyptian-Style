@@ -23,7 +23,8 @@ function Player({audio}:{audio:HTMLAudioElement}){
  // started from the page's own audio element instead, the track's own spoken
  // exercise number (recorded with the transcript) still names it.
  const aufgabe=audio.getAttribute('data-aufgabe')||transcript?.aufgabe||null;
- const label=aufgabe?(cdLabel?`Aufgabe ${aufgabe} · ${cdLabel}`:`Aufgabe ${aufgabe}`):cdLabel||audio.getAttribute('aria-label')||'Audio player';
+ const exWord=/(?:^|\/)ab-/.test(src)?'Übung':'Aufgabe';
+ const label=aufgabe?(cdLabel?`${exWord} ${aufgabe} · ${cdLabel}`:`${exWord} ${aufgabe}`):cdLabel||audio.getAttribute('aria-label')||'Audio player';
  const duration=Number.isFinite(state.duration)?state.duration:0;
  return <section className="readerAudioPlayer" aria-label={label}>
   <div className="readerAudioHeading"><strong>{label}</strong><output aria-label="Playback time">{time(state.time)} / {time(duration)}</output></div>
