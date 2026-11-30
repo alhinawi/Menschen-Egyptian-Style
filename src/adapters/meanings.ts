@@ -78,7 +78,7 @@ function refresh(autoplay=false){
 const unsubscribeTranslationLanguage=subscribeTranslationLanguage(()=>{if(current)refresh();});
 // Full printed sentence for a tapped word, else the clicked printed line, else the old phrase. Never throws.
 const slash=(t: string)=>t.replace(/\bPartnerin (Ihren|Mein|Dein|Seinen) Partner/g,'Partnerin / $1 Partner');
-function fullPhrase(word: HTMLElement|null|undefined,fallback: string){return slash(fullPhrase0(word,fallback))}
+function fullPhrase(word: HTMLElement|null|undefined,fallback: string){return slash(fullPhrase0(word,fallback)).replace(/\s*\/\s*$/,'').replace(/^\/\s*/,'')}
 function fullPhrase0(word: HTMLElement|null|undefined,fallback: string){try{if(!word)return fallback;const res=resolveSentence(word);const r=res?.sentence;if(!r)return fallback;const n=r.split(/\s+/).length;const suspect=!!res.twin||(!/[.!?…]["“”)]*$/.test(r)&&n>6)||n>45||/\b(\S+) \1\b/.test(r)||(!/[.!?…]["“”)]*$/.test(r)&&/\s(Ich|Du|Er|Sie|Wir|Ihr|Der|Die|Das|Und|Wo|Was|Wer|Wann|Wie)(\s|$)/.test(r));if(!suspect)return r;return res?.line&&res.line.length>=word.textContent!.trim().length?res.line:fallback}catch{return fallback}}
 function open(word: string|undefined, phrase: string, wanted: 'word'|'sentence'){activeAudio.pause();ttsStop();current={word:(word||'').replace(/^[.,:;!?…]+|[.,:;!?…]+$/g,''),phrase};mode=wanted;refresh();if(!dialog.open)dialog.showModal();play()}
 window.openBookMeaning=open;
