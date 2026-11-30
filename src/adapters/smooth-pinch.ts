@@ -50,16 +50,25 @@ export function initSmoothPinch(): (() => void) | undefined {
       top: r.top,
     };
     ratio = 1;
-    spread.style.transformOrigin = `${start.mx - r.left}px ${start.my - r.top}px`;
+    // The spread carries its own CSS zoom, which also scales transform-origin lengths.
+    const z = parseFloat(spread.style.zoom) || 1;
+    spread.style.transformOrigin = `${(start.mx - r.left) / z}px ${(start.my - r.top) / z}px`;
     spread.style.willChange = 'transform';
   };
 
   const onMove = (e: TouchEvent) => {
-    if (!start || e.touches.length !== 2) return;
+    if (!start) return;
+    if (e.touches.length > 2) {
+      // A third finger cancels the preview; the adapter's own handler takes over.
+      start = null;
+      reset();
+      return;
+    }
+    if (e.touches.length !== 2) return;
     // Keep the adapter's per-event zoom (the slow path) from running.
     e.stopImmediatePropagation();
     if (e.cancelable) e.preventDefault();
-    ratio = Math.min(2 / start.s0, Math.max(fitScale() / start.s0, dist(e.touches) / start.d));
+    ratio = Math.min(2 / start.s0, Math.max(0.3 / start.s0, dist(e.touches) / start.d));
     if (!raf) raf = requestAnimationFrame(paint);
   };
 
@@ -78,12 +87,13 @@ export function initSmoothPinch(): (() => void) | undefined {
     const now = spread.getBoundingClientRect();
     const dx = now.left + lx * k - s.mx;
     const dy = now.top + ly * k - s.my;
-    if (viewport.scrollWidth > viewport.clientWidth + 1 || viewport.scrollHeight > viewport.clientHeight + 1) {
-      viewport.scrollLeft += dx;
-      viewport.scrollTop += dy;
-    } else {
-      window.scrollBy(dx, dy);
-    }
+    // Horizontal pan lives in the viewport. Vertical pan is the viewport only when it scrolls
+    // vertically itself; otherwise (it grows with the page) the window scrolls.
+    const cs = getComputedStyle(viewport);
+    if (viewport.scrollWidth > viewport.clientWidth + 1) viewport.scrollLeft += dx;
+    else window.scrollBy(dx, 0);
+    if ((cs.overflowY === 'auto' || cs.overflowY === 'scroll') && viewport.scrollHeight > viewport.clientHeight + 1) viewport.scrollTop += dy;
+    else window.scrollBy(0, dy);
   };
   const onEnd = (e: TouchEvent) => {
     if (start && e.touches.length < 2) commit();
