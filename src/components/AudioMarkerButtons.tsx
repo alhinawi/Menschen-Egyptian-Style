@@ -61,7 +61,7 @@ export function AudioMarkerButtons(){
    for(const t of tracks){
     const last=out[out.length-1];
     // Combine stacked tracks in the same column, never tracks across columns.
-    if(last&&t.y-last.tracks[last.tracks.length-1].y<46&&Math.abs(t.cx-last.tracks[last.tracks.length-1].cx)<80){last.tracks.push(t);continue}
+    if(last&&t.y-last.tracks[last.tracks.length-1].y<46&&Math.abs(t.cx-last.tracks[last.tracks.length-1].cx)<80&&Math.abs(t.cx-last.tracks[0].cx)<50){last.tracks.push(t);continue}
     // Pin the circle to its printed play marker (source button centre), so it
     // keeps the same anchor at every zoom level instead of the page margin.
     out.push({x:t.cx,y:t.y,tracks:[t]});
