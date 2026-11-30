@@ -165,8 +165,8 @@
       },
       {
         "sp": "Frauke",
-        "de": "Aha!",
-        "ar": "آها!"
+        "de": "Aha! …",
+        "ar": "آها! ..."
       },
       {
         "sp": "Paul",
@@ -225,8 +225,8 @@
       },
       {
         "sp": "Paul",
-        "de": "Ja, genau. … Das ist genau wie mit dem Führerschein: … In der Fahrschule lernst du Technik und Regeln, … zum perfekten Fahrer wirst du aber erst draußen im Straßenverkehr.",
-        "ar": "أيوه بالظبط... ده زي رخصة السواقة بالظبط: ... في مدرسة السواقة بتتعلم التقنية والقواعد... بس السواق الممتاز بتبقى بره في الشارع."
+        "de": "Ja, genau. … Das ist genau wie mit dem Führerschein: … In der Fahrschule lernst du Technik und Regeln, … zum perfekten Fahrer wirst du aber erst draußen im Straßenverkehr. … Eeeänn, eeeänn! Wrrrmmm, wrrmm!",
+        "ar": "أيوه بالظبط... ده زي رخصة السواقة بالظبط: ... في مدرسة السواقة بتتعلم التقنية والقواعد... بس السواق الممتاز بتبقى بره في الشارع. ... إييييين، إييييين! فرررم، فرررم!"
       },
       {
         "sp": "Frauke",
@@ -407,17 +407,17 @@
     "lines": [
       {
         "sp": "50jährige Frau",
-        "de": "Ich sehe am liebsten den Tatort. … Manchmal gucke ich ihn allein zu Hause, aber meistens zusammen mit einer Freundin. … Dazu gibt's immer Erdnüsse und ein, zwei Gläschen Sekt oder Wein.",
+        "de": "Ich sehe am liebsten den Tatort. ... Manchmal gucke ich ihn allein zu Hause, ... aber meistens zusammen mit einer Freundin. ... Dazu gibt’s immer Erdnüsse und ein, zwei Gläschen Sekt oder Wein.",
         "ar": "أنا بحب أتفرج على «تاتورت» أكتر من أي حاجة... ساعات بتفرج عليه لوحدي في البيت، بس غالبًا مع صاحبتي... ومعاه دايمًا فول سوداني وكوباية أو اتنين شامبانيا أو نبيت."
       },
       {
         "sp": "28jähriger Mann",
-        "de": "Ich sehe oft den Tatort, aber ich habe keine feste Gewohnheit. … Ich gucke den Tatort auch nicht immer am Sonntagabend. … Wenn ich am Sonntagabend keine Zeit habe, gucke ich ihn später in der Mediathek.",
+        "de": "Ich sehe oft den Tatort, aber ich habe keine feste Gewohnheit. ... Ich gucke den Tatort auch nicht immer am Sonntagabend. ... Wenn ich am Sonntagabend keine Zeit habe, gucke ich ihn später in der Mediathek.",
         "ar": "أنا بتفرج على «تاتورت» كتير، بس مفيش عندي عادة ثابتة... ومش دايمًا بتفرج عليه مساء الأحد... لو مفيش عندي وقت مساء الأحد، بتفرج عليه بعدين في مكتبة البرامج على النت."
       },
       {
         "sp": "22jährige Studentin",
-        "de": "Meine Lieblingssendung ist der Tatort. … Ich treffe mich jeden Sonntagabend mit zwei Freundinnen aus der Uni. … Dann kochen wir zusammen und anschließend sehen wir uns den neuen Tatort an. … Das macht echt Spaß.",
+        "de": "Meine Lieblingssendung ist der Tatort. ... Ich treffe mich jeden Sonntagabend mit zwei Freundinnen aus der Uni. ... Dann kochen wir zusammen und anschließend sehen wir uns den neuen Tatort an. ... Das macht echt Spaß.",
         "ar": "برنامجي المفضل هو «تاتورت»... كل مساء أحد بتقابل مع صاحبتين من الجامعة... بعدين بنطبخ مع بعض وبعدها بنتفرج على «تاتورت» الجديد... ده بجد بيبسطنا."
       }
     ]
@@ -515,12 +515,12 @@
       },
       {
         "sp": "Schüler/Kunde",
-        "de": "Was gibt's denn da zu lachen?",
+        "de": "Was gibt’s denn da zu lachen?",
         "ar": "فيه إيه يضحّك؟"
       },
       {
         "sp": "Ausbilderin",
-        "de": "Gut. Stopp. Danke! Das war's erst mal.",
+        "de": "Gut. Stopp. Danke! Das war’s erst mal.",
         "ar": "طيب. وقف. شكرًا! كده كفاية على كده."
       }
     ]
@@ -659,7 +659,7 @@
       },
       {
         "sp": "Simone",
-        "de": "Gut. Dann kann's ja losgehen.",
+        "de": "Gut. Dann kann’s ja losgehen.",
         "ar": "طيب. يبقى نقدر نمشي."
       },
       {
@@ -707,8 +707,8 @@
       },
       {
         "sp": "Sie",
-        "de": "Ist das wieder eine Hitze heute! … Und das geht schon seit Wochen so! … Dabei haben wir erst Mitte Juli! … Sogar nachts ist es mir inzwischen viel zu warm, … aber tagsüber ist es noch viel schlimmer … Aaahh!",
-        "ar": "الجو حر تاني النهارده! ... وده ماشي كده من أسابيع! ... وإحنا لسه في نص يوليو! ... حتى بالليل بقى حر أوي عليّا... بس في النهار أسوأ بكتير... آآآه!"
+        "de": "Ist das wieder eine Hitze heute! … Und das geht schon seit Wochen so! … Dabei haben wir erst Mitte Juli! … Sogar nachts ist es mir inzwischen viel zu warm, … aber tagsüber ist es noch viel schlimmer … Aaahh!...",
+        "ar": "الجو حر تاني النهارده! ... وده ماشي كده من أسابيع! ... وإحنا لسه في نص يوليو! ... حتى بالليل بقى حر أوي عليّا... بس في النهار أسوأ بكتير... آآآه!..."
       }
     ]
   },
@@ -830,13 +830,13 @@
       },
       {
         "sp": "Schüler/Post",
-        "de": "Ein Paket für Hotel Domino. Wo soll ich unterschreiben?",
-        "ar": "طرد لفندق دومينو. أمضي فين؟"
+        "de": "Ein Paket für Hotel Domino.",
+        "ar": "طرد لفندق دومينو."
       },
       {
         "sp": "Schüler an der Rezeption",
-        "de": "Hotel Domino. Was kann ich für Sie tun?",
-        "ar": "فندق دومينو. أقدر أساعد حضرتك في إيه؟"
+        "de": "Wo soll ich unterschreiben? ... Hotel Domino. Was kann ich für Sie tun?",
+        "ar": "أمضي فين؟ ... فندق دومينو. أقدر أساعد حضرتك في إيه؟"
       },
       {
         "sp": "Telefonstimme",
@@ -961,7 +961,7 @@
       },
       {
         "sp": "Sie",
-        "de": "So? … Na, was glauben Sie? … Welche Meinung hab' ich?",
+        "de": "So? … Na, was glauben Sie? … Welche Meinung hab‘ ich?",
         "ar": "كده؟ ... طيب حضرتك فاكر إيه؟ ... رأيي إيه؟"
       },
       {
@@ -1001,8 +1001,8 @@
       },
       {
         "sp": "Sie",
-        "de": "Tschüs!",
-        "ar": "باي!"
+        "de": "Tschüs! … Puhh! …",
+        "ar": "باي! ... أووف! ..."
       }
     ]
   },
@@ -1087,7 +1087,7 @@
       },
       {
         "sp": "Bruno",
-        "de": "Naja, Kommt darauf an. Manchmal ist es echt super. Aber ich fand's auch schon langweilig.",
+        "de": "Naja, Kommt darauf an. Manchmal ist es echt super. Aber ich fand’s auch schon langweilig.",
         "ar": "مم، على حسب. ساعات بيكون تحفة بجد. بس أنا كمان زهقت منه قبل كده."
       },
       {
@@ -1302,8 +1302,8 @@
     "lines": [
       {
         "sp": "Dana Radic",
-        "de": "Hallo, Frau Fischer? … Hier ist Dana Radic. … Na, wie geht's? … Schön! …Auch gut, danke! …Also, ich bin gerade am Hauptbahnhof angekommen und komme jetzt gleich ins Büro. … … Ich habe eine Bitte, Frau Fischer: … könnten Sie die Unterlagen für mich bitte ZWEIMAL kopieren? … Na, Sie haben ja noch Zeit, bis ich da bin. … Eine halbe Stunde oder so, denke ich. … Ja? … Das ist prima, Frau Fischer! … Vielen Dank! … Also: bis gleich!",
-        "ar": "أهلا يا مدام فيشر؟… أنا دانا راديتش… إزيك؟… حلو!… وأنا كمان كويسة، شكرًا!… بصي، أنا لسه واصلة محطة القطر الرئيسية وهاجي المكتب حالًا…… عندي طلب يا مدام فيشر:… ممكن تعملي نسختين من الأوراق؟… أصلك لسه عندك وقت لحد ما أوصل… نص ساعة كده، على ما أعتقد… أيوه؟… ده تحفة يا مدام فيشر!… شكرًا جزيلًا!… يبقى: أشوفك حالًا!"
+        "de": "Hallo, Frau Fischer? … Hier ist Dana Radic. … Na, wie geht‘s? … Schön! …Auch gut, danke! …Also, ich bin gerade am Hauptbahnhof angekommen und komme jetzt gleich ins Büro. … … Ich habe eine Bitte, Frau Fischer: … könnten Sie die Unterlagen für mich bitte ZWEIMAL kopieren? … Na, Sie haben ja noch Zeit, bis ich da bin. … Eine halbe Stunde oder so, denke ich. … Ja? … Das ist prima, Frau Fischer! … Vielen Dank! … Also: bis gleich! …",
+        "ar": "أهلا يا مدام فيشر؟… أنا دانا راديتش… إزيك؟… حلو!… وأنا كمان كويسة، شكرًا!… بصي، أنا لسه واصلة محطة القطر الرئيسية وهاجي المكتب حالًا…… عندي طلب يا مدام فيشر:… ممكن تعملي نسختين من الأوراق؟… أصلك لسه عندك وقت لحد ما أوصل… نص ساعة كده، على ما أعتقد… أيوه؟… ده تحفة يا مدام فيشر!… شكرًا جزيلًا!… يبقى: أشوفك حالًا! ..."
       }
     ]
   },
@@ -1343,7 +1343,7 @@
       },
       {
         "sp": "Ingo Friedrich",
-        "de": "Ich hatte ein eigenes Auto, bis ich gemerkt habe: das lohnt sich nicht, hier mitten in der Stadt. … Bis man da einen Parkplatz findet, ist man mit den öffentlichen Verkehrsmitteln oder mit dem Fahrrad schon lange am Ziel. … Seit ich meinen Wagen verkauft habe, muss ich mich um nichts mehr kümmern: … keine Reparaturen, keine Versicherung, keine Kfz-Steuern. … Und wenn ich doch mal ein Auto brauche? … Seitdem es Carsharing gibt, ist das gar kein Problem mehr: … Einsteigen, losfahren, abstellen, fertig! … Einfacher und billiger geht's nicht, oder?",
+        "de": "Ich hatte ein eigenes Auto, bis ich gemerkt habe: das lohnt sich nicht, hier mitten in der Stadt. … Bis man da einen Parkplatz findet, ist man mit den öffentlichen Verkehrsmitteln oder mit dem Fahrrad schon lange am Ziel. … Seit ich meinen Wagen verkauft habe, muss ich mich um nichts mehr kümmern: … keine Reparaturen, keine Versicherung, keine Kfz-Steuern. … Und wenn ich doch mal ein Auto brauche? … Seitdem es Carsharing gibt, ist das gar kein Problem mehr: … Einsteigen, losfahren, abstellen, fertig! … Einfacher und billiger geht’s nicht, oder?",
         "ar": "أنا كان عندي عربية، لحد ما لاحظت إن ده مش مستاهل، هنا في نص المدينة… قبل ما تلاقي مكان تركن فيه، تكون رحت مشوارك بالمواصلات أو بالعجلة من زمان… من ساعة ما بعت عربيتي، مش محتاج أهتم بأي حاجة:… لا تصليحات، لا تأمين، لا ضرائب عربيات… ولو احتجت عربية مرة؟… من ساعة ما بقى فيه مشاركة عربيات، دي مش مشكلة خلاص:… تركب، تمشي، تركن، خلصت!… أسهل وأرخص من كده مفيش، ولا إيه؟"
       },
       {
