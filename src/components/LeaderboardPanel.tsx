@@ -64,7 +64,7 @@ export function LeaderboardPanel({onClose}: {onClose: () => void}) {
   return (
     <div className="leaderboardPanel" role="group" aria-label={t('Leaderboard')}>
       <div className="profileSection">{t('Leaderboard')}</div>
-      {unavailable && <div className="lbEmpty">{t('The leaderboard is taking a short break. It will be back soon.')}</div>}
+      {unavailable && <div className="lbEmpty">{t('The leaderboard is not available right now.')}</div>}
       {!unavailable && top === null && <div className="lbEmpty">{t('Loading')}</div>}
       {!unavailable && top !== null && top.length === 0 && <div className="lbEmpty">{t('No scores yet - be the first!')}</div>}
       {top?.map((r) => row(r, r.own))}
