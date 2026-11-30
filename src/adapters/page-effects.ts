@@ -59,7 +59,8 @@ const EFFECTS: Array<{name: EffectName; label: string}> = [
 
 export function getPageEffect(): EffectName {
   const v = localStorage.getItem(STORAGE_KEY);
-  return (EFFECTS.some(e => e.name === v) ? v : 'curl') as EffectName;
+  void v; // chooser removed from the header: always the default curl
+  return 'curl' as EffectName;
 }
 
 export function initPageEffects(): (() => void) | undefined {
@@ -258,29 +259,6 @@ export function initPageEffects(): (() => void) | undefined {
     });
   };
 
-  // Chooser: a small button in the header (after Fit) opening a dialog.
-  const style = document.createElement('style');
-  style.textContent = `
-#pageEffectBtn{margin-inline-start:4px}
-#pageEffectDialog{border:1px solid #d8cfc0;border-radius:12px;padding:16px 18px;max-width:min(92vw,360px);background:#fffdf9;color:#2b2b2b;font-family:inherit}
-#pageEffectDialog::backdrop{background:rgba(0,0,0,.35)}
-#pageEffectDialog h2{font-size:1rem;margin:0 0 10px;font-weight:600}
-#pageEffectDialog label{display:flex;align-items:center;gap:8px;padding:6px 2px;font-size:.95rem;cursor:pointer;border-radius:8px}
-#pageEffectDialog label:hover{background:#f4eee2}
-#pageEffectDialog .done{margin-top:12px;width:100%;padding:8px 0;border:1px solid #d8cfc0;border-radius:8px;background:#f7f2e8;cursor:pointer;font-size:.95rem}
-`;
-  const btn = document.createElement('button');
-  btn.id = 'pageEffectBtn';
-  btn.type = 'button';
-  btn.title = 'تأثير قلب الصفحة';
-  btn.setAttribute('aria-label', 'تأثير قلب الصفحة');
-  btn.textContent = '↦';
-  const dialog = document.createElement('dialog');
-  dialog.id = 'pageEffectDialog';
-  dialog.dir = 'rtl';
-  const list = EFFECTS.map(e =>
-    `<label><input type="radio" name="pageEffect" value="${e.name}"> <span>${e.label}</span></label>`).join('');
-  dialog.innerHTML = `<h2>تأثير قلب الصفحة</h2><form method="dialog">${list}<button class="done" value="done">تم</button></form>`;
   // Zoom chrome restore path (see SHOW_ZOOM_CHROME at the top): re-show the
   // kept-but-hidden #zoomValue span and re-add − / + / Fit around it, wired
   // to the zoom API every book adapter publishes.
@@ -309,20 +287,6 @@ export function initPageEffects(): (() => void) | undefined {
       [minus, plus, fitBtn].forEach(b => anchor.insertAdjacentElement('beforebegin', b));
     }
   }
-  anchor.insertAdjacentElement('beforebegin', btn);
-  document.body.appendChild(style);
-  document.body.appendChild(dialog);
-
-  const onOpen = () => { applyMode(); dialog.showModal(); };
-  const onChange = (e: Event) => {
-    const t = e.target as HTMLInputElement;
-    if (t?.name === 'pageEffect') {
-      localStorage.setItem(STORAGE_KEY, t.value);
-      applyMode();
-    }
-  };
-  btn.addEventListener('click', onOpen);
-  dialog.addEventListener('change', onChange);
 
   applyMode();
 
@@ -331,11 +295,6 @@ export function initPageEffects(): (() => void) | undefined {
     flip.flipPrev = origPrev;
     settings.useMouseEvents = baseMouseEvents;
     settings.flippingTime = baseTime;
-    btn.removeEventListener('click', onOpen);
-    dialog.removeEventListener('change', onChange);
-    btn.remove();
-    dialog.remove();
-    style.remove();
     spread.getAnimations().forEach(a => a.cancel());
   };
 }
