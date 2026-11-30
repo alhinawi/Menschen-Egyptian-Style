@@ -681,7 +681,7 @@
       {
         "sp": "Trainerin",
         "de": "Auf Wiedersehen Herr Peters.",
-        "ar": "مع السلامة أستاذ بيترز."
+        "ar": "مع السلامة يا مستر بيترز."
       },
       {
         "sp": "Herr Peters",
@@ -714,7 +714,7 @@
       {
         "sp": "Frau Brudler",
         "de": "Es ist ein Notfall, Herr Doktor …",
-        "ar": "الحكاية طارئة يا دكتور..."
+        "ar": "حالة طارئة يا دكتور..."
       },
       {
         "sp": "Dr. Watzeck",
@@ -744,7 +744,7 @@
       {
         "sp": "Frau Brudler",
         "de": "Nein, … nicht sehr stark … es ist eigentlich mehr ein Druck.",
-        "ar": "لأ... مش قوي أوي... هو في الأول والآخر إحساس بتقل."
+        "ar": "لأ... مش قوي أوي... هو أكتر إحساس بضغط."
       },
       {
         "sp": "Dr. Watzeck",
@@ -792,7 +792,7 @@
       {
         "sp": "Alfons Beierl",
         "de": "Guten Tag! Ich darf mich vorstellen: Mein Name ist Alfons Beierl. Ich bin 1977 als junger Mann hierher zu Audi nach Ingolstadt gekommen.",
-        "ar": "أهلاً بيكم! أسمحولي أعرفكم بنفسي: اسمي ألفونس بايرل. أنا جيت هنا شاب سنة 1977 لأودي في إنجولشتات."
+        "ar": "أهلاً بيكم! اسمحولي أعرفكم بنفسي: اسمي ألفونس بايرل. أنا جيت هنا شاب سنة 1977 لأودي في إنجولشتات."
       },
       {
         "sp": "Alfons Beierl",
@@ -830,7 +830,7 @@
       {
         "sp": "Oma",
         "de": "Schaut mal, der schöne Dom! Hier im Prospekt steht: Der Dom ist 157 Meter 38 hoch und war bis 1884 das höchste Gebäude der Welt. Er ist eine der größten Kathedralen im gotischen Baustil und zählt zum UNESCO-Weltkulturerbe.",
-        "ar": "بصوا، الكاتدرائية الحلوة دي! مكتوب هنا في البروشور: الكاتدرائية ارتفاعها 157 متر و38، وكانت أعلى مبنى في العالم لحد 1884. وهي من أكبر الكاتدرائيات على الطراز القوطي، ومدرجة في قائمة اليونسكو للتراث العالمي."
+        "ar": "بصوا، الكاتدرائية الحلوة دي! مكتوب هنا في البروشور: الكاتدرائية ارتفاعها 157.38 متر، وكانت أعلى مبنى في العالم لحد 1884. وهي من أكبر الكاتدرائيات على الطراز القوطي، ومدرجة في قائمة اليونسكو للتراث العالمي."
       },
       {
         "sp": "Mutter",
@@ -918,7 +918,7 @@
       {
         "sp": "Tim Rastmann",
         "de": "Ja zum Openair, mal wieder richtig abfeiern! … Was hältst du davon? … Hast du Lust?",
-        "ar": "أيوه على الأوبن إير، نعمل حفلة صح كده تاني! ... رأيك إيه؟ ... عندك رغبة؟"
+        "ar": "أيوه على الأوبن إير، نعمل حفلة صح كده تاني! ... رأيك إيه؟ ... نفسك تيجي؟"
       },
       {
         "sp": "Tim Rastmann",
@@ -971,7 +971,7 @@
       {
         "sp": "Ludmilla Stojkovic",
         "de": "Ah, Du hast gerade keine Zeit? … Du, ich hab‘ nur eine ganz kurze Frage: … Anfang September fahre ich für ein paar Tage nach Linz …",
-        "ar": "آه، مش فاضية دلوقتي؟ ... اسمعي، عندي سؤال قصير خالص: ... أول سبتمبر أنا رايحة كام يوم لينتس..."
+        "ar": "آه، مش فاضية دلوقتي؟ ... اسمعي، عندي سؤال قصير خالص: ... بداية سبتمبر أنا رايحة كام يوم لينتس..."
       },
       {
         "sp": "Ludmilla Stojkovic",
@@ -1034,7 +1034,7 @@
       {
         "sp": "Otto",
         "de": "Einen Käse will er, … einen, was … einen wilden Käse? … Quatsch! … mild steht da … Einen milden Käse! … Tzz, diese Schrift! …",
-        "ar": "عايز جبنة... جبنة إيه... جبنة بطرية؟ ... كلام فاضي! ... مكتوب «خفيف»... جبنة خفيفة! ... بجد، الخط ده! ..."
+        "ar": "عايز جبنة... جبنة إيه... جبنة شرسة؟ ... كلام فاضي! ... مكتوب «خفيف»... جبنة خفيفة! ... بجد، الخط ده! ..."
       },
       {
         "sp": "Supermarkt-Lautsprecherstimme",
@@ -1083,6 +1083,150 @@
         "sp": "Otto",
         "de": "Aha …",
         "ar": "آها..."
+      }
+    ]
+  },
+  "assets/kb-a21-cd1-track12.mp3": {
+    "cd": 1,
+    "track": 12,
+    "aufgabe": "4",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Otto",
+        "de": "Drei Liter normale Milch … Hmm … Ähh, hallo? … Entschuldigung!?",
+        "ar": "تلات لتر لبن عادي... أمم... إحم، حد هنا؟ ... لو سمحت!"
+      },
+      {
+        "sp": "Otto",
+        "de": "Haben Sie denn keine normale Milch?",
+        "ar": "ما عندكمش لبن عادي؟"
+      },
+      {
+        "sp": "Mitarbeiterin",
+        "de": "Normale Milch? … Was meinen Sie mit ‚normal‘? … Meinen Sie Vollmilch mit 3,5% Fett? … Oder fettarme Milch mit 1,5% Fett? … Oder Magermilch mit 0,5% Fett?",
+        "ar": "لبن عادي؟ ... يعني إيه «عادي»؟ ... حضرتك تقصد اللبن الكامل اللي فيه 3.5% دسم؟ ... ولا اللبن القليل الدسم 1.5%؟ ... ولا اللبن منزوع الدسم 0.5%؟"
+      },
+      {
+        "sp": "Otto",
+        "de": "Keine Ahnung! … Ähmm … Wissen Sie was? … Ich nehme einfach zwei von jeder …",
+        "ar": "معرفش! ... أمم... تعرف إيه؟ ... خلاص هاخد اتنين من كل نوع..."
+      }
+    ]
+  },
+  "assets/kb-a21-cd1-track13.mp3": {
+    "cd": 1,
+    "track": 13,
+    "aufgabe": "4",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Wurstfachverkäuferin",
+        "de": "Hallo! … Was darf es sein?",
+        "ar": "أهلاً! ... حضرتك عايز إيه؟"
+      },
+      {
+        "sp": "Otto",
+        "de": "Ich hätte gern einen mageren Schinken.",
+        "ar": "أنا عايز هام مش فيه دهن كتير."
+      },
+      {
+        "sp": "Wurstfachverkäuferin",
+        "de": "Gern. … Soll‘s ein roher Schinken sein … oder ein gekochter Schinken? …",
+        "ar": "حاضر. ... عايزه نيّ ولا مطبوخ؟ ..."
+      },
+      {
+        "sp": "Otto",
+        "de": "Ähm …",
+        "ar": "أمم..."
+      },
+      {
+        "sp": "Wurstfachverkäuferin",
+        "de": "Hier, sehen Sie mal: Die sind heute beide im Angebot.",
+        "ar": "حضرتك شوف: الاتنين النهاردة في العرض."
+      },
+      {
+        "sp": "Otto",
+        "de": "Tja, … dann geben Sie mir doch einfach von beiden je 250 Gramm. … Äh, … und 200 Gramm Knoblauchsalami!",
+        "ar": "طيب... يبقى حضرتك تديني من الاتنين 250 جرام من كل واحد. ... آه، و200 جرام سلامي بالثوم!"
+      }
+    ]
+  },
+  "assets/kb-a21-cd1-track14.mp3": {
+    "cd": 1,
+    "track": 14,
+    "aufgabe": "8",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Jochen",
+        "de": "WAS?! … 87 Euro und 30 Cent? …",
+        "ar": "إيه؟! ... 87 يورو و30 سنت؟"
+      },
+      {
+        "sp": "Otto",
+        "de": "Ja, … ich bekomme 29 Euro und 10 Cent von jedem von euch.",
+        "ar": "أيوه... وهاخد من كل واحد فيكم 29 يورو و10 سنت."
+      },
+      {
+        "sp": "Bruno",
+        "de": "Bist du verrückt!? …",
+        "ar": "انت اتجننت؟!"
+      },
+      {
+        "sp": "Jochen",
+        "de": "Warum hast Du denn so viel einge- kauft, Otto?",
+        "ar": "ليه اشتريت كل ده يا أوتو؟"
+      },
+      {
+        "sp": "Otto",
+        "de": "Ihr habt ja keine genauen Angaben gemacht.",
+        "ar": "إنتوا ما كتبتوش حاجة مظبوطة."
+      },
+      {
+        "sp": "Bruno",
+        "de": "Keine genauen Angaben? … Quatsch!",
+        "ar": "مش مظبوطة؟ ... كلام فاضي!"
+      },
+      {
+        "sp": "Otto",
+        "de": "Hier, seht euch mal eure Einkaufs- liste an! … Was ist eine ‚normale Milch‘, hä? … Es gibt Vollmilch, es gibt fettarme Milch, es gibt Mager- milch … Aber es gibt keine normale Milch! …",
+        "ar": "بصوا على ليستة المشتريات بتاعتكم! ... يعني إيه «لبن عادي»؟ ... فيه لبن كامل، وفيه قليل الدسم، وفيه منزوع الدسم... بس مفيش حاجة اسمها لبن عادي! ..."
+      },
+      {
+        "sp": "Bruno",
+        "de": "Doch! … Für mich ist Vollmilch normal.",
+        "ar": "لأ فيه! ... بالنسبة لي اللبن الكامل هو العادي."
+      },
+      {
+        "sp": "Otto",
+        "de": "Ach Ja!? … Und woher soll ICH das wissen, lieber Bruno? … Ich wohne seit gestern Abend hier … Seit genau … Moment!… seit genau 18 Stunden.",
+        "ar": "آها بجد؟! ... وأنا أعرف منين يا برونو العزيز؟ ... أنا ساكن هنا من امبارح بالليل... من بالظبط... لحظة!... من بالظبط 18 ساعة."
+      },
+      {
+        "sp": "Jochen",
+        "de": "Das stimmt, Otto. … Aber warum hast Du uns denn nicht angerufen und gefragt?",
+        "ar": "ده صحيح يا أوتو... بس ليه ما كلمتناش تسألنا؟"
+      },
+      {
+        "sp": "Otto",
+        "de": "Tut mir ja SO leid, Jochen! … Ich hab mein Handy vergessen!",
+        "ar": "أنا آسف أوي يا يوخن! ... نسيت موبايلي!"
+      },
+      {
+        "sp": "Bruno",
+        "de": "Ach komm! … Otto! … Kann man mit dir kein kleines Späßchen machen?",
+        "ar": "بلاش كده! ... يا أوتو! ... ما ينفعش نهزر معاك شوية؟"
+      },
+      {
+        "sp": "Jochen",
+        "de": "Otto! … Willst du etwa kein Frühstück?",
+        "ar": "يا أوتو! ... انت مش عايز تفطر ولا إيه؟"
+      },
+      {
+        "sp": "Bruno",
+        "de": "Leider hat er keine guten Nerven …",
+        "ar": "للأسف أعصابه ضعيفة..."
       }
     ]
   }
