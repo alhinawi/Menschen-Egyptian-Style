@@ -100,11 +100,11 @@ export function AudioMarkerButtons(){
      // invisible text glyphs. Never leave an unresolved overlap at the anchor.
      const x0=Math.min(Math.max(m.x,minX),Math.max(minX,maxX));
      const candidates=[{x:x0,y:m.y}];
-     for(let d=0;d<=220;d+=4)for(const x of [minX,maxX])for(const dy of d?[d,-d]:[0])candidates.push({x,y:m.y+dy});
+     for(const x of [minX,maxX])for(let d=0;d<=220;d+=4)for(const dy of d?[d,-d]:[0])candidates.push({x,y:m.y+dy});
      const safe=candidates.find(p=>p.y>=sy+58&&!blocked(p.x,p.y,placed));
      if(safe){m.x=safe.x;m.y=safe.y;placed.push({left:m.x-2,right:m.x+46,top:m.y-2,bottom:m.y+46});continue}
     }
-    if(unpanned>=minX&&unpanned<=maxX&&!blocked(m.x,m.y,placed)){
+    if(window.innerWidth>600&&unpanned>=minX&&unpanned<=maxX){
      placed.push({left:m.x-2,right:m.x+46,top:m.y-2,bottom:m.y+46});continue;
     }
     const dir=unpanned<minX?1:-1;
