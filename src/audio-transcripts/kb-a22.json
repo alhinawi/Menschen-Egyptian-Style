@@ -1,0 +1,1463 @@
+{
+  "assets/kb-a22-cd2-track01.mp3": {
+    "cd": 2,
+    "track": 1,
+    "aufgabe": "1",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Paul",
+        "de": "Bratwurst mit Sauerkraut! … Lecker!",
+        "ar": "براتفورست مع الكرنب المخلل! ... تحفة!"
+      },
+      {
+        "sp": "Frauke",
+        "de": "Sag mal, Paul, woher kannst Du eigentlich so gut Deutsch? … Sind deine Eltern aus einem deutschsprachigen Land?",
+        "ar": "قولي يا بول، انت بتعرف ألماني كويس كده منين؟ ... أهلك من بلد بيتكلم ألماني؟"
+      },
+      {
+        "sp": "Paul",
+        "de": "Nein Frauke, … bei uns zu Hause spricht keiner Deutsch.",
+        "ar": "لأ يا فراوكه... مفيش حد في بيتنا بيتكلم ألماني."
+      },
+      {
+        "sp": "Frauke",
+        "de": "Warum kannst du es dann so super? … Hast du mit dem Deutschlernen schon im Kindergarten angefangen? …",
+        "ar": "طيب بتعرفها كده ليه؟ ... بدأت تتعلم ألماني وانت في الحضانة؟"
+      },
+      {
+        "sp": "Paul",
+        "de": "Nein. … Meine ersten deutschen Wörter hab‘ ich gesprochen, als ich 19 war …",
+        "ar": "لأ... أول كلمات ألماني نطقتها كانت وأنا عندي 19 سنة..."
+      },
+      {
+        "sp": "Frauke",
+        "de": "Echt? … Erzähl‘!",
+        "ar": "بجد؟ ... احكيلي!"
+      },
+      {
+        "sp": "Paul",
+        "de": "Warte! …Da, kuck mal …",
+        "ar": "استني! ... بص كده..."
+      },
+      {
+        "sp": "Frauke",
+        "de": "H-hm ?",
+        "ar": "أمم؟"
+      },
+      {
+        "sp": "Paul",
+        "de": "Das ist Marie. … Sie hat mir den ersten deutschen Satz beigebracht.",
+        "ar": "دي ماري... هي اللي علمتني أول جملة ألماني."
+      },
+      {
+        "sp": "Frauke",
+        "de": "So? … Welchen denn?",
+        "ar": "بجد؟ ... وأنهي جملة؟"
+      },
+      {
+        "sp": "Mann hinter der Theke",
+        "de": "Hallo? … Was möchten Sie?",
+        "ar": "ألو؟ ... حضرتك عايز إيه؟"
+      },
+      {
+        "sp": "Paul",
+        "de": "Ich erzähl‘s dir gleich … Ähhm, … ich hätte gern einmal die Bratwurst, bitte. …",
+        "ar": "هحكيلك بعدين... أمم... عايز براتفورست لو سمحت..."
+      },
+      {
+        "sp": "Mann hinter der Theke",
+        "de": "Bratwurst mit Kraut … gern …",
+        "ar": "براتفورست مع كرنب... حاضر..."
+      }
+    ]
+  },
+  "assets/kb-a22-cd2-track02.mp3": {
+    "cd": 2,
+    "track": 2,
+    "aufgabe": "3a und b",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Paul",
+        "de": "Wie heißt du?",
+        "ar": "اسمك إيه؟"
+      },
+      {
+        "sp": "Frauke",
+        "de": "Na, Frauke …",
+        "ar": "فراوكه طبعاً..."
+      },
+      {
+        "sp": "Paul",
+        "de": "Nein. „Wie heißt du?“, das war mein erster deutscher Satz …",
+        "ar": "لأ. «اسمك إيه؟» دي كانت أول جملة ألماني بتاعي..."
+      },
+      {
+        "sp": "Frauke",
+        "de": "Und den hattest du von Marie?",
+        "ar": "وخدتها من ماري؟"
+      },
+      {
+        "sp": "Paul",
+        "de": "Genau …",
+        "ar": "بالظبط..."
+      },
+      {
+        "sp": "Frauke",
+        "de": "Wo hast du sie denn kennengelernt?",
+        "ar": "وعرفتها فين؟"
+      },
+      {
+        "sp": "Paul",
+        "de": "Bei uns zu Hause … am Strand. … Marie hat eine Weltreise gemacht, als sie mit der Schule fertig war.",
+        "ar": "عندنا في البلد... على البحر. ... ماري كانت لفة حوالين العالم لما خلصت المدرسة."
+      },
+      {
+        "sp": "Frauke",
+        "de": "Und wie habt ihr euch verständigt?",
+        "ar": "واتفاهمتم إزاي؟"
+      },
+      {
+        "sp": "Paul",
+        "de": "Zuerst mal auf Englisch. … Sie hat mir viel über Deutschland erzählt …",
+        "ar": "في الأول بالإنجليزي... وحكتلي كتير عن ألمانيا..."
+      },
+      {
+        "sp": "Frauke",
+        "de": "…und hat dir die ersten deutschen Sätze beigebracht.",
+        "ar": "...وعلمتك أول جمل ألماني."
+      },
+      {
+        "sp": "Paul",
+        "de": "Ja, das hat Spaß gemacht! … Weißt du, Frauke, für Fremdsprachen hab‘ ich mich schon interessiert, als ich noch ganz klein war. …",
+        "ar": "أيوه، كان ده ممتع! ... تعرفي يا فراوكه، أنا كنت بحب اللغات الأجنبية من وأنا صغير خالص..."
+      },
+      {
+        "sp": "Frauke",
+        "de": "Und wie ist Deine ‚Deutschgeschichte‘ dann weitergegangen?",
+        "ar": "وبعدين حكاية الألماني بتاعتك كملت إزاي؟"
+      },
+      {
+        "sp": "Paul",
+        "de": "Marie ist schon nach ein paar Tagen weitergereist. … Aber sie hat mich dann nach Berlin eingeladen, als sie wieder zu Hause war. … Darüber hab‘ ich mich wahnsinnig gefreut.",
+        "ar": "ماري سافرت بعد كام يوم... بس بعدين عزمتني على برلين لما رجعت بلدها... وفرحت أوي بصراحة."
+      },
+      {
+        "sp": "Frauke",
+        "de": "Und du hast sie also besucht?",
+        "ar": "ورحت زورتها؟"
+      },
+      {
+        "sp": "Paul",
+        "de": "Ja. … Es sollte nur für ‘ne Woche sein. … Aber dann sind‘s eineinhalb Monate geworden.",
+        "ar": "أيوه... كان المفروض أسبوع بس... بس بعدين بقوا شهر ونص."
+      },
+      {
+        "sp": "Frauke",
+        "de": "Du hast dich verliebt …?",
+        "ar": "انت حبيت...؟"
+      },
+      {
+        "sp": "Paul",
+        "de": "Ja …",
+        "ar": "أيوه..."
+      },
+      {
+        "sp": "Frauke",
+        "de": "Aha! …",
+        "ar": "آها! ..."
+      },
+      {
+        "sp": "Paul",
+        "de": "Nein, nicht das, was du jetzt meinst!",
+        "ar": "لأ، مش اللي انتي فاكرة!"
+      },
+      {
+        "sp": "Paul",
+        "de": "… Ich hab‘ mich in Deutschland verliebt. … Mir ist damals klar geworden, dass ich viel mehr über Deutschland lernen möchte.",
+        "ar": "...أنا حبيت ألمانيا... وقتها فهمت إني عايز أتعلم عن ألمانيا أكتر بكتير."
+      },
+      {
+        "sp": "Frauke",
+        "de": "Zum Beispiel die Sprache …",
+        "ar": "يعني مثلاً اللغة..."
+      },
+      {
+        "sp": "Paul",
+        "de": "Genau. … Mit dem Deutschunterricht hab‘ ich sofort angefangen, als ich wieder zu Hause war. … Ich hab studiert und außerdem Deutschkurse an der Uni und am Goethe-Institut belegt.",
+        "ar": "بالظبط... بدأت دروس ألماني على طول لما رجعت... وكنت بدرس، وكمان خدت كورسات ألماني في الجامعة وفي معهد جوته."
+      },
+      {
+        "sp": "Frauke",
+        "de": "Und wie bist du hierher an die Frankfurter Uni gekommen?",
+        "ar": "وجيت هنا جامعة فرانكفورت إزاي؟"
+      },
+      {
+        "sp": "Paul",
+        "de": "Ich hab‘ mich um ein Stipendium für Deutschland beworben … und hab‘s bekommen, als ich im vierten Semester war.",
+        "ar": "قدمت على منحة لألمانيا... وخدتها وأنا في الترم الرابع."
+      },
+      {
+        "sp": "Frauke",
+        "de": "Jetzt bist du im achten Semester.",
+        "ar": "دلوقتي انت في الترم التامن."
+      },
+      {
+        "sp": "Paul",
+        "de": "H-hm …",
+        "ar": "أمم..."
+      },
+      {
+        "sp": "Frauke",
+        "de": "Du lernst also noch nicht mal zwei Jahre lang Deutsch. … Trotzdem sprichst du fast ohne Fehler. … Wie machst du das, Paul? … Bist du ein Sprachgenie?",
+        "ar": "يعني انت لسه بتتعلم ألماني من أقل من سنتين... ومع كده بتتكلم تقريباً من غير غلط... بتعملها إزاي يا بول؟ ... انت عبقري لغات؟"
+      },
+      {
+        "sp": "Paul",
+        "de": "Quatsch! … Da gibt’s nur einen Weg: Üben, üben, üben! … Wenn du eine Fremdsprache lernen willst, musst du sie so oft wie möglich sprechen, … im Kurs und am besten auch mit Muttersprachlern. … Und genau das hab ich gemacht: … mit Freunden, … an der Uni, … beim Einkaufen … überall und jeden Tag …",
+        "ar": "كلام فاضي! ... فيه طريق واحد بس: تمرين، تمرين، تمرين! ... لو عايز تتعلم لغة أجنبية، لازم تتكلمها قد ما تقدر... في الكورس، وأحسن حاجة كمان مع ناس لغتهم الأم... وده بالظبط اللي عملته: ... مع أصحابي... في الجامعة... وأنا بشتري... في كل حتة وكل يوم..."
+      },
+      {
+        "sp": "Frauke",
+        "de": "Dein Erfolgsrezept ist also: Sprachkurse plus Sprachpraxis?",
+        "ar": "يعني وصفة نجاحك: كورسات لغة + ممارسة؟"
+      },
+      {
+        "sp": "Paul",
+        "de": "Ja, genau. … Das ist genau wie mit dem Führerschein: … In der Fahrschule lernst du Technik und Regeln, … zum perfekten Fahrer wirst du aber erst draußen im Straßenverkehr. … Eeeänn, eeeänn! Wrrrmmm, wrrmm!",
+        "ar": "أيوه بالظبط... ده زي رخصة السواقة بالظبط: ... في مدرسة السواقة بتتعلم التقنية والقواعد... بس السواق الممتاز بتبقى بره في الشارع. ... إييييين، إييييين! فرررم، فرررم!"
+      },
+      {
+        "sp": "Frauke",
+        "de": "Spaßvogel!",
+        "ar": "يا هزار!"
+      },
+      {
+        "sp": "Paul",
+        "de": "Hey, das Wort kenn ich ja noch gar nicht: Spaßvogel, hm? … Klingt lustig!",
+        "ar": "هاي، الكلمة دي أنا لسه ما اعرفهاش: «شباسفوجل»، هم؟ ... شكلها مضحكة!"
+      }
+    ]
+  },
+  "assets/kb-a22-cd2-track04.mp3": {
+    "cd": 2,
+    "track": 4,
+    "aufgabe": "2",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Erna",
+        "de": "So, der Schuhkarton ist fertig. Jetzt können wir die Sachen einpacken...",
+        "ar": "كده علبة الجزمة خلصت. دلوقتي نقدر نبدأ نحط الحاجات..."
+      },
+      {
+        "sp": "Georg",
+        "de": "Gut... die Mütze, den Schal und die Handschuhe legen wir ganz unten rein.",
+        "ar": "تمام... الطاقية والكوفية والجوانتي نحطهم تحت خالص."
+      },
+      {
+        "sp": "Erna",
+        "de": "Darüber freut sich das Kind bestimmt. In Osteuropa ist es jetzt ganz schön kalt.",
+        "ar": "أكيد الطفل هيفرح بيهم. في شرق أوروبا الجو برد خالص دلوقتي."
+      },
+      {
+        "sp": "Georg",
+        "de": "Schau mal. Ich habe auch ein Stofftier gekauft. Ist der Hund nicht süß?",
+        "ar": "بص، أنا كمان اشتريت لعبة قماش. الكلب ده مش حلو؟"
+      },
+      {
+        "sp": "Erna",
+        "de": "Sehr süß. Ein Musikinstrument war auch eine gute Idee.",
+        "ar": "حلو أوي. وفكرة الآلة الموسيقية كانت حلوة كمان."
+      },
+      {
+        "sp": "Georg",
+        "de": "Was noch?",
+        "ar": "إيه كمان؟"
+      },
+      {
+        "sp": "Erna",
+        "de": "Das kleine Auto. Diesmal geht das Päckchen an einen Jungen.",
+        "ar": "العربية الصغيرة. المرة دي الباكيت لولد."
+      },
+      {
+        "sp": "Georg",
+        "de": "Und zum Schluss noch was Süßes. Wo ist denn die Schokolade?",
+        "ar": "وفي الآخر حاجة سكرية. الشوكولاتة فين؟"
+      },
+      {
+        "sp": "Erna",
+        "de": "Im Schrank. Rechte Tür.",
+        "ar": "في الدولاب. الباب اليمين."
+      },
+      {
+        "sp": "Georg",
+        "de": "Welche soll ich nehmen?",
+        "ar": "آخد أنهي واحدة؟"
+      },
+      {
+        "sp": "Erna",
+        "de": "Nicht die mit den Nüssen. Nüsse sind nicht erlaubt.",
+        "ar": "مش اللي فيها بندق. البندق مش مسموح."
+      },
+      {
+        "sp": "Georg",
+        "de": "Hier, eine Tafel Vollmilch und ein paar Bonbons.",
+        "ar": "خد، لوح شوكولاتة باللبن وكام بونبون."
+      },
+      {
+        "sp": "Erna",
+        "de": "Wunderbar. Jetzt noch ein Foto von uns. Damit das Kind auch weiß, von wem das Geschenk ist. Schreibst du die Karte?",
+        "ar": "تحفة. دلوقتي ناقص صورة لينا. عشان الطفل يعرف الهدية من مين. هتكتب الكارت؟"
+      },
+      {
+        "sp": "Georg",
+        "de": "Gern! Frohe Weihnachten... wünschen Georg... und Erna...",
+        "ar": "أكيد! كريسماس سعيد... من جورج... وإرنا..."
+      }
+    ]
+  },
+  "assets/kb-a22-cd2-track03.mp3": {
+    "cd": 2,
+    "track": 3,
+    "aufgabe": "7a",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Maria",
+        "de": "Hallo, ich bin Maria und komme aus Deutschland. Ich wohne in Freiburg und bin Single.",
+        "ar": "أهلاً، أنا ماريا ومن ألمانيا. ساكنة في فرايبورج ومعنديش ارتباط."
+      },
+      {
+        "sp": "Maria",
+        "de": "Ich habe keine Kinder, aber einen Hund.",
+        "ar": "معنديش عيال، بس عندي كلب."
+      }
+    ]
+  },
+  "assets/kb-a22-cd2-track06.mp3": {
+    "cd": 2,
+    "track": 6,
+    "aufgabe": "1",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Er",
+        "de": "Aah … gleich geht’s los …",
+        "ar": "آه... كده هتبدأ..."
+      },
+      {
+        "sp": "Sie",
+        "de": "Ach, … Mist! …",
+        "ar": "آه... يخربيت!"
+      },
+      {
+        "sp": "Er",
+        "de": "Was denn?",
+        "ar": "إيه؟"
+      },
+      {
+        "sp": "Sie",
+        "de": "Jetzt hätt‘ ich sooo gerne was zu knabbern …",
+        "ar": "دلوقتي كنت نفسي أوي في حاجة أتسلى بيها..."
+      },
+      {
+        "sp": "Er",
+        "de": "Na und? … Wo ist das Problem? … Ich hab‘ Chips gekauft.",
+        "ar": "وماله؟ ... المشكلة فين؟ ... أنا اشتريت شيبسي."
+      },
+      {
+        "sp": "Sie",
+        "de": "Echt!? … Super! … Wo hast du sie?",
+        "ar": "بجد؟! ... جامد! ... حطتها فين؟"
+      },
+      {
+        "sp": "Er",
+        "de": "Warte! … Ich bring‘ sie dir.",
+        "ar": "استني! ... أنا هجيبهملك."
+      },
+      {
+        "sp": "Sie",
+        "de": "Du bist ein Schatz! …",
+        "ar": "انت حبيبي! ..."
+      },
+      {
+        "sp": "Sie",
+        "de": "Hey! … Ja, sag mal! … Geht unsere Uhr falsch? … Der Tatort hat ja schon angefangen! …",
+        "ar": "هاي! ... قولي بقى! ... ساعتنا غلط؟ ... «تات أورت» بدأ أصلاً!"
+      },
+      {
+        "sp": "Er",
+        "de": "Was?! … Na so was!? …… So! … Bin schon da … Hier, … bitte!",
+        "ar": "إيه؟! ... لا حول ولا قوة!؟ ... كده! ... أنا جيت... خد... اتفضل!"
+      },
+      {
+        "sp": "Sie",
+        "de": "Danke! … Hmm … Lecker! … Hach, ist das gemütlich! …",
+        "ar": "شكراً! ... أمم... تحفة! ... آه، الدنيا حلوة كده!"
+      }
+    ]
+  },
+  "assets/kb-a22-cd2-track07.mp3": {
+    "cd": 2,
+    "track": 7,
+    "aufgabe": "5a",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "50jährige Frau",
+        "de": "Ich sehe am liebsten den Tatort. ... Manchmal gucke ich ihn allein zu Hause, ... aber meistens zusammen mit einer Freundin. ... Dazu gibt’s immer Erdnüsse und ein, zwei Gläschen Sekt oder Wein.",
+        "ar": "أنا بحب أتفرج على «تاتورت» أكتر من أي حاجة... ساعات بتفرج عليه لوحدي في البيت، بس غالبًا مع صاحبتي... ومعاه دايمًا فول سوداني وكوباية أو اتنين شامبانيا أو نبيت."
+      },
+      {
+        "sp": "28jähriger Mann",
+        "de": "Ich sehe oft den Tatort, aber ich habe keine feste Gewohnheit. ... Ich gucke den Tatort auch nicht immer am Sonntagabend. ... Wenn ich am Sonntagabend keine Zeit habe, gucke ich ihn später in der Mediathek.",
+        "ar": "أنا بتفرج على «تاتورت» كتير، بس مفيش عندي عادة ثابتة... ومش دايمًا بتفرج عليه مساء الأحد... لو مفيش عندي وقت مساء الأحد، بتفرج عليه بعدين في مكتبة البرامج على النت."
+      },
+      {
+        "sp": "22jährige Studentin",
+        "de": "Meine Lieblingssendung ist der Tatort. ... Ich treffe mich jeden Sonntagabend mit zwei Freundinnen aus der Uni. ... Dann kochen wir zusammen und anschließend sehen wir uns den neuen Tatort an. ... Das macht echt Spaß.",
+        "ar": "برنامجي المفضل هو «تاتورت»... كل مساء أحد بتقابل مع صاحبتين من الجامعة... بعدين بنطبخ مع بعض وبعدها بنتفرج على «تاتورت» الجديد... ده بجد بيبسطنا."
+      }
+    ]
+  },
+  "assets/kb-a22-cd2-track09.mp3": {
+    "cd": 2,
+    "track": 9,
+    "aufgabe": "2",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Schüler an der Rezeption",
+        "de": "So, Frau Thalau...Ihr Zimmer ist im ersten Stock. Dann gebe ich Ihnen mal den Zimmerschlüssel.",
+        "ar": "طيب يا مدام تالاو... أوضتك في الدور الأول. يبقى أدي لك مفتاح الأوضة."
+      },
+      {
+        "sp": "Schüler/Kunde",
+        "de": "Hoffentlich ist Ihr Zimmer wenigstens sauber!",
+        "ar": "يا رب أوضتك تكون نضيفة على الأقل!"
+      },
+      {
+        "sp": "Schülerin/Kundin",
+        "de": "Wie bitte?",
+        "ar": "نعم؟"
+      },
+      {
+        "sp": "Schüler/Kunde",
+        "de": "Meins ist total schmutzig! Überall Haare im Bad.",
+        "ar": "أوضتي وسخة خالص! شعر في كل حتة في الحمام."
+      },
+      {
+        "sp": "Schüler an der Rezeption",
+        "de": "Was...?",
+        "ar": "إيه...؟"
+      },
+      {
+        "sp": "Schüler/Post",
+        "de": "Guten Tag. Ein Paket für Hotel Domino. Bitte hier unterschreiben.",
+        "ar": "نهارك سعيد. طرد لفندق دومينو. اتفضل امضي هنا."
+      },
+      {
+        "sp": "Schüler an der Rezeption",
+        "de": "Ja...",
+        "ar": "أيوه..."
+      },
+      {
+        "sp": "Schüler/Kunde",
+        "de": "Hallo!??",
+        "ar": "هالو!؟؟"
+      },
+      {
+        "sp": "Schüler an der Rezeption",
+        "de": "Ja, es tut mir leid.",
+        "ar": "أيوه، أنا آسف."
+      },
+      {
+        "sp": "Schüler/Kunde",
+        "de": "Davon wird das Zimmer auch nicht sauber.",
+        "ar": "كده الأوضة مش هتنضف."
+      },
+      {
+        "sp": "Schüler/Post",
+        "de": "Danke.",
+        "ar": "شكرًا."
+      },
+      {
+        "sp": "Schüler an der Rezeption",
+        "de": "Ich schicke gleich jemanden... Einen kleinen Moment, bitte.",
+        "ar": "هبعت حد حالًا... لحظة صغيرة، لو سمحت."
+      },
+      {
+        "sp": "Schüler/Kunde",
+        "de": "Nein, keinen kleinen Moment.",
+        "ar": "لأ، مفيش لحظة صغيرة."
+      },
+      {
+        "sp": "Schüler an der Rezeption",
+        "de": "Hotel Domino.",
+        "ar": "فندق دومينو."
+      },
+      {
+        "sp": "Telefonstimme",
+        "de": "Guten Tag, ich würde gern... ein Zimmer reservieren.",
+        "ar": "نهارك سعيد، كنت عايز... أحجز أوضة."
+      },
+      {
+        "sp": "Schüler/Kunde",
+        "de": "Hallo!!! Ich rede mit Ihnen!",
+        "ar": "هالو!!! أنا بكلم حضرتك!"
+      },
+      {
+        "sp": "Schülerin/Kundin",
+        "de": "Kann ich endlich meinen Schlüssel haben?",
+        "ar": "ممكن أخد مفتاحي بقى؟"
+      },
+      {
+        "sp": "Schüler/Kunde",
+        "de": "Was gibt’s denn da zu lachen?",
+        "ar": "فيه إيه يضحّك؟"
+      },
+      {
+        "sp": "Ausbilderin",
+        "de": "Gut. Stopp. Danke! Das war’s erst mal.",
+        "ar": "طيب. وقف. شكرًا! كده كفاية على كده."
+      }
+    ]
+  },
+  "assets/kb-a22-cd2-track11.mp3": {
+    "cd": 2,
+    "track": 11,
+    "aufgabe": "5b",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Schüler/Hotelgast",
+        "de": "Entschuldigen Sie...",
+        "ar": "لو سمحت..."
+      },
+      {
+        "sp": "Schüler/Rezeption",
+        "de": "Ja, bitte?",
+        "ar": "أيوه، اتفضل؟"
+      },
+      {
+        "sp": "Schüler/Hotelgast",
+        "de": "Wo ist denn hier die Sauna? Ich glaube, ich bin hier falsch.",
+        "ar": "فين الساونا هنا؟ أعتقد إني تايه."
+      },
+      {
+        "sp": "Schüler/Rezeption",
+        "de": "Ja, da haben Sie recht. Am besten Sie gehen am Frühstücksraum vorbei, durch die Glastür und dann die Treppen nach unten.",
+        "ar": "أيوه، معاك حق. أحسن حاجة تعدي على قاعة الفطار، وتدخل من الباب الزجاجي، وبعدين تنزل السلالم تحت."
+      },
+      {
+        "sp": "Schüler/Hotelgast",
+        "de": "Ist die Sauna gegenüber von der Keller-Bar?",
+        "ar": "الساونا قصاد بار البدروم؟"
+      },
+      {
+        "sp": "Schüler/Rezeption",
+        "de": "Nein. Gegenüber vom Schwimmbad. Nach der Keller-Bar noch ein Stück geradeaus und dann links.",
+        "ar": "لأ. قصاد حمام السباحة. بعد بار البدروم تمشي شوية على طول وبعدين شمال."
+      },
+      {
+        "sp": "Schüler/Hotelgast",
+        "de": "Hoffentlich finde ich das...",
+        "ar": "يا رب ألاقيه..."
+      },
+      {
+        "sp": "Schüler/Rezeption",
+        "de": "Wenn Sie wollen, bringe ich Sie hin.",
+        "ar": "لو تحب أوصلك."
+      },
+      {
+        "sp": "Schüler/Hotelgast",
+        "de": "Nein, danke. Jetzt weiß ich ja den Weg. Aber vorher war ich schon im Konferenzraum. Im Bademantel!",
+        "ar": "لأ، شكرًا. دلوقتي أنا عارف الطريق. بس قبل كده كنت في قاعة المؤتمرات. بالروب!"
+      }
+    ]
+  },
+  "assets/kb-a22-cd2-track12.mp3": {
+    "cd": 2,
+    "track": 12,
+    "aufgabe": "6a und b",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Schüler/Hotelgast",
+        "de": "Entschuldigen Sie...",
+        "ar": "لو سمحت..."
+      },
+      {
+        "sp": "Schüler/Rezeption",
+        "de": "Ja, bitte?",
+        "ar": "أيوه، اتفضل؟"
+      },
+      {
+        "sp": "Schüler/Hotelgast",
+        "de": "Wo ist denn hier die Sauna? Ich glaube, ich bin hier falsch.",
+        "ar": "فين الساونا هنا؟ أعتقد إني تايه."
+      },
+      {
+        "sp": "Schüler/Rezeption",
+        "de": "Ja, da haben Sie recht. Am besten Sie gehen am Frühstücksraum vorbei, durch die Glastür und dann die Treppen nach unten.",
+        "ar": "أيوه، معاك حق. أحسن حاجة تعدي على قاعة الفطار، وتدخل من الباب الزجاجي، وبعدين تنزل السلالم تحت."
+      },
+      {
+        "sp": "Schüler/Hotelgast",
+        "de": "Ist die Sauna gegenüber von der Keller-Bar?",
+        "ar": "الساونا قصاد بار البدروم؟"
+      },
+      {
+        "sp": "Schüler/Rezeption",
+        "de": "Nein. Gegenüber vom Schwimmbad. Nach der Keller-Bar noch ein Stück geradeaus und dann links.",
+        "ar": "لأ. قصاد حمام السباحة. بعد بار البدروم تمشي شوية على طول وبعدين شمال."
+      },
+      {
+        "sp": "Schüler/Hotelgast",
+        "de": "Hoffentlich finde ich das...",
+        "ar": "يا رب ألاقيه..."
+      }
+    ]
+  },
+  "assets/kb-a22-cd2-track13.mp3": {
+    "cd": 2,
+    "track": 13,
+    "aufgabe": "1",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Felix",
+        "de": "So. Fertig.",
+        "ar": "كده خلصت."
+      },
+      {
+        "sp": "Nachbarin",
+        "de": "Habt ihr alles?",
+        "ar": "خدتوا كل حاجة؟"
+      },
+      {
+        "sp": "Simone",
+        "de": "Ja... Nein, warte, Felix! Wo sind denn unsere Regensachen?",
+        "ar": "أيوه... لأ، استنى يا فيليكس! فين هدوم المطر بتاعتنا؟"
+      },
+      {
+        "sp": "Felix",
+        "de": "Hier. Ich hab sie.",
+        "ar": "اهي. معايا."
+      },
+      {
+        "sp": "Simone",
+        "de": "Ah...okay. Am besten du packst sie ganz oben rein. Falls wir sie schnell brauchen.",
+        "ar": "آه... طيب. أحسن حاجة تحطها فوق خالص. لو احتجناها بسرعة."
+      },
+      {
+        "sp": "Felix",
+        "de": "Hab ich schon.",
+        "ar": "عملتها خلاص."
+      },
+      {
+        "sp": "Simone",
+        "de": "Gut. Dann kann’s ja losgehen.",
+        "ar": "طيب. يبقى نقدر نمشي."
+      },
+      {
+        "sp": "Felix",
+        "de": "Also ciao.",
+        "ar": "يلا، تشاو."
+      },
+      {
+        "sp": "Nachbarin",
+        "de": "Tschüs, ihr beiden! Passt gut auf euch auf.",
+        "ar": "باي باي يا انتو الاتنين! خدوا بالكم من نفسكم."
+      },
+      {
+        "sp": "Simone",
+        "de": "Und pass du gut auf unser Haus auf.",
+        "ar": "وانت خد بالك من بيتنا كويس."
+      },
+      {
+        "sp": "Nachbarin",
+        "de": "Na klar. Schreibt mir mal eine Karte.",
+        "ar": "طبعًا. ابعتولي كارت مرة."
+      },
+      {
+        "sp": "Simone",
+        "de": "Wir schreiben doch ein Reisetagebuch im Internet. Da kannst du immer sehen, wo wir gerade sind. Ciao!",
+        "ar": "إحنا بنكتب يوميات الرحلة على النت. هناك تقدر تشوف على طول إحنا فين. تشاو!"
+      },
+      {
+        "sp": "Nachbarin",
+        "de": "Gute Fahrt, ihr zwei.",
+        "ar": "رحلة سعيدة يا انتو الاتنين."
+      }
+    ]
+  },
+  "assets/kb-a22-cd2-track14.mp3": {
+    "cd": 2,
+    "track": 14,
+    "aufgabe": "1",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Er",
+        "de": "Wuahh, ist das eisig! … Und dabei ist es erst Mitte Januar! … Wenn wir Pech haben, bleibt es noch zwei bis drei Monate lang so kalt. … MISTWETTER! … Naja, ist doch wahr, oder? … Ich HASSE sie einfach, diese dauernde Kälte! Puuhh! …",
+        "ar": "آه، الجو متلّج! ... وده لسه نص يناير! ... لو حظنا وحش، هيفضل بارد كده شهرين تلاتة كمان... جوّ وحش! ... طيب، ده صح ولا إيه؟ ... أنا بصراحة بكره البرد المستمر ده! ... أوووف!"
+      },
+      {
+        "sp": "Sie",
+        "de": "Ist das wieder eine Hitze heute! … Und das geht schon seit Wochen so! … Dabei haben wir erst Mitte Juli! … Sogar nachts ist es mir inzwischen viel zu warm, … aber tagsüber ist es noch viel schlimmer … Aaahh!...",
+        "ar": "الجو حر تاني النهارده! ... وده ماشي كده من أسابيع! ... وإحنا لسه في نص يوليو! ... حتى بالليل بقى حر أوي عليّا... بس في النهار أسوأ بكتير... آآآه!..."
+      }
+    ]
+  },
+  "assets/kb-a22-cd2-track10.mp3": {
+    "cd": 2,
+    "track": 10,
+    "aufgabe": "3a und b",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Ausbilderin",
+        "de": "So, was meint ihr? Ich würde gerne wissen, ob Lukas alles richtig gemacht hat... Ja, Diana?",
+        "ar": "طيب، إيه رأيكم؟ عايزة أعرف إذا لوكاس عمل كل حاجة صح... أيوه يا ديانا؟"
+      },
+      {
+        "sp": "Schülerin",
+        "de": "Nein. Er war zu nervös.",
+        "ar": "لأ. كان متوتر أوي."
+      },
+      {
+        "sp": "Ausbilderin",
+        "de": "Pit!",
+        "ar": "بيت!"
+      },
+      {
+        "sp": "Schüler",
+        "de": "Er hätte ruhiger bleiben müssen.",
+        "ar": "كان لازم يفضل أهدى."
+      },
+      {
+        "sp": "Ausbilderin",
+        "de": "Okay, Lukas, dann probier es gleich noch mal.",
+        "ar": "طيب يا لوكاس، جرب تاني حالًا."
+      },
+      {
+        "sp": "Schülerin/Kundin",
+        "de": "Hallo, guten Tag.",
+        "ar": "أهلا، نهارك سعيد."
+      },
+      {
+        "sp": "Schüler an der Rezeption",
+        "de": "Guten Tag, kann ich Ihnen helfen?",
+        "ar": "نهارك سعيد، أقدر أساعد حضرتك؟"
+      },
+      {
+        "sp": "Schülerin/Kundin",
+        "de": "Ja, mein Name ist Thalau. Ich würde gern wissen, ob Sie noch ein Zimmer frei haben?",
+        "ar": "أيوه، اسمي تالاو. كنت عايزة أعرف لو لسه عندكم أوضة فاضية؟"
+      },
+      {
+        "sp": "Schüler an der Rezeption",
+        "de": "Darf ich fragen, wie lange Sie bei uns bleiben möchten?",
+        "ar": "ممكن أسأل حضرتك ناوية تقعدي عندنا قد إيه؟"
+      },
+      {
+        "sp": "Schülerin/Kundin",
+        "de": "Zwei Nächte.",
+        "ar": "ليلتين."
+      },
+      {
+        "sp": "Schüler an der Rezeption",
+        "de": "Brauchen Sie ein Einzelzimmer oder ein Doppelzimmer?",
+        "ar": "عايزة أوضة فردية ولا مزدوجة؟"
+      },
+      {
+        "sp": "Schülerin/Kundin",
+        "de": "Ein Einzelzimmer, bitte.",
+        "ar": "فردية، لو سمحت."
+      },
+      {
+        "sp": "Schüler an der Rezeption",
+        "de": "Mhm... Ja hier! Eines haben wir noch. Möchten Sie das buchen?",
+        "ar": "مم... أيوه، فيه واحدة! لسه عندنا واحدة. تحبي تحجزيها؟"
+      },
+      {
+        "sp": "Schülerin/Kundin",
+        "de": "Gern!",
+        "ar": "بكل سرور!"
+      },
+      {
+        "sp": "Schüler an der Rezeption",
+        "de": "So... Frau Thalau. Das Zimmer ist mit Halbpension. Das Restaurant liegt im Erdgeschoss. Gleich gegenüber von der Rezeption. Ihr Zimmer ist im ersten Stock.",
+        "ar": "طيب... يا مدام تالاو. الأوضة بنظام نصف الإقامة. المطعم في الدور الأرضي. على طول قصاد الاستقبال. وأوضتك في الدور الأول."
+      },
+      {
+        "sp": "Schüler/Kunde",
+        "de": "Hoffentlich ist Ihr Zimmer wenigstens sauber!",
+        "ar": "يا رب أوضتك تكون نضيفة على الأقل!"
+      },
+      {
+        "sp": "Schüler an der Rezeption",
+        "de": "Hier ist Ihr Schlüssel Frau Thalau. Ich wünsche einen angenehmen Aufenthalt.",
+        "ar": "اتفضلي المفتاح يا مدام تالاو. أتمنى لك إقامة سعيدة."
+      },
+      {
+        "sp": "Schüler an der Rezeption",
+        "de": "So, Herr Klein, was kann ich für Sie tun?",
+        "ar": "طيب يا أستاذ كلاين، أقدر أعمل لحضرتك إيه؟"
+      },
+      {
+        "sp": "Schüler/Kunde",
+        "de": "Mein Zimmer sieht aus wie ein Schweinestall! Das Bett ist nicht gemacht und im Bad sind überall Haare.",
+        "ar": "أوضتي شكلها زي زريبة خنازير! السرير مش متظبط وفي شعر في كل حتة في الحمام."
+      },
+      {
+        "sp": "Schüler an der Rezeption",
+        "de": "Oh, Herr Klein ich gebe ihnen gleich ein anderes Zimmer. Es tut mir leid, wenn Sie Ärger hatten.",
+        "ar": "آه يا أستاذ كلاين، هديك أوضة تانية حالًا. أنا آسف لو حضرتك اتضايقت."
+      },
+      {
+        "sp": "Schüler an der Rezeption",
+        "de": "So, Zimmer Nr. 7. Etwas größer und mit Blick zum Strand.",
+        "ar": "طيب، أوضة رقم 7. أكبر شوية وبتطل على البحر."
+      },
+      {
+        "sp": "Schüler/Kunde",
+        "de": "Danke.",
+        "ar": "شكرًا."
+      },
+      {
+        "sp": "Schüler/Post",
+        "de": "Ein Paket für Hotel Domino.",
+        "ar": "طرد لفندق دومينو."
+      },
+      {
+        "sp": "Schüler an der Rezeption",
+        "de": "Wo soll ich unterschreiben? ... Hotel Domino. Was kann ich für Sie tun?",
+        "ar": "أمضي فين؟ ... فندق دومينو. أقدر أساعد حضرتك في إيه؟"
+      },
+      {
+        "sp": "Telefonstimme",
+        "de": "Guten Tag, ich würde gerne... ein Zimmer reservieren.",
+        "ar": "نهارك سعيد، كنت عايز... أحجز أوضة."
+      },
+      {
+        "sp": "Schüler/Post",
+        "de": "Hier!",
+        "ar": "اتفضل!"
+      },
+      {
+        "sp": "Schüler/Post",
+        "de": "Danke!",
+        "ar": "شكرًا!"
+      },
+      {
+        "sp": "Schüler an der Rezeption",
+        "de": "Tut mir leid, wir sind ausgebucht. Moment... Ein Zimmer hätten wir noch. Aber das muss erst geputzt werden...",
+        "ar": "آسف، إحنا محجوزين بالكامل. لحظة... فيه أوضة لسه عندنا. بس لازم تتنضف الأول..."
+      }
+    ]
+  },
+  "assets/kb-a22-cd2-track15.mp3": {
+    "cd": 2,
+    "track": 15,
+    "aufgabe": "3a und b",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Interviewer",
+        "de": "Hallo!",
+        "ar": "أهلا!"
+      },
+      {
+        "sp": "Er",
+        "de": "Hallo!",
+        "ar": "أهلا!"
+      },
+      {
+        "sp": "Interviewer",
+        "de": "Darf ich kurz mit Ihnen über diesen wunderbaren Winter sprechen?",
+        "ar": "ممكن أتكلم مع حضرتك شوية عن الشتا الجميلة دي؟"
+      },
+      {
+        "sp": "Er",
+        "de": "Wie bitte? … Soll das ein Witz sein?",
+        "ar": "نعم؟ ... ده هزار ولا إيه؟"
+      },
+      {
+        "sp": "Interviewer",
+        "de": "Ähh, … nein! … Haben Sie denn keine Lust auf Eis und Schnee?",
+        "ar": "آآ... لأ! ... مش حضرتك بتحب التلج والجليد؟"
+      },
+      {
+        "sp": "Er",
+        "de": "Im Gegenteil: ich ärgere mich darüber.",
+        "ar": "بالعكس: أنا بتضايق منه."
+      },
+      {
+        "sp": "Interviewer",
+        "de": "Ja aber: … Wintersport, … Skifahren, … Schlittschuhlaufen, …",
+        "ar": "بس يعني: ... رياضة الشتا... التزحلق على التلج... التزحلق على الجليد..."
+      },
+      {
+        "sp": "Er",
+        "de": "Nein danke! Ich INTERESSIERE mich nicht für Wintersport.",
+        "ar": "لأ شكرًا! أنا مش مهتم برياضة الشتا."
+      },
+      {
+        "sp": "Interviewer",
+        "de": "Die meisten Menschen freuen sich aber doch auf einen heißen Tee, … auf Glühwein, … auf gemütliche Abende zu Hause …",
+        "ar": "بس أغلب الناس بيستنوا شاي سخن... ونبيت سخن... وقعدات دافية في البيت..."
+      },
+      {
+        "sp": "Er",
+        "de": "ICH nicht!",
+        "ar": "أنا لأ!"
+      },
+      {
+        "sp": "Interviewer",
+        "de": "Okay, okay! … Und worauf freuen SIE sich?",
+        "ar": "طيب طيب! ... وحضرتك بتستنى إيه؟"
+      },
+      {
+        "sp": "Er",
+        "de": "Auf Sonne, … auf Wärme, … aufs Baden, … aufs Windsurfen, … auf kurze Hosen, … auf Sandalen, … auf den SOMMER! … Ja, DARAUF freue ich mich.",
+        "ar": "الشمس... الحر... البحر... ركوب الموج... الشورت... الصنادل... الصيف! ... أيوه، ده اللي أنا مستنيه."
+      },
+      {
+        "sp": "Interviewer",
+        "de": "Dankeschön!",
+        "ar": "شكرًا جزيلًا!"
+      },
+      {
+        "sp": "Er",
+        "de": "Bitteschön!",
+        "ar": "العفو!"
+      }
+    ]
+  },
+  "assets/kb-a22-cd2-track16.mp3": {
+    "cd": 2,
+    "track": 16,
+    "aufgabe": "3a und b",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Interviewer",
+        "de": "Hallo? … Hallo?!",
+        "ar": "هالو؟ ... هالو؟!"
+      },
+      {
+        "sp": "Sie",
+        "de": "Wie bitte? … Sprechen Sie mit mir?",
+        "ar": "نعم؟ ... حضرتك بتكلمني أنا؟"
+      },
+      {
+        "sp": "Interviewer",
+        "de": "Ja. … Ich interessiere mich für Ihre Meinung zum Wetter.",
+        "ar": "أيوه... أنا مهتم أعرف رأي حضرتك في الجو."
+      },
+      {
+        "sp": "Sie",
+        "de": "So? … Na, was glauben Sie? … Welche Meinung hab‘ ich?",
+        "ar": "كده؟ ... طيب حضرتك فاكر إيه؟ ... رأيي إيه؟"
+      },
+      {
+        "sp": "Interviewer",
+        "de": "Ich denke, Sie mögen diesen tollen Sommer …",
+        "ar": "أنا فاكر إن حضرتك بتحب الصيف الحلو ده..."
+      },
+      {
+        "sp": "Sie",
+        "de": "Wie kommen Sie darauf? …",
+        "ar": "إزاي عرفت كده؟..."
+      },
+      {
+        "sp": "Interviewer",
+        "de": "Na, wie Sie hier sitzen, … mit geschlossenen Augen. … Ich denke, Sie sind so richtig zufrieden mit diesem schönen Sommertag …",
+        "ar": "أصلك قاعدة هنا... وعينك مقفولة... أنا فاكر إن حضرتك مبسوطة خالص من يوم الصيف الحلو ده..."
+      },
+      {
+        "sp": "Sie",
+        "de": "Quatsch! … Ich habe vom Winter geträumt.",
+        "ar": "كلام فاضي! ... أنا كنت بحلم بالشتا."
+      },
+      {
+        "sp": "Interviewer",
+        "de": "Wirklich? … Erzählen Sie mehr darüber.",
+        "ar": "بجد؟ ... احكيلي أكتر."
+      },
+      {
+        "sp": "Sie",
+        "de": "Ich hasse den Sommer und ärgere mich über die Hitze, … über den Staub … und über die vielen Insekten… Ich habe Lust auf Kälte und Schnee … und ich freue mich schon aufs Skifahren und aufs Eislaufen. … Na, zufrieden?",
+        "ar": "أنا بكره الصيف وبتضايق من الحر... ومن التراب... ومن الحشرات الكتير... أنا نفسي في البرد والتلج... ومستنية التزحلق على التلج والجليد... طيب، حضرتك راضي؟"
+      },
+      {
+        "sp": "Interviewer",
+        "de": "Erstaunlich! … Tja, vielen Dank! … Tschüs!",
+        "ar": "غريب! ... طيب، شكرًا جزيلًا! ... باي!"
+      },
+      {
+        "sp": "Sie",
+        "de": "Tschüs! … Puhh! …",
+        "ar": "باي! ... أووف! ..."
+      }
+    ]
+  },
+  "assets/kb-a22-cd2-track18.mp3": {
+    "cd": 2,
+    "track": 18,
+    "aufgabe": "1",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Sascha",
+        "de": "Hi, mein Name ist Sascha. Ich trage heute ein Gedicht vor ... Es heißt: „Wo, woher, wohin?“ Wo warst du so lange? Woher kommst du so spät? Wohin gehst du schon wieder? Wo hast du deine Jacke vergessen? Woher hast du diese Blumen? Wohin hast du den Brief geschickt? Wo ist dein Lachen geblieben? Woher kommt meine Angst? Wohin ist unsere Liebe gegangen? Wo, woher, wohin? Oder sollte ich besser fragen: Wer?",
+        "ar": "أهلا، اسمي زاشا. النهارده هقول قصيدة... اسمها: «فين، ومنين، ورايح فين؟» كنت فين كل ده؟ جاي متأخر كده منين؟ رايح فين تاني؟ سبت جاكيتك فين؟ جبت الورد ده منين؟ بعت الجواب فين؟ ضحكتك راحت فين؟ خوفي جاي منين؟ حبنا راح فين؟ فين، ومنين، ورايح فين؟ ولا الأحسن أسأل: مين؟"
+      },
+      {
+        "sp": "Pit",
+        "de": "Und? Was sagt ihr?",
+        "ar": "إيه؟ رأيكم إيه؟"
+      },
+      {
+        "sp": "Bruno",
+        "de": "Wow! Das war gar nicht so schlecht.",
+        "ar": "واو! ده كان حلو خالص."
+      },
+      {
+        "sp": "Jana",
+        "de": "Ja, das war mal was anderes. Gut, dass ich mitgekommen bin.",
+        "ar": "أيوه، ده كان حاجة مختلفة. حلو إني جيت معاكم."
+      }
+    ]
+  },
+  "assets/kb-a22-cd2-track19.mp3": {
+    "cd": 2,
+    "track": 19,
+    "aufgabe": "3a und b",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Bruno",
+        "de": "Hi Pit, Hi Jana!",
+        "ar": "هاي بيت، هاي يانا!"
+      },
+      {
+        "sp": "Pit",
+        "de": "Hi Bruno. Du bist ja total außer Atem. Woher kommst du denn?",
+        "ar": "هاي برونو. انت لسه مقطوع من النفس خالص. جاي منين؟"
+      },
+      {
+        "sp": "Bruno",
+        "de": "Vom Sport. Sorry, dass ich so spät bin.",
+        "ar": "من الرياضة. آسف إني اتأخرت."
+      },
+      {
+        "sp": "Jana",
+        "de": "Und? Wohin gehen wir heute?",
+        "ar": "طيب؟ رايحين فين النهارده؟"
+      },
+      {
+        "sp": "Pit",
+        "de": "Ich habe einen tollen Vorschlag: Wie wäre es mit einem Poetry Slam?",
+        "ar": "عندي اقتراح تحفة: إيه رأيكم في «بوتري سلام»؟"
+      },
+      {
+        "sp": "Jana",
+        "de": "Ein Poetry was?",
+        "ar": "بوتري إيه؟"
+      },
+      {
+        "sp": "Bruno",
+        "de": "Slam! Das ist eine Art Wettkampf. Ein Dichter-Wettkampf. Da war ich auch schon mal.",
+        "ar": "سلام! ده نوع من المسابقات. مسابقة شعراء. أنا رحت حاجة زي كده قبل كده."
+      },
+      {
+        "sp": "Pit",
+        "de": "Da kann jeder was vortragen. Gedichte oder Texte. Und am Ende stimmt man ab, wer der beste war.",
+        "ar": "أي حد يقدر يقول حاجة. قصايد أو نصوص. وفي الآخر الناس بتصوّت مين كان الأحسن."
+      },
+      {
+        "sp": "Jana",
+        "de": "Und das ist gut?",
+        "ar": "وده حلو؟"
+      },
+      {
+        "sp": "Bruno",
+        "de": "Naja, Kommt darauf an. Manchmal ist es echt super. Aber ich fand’s auch schon langweilig.",
+        "ar": "مم، على حسب. ساعات بيكون تحفة بجد. بس أنا كمان زهقت منه قبل كده."
+      },
+      {
+        "sp": "Jana",
+        "de": "Also, ich weiß nicht. Hört sich ja nicht so toll an...",
+        "ar": "بصراحة مش عارفة. مش حاسس إنه حلو أوي..."
+      },
+      {
+        "sp": "Pit",
+        "de": "Doch, glaub mir. Das ist mal was anderes. Was Neues. Interessiert dich das denn nicht?",
+        "ar": "لأ بجد، صدقيني. ده حاجة مختلفة. حاجة جديدة. مش مهتمة؟"
+      },
+      {
+        "sp": "Jana",
+        "de": "Hm... wo findet das denn statt?",
+        "ar": "مم... وهو فين؟"
+      },
+      {
+        "sp": "Pit",
+        "de": "Im Café Kurt. Gleich hier um die Ecke.",
+        "ar": "في «كافيه كورت». على طول هنا ورا الناصية."
+      },
+      {
+        "sp": "Bruno",
+        "de": "Wollen wir nicht lieber ins Kino gehen? ... Ich würde gern den neuen James Bond sehen.",
+        "ar": "ما نروح السينما أحسن؟ ... أنا عايز أشوف جيمس بوند الجديد."
+      },
+      {
+        "sp": "Pit",
+        "de": "Ach nee, da bin ich dagegen. Kino oder Essen ... Das ist doch immer das Gleiche.",
+        "ar": "لأ بقى، أنا ضد ده. سينما أو أكل... ده دايمًا نفس الحكاية."
+      },
+      {
+        "sp": "Jana",
+        "de": "Ja, Pit hat recht. Ins Kino oder zum Essen können wir jeden Tag gehen. Ein Poetry Slam ist doch wirklich mal was anderes. Lasst uns da hingehen.",
+        "ar": "أيوه، بيت معاه حق. السينما أو الأكل نقدر نروحهم أي يوم. «بوتري سلام» ده فعلًا حاجة مختلفة. يلا نروح."
+      }
+    ]
+  },
+  "assets/kb-a22-cd2-track20.mp3": {
+    "cd": 2,
+    "track": 20,
+    "aufgabe": "7a",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Sascha",
+        "de": "Hi, mein Name ist Sascha. Ich trage heute ein Gedicht vor ... Es heißt: „Wo, woher, wohin?“ Wo warst du so lange? Woher kommst du so spät? Wohin gehst du schon wieder? Wo hast du deine Jacke vergessen? Woher hast du diese Blumen? Wohin hast du den Brief geschickt? Wo ist dein Lachen geblieben? Woher kommt meine Angst? Wohin ist unsere Liebe gegangen? Wo, woher, wohin? Oder sollte ich besser fragen: Wer?",
+        "ar": "أهلا، اسمي زاشا. النهارده هقول قصيدة... اسمها: «فين، ومنين، ورايح فين؟» كنت فين كل ده؟ جاي متأخر كده منين؟ رايح فين تاني؟ سبت جاكيتك فين؟ جبت الورد ده منين؟ بعت الجواب فين؟ ضحكتك راحت فين؟ خوفي جاي منين؟ حبنا راح فين؟ فين، ومنين، ورايح فين؟ ولا الأحسن أسأل: مين؟"
+      }
+    ]
+  },
+  "assets/kb-a22-cd2-track21.mp3": {
+    "cd": 2,
+    "track": 21,
+    "aufgabe": "2",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Mädchen",
+        "de": "Mischa sitzt am Tisch und wartet. Endlich klingelt das Telefon. Ihr Herz schlägt schneller. Durchsage in der U-Bahn: Nächste Haltestelle Schlossstraße.",
+        "ar": "ميشا قاعدة على الترابيزة ومستنية. وأخيرًا التليفون رن. قلبها دق أسرع. إعلان في المترو: المحطة الجاية شلوسشتراسه."
+      },
+      {
+        "sp": "Mädchen",
+        "de": "„Und?“, ruft Mischa ins Telefon. „Was hat er gesagt?“ „Er kommt um drei Uhr mit Julius zum See“, antwortet Paula.",
+        "ar": "«طيب؟» بتنده ميشا في التليفون. «قال إيه؟» «هيجي الساعة 3 مع يوليوس على البحيرة»، بترد باولا."
+      },
+      {
+        "sp": "Mädchen",
+        "de": "Mischas Herz schlägt noch schneller. Dann fragt sie unsicher: „Meinst du, Daniel mag mich ein bisschen?“ Durchsage in der U-Bahn: Zurückbleiben bitte!",
+        "ar": "قلب ميشا دق أسرع كمان. وبعدين سألت بتردد: «انت فاكرة دانيال بيحبني شوية؟» إعلان في المترو: يرجى البقاء في مكانكم!"
+      },
+      {
+        "sp": "Mädchen",
+        "de": "Paula lacht. „Er mag dich nicht nur ein bisschen. Er mag dich sehr! Du bist hübsch, nett und nicht dumm. Er muss dich doch einfach mögen, oder?“",
+        "ar": "باولا ضحكت. «مش بيحبك شوية بس. بيحبك أوي! انت حلوة وطيبة ومش غبية. لازم يحبك، ولا إيه؟»"
+      },
+      {
+        "sp": "Mädchen",
+        "de": "„Vielleicht ist es ja die große ...?“ Durchsage in der U-Bahn: Nächste Haltestelle Rathaus Steglitz. Übergang zur U-Bahnlinie 9.",
+        "ar": "«يمكن دي الحب الكبير...؟» إعلان في المترو: المحطة الجاية راتهاوس شتيجليتز. تحويل لخط المترو 9."
+      },
+      {
+        "sp": "Mädchen",
+        "de": "Mist! Jetzt habe ich meine Haltestelle verpasst!",
+        "ar": "يا خرابي! كده فاتتني محطتي!"
+      }
+    ]
+  },
+  "assets/kb-a22-cd2-track22.mp3": {
+    "cd": 2,
+    "track": 22,
+    "aufgabe": "1b",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Herr Abelein",
+        "de": "Hey! … Hallo! … Was machen Sie denn da? … Hey, Finger weg! … Das ist mein Auto! …Bleib stehen! … Du sollst stehenbleiben! …Hach, das gibt’s doch nicht, oder? … Das darf doch alles gar nicht wahr sein! … So ein verdammter Mist! … Ja? Hallo? … Ist da die Polizei? … Mein Name ist Gerd Abelein … Es geht um einen Einbruch … In mein Auto. … Gerade jetzt, vor einer Minute …",
+        "ar": "هي! ... هالو! ... بتعمل إيه هناك؟ ... هي! ابعد إيدك! ... دي عربيتي! ... قف مكانك! ... بقولك قف مكانك! ... آه، ده مش معقول! ... ده كله ما ينفعش يكون بجد! ... يا خرابي على الخرا ده! ... أيوه؟ هالو؟ ... انتوا الشرطة؟ ... اسمي جيرد أبيليين... الموضوع سرقة... في عربيتي... دلوقتي حالًا، من دقيقة..."
+      }
+    ]
+  },
+  "assets/kb-a22-cd2-track23.mp3": {
+    "cd": 2,
+    "track": 23,
+    "aufgabe": "4a und b",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Polizeibeamtin",
+        "de": "… habe ich festgestellt, dass meine Jacke nicht im Auto war. … Ich habe meinen Geldbeutel ins Auto gelegt, habe das Auto abgesperrt und bin zurück in meine Wohnung, weil ich die Jacke noch schnell holen wollte. …",
+        "ar": "…لقيت إن جاكيتي مش كانت في العربية. أنا حطيت محفظتي في العربية، وقفلت العربية، ورجعت شقتي عشان أجيب الجاكيت بسرعة…"
+      },
+      {
+        "sp": "Herr Abelein",
+        "de": "Genau …",
+        "ar": "بالظبط…"
+      },
+      {
+        "sp": "Polizeibeamtin",
+        "de": "Auf dem Weg zurück zum Auto, habe ich gesehen, wie ein Mann mit einem Hammer das Autofenster eingeschlagen hat. … Ich bin sofort losgerannt und habe gerufen. … Der Mann hat meinen Geldbeutel genommen und ist dann weggelaufen.",
+        "ar": "وأنا راجع للعربية، شفت راجل بيكسر إزاز العربية بمطرقة… أنا جريت على طول وناديت… الراجل خد محفظتي وجري."
+      },
+      {
+        "sp": "Herr Abelein",
+        "de": "Ja, genau …",
+        "ar": "أيوه، بالظبط…"
+      },
+      {
+        "sp": "Polizeibeamtin",
+        "de": "Der Mann war etwa einen Meter achtzig groß, … schlank, … hatte ein langes, schmales Gesicht und kurze, dunkle Haare. … Er war zwischen 25 und 30 Jahre alt.",
+        "ar": "الراجل كان طوله حوالي متر وتمانين… رفيع… ووشه طويل وضيق وشعره قصير وغامق… وكان بين 25 و 30 سنة."
+      },
+      {
+        "sp": "Herr Abelein",
+        "de": "Exakt …",
+        "ar": "بالظبط…"
+      },
+      {
+        "sp": "Polizeibeamtin",
+        "de": "In meinem Geldbeutel waren etwa 240 Euro in bar, zwei EC-Karten und eine Kreditkarte. Stimmen diese Angaben?",
+        "ar": "في محفظتي كان فيه حوالي 240 يورو كاش، وكارتين صراف وكريدت كارد. الكلام ده صح؟"
+      },
+      {
+        "sp": "Herr Abelein",
+        "de": "Ja. … Alles ist genau richtig so.",
+        "ar": "أيوه… كل حاجة صح بالظبط."
+      },
+      {
+        "sp": "Polizeibeamtin",
+        "de": "Dann unterschreiben Sie bitte hier unten …",
+        "ar": "يبقى امضي هنا تحت، لو سمحت…"
+      },
+      {
+        "sp": "Herr Abelein",
+        "de": "Ah ja… Danke sehr! …",
+        "ar": "آه أيوه… شكرًا جزيلًا!…"
+      },
+      {
+        "sp": "Polizeibeamtin",
+        "de": "Ich zeige Ihnen jetzt mal ein paar Fotos, die zu Ihrer Personenbeschreibung passen könnten. … Ist der Täter vielleicht hier mit dabei?…",
+        "ar": "هديك حضرتك كام صورة ممكن يكونوا مناسبين لوصف حضرتك للشخص… الجاني موجود معاهم هنا؟…"
+      },
+      {
+        "sp": "Herr Abelein",
+        "de": "Hmm … Hmm … Nein, da ist er nicht mit dabei …",
+        "ar": "مم… مم… لأ، هو مش موجود معاهم…"
+      },
+      {
+        "sp": "Polizeibeamtin",
+        "de": "Und hier? …",
+        "ar": "وهنا؟…"
+      },
+      {
+        "sp": "Herr Abelein",
+        "de": "Oh ja! … Ich glaube, der da war es!",
+        "ar": "آه أيوه!… أعتقد ده هو!"
+      },
+      {
+        "sp": "Polizeibeamtin",
+        "de": "Welcher denn? … Der?",
+        "ar": "مين فيهم؟… ده؟"
+      },
+      {
+        "sp": "Herr Abelein",
+        "de": "Nein dieser da … unten links.",
+        "ar": "لأ، ده… تحت على الشمال."
+      },
+      {
+        "sp": "Polizeibeamtin",
+        "de": "Welchen meinen Sie? Den mit der Nummer 4?",
+        "ar": "تقصد مين؟ اللي برقم 4؟"
+      },
+      {
+        "sp": "Herr Abelein",
+        "de": "Ja, genau, … den meine ich. … Der war’s!",
+        "ar": "أيوه، بالظبط… ده هو… هو اللي عملها!"
+      },
+      {
+        "sp": "Polizeibeamtin",
+        "de": "Aha …",
+        "ar": "آها…"
+      }
+    ]
+  },
+  "assets/kb-a22-cd2-track25.mp3": {
+    "cd": 2,
+    "track": 25,
+    "aufgabe": "1",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Dana Radic",
+        "de": "Hallo, Frau Fischer? … Hier ist Dana Radic. … Na, wie geht‘s? … Schön! …Auch gut, danke! …Also, ich bin gerade am Hauptbahnhof angekommen und komme jetzt gleich ins Büro. … … Ich habe eine Bitte, Frau Fischer: … könnten Sie die Unterlagen für mich bitte ZWEIMAL kopieren? … Na, Sie haben ja noch Zeit, bis ich da bin. … Eine halbe Stunde oder so, denke ich. … Ja? … Das ist prima, Frau Fischer! … Vielen Dank! … Also: bis gleich! …",
+        "ar": "أهلا يا مدام فيشر؟… أنا دانا راديتش… إزيك؟… حلو!… وأنا كمان كويسة، شكرًا!… بصي، أنا لسه واصلة محطة القطر الرئيسية وهاجي المكتب حالًا…… عندي طلب يا مدام فيشر:… ممكن تعملي نسختين من الأوراق؟… أصلك لسه عندك وقت لحد ما أوصل… نص ساعة كده، على ما أعتقد… أيوه؟… ده تحفة يا مدام فيشر!… شكرًا جزيلًا!… يبقى: أشوفك حالًا! ..."
+      }
+    ]
+  },
+  "assets/kb-a22-cd2-track26.mp3": {
+    "cd": 2,
+    "track": 26,
+    "aufgabe": "2a",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Sprecher",
+        "de": "Carsharing hat sich im letzten Jahrzehnt in Deutschland sehr positiv entwickelt. … Wer nicht mehr als 5000 km pro Jahr mit dem Auto fährt, kann viel Geld sparen. … Vor allem in größeren Städten entscheiden sich deshalb immer mehr Menschen gegen ein eigenes Auto … und nutzen lieber die Angebote von weit über einhundert professionellen Carsharing-Organisationen. … Wir haben einige Leute befragt, warum sie sich für Carsharing und gegen ein eigenes Auto entschieden haben. Wie zum Beispiel Carola Böck aus Frankfurt:",
+        "ar": "مشاركة العربيات اتطورت في ألمانيا بشكل إيجابي جدًا في العشر سنين اللي فاتت… اللي بيسوق أقل من 5000 كم في السنة يقدر يوفر فلوس كتير… وخصوصًا في المدن الكبيرة، ناس كتير بقت تسيب عربيتها… وتستخدم خدمات أكتر من 100 شركة محترفة لمشاركة العربيات… إحنا سألنا كام واحد ليه اختاروا مشاركة العربيات وسابوا عربيتهم. زي كارولا بيك من فرانكفورت:"
+      }
+    ]
+  },
+  "assets/kb-a22-cd2-track27.mp3": {
+    "cd": 2,
+    "track": 27,
+    "aufgabe": "2b und c",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Sprecher",
+        "de": "Carsharing hat sich im letzten Jahrzehnt in Deutschland sehr positiv entwickelt. … Wer nicht mehr als 5000 km pro Jahr mit dem Auto fährt, kann viel Geld sparen. … Vor allem in größeren Städten entscheiden sich deshalb immer mehr Menschen gegen ein eigenes Auto … und nutzen lieber die Angebote von weit über einhundert professionellen Carsharing-Organisationen. … Wir haben einige Leute befragt, warum sie sich für Carsharing und gegen ein eigenes Auto entschieden haben. Wie zum Beispiel Carola Böck aus Frankfurt:",
+        "ar": "مشاركة العربيات اتطورت في ألمانيا بشكل إيجابي جدًا في العشر سنين اللي فاتت… اللي بيسوق أقل من 5000 كم في السنة يقدر يوفر فلوس كتير… وخصوصًا في المدن الكبيرة، ناس كتير بقت تسيب عربيتها… وتستخدم خدمات أكتر من 100 شركة محترفة لمشاركة العربيات… إحنا سألنا كام واحد ليه اختاروا مشاركة العربيات وسابوا عربيتهم. زي كارولا بيك من فرانكفورت:"
+      },
+      {
+        "sp": "Carola Böck",
+        "de": "Ich buche drei- bis viermal im Monat ein Auto. … Zum Beispiel, wenn ich einen Großeinkauf mache, … oder wenn ich meine Freundin besuche. … Sie ist vor ein paar Jahren an den Stadtrand gezogen. … Seit sie dort wohnt, fahre ich immer mit dem Auto zu ihr. … Mit dem Bus kommt man da nämlich nur ganz schlecht hin. … Und wenn man den Bus mal verpasst, muss man sehr lange warten, bis der nächste kommt.",
+        "ar": "أنا بحجز عربية 3 أو 4 مرات في الشهر… مثلًا لما أعمل مشتريات كبيرة… أو لما أزور صاحبتي… هي اتنقلت من كام سنة على طرف المدينة… من ساعة ما سكنت هناك، أنا بروحلها بالعربية دايمًا… لأن الباص هناك صعب جدًا… ولو فوتّ الباص، بتستنى وقت طويل أوي لحد ما يجي اللي بعده."
+      },
+      {
+        "sp": "Sprecher",
+        "de": "Weitere gute Gründe für Carsharing hören wir von Ingo Friedrich. Der Ingenieur ist Single und arbeitet in einem Großunternehmen:",
+        "ar": "وفيه أسباب تانية حلوة لمشاركة العربيات سمعناها من إنجو فريدريش. المهندس ده أعزب وبيشتغل في شركة كبيرة:"
+      },
+      {
+        "sp": "Ingo Friedrich",
+        "de": "Ich hatte ein eigenes Auto, bis ich gemerkt habe: das lohnt sich nicht, hier mitten in der Stadt. … Bis man da einen Parkplatz findet, ist man mit den öffentlichen Verkehrsmitteln oder mit dem Fahrrad schon lange am Ziel. … Seit ich meinen Wagen verkauft habe, muss ich mich um nichts mehr kümmern: … keine Reparaturen, keine Versicherung, keine Kfz-Steuern. … Und wenn ich doch mal ein Auto brauche? … Seitdem es Carsharing gibt, ist das gar kein Problem mehr: … Einsteigen, losfahren, abstellen, fertig! … Einfacher und billiger geht’s nicht, oder?",
+        "ar": "أنا كان عندي عربية، لحد ما لاحظت إن ده مش مستاهل، هنا في نص المدينة… قبل ما تلاقي مكان تركن فيه، تكون رحت مشوارك بالمواصلات أو بالعجلة من زمان… من ساعة ما بعت عربيتي، مش محتاج أهتم بأي حاجة:… لا تصليحات، لا تأمين، لا ضرائب عربيات… ولو احتجت عربية مرة؟… من ساعة ما بقى فيه مشاركة عربيات، دي مش مشكلة خلاص:… تركب، تمشي، تركن، خلصت!… أسهل وأرخص من كده مفيش، ولا إيه؟"
+      },
+      {
+        "sp": "Sprecher",
+        "de": "Auch Dana Radic aus Österreich braucht kein eigenes Auto. … Wir haben die selbständige Unternehmerin in der Nähe des Hauptbahnhofs getroffen, wo sie gerade ein Carsharing-Auto eingeparkt hat. … Frau Radic nutzt Carsharing hauptsächlich beruflich:",
+        "ar": "وكمان دانا راديتش من النمسا مش محتاجة عربية خاصة… إحنا قابلنا صاحبة الشركة جنب محطة القطر الرئيسية، وهي لسه بتركن عربية من عربيات المشاركة… مدام راديتش بتستخدم مشاركة العربيات في الشغل أكتر:"
+      },
+      {
+        "sp": "Dana Radic",
+        "de": "Ich bin sehr viel unterwegs, seitdem ich als Firmenberaterin arbeite, … vor allem in Österreich und in Deutschland. … Die Verkehrsmittel – Bahn, Taxi, Mietwagen oder Carsharing – wähle je nach Reiseziel. … Sie werden lachen: … bei schönem Wetter … und wenn mein Ziel nicht zu weit vom Bahnhof entfernt ist, … nehme ich im Zug sogar mein Fahrrad mit. … So ein Verkehrsmittel-Mix ist nicht teuer, praktisch, UND auch noch gut für die Umwelt! … Ich glaube, es dauert nicht mehr lange, bis die meisten Geschäftsleute so reisen wie ich.",
+        "ar": "أنا بسافر كتير جدًا من ساعة ما بقيت بشتغل مستشارة شركات… خصوصًا في النمسا وألمانيا… والمواصلة — قطر، تاكسي، عربية إيجار أو مشاركة عربيات — بختارها على حسب المشوار… هتضحك:… في الجو الحلو… ولو مشواري مش بعيد أوي عن المحطة،… باخد عجلي معايا في القطر كمان… الخلطة دي من المواصلات مش غالية، وعملية، وكمان كويسة للبيئة!… أنا فاكرة إنه مش هيطول، وأغلب رجال الأعمال هيسافروا زيي."
+      },
+      {
+        "sp": "Sprecher",
+        "de": "Ob es wirklich so kommt, wissen wir noch nicht. … Aber die Entwicklung in den letzten Jahren gibt Frau Radic recht: … In mittleren und größeren Städten hat Carsharing heute schon einen festen Platz im Verkehrsmittel-Angebot.",
+        "ar": "إذا كان ده هيحصل فعلًا، إحنا لسه مش عارفين… بس التطور في السنين اللي فاتت بيأكد كلام مدام راديتش:… في المدن المتوسطة والكبيرة، مشاركة العربيات بقى ليها مكان ثابت في المواصلات النهارده."
+      }
+    ]
+  },
+  "assets/kb-a22-cd2-track29.mp3": {
+    "cd": 2,
+    "track": 29,
+    "aufgabe": "5a und b",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Auszubildende",
+        "de": "Ich bin gar nicht zufrieden mit meiner Ausbildung. Immer muss ich kopieren und Kaffee kochen. Das ist langweilig und das ärgert mich. Ich habe wirklich genug. Am liebsten würde ich eine neue Ausbildung anfangen.",
+        "ar": "أنا مش مبسوطة خالص من تدريبي. كل شوية لازم أصوّر ورق وأعمل قهوة. ده ممل وبيضايقني. أنا بجد كفاية عليّا. نفسي أبدأ تدريب جديد."
+      }
+    ]
+  },
+  "assets/kb-a22-cd2-track30.mp3": {
+    "cd": 2,
+    "track": 30,
+    "aufgabe": "5a und b",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Frau Mitte 30",
+        "de": "Ich bin Architektin von Beruf. Damit bin ich super zufrieden. Meine Arbeit ist interessant und das Betriebsklima in unserer Firma ist prima. So macht arbeiten Spaß.",
+        "ar": "أنا مهندسة معمارية. وأنا مبسوطة جدًا بكده. شغلي ممتع وجو الشركة عندنا تحفة. كده الشغل بيبقى حلو."
+      }
+    ]
+  },
+  "assets/kb-a22-cd2-track31.mp3": {
+    "cd": 2,
+    "track": 31,
+    "aufgabe": "5a und b",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Frau Mitte 20",
+        "de": "Eigentlich bin ich Ingenieurin, aber zurzeit arbeite ich als Verkäuferin. Der Job ist nicht toll, aber okay. Ich kann hier Teilzeit arbeiten und mich um meine kleine Tochter kümmern.",
+        "ar": "أنا أصلًا مهندسة، بس دلوقتي بشتغل بياعة. الشغل مش تحفة، بس كويس. أقدر أشتغل هنا بارت تايم وأخد بالي من بنتي الصغيرة."
+      }
+    ]
+  },
+  "assets/kb-a22-cd2-track32.mp3": {
+    "cd": 2,
+    "track": 32,
+    "aufgabe": "1",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Mutter",
+        "de": "Ich bin ganz schön aufgeregt.",
+        "ar": "أنا متوترة خالص."
+      },
+      {
+        "sp": "Freundin",
+        "de": "Ich auch. Sechs Monate ist echt eine lange Zeit...",
+        "ar": "وأنا كمان. ست شهور مدة طويلة بجد..."
+      },
+      {
+        "sp": "Vater",
+        "de": "Schnell, haltet die Schilder hoch!",
+        "ar": "بسرعة، ارفعوا اللافتات!"
+      },
+      {
+        "sp": "Mutter",
+        "de": "Was?",
+        "ar": "إيه؟"
+      },
+      {
+        "sp": "Vater",
+        "de": "...schnell... sie kommt!",
+        "ar": "...بسرعة... هي جاية!"
+      },
+      {
+        "sp": "Bruder",
+        "de": "Ist sie das?",
+        "ar": "دي هي؟"
+      },
+      {
+        "sp": "Schwester",
+        "de": "Ja, da ist sie!",
+        "ar": "أيوه، اهي!"
+      },
+      {
+        "sp": "Mutter",
+        "de": "Patricia! Huhu!",
+        "ar": "باتريشيا! هوهو!"
+      },
+      {
+        "sp": "Patricia",
+        "de": "Hey, ihr seid ja verrückt!",
+        "ar": "هي، انتوا اتجننتوا!"
+      },
+      {
+        "sp": "Alle zusammen",
+        "de": "Willkommen zu Hause, Patricia!",
+        "ar": "أهلا بيكي في البيت يا باتريشيا!"
+      }
+    ]
+  }
+}
