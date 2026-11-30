@@ -5,6 +5,8 @@ import {flushSync} from 'react-dom';
 import {selectionStore} from '../meanings/selectionStore';
 import {recordPronunciationUrl,ttsUrl} from '../tts-audio';
 import {meaningStore} from '../meanings/meaningStore';
+import {resolveSentence} from '../sentences/resolveSentence';
+import sentenceArabic from '../sentences/sentences-ar.json';
 import type {MeaningSnapshot} from '../meanings/meaningStore';
 export default function mount(){
 const lifecycle=serviceLifecycle(),setTimeout=lifecycle.timeout,requestAnimationFrame=lifecycle.frame;
@@ -16,6 +18,8 @@ Object.assign(window.MENSCHEN_WORDS,names);
 const selectionNorm=(s: string)=>s.normalize('NFC').replace(/[’]/g,"'").replace(/^\s*(?:[0-9]+|[a-z](?=\s))\s*[.)]?\s*(?=[A-ZÄÖÜ])/,'').toLocaleLowerCase('de').replace(/([a-zäöüß])(\d)/g,'$1 $2').replace(/(\d)([a-zäöüß])/g,'$1 $2').replace(/[^a-zäöüß0-9]+/g,' ').trim();
 const norm=(s: string)=>s.normalize('NFC').trim().replace(/[’]/g,"'").replace(/\s+/g,' ').replace(/^[.,:;!?"'„“”‚‘()\[\]{}<>|/\\–—-]+|[.,:;!?"'„“”‚‘()\[\]{}<>|/\\–—-]+$/g,'').replace(/[.!?…]+$/g,'').toLocaleLowerCase('de');
 const phrases=new Map(Object.entries(window.MENSCHEN_PHRASES).map(([k,v])=>[norm(k),v]));
+// Full-sentence translations (reviewed Egyptian Arabic) win over the old line-level entries.
+for(const [k,v] of Object.entries(sentenceArabic as Record<string,string>))phrases.set(norm(k),v);
 // Separable verbs print with a middle dot (ab·stimmen); dictionary keys use a hyphen or the closed form. Try those fallbacks after the exact lookup.
 const stripWordAccents=(s: string)=>s.normalize('NFD').replace(/[\u0323\u0332]/g,'').normalize('NFC');
 const lookupWord=(t: string)=>{const n=norm(t),s=stripWordAccents(n);return words[n]??words[s]??words[s.replace(/·/g,'-')]??words[s.replace(/·/g,'')]??words[n.replace(/·/g,'-')]??words[n.replace(/·/g,'')]};
@@ -72,6 +76,10 @@ function refresh(autoplay=false){
 }
 
 const unsubscribeTranslationLanguage=subscribeTranslationLanguage(()=>{if(current)refresh();});
+// Full printed sentence for a tapped word, else the clicked printed line, else the old phrase. Never throws.
+const slash=(t: string)=>t.replace(/\bPartnerin (Ihren|Mein|Dein|Seinen) Partner/g,'Partnerin / $1 Partner');
+function fullPhrase(word: HTMLElement|null|undefined,fallback: string){return slash(fullPhrase0(word,fallback)).replace(/(\s*\/\s*){2,}/g,' / ').replace(/(\s*(\.{3}|…)\s*){2,}/g,' ... ').replace(/\.\.\.\?\s*(\.\.\.\?)+/g,'...?').replace(/\s*\/\s*$/,'').replace(/^\/\s*/,'').replace(/\s{2,}/g,' ').trim()}
+function fullPhrase0(word: HTMLElement|null|undefined,fallback: string){try{if(!word)return fallback;const res=resolveSentence(word);const r=res?.sentence;if(!r)return fallback;const n=r.split(/\s+/).length;const suspect=!!res.twin||(!/[.!?…]["“”)]*$/.test(r)&&n>6)||n>45||/\b(\S+) \1\b/.test(r)||(!/[.!?…]["“”)]*$/.test(r)&&/\s(Ich|Du|Er|Sie|Wir|Ihr|Der|Die|Das|Und|Wo|Was|Wer|Wann|Wie)(\s|$)/.test(r));if(!suspect)return r;const ln=res?.line;const lnBad=!!ln&&(/\b(\S+) \1\b/.test(ln)||(!/[.!?…]["“”)]*$/.test(ln)&&ln.split(/\s+/).length>6));return ln&&!lnBad&&ln.length>=word.textContent!.trim().length?ln:fallback}catch{return fallback}}
 function open(word: string|undefined, phrase: string, wanted: 'word'|'sentence'){activeAudio.pause();ttsStop();current={word:(word||'').replace(/^[.,:;!?…]+|[.,:;!?…]+$/g,''),phrase};mode=wanted;refresh();if(!dialog.open)dialog.showModal();play()}
 window.openBookMeaning=open;
 meaningStore.connect({retryTranslation(){refresh()},word(){mode='word';refresh(true)},sentence(){mode='sentence';refresh(true)},play,pause:()=>{activeAudio.pause();ttsStop()}});
@@ -132,7 +140,7 @@ function resolveHyphen(el: HTMLElement){const word=el.dataset.word||'';if(!word)
  if(/-$/.test(word)&&list[i+1]){const nxt=(list[i+1].dataset.word||'').replace(/^[.,:;!?…]+/,'');if(/^[a-zäöüß]/.test(nxt))return word.slice(0,-1)+nxt}
  const prv=list[i-1];if(prv&&/-$/.test(prv.dataset.word||'')&&/^[a-zäöüß]/.test(word))return (prv.dataset.word||'').slice(0,-1)+word;
  return word}
-const stage=document.querySelector<HTMLElement>('#pageStage')!;stage.addEventListener('click',(e: any)=>{if(selecting)return;const word=e.target.closest('.tapWord'),sentence=e.target.closest('.tapSentence');if(!word&&!sentence)return;e.stopPropagation();if(tapMode==='sentence'||!word)open(word?.dataset.word,sentence?.dataset.phrase||word.dataset.phrase,'sentence');else open(resolveHyphen(word),sentence?.dataset.phrase||word.dataset.phrase,'word')});stage.addEventListener('keydown',(e: any)=>{if((e.key==='Enter'||e.key===' ')&&e.target.matches('.tapWord,.tapSentence')){e.preventDefault();e.stopPropagation();e.target.click()}});for(const span of document.querySelectorAll<HTMLElement>('.tapWord,.tapSentence'))for(const type of ['mousedown','touchstart'])span.addEventListener(type,(e: any)=>e.stopPropagation());
+const stage=document.querySelector<HTMLElement>('#pageStage')!;stage.addEventListener('click',(e: any)=>{if(selecting)return;const word=e.target.closest('.tapWord'),sentence=e.target.closest('.tapSentence');if(!word&&!sentence)return;e.stopPropagation();if(tapMode==='sentence'||!word)open(word?.dataset.word,fullPhrase(word,sentence?.dataset.phrase||word?.dataset.phrase||''),'sentence');else open(resolveHyphen(word),fullPhrase(word,sentence?.dataset.phrase||word.dataset.phrase),'word')});stage.addEventListener('keydown',(e: any)=>{if((e.key==='Enter'||e.key===' ')&&e.target.matches('.tapWord,.tapSentence')){e.preventDefault();e.stopPropagation();e.target.click()}});for(const span of document.querySelectorAll<HTMLElement>('.tapWord,.tapSentence'))for(const type of ['mousedown','touchstart'])span.addEventListener(type,(e: any)=>e.stopPropagation());
 };
 return()=>{unsubscribeTranslationLanguage();translationVersion++;if(onArtResize)window.removeEventListener('resize',onArtResize);lifecycle.dispose();activeAudio.onended=null;activeAudio.pause();ttsStop();activeAudio.removeAttribute('src');meaningStore.connect({});selectionStore.connect({});delete window.openBookMeaning;delete window.initMeanings};
 })();
