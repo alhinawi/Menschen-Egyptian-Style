@@ -45,3 +45,19 @@ body.hasActiveAudio{padding-bottom:calc(var(--reader-controls-height,56px) + var
 /* One permanent player lives below the page; no hide button or floating copy. */
 .readerAudioPlayer{padding-right:12px}
 .readerAudioPanel{display:grid!important}
+
+/* Transcript of the playing track, under the player: the German line with its
+   Egyptian Arabic meaning directly beneath, scrolling inside the panel so the
+   page layout never shifts at 360-390px. */
+.readerAudioTranscript{margin-top:8px;border-top:1px solid #d8e2d8;padding-top:8px;min-width:0}
+.readerAudioTranscriptHead{margin:0 0 6px;font-size:12px;letter-spacing:.02em;text-transform:uppercase;color:#5d7a6b}
+.readerAudioTranscriptLines{list-style:none;margin:0;padding:0;max-height:30vh;overflow:auto;overscroll-behavior:contain;display:grid;gap:7px;min-width:0}
+.readerAudioTranscriptLines li{display:grid;gap:1px;min-width:0;line-height:1.45}
+.readerAudioSpeaker{font-size:12px;color:#5d7a6b;font-weight:700}
+.readerAudioGerman{font-size:14px;color:#1f3329;overflow-wrap:anywhere}
+.readerAudioArabic{font-size:14px;color:#4a6459;font-family:'Noto Naskh Arabic',serif;overflow-wrap:anywhere}
+html[data-theme=dark] .readerAudioTranscript{border-top-color:var(--night-detail,#a8d4f1)}
+html[data-theme=dark] .readerAudioTranscriptHead,html[data-theme=dark] .readerAudioSpeaker{color:var(--night-detail,#a8d4f1)}
+html[data-theme=dark] .readerAudioGerman{color:var(--night-ink,#f9fbff)}
+html[data-theme=dark] .readerAudioArabic{color:#d7e6dd}
+@media (max-width:390px){.readerAudioTranscriptLines{max-height:34vh}.readerAudioGerman,.readerAudioArabic{font-size:13.5px}}
