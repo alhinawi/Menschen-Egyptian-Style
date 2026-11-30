@@ -100,6 +100,8 @@ function blocks(toks: Tok[]): Tok[][] {
       // A wrapped line is not much shorter than the line below it; a short line (heading, label, list item) ends its block.
       if (sg.right > last.right + h * 6) continue;
       if (Math.abs(sg.left - first.left) > Math.max(h * 2.5, 10)) continue;
+      // A heading without end punctuation followed by a longer, indented line is a new block, not a wrapped line.
+      if (sg.left - first.left > h * 1.2 && sg.right > last.right + h && !/[.!?:]$/.test(last.toks[last.toks.length - 1].text.trim())) continue;
       if (Math.min(sg.right, last.right) - Math.max(sg.left, last.left) <= 0) continue;
       const score = dy + Math.abs(sg.left - first.left);
       if (score < bestScore) { best = bl; bestScore = score; }
