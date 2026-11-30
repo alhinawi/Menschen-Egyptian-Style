@@ -1630,8 +1630,8 @@
       },
       {
         "sp": "Tom",
-        "de": "Nein, da fährt nur die S-Bahn, die S8 zum Flughafen. Die Haltestelle heißt Dagfling.",
-        "ar": "لأ، هناك بيمشي القطار السريع بس، S8 للمطار. المحطة اسمها Dagfling.",
+        "de": "Nein, da fährt nur die S-Bahn, die S8 zum Flughafen. Die Haltestelle heißt Daglfing.",
+        "ar": "لأ، هناك بيمشي القطار السريع بس، S8 للمطار. المحطة اسمها Daglfing.",
         "start": 43.72,
         "end": 49.98
       },
@@ -1898,7 +1898,7 @@
       {
         "sp": "Stimme 1",
         "de": "Was hast du heute gemacht?",
-        "ar": "عملتي إيه النهارده؟",
+        "ar": "عملت إيه النهارده؟",
         "start": 9.92,
         "end": 11.86
       },
@@ -1912,7 +1912,7 @@
       {
         "sp": "Stimme 1",
         "de": "Gelesen? Was denn?",
-        "ar": "قريتي؟ إيه بقى؟",
+        "ar": "قريت؟ إيه بقى؟",
         "start": 27.98,
         "end": 30.58
       },
@@ -1926,7 +1926,7 @@
       {
         "sp": "Stimme 1",
         "de": "Aufgeräumt? Das Bad?",
-        "ar": "رتبتي؟ الحمّام؟",
+        "ar": "رتبت؟ الحمّام؟",
         "start": 50.0,
         "end": 52.3
       },
@@ -1940,7 +1940,7 @@
       {
         "sp": "Stimme 1",
         "de": "Gelernt? Was denn?",
-        "ar": "ذاكرتي؟ إيه بقى؟",
+        "ar": "ذاكرت؟ إيه بقى؟",
         "start": 78.36,
         "end": 80.7
       },
