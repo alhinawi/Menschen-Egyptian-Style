@@ -76,6 +76,8 @@ function refresh(autoplay=false){
 }
 
 const unsubscribeTranslationLanguage=subscribeTranslationLanguage(()=>{if(current)refresh();});
+// Full printed sentence for a tapped word, else the old line phrase. Never throws; a long run with no sentence punctuation is a table/box/chat merge, not a sentence.
+function fullPhrase(word: HTMLElement|null|undefined,fallback: string){try{if(!word)return fallback;const r=resolveSentence(word)?.sentence;if(!r)return fallback;const n=r.split(/\s+/).length;if(!/[.!?…]["“”)]*$/.test(r)&&(n>6||n>40))return fallback;if(n>45)return fallback;return r}catch{return fallback}}
 function open(word: string|undefined, phrase: string, wanted: 'word'|'sentence'){activeAudio.pause();ttsStop();current={word:(word||'').replace(/^[.,:;!?…]+|[.,:;!?…]+$/g,''),phrase};mode=wanted;refresh();if(!dialog.open)dialog.showModal();play()}
 window.openBookMeaning=open;
 meaningStore.connect({retryTranslation(){refresh()},word(){mode='word';refresh(true)},sentence(){mode='sentence';refresh(true)},play,pause:()=>{activeAudio.pause();ttsStop()}});
@@ -136,7 +138,7 @@ function resolveHyphen(el: HTMLElement){const word=el.dataset.word||'';if(!word)
  if(/-$/.test(word)&&list[i+1]){const nxt=(list[i+1].dataset.word||'').replace(/^[.,:;!?…]+/,'');if(/^[a-zäöüß]/.test(nxt))return word.slice(0,-1)+nxt}
  const prv=list[i-1];if(prv&&/-$/.test(prv.dataset.word||'')&&/^[a-zäöüß]/.test(word))return (prv.dataset.word||'').slice(0,-1)+word;
  return word}
-const stage=document.querySelector<HTMLElement>('#pageStage')!;stage.addEventListener('click',(e: any)=>{if(selecting)return;const word=e.target.closest('.tapWord'),sentence=e.target.closest('.tapSentence');if(!word&&!sentence)return;e.stopPropagation();if(tapMode==='sentence'||!word)open(word?.dataset.word,(word&&resolveSentence(word)?.sentence)||sentence?.dataset.phrase||word.dataset.phrase,'sentence');else open(resolveHyphen(word),sentence?.dataset.phrase||word.dataset.phrase,'word')});stage.addEventListener('keydown',(e: any)=>{if((e.key==='Enter'||e.key===' ')&&e.target.matches('.tapWord,.tapSentence')){e.preventDefault();e.stopPropagation();e.target.click()}});for(const span of document.querySelectorAll<HTMLElement>('.tapWord,.tapSentence'))for(const type of ['mousedown','touchstart'])span.addEventListener(type,(e: any)=>e.stopPropagation());
+const stage=document.querySelector<HTMLElement>('#pageStage')!;stage.addEventListener('click',(e: any)=>{if(selecting)return;const word=e.target.closest('.tapWord'),sentence=e.target.closest('.tapSentence');if(!word&&!sentence)return;e.stopPropagation();if(tapMode==='sentence'||!word)open(word?.dataset.word,fullPhrase(word,sentence?.dataset.phrase||word?.dataset.phrase||''),'sentence');else open(resolveHyphen(word),fullPhrase(word,sentence?.dataset.phrase||word.dataset.phrase),'word')});stage.addEventListener('keydown',(e: any)=>{if((e.key==='Enter'||e.key===' ')&&e.target.matches('.tapWord,.tapSentence')){e.preventDefault();e.stopPropagation();e.target.click()}});for(const span of document.querySelectorAll<HTMLElement>('.tapWord,.tapSentence'))for(const type of ['mousedown','touchstart'])span.addEventListener(type,(e: any)=>e.stopPropagation());
 };
 return()=>{unsubscribeTranslationLanguage();translationVersion++;if(onArtResize)window.removeEventListener('resize',onArtResize);lifecycle.dispose();activeAudio.onended=null;activeAudio.pause();ttsStop();activeAudio.removeAttribute('src');meaningStore.connect({});selectionStore.connect({});delete window.openBookMeaning;delete window.initMeanings};
 })();
