@@ -26,12 +26,29 @@ function Player({audio}:{audio:HTMLAudioElement}){
  const exWord=/(?:^|\/)ab-/.test(src)?'Übung':'Aufgabe';
  const label=aufgabe?(cdLabel?`${exWord} ${aufgabe} · ${cdLabel}`:`${exWord} ${aufgabe}`):cdLabel||audio.getAttribute('aria-label')||'Audio player';
  const duration=Number.isFinite(state.duration)?state.duration:0;
+ // The line being spoken: the last line whose start has passed. Lines without
+ // a start are never marked.
+ const activeLine=(()=>{
+  const lines=transcript?.lines;if(!lines||state.paused&&state.time===0)return -1;
+  let idx=-1;
+  for(let i=0;i<lines.length;i++){const st=lines[i].start;if(typeof st!=='number')continue;if(st<=state.time+0.05)idx=i;else break}
+  // Keep the last line lit through the short gaps between sentences.
+  return idx;
+ })();
+ const listRef=useRef<HTMLOListElement|null>(null);
+ // Scroll inside the transcript box only (never the page), smoothly.
+ useEffect(()=>{
+  const list=listRef.current;if(!list||activeLine<0)return;
+  const el=list.children[activeLine] as HTMLElement|undefined;if(!el)return;
+  const top=el.offsetTop-(list.clientHeight-el.offsetHeight)/2;
+  list.scrollTo({top:Math.max(0,top),behavior:'smooth'});
+ },[activeLine]);
  return <section className="readerAudioPlayer" aria-label={label}>
   <div className="readerAudioHeading"><strong>{label}</strong><output aria-label="Playback time">{time(state.time)} / {time(duration)}</output></div>
   <div className="readerAudioTransport"><button type="button" disabled={!src} aria-label={state.paused?'Play '+label:'Pause '+label} onClick={()=>{if(audio.paused){document.querySelectorAll('audio').forEach(a=>{if(a!==audio)a.pause()});void audio.play()}else audio.pause()}}>{state.paused?'▶':'Ⅱ'}</button><input type="range" aria-label={'Seek '+label} min={0} max={duration||1} step={0.1} value={Math.min(state.time,duration||1)} disabled={!duration} onChange={e=>{audio.currentTime=Number(e.target.value);setState(s=>({...s,time:Number(e.target.value)}))}}/></div>
   {transcript&&<div className="readerAudioTranscript">
    <p className="readerAudioTranscriptHead">Transkription</p>
-   <ol className="readerAudioTranscriptLines">{transcript.lines.map((line,i)=><li key={i}>
+   <ol className="readerAudioTranscriptLines" ref={listRef}>{transcript.lines.map((line,i)=><li key={i} className={i===activeLine?'isSpoken':undefined} aria-current={i===activeLine?'true':undefined}>
     {line.sp&&<b className="readerAudioSpeaker">{line.sp}</b>}
     <span className="readerAudioGerman" lang="de">{line.de}</span>
     <span className="readerAudioArabic" lang="ar" dir="rtl">{line.ar}</span>

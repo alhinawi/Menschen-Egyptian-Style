@@ -8,62 +8,86 @@
       {
         "sp": "Franka",
         "de": "Ist das richtig so, Opa?",
-        "ar": "كده صح يا جدو؟"
+        "ar": "كده صح يا جدو؟",
+        "start": 12.4,
+        "end": 14.54
       },
       {
         "sp": "Opa",
         "de": "Ja, das machst du sogar sehr gut, Franka. Und jetzt die Enden auf die Brezel drücken.",
-        "ar": "أيوه، ده انتي بتعمليها حلو أوي يا فرانكا. ودلوقتي اضغطي على أطراف البريتزل."
+        "ar": "أيوه، ده انتي بتعمليها حلو أوي يا فرانكا. ودلوقتي اضغطي على أطراف البريتزل.",
+        "start": 15.2,
+        "end": 22.42
       },
       {
         "sp": "Paul",
         "de": "Opa?",
-        "ar": "جدو؟"
+        "ar": "جدو؟",
+        "start": 24.58,
+        "end": 25.3
       },
       {
         "sp": "Opa",
         "de": "Ja Paul...",
-        "ar": "أيوه يا بول..."
+        "ar": "أيوه يا بول...",
+        "start": 26.14,
+        "end": 26.86
       },
       {
         "sp": "Paul",
         "de": "Wie viele Brezeln können wir aus dem Teig machen?",
-        "ar": "نقدر نعمل كام بريتزل من العجينة دي؟"
+        "ar": "نقدر نعمل كام بريتزل من العجينة دي؟",
+        "start": 26.86,
+        "end": 30.58
       },
       {
         "sp": "Opa",
         "de": "Hm... Das sind 2 Kilogramm. Also ungefähr 30.",
-        "ar": "أمم... دي 2 كيلو. يعني حوالي 30."
+        "ar": "أمم... دي 2 كيلو. يعني حوالي 30.",
+        "start": 33.5,
+        "end": 38.72
       },
       {
         "sp": "Paul",
         "de": "Mist! Ich kann das nicht. Das ist zu kompliziert.",
-        "ar": "يخربيت! أنا مش قادر. دي معقدة أوي."
+        "ar": "يخربيت! أنا مش قادر. دي معقدة أوي.",
+        "start": 39.74,
+        "end": 43.42
       },
       {
         "sp": "Franka",
         "de": "Aber natürlich. Das kannst du auch, Paul. Schau, es ist ganz einfach...",
-        "ar": "لأ طبعاً. انت تقدر تعملها يا بول. بص، دي سهلة خالص..."
+        "ar": "لأ طبعاً. انت تقدر تعملها يا بول. بص، دي سهلة خالص...",
+        "start": 44.12,
+        "end": 48.54
       },
       {
         "sp": "Paul",
         "de": "Es geht aber nicht. Kannst du mir bitte mal helfen, Opa?",
-        "ar": "بس مش عارف. ممكن تساعدني يا جدو؟"
+        "ar": "بس مش عارف. ممكن تساعدني يا جدو؟",
+        "start": 49.12,
+        "end": 53.24
       },
       {
         "sp": "Opa",
         "de": "Na klar. Ich helf' dir. Komm, wir machen das zusammen.",
-        "ar": "طبعاً. أنا هساعدك. تعال نعملها مع بعض."
+        "ar": "طبعاً. أنا هساعدك. تعال نعملها مع بعض.",
+        "start": 53.24,
+        "end": 59.78
       },
       {
         "sp": "Paul",
         "de": "Juhu, es klappt! Das ist ja ganz einfach.",
-        "ar": "ياه، نجحت! دي سهلة خالص."
+        "ar": "ياه، نجحت! دي سهلة خالص.",
+        "start": 63.64,
+        "end": 66.26
       },
       {
         "sp": "Opa",
         "de": "Siehst du? Und das wiederholen wir jetzt 30 mal.",
-        "ar": "شفت؟ ودلوقتي هنكررها 30 مرة."
+        "ar": "شفت؟ ودلوقتي هنكررها 30 مرة.",
+        "start": 66.96,
+        "end": 72.0
       }
     ]
   },
@@ -76,27 +100,37 @@
       {
         "sp": "Opa",
         "de": "Na gut. Also passt auf: Onkel Willi war nicht sehr fleißig. Er hat nicht gern gearbeitet. Er ist lieber mit den Mädchen tanzen gegangen.",
-        "ar": "طيب. يبقى اسمعوا: عم ويللي ما كانش مجتهد أوي. ما كانش بيحب يشتغل. كان يفضل يروح يرقص مع البنات."
+        "ar": "طيب. يبقى اسمعوا: عم ويللي ما كانش مجتهد أوي. ما كانش بيحب يشتغل. كان يفضل يروح يرقص مع البنات.",
+        "start": 8.0,
+        "end": 20.44
       },
       {
         "sp": "Opa",
         "de": "Einmal war sein Vater sehr krank. Er konnte nicht in die Bäckerei gehen und backen. Also hat er Onkel Willi darum gebeten. Aber Onkel Willi ist zu spät aus dem Bett gekommen.",
-        "ar": "مرة أبوه كان تعبان جداً. ما قدرش يروح المخبز يعجن. فطلب من عم ويللي يعمله الشغل. بس عم ويللي صحى متأخر."
+        "ar": "مرة أبوه كان تعبان جداً. ما قدرش يروح المخبز يعجن. فطلب من عم ويللي يعمله الشغل. بس عم ويللي صحى متأخر.",
+        "start": 21.36,
+        "end": 35.64
       },
       {
         "sp": "Opa",
         "de": "Keiner hat Brezeln gebacken. Niemand hatte Brötchen zum Frühstück. Die Bäckerei hatte den ganzen Tag geschlossen. Sein Vater war sehr wütend.",
-        "ar": "محدش عمل بريتزل. ولا حد لقى عيش للفطار. المخبز قفل اليوم كله. وأبوه اتنرفز جداً."
+        "ar": "محدش عمل بريتزل. ولا حد لقى عيش للفطار. المخبز قفل اليوم كله. وأبوه اتنرفز جداً.",
+        "start": 36.54,
+        "end": 48.68
       },
       {
         "sp": "Opa",
         "de": "Sie haben gestritten. Großvater hat gerufen: „Nie machst du, was ich sage. Geh doch dahin, wo der Pfeffer wächst“.",
-        "ar": "اتخانقوا. الجد صرخ: «عمرك ما هتعمل اللي أقوله. روح بقى عند اللي بيطلع فيه الفلفل»."
+        "ar": "اتخانقوا. الجد صرخ: «عمرك ما هتعمل اللي أقوله. روح بقى عند اللي بيطلع فيه الفلفل».",
+        "start": 49.58,
+        "end": 59.0
       },
       {
         "sp": "Opa",
         "de": "Und wisst ihr, was dann passiert ist? Am nächsten Tag hat Onkel Willi sich ein Motorrad gekauft und ist dorthin gefahren, wo der Pfeffer wächst. Nach Indien! Er war schon verrückt, mein Onkel Willi!",
-        "ar": "وتعرفوا إيه اللي حصل بعد كده؟ تاني يوم عم ويللي اشترى موتوسيكل وراح عند اللي بيطلع فيه الفلفل. الهند! كان مجنون فعلاً، عم ويللي بتاعي!"
+        "ar": "وتعرفوا إيه اللي حصل بعد كده؟ تاني يوم عم ويللي اشترى موتوسيكل وراح عند اللي بيطلع فيه الفلفل. الهند! كان مجنون فعلاً، عم ويللي بتاعي!",
+        "start": 60.36,
+        "end": 78.52
       }
     ]
   },
@@ -109,37 +143,51 @@
       {
         "sp": "Möbelpacker",
         "de": "Wohin mit der Kommode?",
-        "ar": "نحط الكومودينو فين؟"
+        "ar": "نحط الكومودينو فين؟",
+        "start": 2.52,
+        "end": 3.78
       },
       {
         "sp": "Stefan",
         "de": "Gleich neben die Tür.",
-        "ar": "على طول جنب الباب."
+        "ar": "على طول جنب الباب.",
+        "start": 33.8,
+        "end": 35.42
       },
       {
         "sp": "Jasmin",
         "de": "Nein, Stefan. Nicht neben die Tür. Lieber unter das Fenster. Das sieht besser aus.",
-        "ar": "لأ يا شتيفان. مش جنب الباب. أحسن تحت الشباك. ده شكله أحلى."
+        "ar": "لأ يا شتيفان. مش جنب الباب. أحسن تحت الشباك. ده شكله أحلى.",
+        "start": 36.5,
+        "end": 45.28
       },
       {
         "sp": "Stefan",
         "de": "Stopp. Nicht unter das Fenster. Das finde ich blöd. Dann lieber neben den Fernseher. Was meinst du, Jasmin?",
-        "ar": "استني. مش تحت الشباك. ده أنا مش حابه. يبقى أحسن جنب التلفزيون. رأيك إيه يا ياسمين؟"
+        "ar": "استني. مش تحت الشباك. ده أنا مش حابه. يبقى أحسن جنب التلفزيون. رأيك إيه يا ياسمين؟",
+        "start": 49.24,
+        "end": 56.12
       },
       {
         "sp": "Jasmin",
         "de": "Oder zwischen den Fernseher und die Stehlampe...",
-        "ar": "أو بين التلفزيون واللمبة اللي واقفة..."
+        "ar": "أو بين التلفزيون واللمبة اللي واقفة...",
+        "start": 59.1,
+        "end": 61.56
       },
       {
         "sp": "Stefan",
         "de": "Ja, auch eine gute Idee.",
-        "ar": "أيوه، دي فكرة حلوة برضه."
+        "ar": "أيوه، دي فكرة حلوة برضه.",
+        "start": 63.88,
+        "end": 65.94
       },
       {
         "sp": "Möbelpacker",
         "de": "Entschuldigen Sie... Wie lange wollen Sie noch diskutieren? Das Ding hier ist schwer!",
-        "ar": "لو سمحتوا... هتفضلوا تتناقشوا لحد امتى؟ الحاجة دي تقيلة!"
+        "ar": "لو سمحتوا... هتفضلوا تتناقشوا لحد امتى؟ الحاجة دي تقيلة!",
+        "start": 66.92,
+        "end": 71.74
       }
     ]
   },
@@ -152,27 +200,37 @@
       {
         "sp": "1 Stefan",
         "de": "Wenn ich in eine Wohnung einziehe, stelle ich zuerst das Sofa in das Wohnzimmer. Dann stelle ich das Fernsehgerät vor das Sofa. Das Fernsehgerät muss vor dem Sofa stehen. Sonst ist es nicht gemütlich.",
-        "ar": "لما أدخل شقة جديدة، أول حاجة أحط الكنبة في الصالة. بعدين أحط التلفزيون قدام الكنبة. التلفزيون لازم يبقى قدام الكنبة، وإلا مش هيبقى فيه دفا."
+        "ar": "لما أدخل شقة جديدة، أول حاجة أحط الكنبة في الصالة. بعدين أحط التلفزيون قدام الكنبة. التلفزيون لازم يبقى قدام الكنبة، وإلا مش هيبقى فيه دفا.",
+        "start": 4.52,
+        "end": 17.0
       },
       {
         "sp": "1 Stefan",
         "de": "Alles andere ist unwichtig. Ob nun die Lampe neben dem Schrank steht, der Schrank in der Ecke oder neben dem Sofa, ist egal. Hauptsache ich fühle mich in meiner Wohnung wohl.",
-        "ar": "أي حاجة تانية مش مهمة. سواء اللمبة جنب الدولاب، أو الدولاب في الركن ولا جنب الكنبة، مش فارقة. المهم إني أرتاح في شقتي."
+        "ar": "أي حاجة تانية مش مهمة. سواء اللمبة جنب الدولاب، أو الدولاب في الركن ولا جنب الكنبة، مش فارقة. المهم إني أرتاح في شقتي.",
+        "start": 17.82,
+        "end": 28.7
       },
       {
         "sp": "2 Jasmin",
         "de": "Wenn ich in eine Wohnung einziehe, renoviere ich erst alles. Wohnzimmer, Küche und Bad müssen besonders ordentlich sein. Denn dort sitzen auch mal Gäste.",
-        "ar": "لما أدخل شقة جديدة، الأول بجدد كل حاجة. الصالة والمطبخ والحمام لازم يكونوا نضاف جداً. عشان الضيوف بيقعدوا فيهم برضه."
+        "ar": "لما أدخل شقة جديدة، الأول بجدد كل حاجة. الصالة والمطبخ والحمام لازم يكونوا نضاف جداً. عشان الضيوف بيقعدوا فيهم برضه.",
+        "start": 33.94,
+        "end": 45.12
       },
       {
         "sp": "2 Jasmin",
         "de": "Auch unter dem Sofa muss es sauber sein. Auf dem Sofa liegen ein paar hübsche Kissen. Das Fernsehgerät verstecke ich im Schrank. An der Wand hängen Bilder und auf der Kommode stehen Blumen.",
-        "ar": "حتى تحت الكنبة لازم يكون نضيف. على الكنبة بحط كام خدة حلوة. والتلفزيون بخبيه في الدولاب. على الحيطة بحط صور، وعلى الكومودينو بحط ورد."
+        "ar": "حتى تحت الكنبة لازم يكون نضيف. على الكنبة بحط كام خدة حلوة. والتلفزيون بخبيه في الدولاب. على الحيطة بحط صور، وعلى الكومودينو بحط ورد.",
+        "start": 46.08,
+        "end": 60.48
       },
       {
         "sp": "2 Jasmin",
         "de": "Ich möchte, dass alles sauber und ordentlich aussieht. Hauptsache, die Gäste fühlen sich in meiner Wohnung wohl.",
-        "ar": "عايزة كل حاجة تبان نضيفة ومرتبة. المهم إن الضيوف يرتاحوا في شقتي."
+        "ar": "عايزة كل حاجة تبان نضيفة ومرتبة. المهم إن الضيوف يرتاحوا في شقتي.",
+        "start": 61.18,
+        "end": 67.48
       }
     ]
   },
@@ -185,22 +243,30 @@
       {
         "sp": "a Rostocker",
         "de": "Tach ... Willkommen in Rostock. Rostock ist die größte Stadt in Mecklenburg-Vorpommern. Mecklenburg-Vorpommern ist ein deutsches Bundesland und liegt im Norden, an der Ostsee.",
-        "ar": "أهلاً... أهلاً بيكم في روستوك. روستوك أكبر مدينة في مكلنبورج-فوربومرن. ومكلنبورج-فوربومرن ولاية ألمانية في الشمال على بحر البلطيق."
+        "ar": "أهلاً... أهلاً بيكم في روستوك. روستوك أكبر مدينة في مكلنبورج-فوربومرن. ومكلنبورج-فوربومرن ولاية ألمانية في الشمال على بحر البلطيق.",
+        "start": 13.76,
+        "end": 27.16
       },
       {
         "sp": "b Innsbrucker",
         "de": "Grüß Gott und herzlich willkommen hier in Österreich, im herrlichen Bundesland Tirol und in der Landeshauptstadt Innsbruck.",
-        "ar": "أهلاً وسهلاً بيكم هنا في النمسا، في ولاية تيرول الجميلة، وفي عاصمة الولاية إنسبروك."
+        "ar": "أهلاً وسهلاً بيكم هنا في النمسا، في ولاية تيرول الجميلة، وفي عاصمة الولاية إنسبروك.",
+        "start": 43.58,
+        "end": 52.28
       },
       {
         "sp": "c St. Gallenerin",
         "de": "Grüezi mitenand im Schweizer Kanton St. Gallen. Der Kanton und sein Hauptort, die Stadt St. Gallen, liegen in der Nordostschweiz.",
-        "ar": "أهلاً بيكم في كانتون سانت جالين السويسري. الكانتون وعاصمته مدينة سانت جالين في شمال شرق سويسرا."
+        "ar": "أهلاً بيكم في كانتون سانت جالين السويسري. الكانتون وعاصمته مدينة سانت جالين في شمال شرق سويسرا.",
+        "start": 69.86,
+        "end": 76.54
       },
       {
         "sp": "d Berlinerin",
         "de": "Guten Tag und willkommen in Berlin. … Berlin ist eines der deutschen Bundesländer … und zugleich die Hauptstadt von Deutschland.",
-        "ar": "أهلاً بيكم في برلين. برلين واحدة من الولايات الألمانية، وفي نفس الوقت عاصمة ألمانيا."
+        "ar": "أهلاً بيكم في برلين. برلين واحدة من الولايات الألمانية، وفي نفس الوقت عاصمة ألمانيا.",
+        "start": 97.7,
+        "end": 106.14
       }
     ]
   },
@@ -213,17 +279,23 @@
       {
         "sp": "Luisa Bauer",
         "de": "Hey Leute, vielen Dank! … Also … das ist total lieb von Euch … Und weil ich weiß, dass Ihr alle Hunger habt … und weil das warme Buffet nicht kalt werden soll, … deshalb sag ich jetzt auch nur einen Satz:",
-        "ar": "يا جماعة، شكراً جزيلاً! ... يعني... ده لطف كبير منكم... وعشان عارفة إنكم كلكم جعانين... وعشان البوفيه السخن ما يبردش... عشان كده هقول جملة واحدة بس:"
+        "ar": "يا جماعة، شكراً جزيلاً! ... يعني... ده لطف كبير منكم... وعشان عارفة إنكم كلكم جعانين... وعشان البوفيه السخن ما يبردش... عشان كده هقول جملة واحدة بس:",
+        "start": 23.28,
+        "end": 40.26
       },
       {
         "sp": "Luisa Bauer",
         "de": "Ich freue mich so über unsere tolle Arbeit in den letzten 10 Jahren … und ich bin auch restlos glücklich … mit Euch!",
-        "ar": "أنا مبسوطة جداً بالشغل الحلو اللي عملناه في العشر سنين اللي فاتوا... وأنا مبسوطة تماماً... معاكم!"
+        "ar": "أنا مبسوطة جداً بالشغل الحلو اللي عملناه في العشر سنين اللي فاتوا... وأنا مبسوطة تماماً... معاكم!",
+        "start": 41.26,
+        "end": 50.54
       },
       {
         "sp": "Luisa Bauer",
         "de": "Danke! … Das Buffet ist eröffnet!",
-        "ar": "شكراً! ... البوفيه اتفتح!"
+        "ar": "شكراً! ... البوفيه اتفتح!",
+        "start": 51.14,
+        "end": 54.98
       }
     ]
   },
@@ -236,52 +308,72 @@
       {
         "sp": "Julia",
         "de": "Guten Tag, sind Sie...?",
-        "ar": "أهلاً، حضرتك...؟"
+        "ar": "أهلاً، حضرتك...؟",
+        "start": 40.58,
+        "end": 43.1
       },
       {
         "sp": "Olli",
         "de": "Ich glaube schon, wenn Sie...?",
-        "ar": "أيوه أعتقد كده، لو حضرتك...؟"
+        "ar": "أيوه أعتقد كده، لو حضرتك...؟",
+        "start": 43.8,
+        "end": 46.02
       },
       {
         "sp": "Julia",
         "de": "Wahrscheinlich, weil...wir haben die gleiche Blume...",
-        "ar": "غالباً عشان... إحنا معانا نفس الزهرة..."
+        "ar": "غالباً عشان... إحنا معانا نفس الزهرة...",
+        "start": 47.14,
+        "end": 51.72
       },
       {
         "sp": "Olli",
         "de": "Natürlich. Eine rosa Gerbera. War gar nicht so einfach...",
-        "ar": "طبعاً. جيربيرا وردية. ما كانتش سهلة خالص..."
+        "ar": "طبعاً. جيربيرا وردية. ما كانتش سهلة خالص...",
+        "start": 52.76,
+        "end": 57.32
       },
       {
         "sp": "Julia",
         "de": "Ich bin Julia.",
-        "ar": "أنا جوليا."
+        "ar": "أنا جوليا.",
+        "start": 57.32,
+        "end": 59.0
       },
       {
         "sp": "Olli",
         "de": "Ich heiße...",
-        "ar": "أنا اسمي..."
+        "ar": "أنا اسمي...",
+        "start": 59.54,
+        "end": 60.26
       },
       {
         "sp": "Julia",
         "de": "...Olli. Ich weiß. Du tanzt Tango und sammelst Frösche.",
-        "ar": "...أولي. أنا عارفة. انت بترقص تانجو وبتجمع ضفادع."
+        "ar": "...أولي. أنا عارفة. انت بترقص تانجو وبتجمع ضفادع.",
+        "start": 60.66,
+        "end": 69.0
       },
       {
         "sp": "Olli",
         "de": "Ach?! Woher...",
-        "ar": "بجد؟! عرفت منين..."
+        "ar": "بجد؟! عرفت منين...",
+        "start": 69.76,
+        "end": 71.24
       },
       {
         "sp": "Julia",
         "de": "Das habe ich doch in deinem Profil gelesen. Im Internet.",
-        "ar": "أنا قريتها في البروفايل بتاعك. على النت."
+        "ar": "أنا قريتها في البروفايل بتاعك. على النت.",
+        "start": 71.78,
+        "end": 75.0
       },
       {
         "sp": "Olli",
         "de": "Natürlich. Hab ich ganz vergessen.",
-        "ar": "أيوه صح. نسيت خالص."
+        "ar": "أيوه صح. نسيت خالص.",
+        "start": 75.72,
+        "end": 78.42
       },
       {
         "sp": "Julia",
@@ -291,12 +383,16 @@
       {
         "sp": "Olli",
         "de": "Entschuldigung! Wir möchten bitte bestellen.",
-        "ar": "لو سمحت! إحنا عايزين نطلب."
+        "ar": "لو سمحت! إحنا عايزين نطلب.",
+        "start": 83.84,
+        "end": 86.64
       },
       {
         "sp": "Ober",
         "de": "Komme sofort zu Ihnen.",
-        "ar": "جاي لحضرتك على طول."
+        "ar": "جاي لحضرتك على طول.",
+        "start": 87.9,
+        "end": 88.8
       }
     ]
   },
@@ -309,57 +405,79 @@
       {
         "sp": "Olli",
         "de": "Schade, dass es keine Pizza gibt.",
-        "ar": "خسارة إن مفيش بيتزا."
+        "ar": "خسارة إن مفيش بيتزا.",
+        "start": 10.32,
+        "end": 12.54
       },
       {
         "sp": "Julia",
         "de": "Das ist ja kein italienisches Lokal.",
-        "ar": "ده مش مطعم إيطالي."
+        "ar": "ده مش مطعم إيطالي.",
+        "start": 13.28,
+        "end": 16.12
       },
       {
         "sp": "Olli",
         "de": "Und Hamburger auch nicht.",
-        "ar": "ولا فيه برجر كمان."
+        "ar": "ولا فيه برجر كمان.",
+        "start": 16.88,
+        "end": 18.4
       },
       {
         "sp": "Julia",
         "de": "Zum Glück.",
-        "ar": "الحمد لله."
+        "ar": "الحمد لله.",
+        "start": 18.82,
+        "end": 19.32
       },
       {
         "sp": "Olli",
         "de": "Was nimmst du?",
-        "ar": "هتاخدي إيه؟"
+        "ar": "هتاخدي إيه؟",
+        "start": 20.4,
+        "end": 21.16
       },
       {
         "sp": "Julia",
         "de": "Ich denke, dass ich den Fisch nehme.",
-        "ar": "أنا بفكر آخد السمك."
+        "ar": "أنا بفكر آخد السمك.",
+        "start": 22.56,
+        "end": 24.38
       },
       {
         "sp": "Olli",
         "de": "Ich hasse Fisch. Ich hoffe, dass sie wenigstens Pommes haben. Entschuldigung!",
-        "ar": "أنا بكره السمك. أتمنى على الأقل يكون عندهم بطاطس محمرة. لو سمحت!"
+        "ar": "أنا بكره السمك. أتمنى على الأقل يكون عندهم بطاطس محمرة. لو سمحت!",
+        "start": 25.38,
+        "end": 31.08
       },
       {
         "sp": "Ober",
         "de": "Gleich!",
-        "ar": "حالاً!"
+        "ar": "حالاً!",
+        "start": 31.82,
+        "end": 32.24
       },
       {
         "sp": "Julia",
         "de": "Gut, dass du reserviert hast. Es ist ziemlich voll hier.",
-        "ar": "حلو إنك حجزت. المكان زحمة خالص."
+        "ar": "حلو إنك حجزت. المكان زحمة خالص.",
+        "start": 33.9,
+        "end": 37.6
       },
       {
         "sp": "Olli",
         "de": "Hallo? Wir würden gern bestellen. Kann es sein, dass er uns nicht sehen will?",
-        "ar": "هالو؟ إحنا عايزين نطلب. معقولة إنه مش شايفنا؟"
+        "ar": "هالو؟ إحنا عايزين نطلب. معقولة إنه مش شايفنا؟",
+        "start": 38.42,
+        "end": 44.58
       },
       {
         "sp": "Julia",
         "de": "Ja...",
-        "ar": "أيوه..."
+        "ar": "أيوه...",
+        "start": 45.44,
+        "end": 45.74
       }
     ]
   },
@@ -372,87 +490,121 @@
       {
         "sp": "Ober",
         "de": "So...Sie bekommen?",
-        "ar": "طيب... حضرتك هتاخد إيه؟"
+        "ar": "طيب... حضرتك هتاخد إيه؟",
+        "start": 4.7,
+        "end": 7.0
       },
       {
         "sp": "Olli",
         "de": "Ich nehme das Steak. Aber nicht mit Kartoffeln, sondern mit Pommes Frites.",
-        "ar": "هاخد الستيك. بس مش مع بطاطس مسلوقة، مع بطاطس محمرة."
+        "ar": "هاخد الستيك. بس مش مع بطاطس مسلوقة، مع بطاطس محمرة.",
+        "start": 7.0,
+        "end": 12.1
       },
       {
         "sp": "Ober",
         "de": "Gern. Wie wollen Sie das Steak?",
-        "ar": "حاضر. حضرتك عايز الستيك إزاي؟"
+        "ar": "حاضر. حضرتك عايز الستيك إزاي؟",
+        "start": 12.76,
+        "end": 15.36
       },
       {
         "sp": "Olli",
         "de": "Auf einem Teller! (lacht)",
-        "ar": "على طبق! (بيضحك)"
+        "ar": "على طبق! (بيضحك)",
+        "start": 15.86,
+        "end": 17.66
       },
       {
         "sp": "Ober",
         "de": "Gut durch, Medium oder ...?",
-        "ar": "مستوي كويس، ولا نص نص، ولا...؟"
+        "ar": "مستوي كويس، ولا نص نص، ولا...؟",
+        "start": 20.38,
+        "end": 23.74
       },
       {
         "sp": "Olli",
         "de": "Medium.",
-        "ar": "نص نص."
+        "ar": "نص نص.",
+        "start": 23.74,
+        "end": 24.86
       },
       {
         "sp": "Ober",
         "de": "Und Sie?",
-        "ar": "وحضرتك؟"
+        "ar": "وحضرتك؟",
+        "start": 24.86,
+        "end": 27.34
       },
       {
         "sp": "Julia",
         "de": "Ich hätte gern...",
-        "ar": "أنا عايزة..."
+        "ar": "أنا عايزة...",
+        "start": 27.34,
+        "end": 28.8
       },
       {
         "sp": "Olli",
         "de": "Ach warten Sie... ich nehme doch keine Pommes Frites. Bringen Sie mir lieber einen Salat...aber mit viel Öl und wenig Essig. Ich hoffe, dass er frisch ist?",
-        "ar": "آه، لحظة من فضلك... أنا مش هاخد بطاطس محمرة. ممكن حضرتك تجيبلي سلطة أحسن... بس بزيت كتير وخل قليل. أتمنى إنها طازة؟"
+        "ar": "آه، لحظة من فضلك... أنا مش هاخد بطاطس محمرة. ممكن حضرتك تجيبلي سلطة أحسن... بس بزيت كتير وخل قليل. أتمنى إنها طازة؟",
+        "start": 28.8,
+        "end": 39.78
       },
       {
         "sp": "Ober",
         "de": "Aber natürlich! Steak und Salat...",
-        "ar": "طبعاً! ستيك وسلطة..."
+        "ar": "طبعاً! ستيك وسلطة...",
+        "start": 39.78,
+        "end": 43.66
       },
       {
         "sp": "Olli",
         "de": "Erst den Salat, dann das Steak.",
-        "ar": "السلطة الأول، وبعدين الستيك."
+        "ar": "السلطة الأول، وبعدين الستيك.",
+        "start": 43.66,
+        "end": 45.86
       },
       {
         "sp": "Julia",
         "de": "Ich hätte gern den Fisch.",
-        "ar": "أنا عايزة السمك."
+        "ar": "أنا عايزة السمك.",
+        "start": 46.34,
+        "end": 48.64
       },
       {
         "sp": "Ober",
         "de": "Hm – mit Salat oder Kartoffelpüree?",
-        "ar": "أمم — مع سلطة ولا بيوريه بطاطس؟"
+        "ar": "أمم — مع سلطة ولا بيوريه بطاطس؟",
+        "start": 48.64,
+        "end": 51.1
       },
       {
         "sp": "Julia",
         "de": "Mit Kartoffelpüree.",
-        "ar": "مع بيوريه."
+        "ar": "مع بيوريه.",
+        "start": 52.0,
+        "end": 52.88
       },
       {
         "sp": "Ober",
         "de": "Irgendwelche Sonderwünsche?",
-        "ar": "فيه أي طلبات خاصة؟"
+        "ar": "فيه أي طلبات خاصة؟",
+        "start": 53.82,
+        "end": 55.2
       },
       {
         "sp": "Julia",
         "de": "Nein danke. So, wie in der Karte.",
-        "ar": "لأ شكراً. زي ما هو في المنيو."
+        "ar": "لأ شكراً. زي ما هو في المنيو.",
+        "start": 55.98,
+        "end": 58.6
       },
       {
         "sp": "Ober",
         "de": "Danke!",
-        "ar": "شكراً!"
+        "ar": "شكراً!",
+        "start": 58.6,
+        "end": 59.66
       }
     ]
   },
@@ -465,57 +617,79 @@
       {
         "sp": "Ober",
         "de": "Hat es geschmeckt?",
-        "ar": "الأكل عجبكم؟"
+        "ar": "الأكل عجبكم؟",
+        "start": 1.76,
+        "end": 5.98
       },
       {
         "sp": "Julia",
         "de": "Wunderbar!",
-        "ar": "تحفة!"
+        "ar": "تحفة!",
+        "start": 5.98,
+        "end": 7.66
       },
       {
         "sp": "Olli",
         "de": "Verzeihen Sie, aber Sie haben meine Pommes Frites vergessen.",
-        "ar": "لو سمحت، بس حضرتك نسيت البطاطس المحمرة بتاعتي."
+        "ar": "لو سمحت، بس حضرتك نسيت البطاطس المحمرة بتاعتي.",
+        "start": 7.66,
+        "end": 11.26
       },
       {
         "sp": "Ober",
         "de": "Sie haben doch gar keine bestellt!",
-        "ar": "بس حضرتك ما طلبتش بطاطس أصلاً!"
+        "ar": "بس حضرتك ما طلبتش بطاطس أصلاً!",
+        "start": 11.26,
+        "end": 13.46
       },
       {
         "sp": "Olli",
         "de": "Ich weiß doch, dass ich Pommes bestellt habe. Außerdem war das Fleisch nicht durch.",
-        "ar": "أنا متأكد إني طلبت بطاطس. وكمان اللحمة ما كانتش مستوية كويس."
+        "ar": "أنا متأكد إني طلبت بطاطس. وكمان اللحمة ما كانتش مستوية كويس.",
+        "start": 13.46,
+        "end": 19.88
       },
       {
         "sp": "Ober",
         "de": "Haben Sie nicht medium gesagt?",
-        "ar": "حضرتك ما قلتش نص نص؟"
+        "ar": "حضرتك ما قلتش نص نص؟",
+        "start": 19.88,
+        "end": 22.64
       },
       {
         "sp": "Olli",
         "de": "Sicher nicht!",
-        "ar": "أكيد لأ!"
+        "ar": "أكيد لأ!",
+        "start": 22.64,
+        "end": 24.18
       },
       {
         "sp": "Ober",
         "de": "Ich gebe es an die Küche weiter.",
-        "ar": "هقول للمطبخ."
+        "ar": "هقول للمطبخ.",
+        "start": 24.18,
+        "end": 26.46
       },
       {
         "sp": "Julia",
         "de": "Moment, wir wollen gleich zahlen. Die Rechnung bitte.",
-        "ar": "لحظة، إحنا عايزين نحاسب. الحساب لو سمحت."
+        "ar": "لحظة، إحنا عايزين نحاسب. الحساب لو سمحت.",
+        "start": 26.46,
+        "end": 30.36
       },
       {
         "sp": "Ober",
         "de": "Zusammen oder getrennt?",
-        "ar": "مع بعض ولا كل واحد لوحده؟"
+        "ar": "مع بعض ولا كل واحد لوحده؟",
+        "start": 30.36,
+        "end": 32.94
       },
       {
         "sp": "Julia",
         "de": "Getrennt!",
-        "ar": "كل واحد لوحده!"
+        "ar": "كل واحد لوحده!",
+        "start": 32.94,
+        "end": 34.3
       }
     ]
   },
@@ -528,82 +702,114 @@
       {
         "sp": "Trainerin",
         "de": "Und? Wie fühlen Sie sich?",
-        "ar": "ها؟ حضرتك حاسس بإيه؟"
+        "ar": "ها؟ حضرتك حاسس بإيه؟",
+        "start": 17.62,
+        "end": 20.16
       },
       {
         "sp": "Herr Peters",
         "de": "Fan...fantastisch! Die Natur ... die frische Luft... ich könnte ewig so laufen.",
-        "ar": "را...رائع! الطبيعة... الهوا النضيف... أقدر أجري كده للأبد."
+        "ar": "را...رائع! الطبيعة... الهوا النضيف... أقدر أجري كده للأبد.",
+        "start": 22.4,
+        "end": 28.44
       },
       {
         "sp": "Trainerin",
         "de": "Ja, Joggen ist toll!",
-        "ar": "أيوه، الجري حلو أوي!"
+        "ar": "أيوه، الجري حلو أوي!",
+        "start": 28.44,
+        "end": 30.78
       },
       {
         "sp": "Herr Peters",
         "de": "Ich...ich hätte schon früher anfangen sollen. Ich will endlich ... ein paar Pfunde verlieren. Aber mein innerer Schweinehund...",
-        "ar": "أنا... كان لازم أبدأ من بدري. أنا عايز على الآخر... أخس شوية كيلو. بس الكسل اللي جوايا..."
+        "ar": "أنا... كان لازم أبدأ من بدري. أنا عايز على الآخر... أخس شوية كيلو. بس الكسل اللي جوايا...",
+        "start": 30.78,
+        "end": 39.34
       },
       {
         "sp": "Trainerin",
         "de": "Ja, mit einem Personal Trainer ist es leichter.",
-        "ar": "أيوه، مع مدرب شخصي الموضوع أسهل."
+        "ar": "أيوه، مع مدرب شخصي الموضوع أسهل.",
+        "start": 40.26,
+        "end": 44.06
       },
       {
         "sp": "Herr Peters",
         "de": "Danke für Ihre Hilfe.",
-        "ar": "شكراً على مساعدة حضرتك."
+        "ar": "شكراً على مساعدة حضرتك.",
+        "start": 45.18,
+        "end": 47.94
       },
       {
         "sp": "Trainerin",
         "de": "Das ist mein Job!",
-        "ar": "ده شغلي!"
+        "ar": "ده شغلي!",
+        "start": 47.94,
+        "end": 49.22
       },
       {
         "sp": "Herr Peters",
         "de": "Könnten wir ... könnten wir ein bisschen langsamer laufen?",
-        "ar": "ينفع... ينفع نجري أبطأ شوية؟"
+        "ar": "ينفع... ينفع نجري أبطأ شوية؟",
+        "start": 50.14,
+        "end": 54.82
       },
       {
         "sp": "Trainerin",
         "de": "Na klar. Sie bestimmen das Tempo. Die Hälfte haben wir ja schon.",
-        "ar": "طبعاً. حضرتك اللي تحدد السرعة. إحنا خلصنا نص المسافة أصلاً."
+        "ar": "طبعاً. حضرتك اللي تحدد السرعة. إحنا خلصنا نص المسافة أصلاً.",
+        "start": 54.82,
+        "end": 60.04
       },
       {
         "sp": "Herr Peters",
         "de": "Erst die Hälfte?",
-        "ar": "نص بس؟"
+        "ar": "نص بس؟",
+        "start": 60.82,
+        "end": 61.62
       },
       {
         "sp": "Trainerin",
         "de": "Es sind ja nur zwei Kilometer.",
-        "ar": "أصلها كيلومترين بس."
+        "ar": "أصلها كيلومترين بس.",
+        "start": 62.65,
+        "end": 64.74
       },
       {
         "sp": "Herr Peters",
         "de": "„Nur!“",
-        "ar": "«بس»!؟"
+        "ar": "«بس»!؟",
+        "start": 66.34,
+        "end": 67.2
       },
       {
         "sp": "Trainerin",
         "de": "Das schaffen Sie schon!",
-        "ar": "حضرتك هتقدر!"
+        "ar": "حضرتك هتقدر!",
+        "start": 67.2,
+        "end": 69.14
       },
       {
         "sp": "Trainerin",
         "de": "Alles klar?",
-        "ar": "كله تمام؟"
+        "ar": "كله تمام؟",
+        "start": 71.4,
+        "end": 72.7
       },
       {
         "sp": "Herr Peters",
         "de": "Ich ... ich kann nicht mehr.",
-        "ar": "أنا... أنا مش قادر أكمل."
+        "ar": "أنا... أنا مش قادر أكمل.",
+        "start": 72.7,
+        "end": 76.74
       },
       {
         "sp": "Trainerin",
         "de": "Kein Problem. Dann machen wir eine Pause.",
-        "ar": "مفيش مشكلة. نعمل استراحة بقى."
+        "ar": "مفيش مشكلة. نعمل استراحة بقى.",
+        "start": 76.74,
+        "end": 79.86
       }
     ]
   },
@@ -616,77 +822,107 @@
       {
         "sp": "Herr Peters",
         "de": "Puh, das war super! Ich fühle mich schon viel schlanker.",
-        "ar": "أوف، كان جامد! حاسس نفسي بقيت أخف بكتير."
+        "ar": "أوف، كان جامد! حاسس نفسي بقيت أخف بكتير.",
+        "start": 7.08,
+        "end": 10.66
       },
       {
         "sp": "Trainerin",
         "de": "Wie viel Kilo möchten Sie denn abnehmen?",
-        "ar": "حضرتك عايز تخس كام كيلو؟"
+        "ar": "حضرتك عايز تخس كام كيلو؟",
+        "start": 11.18,
+        "end": 13.04
       },
       {
         "sp": "Herr Peters",
         "de": "Hm naja... so ungefähr acht?",
-        "ar": "أمم... حوالي تمانية؟"
+        "ar": "أمم... حوالي تمانية؟",
+        "start": 15.54,
+        "end": 17.14
       },
       {
         "sp": "Trainerin",
         "de": "Dann sollten wir mal über Ihren Fitnessplan sprechen. Wir könnten montags und mittwochs joggen gehen.",
-        "ar": "يبقى لازم نتكلم عن خطة التمرين بتاعتك. نقدر نجري الاتنين والأربع."
+        "ar": "يبقى لازم نتكلم عن خطة التمرين بتاعتك. نقدر نجري الاتنين والأربع.",
+        "start": 17.56,
+        "end": 24.12
       },
       {
         "sp": "Herr Peters",
         "de": "Aha… also jeden zweiten Tag? Ist das nicht ein bisschen...?",
-        "ar": "آها... يعني يوم ورا يوم؟ مش ده كتير شوية...؟"
+        "ar": "آها... يعني يوم ورا يوم؟ مش ده كتير شوية...؟",
+        "start": 24.48,
+        "end": 30.0
       },
       {
         "sp": "Trainerin",
         "de": "Dienstags und donnerstags könnten wir schwimmen gehen. Wir treffen uns zwischen sieben und Viertel nach sieben vor dem Schwimmbad. Einverstanden?",
-        "ar": "الثلاثا والخميس نقدر نروح نعوم. نتقابل بين سبعة وسبعة وربع قدام حمام السباحة. موافق؟"
+        "ar": "الثلاثا والخميس نقدر نروح نعوم. نتقابل بين سبعة وسبعة وربع قدام حمام السباحة. موافق؟",
+        "start": 30.0,
+        "end": 38.92
       },
       {
         "sp": "Herr Peters",
         "de": "Geht es nicht ein bisschen später? So um elf?",
-        "ar": "ما ينفعش بعد شوية؟ حوالي الحداشر؟"
+        "ar": "ما ينفعش بعد شوية؟ حوالي الحداشر؟",
+        "start": 39.64,
+        "end": 43.1
       },
       {
         "sp": "Trainerin",
         "de": "Und abends sollten Sie keine Kohlenhydrate mehr essen.",
-        "ar": "وبالليل حضرتك ما تاكلش نشويات تاني."
+        "ar": "وبالليل حضرتك ما تاكلش نشويات تاني.",
+        "start": 43.82,
+        "end": 46.94
       },
       {
         "sp": "Herr Peters",
         "de": "Abends esse ich gerne Pasta.",
-        "ar": "أنا بحب آكل باستا بالليل."
+        "ar": "أنا بحب آكل باستا بالليل.",
+        "start": 47.7,
+        "end": 49.62
       },
       {
         "sp": "Trainerin",
         "de": "Nudeln sind Kohlenhydrate. Erlaubt sind nur Obst, Gemüse, Käse oder Fleisch.",
-        "ar": "المكرونة نشويات. المسموح فاكهة وخضار وجبنة أو لحمة بس."
+        "ar": "المكرونة نشويات. المسموح فاكهة وخضار وجبنة أو لحمة بس.",
+        "start": 51.0,
+        "end": 56.24
       },
       {
         "sp": "Herr Peters",
         "de": "Aha...",
-        "ar": "آها..."
+        "ar": "آها...",
+        "start": 57.06,
+        "end": 57.34
       },
       {
         "sp": "Trainerin",
         "de": "Wann fangen wir an?",
-        "ar": "نبدأ امتى؟"
+        "ar": "نبدأ امتى؟",
+        "start": 58.04,
+        "end": 59.02
       },
       {
         "sp": "Herr Peters",
         "de": "Ich rufe Sie an. Dann machen wir einen Termin aus. Auf Wiedersehen.",
-        "ar": "أنا هكلم حضرتك. وبعدين نحدد ميعاد. مع السلامة."
+        "ar": "أنا هكلم حضرتك. وبعدين نحدد ميعاد. مع السلامة.",
+        "start": 59.88,
+        "end": 65.34
       },
       {
         "sp": "Trainerin",
         "de": "Auf Wiedersehen Herr Peters.",
-        "ar": "مع السلامة يا أستاذ بيترز."
+        "ar": "مع السلامة يا أستاذ بيترز.",
+        "start": 65.76,
+        "end": 66.84
       },
       {
         "sp": "Herr Peters",
         "de": "Hi Amelie! Du, sag mal, du hast mir doch von diesem Buch erzählt ... „Schlank & fit im Schlaf“... kannst du mir das mal leihen?",
-        "ar": "هاي أميلي! اسمعي، انتي كنتي حكيتيلي عن الكتاب ده... «Schlank & fit im Schlaf»... ممكن تسلفيني إياه؟"
+        "ar": "هاي أميلي! اسمعي، انتي كنتي حكيتيلي عن الكتاب ده... «Schlank & fit im Schlaf»... ممكن تسلفيني إياه؟",
+        "start": 75.82,
+        "end": 84.72
       }
     ]
   },
@@ -699,87 +935,121 @@
       {
         "sp": "Dr. Watzeck",
         "de": "Frau … ähh … ähh … Frau Charlotte Brudler, bitte ins Sprechzimmer. Guten Tag Frau Brudler! … Bitte, nehmen Sie Platz!",
-        "ar": "مدام... إحم... إحم... مدام شارلوت برودلر، تفضلي في غرفة الكشف. أهلاً يا مدام برودلر! ... تفضلي اقعدي!"
+        "ar": "مدام... إحم... إحم... مدام شارلوت برودلر، تفضلي في غرفة الكشف. أهلاً يا مدام برودلر! ... تفضلي اقعدي!",
+        "start": 24.68,
+        "end": 39.56
       },
       {
         "sp": "Frau Brudler",
         "de": "Danke …",
-        "ar": "شكراً..."
+        "ar": "شكراً...",
+        "start": 40.36,
+        "end": 40.74
       },
       {
         "sp": "Dr. Watzeck",
         "de": "Na, … was kann ich denn heute für Sie tun, Frau Brudler?",
-        "ar": "طيب... أعمل إيه لحضرتك النهاردة يا مدام برودلر؟"
+        "ar": "طيب... أعمل إيه لحضرتك النهاردة يا مدام برودلر؟",
+        "start": 50.62,
+        "end": 54.84
       },
       {
         "sp": "Frau Brudler",
         "de": "Es ist ein Notfall, Herr Doktor …",
-        "ar": "حالة طارئة يا دكتور..."
+        "ar": "حالة طارئة يا دكتور...",
+        "start": 55.64,
+        "end": 57.64
       },
       {
         "sp": "Dr. Watzeck",
         "de": "Ein Notfall?",
-        "ar": "طارئة؟"
+        "ar": "طارئة؟",
+        "start": 57.64,
+        "end": 59.5
       },
       {
         "sp": "Frau Brudler",
         "de": "Es ist hier … im Bauch … hier oben links …",
-        "ar": "الحكاية هنا... في البطن... هنا فوق شمال..."
+        "ar": "الحكاية هنا... في البطن... هنا فوق شمال...",
+        "start": 59.72,
+        "end": 65.34
       },
       {
         "sp": "Dr. Watzeck",
         "de": "Und WAS ist da?",
-        "ar": "وإيه اللي فيه بالظبط؟"
+        "ar": "وإيه اللي فيه بالظبط؟",
+        "start": 66.2,
+        "end": 68.14
       },
       {
         "sp": "Frau Brudler",
         "de": "Schmerzen. … Ich habe Schmerzen …",
-        "ar": "وجع. ... عندي وجع..."
+        "ar": "وجع. ... عندي وجع...",
+        "start": 68.52,
+        "end": 71.52
       },
       {
         "sp": "Dr. Watzeck",
         "de": "Starke Schmerzen?",
-        "ar": "وجع قوي؟"
+        "ar": "وجع قوي؟",
+        "start": 72.58,
+        "end": 73.14
       },
       {
         "sp": "Frau Brudler",
         "de": "Nein, … nicht sehr stark … es ist eigentlich mehr ein Druck.",
-        "ar": "لأ... مش قوي أوي... هو أكتر إحساس بضغط."
+        "ar": "لأ... مش قوي أوي... هو أكتر إحساس بضغط.",
+        "start": 73.72,
+        "end": 80.38
       },
       {
         "sp": "Dr. Watzeck",
         "de": "Und haben Sie das auch jetzt gerade?",
-        "ar": "وحضرتك حاسة بيه دلوقتي كمان؟"
+        "ar": "وحضرتك حاسة بيه دلوقتي كمان؟",
+        "start": 81.36,
+        "end": 83.86
       },
       {
         "sp": "Frau Brudler",
         "de": "Nein, … im Moment nicht. … aber es kommt immer wieder.",
-        "ar": "لأ... مش دلوقتي... بس بييجي كل شوية تاني."
+        "ar": "لأ... مش دلوقتي... بس بييجي كل شوية تاني.",
+        "start": 83.86,
+        "end": 89.14
       },
       {
         "sp": "Dr. Watzeck",
         "de": "Aha …",
-        "ar": "آها..."
+        "ar": "آها...",
+        "start": 89.86,
+        "end": 90.46
       },
       {
         "sp": "Frau Brudler",
         "de": "Ich … ich habe mal ins Internet geschaut … und da steht: es muss nicht der Magen sein, … es kann auch das Herz sein. … Vielleicht ist es sogar ein Herzinfarkt!?",
-        "ar": "أنا... أنا بصيت على النت مرة... ومكتوب: مش شرط تكون المعدة... ممكن يكون القلب كمان. ... وممكن يكون حتى جلطة في القلب!؟"
+        "ar": "أنا... أنا بصيت على النت مرة... ومكتوب: مش شرط تكون المعدة... ممكن يكون القلب كمان. ... وممكن يكون حتى جلطة في القلب!؟",
+        "start": 91.16,
+        "end": 102.88
       },
       {
         "sp": "Dr. Watzeck",
         "de": "So, aus dem Internet haben Sie das? … Na, dann kommen Sie doch mal mit ins Untersuchungszimmer. …",
-        "ar": "آها، يعني جبتيها من النت؟ ... طيب، يبقى تتفضلي معايا غرفة الفحص..."
+        "ar": "آها، يعني جبتيها من النت؟ ... طيب، يبقى تتفضلي معايا غرفة الفحص...",
+        "start": 106.1,
+        "end": 115.16
       },
       {
         "sp": "Frau Brudler",
         "de": "Hach, … hoffentlich ist es nicht das Herz! …",
-        "ar": "آه... يا رب ما يكونش القلب!"
+        "ar": "آه... يا رب ما يكونش القلب!",
+        "start": 119.1,
+        "end": 120.16
       },
       {
         "sp": "Dr. Watzeck",
         "de": "Ganz ruhig, Frau Brudler. … Wir sehen uns das jetzt einfach mal an, ja?",
-        "ar": "اطمني خالص يا مدام برودلر... إحنا هنبص عليه كده وخلاص، تمام؟"
+        "ar": "اطمني خالص يا مدام برودلر... إحنا هنبص عليه كده وخلاص، تمام؟",
+        "start": 122.88,
+        "end": 128.62
       }
     ]
   },
@@ -792,32 +1062,44 @@
       {
         "sp": "Alfons Beierl",
         "de": "Guten Tag! Ich darf mich vorstellen: Mein Name ist Alfons Beierl. Ich bin 1977 als junger Mann hierher zu Audi nach Ingolstadt gekommen.",
-        "ar": "أهلاً بيكم! اسمحولي أعرفكم بنفسي: اسمي ألفونس بايرل. أنا جيت هنا شاب سنة 1977 لأودي في إنجولشتات."
+        "ar": "أهلاً بيكم! اسمحولي أعرفكم بنفسي: اسمي ألفونس بايرل. أنا جيت هنا شاب سنة 1977 لأودي في إنجولشتات.",
+        "start": 19.7,
+        "end": 33.18
       },
       {
         "sp": "Alfons Beierl",
         "de": "Und diesen Wagen hier links, … den hab ich selbst noch mitgebaut. Das ist ein ‚Audi 80‘ aus der ersten Baureihe.",
-        "ar": "والعربية اللي على الشمال دي... أنا بنيتها بنفسي معاهم. دي «أودي 80» من أول موديل."
+        "ar": "والعربية اللي على الشمال دي... أنا بنيتها بنفسي معاهم. دي «أودي 80» من أول موديل.",
+        "start": 33.18,
+        "end": 44.06
       },
       {
         "sp": "Alfons Beierl",
         "de": "‚Audi 80‘, das sagt Ihnen vielleicht nicht mehr viel, heute. Aber den Audi ‚A4‘ hier rechts, … den kennen Sie doch sicher?",
-        "ar": "«أودي 80»، يمكن الاسم ده ما بقاش يقولكم حاجة النهاردة. بس أودي «A4» اللي على اليمين دي... أكيد تعرفوها؟"
+        "ar": "«أودي 80»، يمكن الاسم ده ما بقاش يقولكم حاجة النهاردة. بس أودي «A4» اللي على اليمين دي... أكيد تعرفوها؟",
+        "start": 44.82,
+        "end": 55.08
       },
       {
         "sp": "Alfons Beierl",
         "de": "‚A4‘, … so heißt der ‚Audi 80‘ seit 1994. Wir bauen ihn bis heute und er ist inzwischen das erfolgreichste Auto in unserer Firmengeschichte.",
-        "ar": "«A4»... ده اسم أودي 80 من سنة 1994. إحنا بنعملها لحد النهاردة، وبقت أنجح عربية في تاريخ الشركة."
+        "ar": "«A4»... ده اسم أودي 80 من سنة 1994. إحنا بنعملها لحد النهاردة، وبقت أنجح عربية في تاريخ الشركة.",
+        "start": 56.12,
+        "end": 69.44
       },
       {
         "sp": "Alfons Beierl",
         "de": "… Mit diesem ‚Audi 80‘ hat die Erfolgsgeschichte begonnen.",
-        "ar": "وبأودي 80 دي بدأت حكاية النجاح."
+        "ar": "وبأودي 80 دي بدأت حكاية النجاح.",
+        "start": 70.52,
+        "end": 74.98
       },
       {
         "sp": "Alfons Beierl",
         "de": "… Tja, und so kann ich mit Recht sagen: Ich war von Anfang an dabei.",
-        "ar": "وعشان كده أقدر أقول بكل حق: أنا كنت موجود من الأول."
+        "ar": "وعشان كده أقدر أقول بكل حق: أنا كنت موجود من الأول.",
+        "start": 76.48,
+        "end": 82.26
       }
     ]
   },
@@ -830,62 +1112,86 @@
       {
         "sp": "Oma",
         "de": "Schaut mal, der schöne Dom! Hier im Prospekt steht: Der Dom ist 157 Meter 38 hoch und war bis 1884 das höchste Gebäude der Welt. Er ist eine der größten Kathedralen im gotischen Baustil und zählt zum UNESCO-Weltkulturerbe.",
-        "ar": "بصوا، الكاتدرائية الحلوة دي! مكتوب هنا في البروشور: الكاتدرائية ارتفاعها 157.38 متر، وكانت أعلى مبنى في العالم لحد 1884. وهي من أكبر الكاتدرائيات على الطراز القوطي، ومدرجة في قائمة اليونسكو للتراث العالمي."
+        "ar": "بصوا، الكاتدرائية الحلوة دي! مكتوب هنا في البروشور: الكاتدرائية ارتفاعها 157.38 متر، وكانت أعلى مبنى في العالم لحد 1884. وهي من أكبر الكاتدرائيات على الطراز القوطي، ومدرجة في قائمة اليونسكو للتراث العالمي.",
+        "start": 15.0,
+        "end": 40.02
       },
       {
         "sp": "Mutter",
         "de": "Lasst uns reingehen! Ich möchte unbedingt das neue Fenster von Gerhard Richter sehen. Und hinterher können wir noch in das Römisch-Germanische Museum gehen. Wenn wir Glück haben...",
-        "ar": "خلونا ندخل! أنا عايزة أشوف الشباك الجديد بتاع جيرهارد ريختر. وبعدها نقدر نروح المتحف الروماني-الجرماني كمان. لو حالفنا الحظ..."
+        "ar": "خلونا ندخل! أنا عايزة أشوف الشباك الجديد بتاع جيرهارد ريختر. وبعدها نقدر نروح المتحف الروماني-الجرماني كمان. لو حالفنا الحظ...",
+        "start": 40.52,
+        "end": 52.38
       },
       {
         "sp": "Tochter",
         "de": "…ist das Museum heute geschlossen! Oh Mann, wirklich. Mama! Oma! Muss ich da mit? Ich finde Kirchen und Museen stinklangweilig. Können wir nicht was anderes machen? Ich dachte, wir gehen shoppen!",
-        "ar": "...يبقى المتحف مقفول النهاردة! يا نهار. ماما! تيتا! لازم أروح معاكم؟ أنا شايفة الكنايس والمتاحف حاجة مملة أوي. ما ينفعش نعمل حاجة تانية؟ أنا كنت فاكرة إحنا رايحين نتسوق!"
+        "ar": "...يبقى المتحف مقفول النهاردة! يا نهار. ماما! تيتا! لازم أروح معاكم؟ أنا شايفة الكنايس والمتاحف حاجة مملة أوي. ما ينفعش نعمل حاجة تانية؟ أنا كنت فاكرة إحنا رايحين نتسوق!",
+        "start": 52.66,
+        "end": 67.18
       },
       {
         "sp": "Oma",
         "de": "Später, mein Schatz. Ich habe extra eine Dom-Führung für uns gebucht.",
-        "ar": "بعدين يا حبيبتي. أنا حجزت لنا جولة في الكاتدرائية مخصوص."
+        "ar": "بعدين يا حبيبتي. أنا حجزت لنا جولة في الكاتدرائية مخصوص.",
+        "start": 68.42,
+        "end": 72.7
       },
       {
         "sp": "Tochter",
         "de": "Oh nein. Auch das noch! Das glaube ich nicht. Ich habe keine Lust auf eine Führung.",
-        "ar": "لأ بقى. دي كمان! مش مصدقة. أنا مش ناقصة جولة."
+        "ar": "لأ بقى. دي كمان! مش مصدقة. أنا مش ناقصة جولة.",
+        "start": 73.26,
+        "end": 80.46
       },
       {
         "sp": "Mutter",
         "de": "Charlotte! Ich kann nicht glauben, dass du lieber junge Männer fotografierst statt berühmte Bauwerke.",
-        "ar": "شارلوت! مش مصدقة إنك بتفضلي تصوري الشباب بدل المباني المشهورة."
+        "ar": "شارلوت! مش مصدقة إنك بتفضلي تصوري الشباب بدل المباني المشهورة.",
+        "start": 83.9,
+        "end": 88.86
       },
       {
         "sp": "Tochter",
         "de": "Na und? Der Typ ist süß.",
-        "ar": "وماله؟ الواد ده لطيف."
+        "ar": "وماله؟ الواد ده لطيف.",
+        "start": 89.4,
+        "end": 91.86
       },
       {
         "sp": "Mutter",
         "de": "Da! Jetzt kommt er auf uns zu. Wahrscheinlich beschwert er sich, weil du ihn einfach fotografierst.",
-        "ar": "بصي! هو جاي علينا دلوقتي. غالباً جاي يشتكي لأنك صورته من غير ما تسأليه."
+        "ar": "بصي! هو جاي علينا دلوقتي. غالباً جاي يشتكي لأنك صورته من غير ما تسأليه.",
+        "start": 92.4,
+        "end": 98.48
       },
       {
         "sp": "Reiseführer",
         "de": "Entschuldigen Sie bitte? Haben Sie die Führung im Internet gebucht?",
-        "ar": "لو سمحتم؟ حضرتكم حجزتوا الجولة على النت؟"
+        "ar": "لو سمحتم؟ حضرتكم حجزتوا الجولة على النت؟",
+        "start": 99.12,
+        "end": 102.44
       },
       {
         "sp": "Oma",
         "de": "Ja, ich. Aber meine Enkelin will nicht...",
-        "ar": "أيوه، أنا. بس حفيدتي مش عايزة..."
+        "ar": "أيوه، أنا. بس حفيدتي مش عايزة...",
+        "start": 103.08,
+        "end": 106.44
       },
       {
         "sp": "Tochter",
         "de": "Doch! Natürlich will ich. Ich habe sogar große Lust auf eine Führung! Ich hab mich schon informiert: Das ist eine der größten Kathedralen im UNESCO-Baustil und 1884 Meter hoch...",
-        "ar": "لأ بالعكس! طبعاً عايزة. أنا نفسي في جولة أصلاً! أنا سألت وعرفت: دي من أكبر الكاتدرائيات على الطراز بتاع اليونسكو وارتفاعها 1884 متر..."
+        "ar": "لأ بالعكس! طبعاً عايزة. أنا نفسي في جولة أصلاً! أنا سألت وعرفت: دي من أكبر الكاتدرائيات على الطراز بتاع اليونسكو وارتفاعها 1884 متر...",
+        "start": 106.92,
+        "end": 120.76
       },
       {
         "sp": "Reiseführer",
         "de": "(lacht) Naja, nicht ganz...",
-        "ar": "(بيضحك) طيب، مش بالظبط كده..."
+        "ar": "(بيضحك) طيب، مش بالظبط كده...",
+        "start": 122.56,
+        "end": 123.0
       }
     ]
   },
@@ -898,57 +1204,79 @@
       {
         "sp": "Tim Rastmann",
         "de": "Hallo Anja, … Hier ist Tim …",
-        "ar": "أهلاً أنيا... أنا تيم..."
+        "ar": "أهلاً أنيا... أنا تيم...",
+        "start": 22.82,
+        "end": 25.36
       },
       {
         "sp": "Tim Rastmann",
         "de": "Welcher Tim? … Na, Tim Rastmann …",
-        "ar": "أنهي تيم؟ ... تيم راستمان طبعاً..."
+        "ar": "أنهي تيم؟ ... تيم راستمان طبعاً...",
+        "start": 28.84,
+        "end": 31.7
       },
       {
         "sp": "Tim Rastmann",
         "de": "Genau! … Na, wie geht’s denn so? …",
-        "ar": "بالظبط! ... إيه أخبارك؟"
+        "ar": "بالظبط! ... إيه أخبارك؟",
+        "start": 35.3,
+        "end": 37.9
       },
       {
         "sp": "Tim Rastmann",
         "de": "Ja, mir auch. … Du, ich hab mal ‘ne Frage: Möchtest du vielleicht mitkommen in die Schweiz? …",
-        "ar": "أيوه، وأنا كمان. ... اسمعي، عندي سؤال: تحبي تيجي معايا سويسرا؟"
+        "ar": "أيوه، وأنا كمان. ... اسمعي، عندي سؤال: تحبي تيجي معايا سويسرا؟",
+        "start": 40.52,
+        "end": 45.84
       },
       {
         "sp": "Tim Rastmann",
         "de": "Ja zum Openair, mal wieder richtig abfeiern! … Was hältst du davon? … Hast du Lust?",
-        "ar": "أيوه على الأوبن إير، نعمل حفلة صح كده تاني! ... رأيك إيه؟ ... نفسك تيجي؟"
+        "ar": "أيوه على الأوبن إير، نعمل حفلة صح كده تاني! ... رأيك إيه؟ ... نفسك تيجي؟",
+        "start": 49.1,
+        "end": 55.0
       },
       {
         "sp": "Tim Rastmann",
         "de": "Eintrittskarte? … Brauchst du keine … Ich hab hier nämlich gleich zwei …",
-        "ar": "تذكرة؟ ... مش محتاجة تذكرة... أنا معايا اتنين أصلاً..."
+        "ar": "تذكرة؟ ... مش محتاجة تذكرة... أنا معايا اتنين أصلاً...",
+        "start": 59.92,
+        "end": 64.16
       },
       {
         "sp": "Tim Rastmann",
         "de": "Sylvie? … Nee, nee, Sylvie kommt nicht mit. … Sylvie und ich, ähm … weißt du, da läuft nichts mehr …",
-        "ar": "سيلفي؟ ... لأ لأ، سيلفي مش جاية معانا. ... أنا وسيلفي، أمم... تعرفي، خلاص مفيش حاجة بينا..."
+        "ar": "سيلفي؟ ... لأ لأ، سيلفي مش جاية معانا. ... أنا وسيلفي، أمم... تعرفي، خلاص مفيش حاجة بينا...",
+        "start": 67.98,
+        "end": 76.92
       },
       {
         "sp": "Tim Rastmann",
         "de": "H-hm! … Schon seit ein paar Wochen … Also, was ist? … Hast du an dem Wochenende Zeit?",
-        "ar": "أمم! ... من كام أسبوع كده... يبقى إيه؟ ... عندك وقت الويك إند ده؟"
+        "ar": "أمم! ... من كام أسبوع كده... يبقى إيه؟ ... عندك وقت الويك إند ده؟",
+        "start": 79.9,
+        "end": 86.32
       },
       {
         "sp": "Tim Rastmann",
         "de": "Das ist vom 8. bis zum 10. Juli …",
-        "ar": "ده من 8 لـ 10 يوليو..."
+        "ar": "ده من 8 لـ 10 يوليو...",
+        "start": 89.1,
+        "end": 92.46
       },
       {
         "sp": "Tim Rastmann",
         "de": "Oh, ja! … Das ist eine gute Idee! … Du schläfst hier … dann können wir am Morgen ganz früh losfahren …",
-        "ar": "آه، أيوه! ... دي فكرة حلوة! ... تنامي هنا... وبعدين نقدر نطلع بدري أوي الصبح..."
+        "ar": "آه، أيوه! ... دي فكرة حلوة! ... تنامي هنا... وبعدين نقدر نطلع بدري أوي الصبح...",
+        "start": 97.94,
+        "end": 104.62
       },
       {
         "sp": "Tim Rastmann",
         "de": "Okay, das machen wir! … Ja, super! … Bis dann!",
-        "ar": "تمام، نعمل كده! ... أيوه، جامد! ... سلام!"
+        "ar": "تمام، نعمل كده! ... أيوه، جامد! ... سلام!",
+        "start": 107.56,
+        "end": 111.8
       },
       {
         "sp": "Tim Rastmann",
@@ -966,57 +1294,79 @@
       {
         "sp": "Ludmilla Stojkovic",
         "de": "Hallo? … Britta? … Hier ist Ludmilla.",
-        "ar": "ألو؟ ... بريتا؟ ... أنا لودميلا."
+        "ar": "ألو؟ ... بريتا؟ ... أنا لودميلا.",
+        "start": 11.74,
+        "end": 15.42
       },
       {
         "sp": "Ludmilla Stojkovic",
         "de": "Ah, Du hast gerade keine Zeit? … Du, ich hab‘ nur eine ganz kurze Frage: … Anfang September fahre ich für ein paar Tage nach Linz …",
-        "ar": "آه، مش فاضية دلوقتي؟ ... اسمعي، عندي سؤال قصير خالص: ... بداية سبتمبر أنا رايحة كام يوم لينتس..."
+        "ar": "آه، مش فاضية دلوقتي؟ ... اسمعي، عندي سؤال قصير خالص: ... بداية سبتمبر أنا رايحة كام يوم لينتس...",
+        "start": 19.7,
+        "end": 29.92
       },
       {
         "sp": "Ludmilla Stojkovic",
         "de": "Ja, genau, … ja, da möchte ich auf jeden Fall wieder hin. … Du hast doch mal gesagt, das würde dich auch interessieren …",
-        "ar": "أيوه بالظبط... أنا عايزة أروح تاني هناك أكيد. ... انتي كنتي قلتلي مرة إن ده يهمك كمان..."
+        "ar": "أيوه بالظبط... أنا عايزة أروح تاني هناك أكيد. ... انتي كنتي قلتلي مرة إن ده يهمك كمان...",
+        "start": 32.64,
+        "end": 41.7
       },
       {
         "sp": "Ludmilla Stojkovic",
         "de": "Ja?! … Du, dann, lass uns doch zusammen fahren …",
-        "ar": "بجد؟! ... طيب يلا نروح مع بعض..."
+        "ar": "بجد؟! ... طيب يلا نروح مع بعض...",
+        "start": 44.3,
+        "end": 47.86
       },
       {
         "sp": "Ludmilla Stojkovic",
         "de": "Nein, das ist gar nicht so teuer. … Wohnen können wir bei meiner Freundin Laura.",
-        "ar": "لأ، ده مش غالي أوي كده. ... ونقدر نقعد عند صاحبتي لورا."
+        "ar": "لأ، ده مش غالي أوي كده. ... ونقدر نقعد عند صاحبتي لورا.",
+        "start": 50.7,
+        "end": 55.68
       },
       {
         "sp": "Ludmilla Stojkovic",
         "de": "Die Eintrittspreise? … Auch kein Problem: … Als Studentin bekommst du Ermäßigung. …",
-        "ar": "أسعار التذاكر؟ ... دي كمان مش مشكلة: ... انتي طالبة، فهتاخدي تخفيض..."
+        "ar": "أسعار التذاكر؟ ... دي كمان مش مشكلة: ... انتي طالبة، فهتاخدي تخفيض...",
+        "start": 59.16,
+        "end": 65.86
       },
       {
         "sp": "Ludmilla Stojkovic",
         "de": "Ich glaube, für die Tageskarte zahlst Du nur 33 statt 45 Euro. …",
-        "ar": "أنا أظن تذكرة اليوم هتدفعي فيها 33 يورو بدل 45..."
+        "ar": "أنا أظن تذكرة اليوم هتدفعي فيها 33 يورو بدل 45...",
+        "start": 69.1,
+        "end": 75.12
       },
       {
         "sp": "Ludmilla Stojkovic",
         "de": "Wann genau? … Tja, wie wäre es denn mit dem 1. bis 4. September? …",
-        "ar": "امتى بالظبط؟ ... إيه رأيك من 1 لـ 4 سبتمبر؟"
+        "ar": "امتى بالظبط؟ ... إيه رأيك من 1 لـ 4 سبتمبر؟",
+        "start": 78.62,
+        "end": 85.6
       },
       {
         "sp": "Ludmilla Stojkovic",
         "de": "Vom 2. bis zum 5.? … Ja okay, das passt auch …",
-        "ar": "من 2 لـ 5؟ ... طيب تمام، ده ينفع كمان..."
+        "ar": "من 2 لـ 5؟ ... طيب تمام، ده ينفع كمان...",
+        "start": 90.1,
+        "end": 95.96
       },
       {
         "sp": "Ludmilla Stojkovic",
         "de": "Gut, dann telefonieren wir heute Abend nochmal …",
-        "ar": "طيب، نتكلم تاني بالليل..."
+        "ar": "طيب، نتكلم تاني بالليل...",
+        "start": 98.58,
+        "end": 101.72
       },
       {
         "sp": "Ludmilla Stojkovic",
         "de": "Gut, dann … tschüs! …",
-        "ar": "طيب، يبقى... سلام!"
+        "ar": "طيب، يبقى... سلام!",
+        "start": 104.08,
+        "end": 105.36
       }
     ]
   },
@@ -1029,17 +1379,23 @@
       {
         "sp": "Otto",
         "de": "Die sind lustig! … Das kann doch keiner lesen! … WAS steht da? … Hase? … Nase? … Aach, Käse soll das heißen! …",
-        "ar": "دول مضحكين! ... مفيش حد يقدر يقرا ده! ... مكتوب إيه؟ ... أرنب؟ ... مناخير؟ ... آه، المقصود جبنة! ..."
+        "ar": "دول مضحكين! ... مفيش حد يقدر يقرا ده! ... مكتوب إيه؟ ... أرنب؟ ... مناخير؟ ... آه، المقصود جبنة! ...",
+        "start": 25.04,
+        "end": 41.2
       },
       {
         "sp": "Otto",
         "de": "Einen Käse will er, … einen, was … einen wilden Käse? … Quatsch! … mild steht da … Einen milden Käse! … Tzz, diese Schrift! …",
-        "ar": "عايز جبنة... جبنة إيه... جبنة شرسة؟ ... كلام فاضي! ... مكتوب «خفيف»... جبنة خفيفة! ... بجد، الخط ده! ..."
+        "ar": "عايز جبنة... جبنة إيه... جبنة شرسة؟ ... كلام فاضي! ... مكتوب «خفيف»... جبنة خفيفة! ... بجد، الخط ده! ...",
+        "start": 41.4,
+        "end": 58.06
       },
       {
         "sp": "Supermarkt-Lautsprecherstimme",
         "de": "Sie suchen ein stilles Mineralwasser? … Probieren Sie doch mal „Pur-A-Quell“. … Heute im Sonderangebot: Nehmen Sie drei Flaschen mit und bezahlen Sie nur für zwei! … „Pur-A-Quell“ … direkt aus der Natur!",
-        "ar": "لو حضرتك بتدور على مياه معدنية من غير كربونات؟ ... حضرتك تجرب «بور-أ-كويل». ... النهاردة في عرض خاص: تلات إزاز وتدفع اتنين بس! ... «بور-أ-كويل»... طبيعية على طول!"
+        "ar": "لو حضرتك بتدور على مياه معدنية من غير كربونات؟ ... حضرتك تجرب «بور-أ-كويل». ... النهاردة في عرض خاص: تلات إزاز وتدفع اتنين بس! ... «بور-أ-كويل»... طبيعية على طول!",
+        "start": 61.68,
+        "end": 74.32
       }
     ]
   },
@@ -1052,37 +1408,51 @@
       {
         "sp": "Käseverkäufer",
         "de": "Guten Tag! … Was darf‘s sein?",
-        "ar": "أهلاً! ... حضرتك تحتاج إيه؟"
+        "ar": "أهلاً! ... حضرتك تحتاج إيه؟",
+        "start": 8.24,
+        "end": 10.52
       },
       {
         "sp": "Otto",
         "de": "Öhm … ich hätte gern … einen milden Käse.",
-        "ar": "أمم... أنا عايز... جبنة خفيفة."
+        "ar": "أمم... أنا عايز... جبنة خفيفة.",
+        "start": 11.6,
+        "end": 14.08
       },
       {
         "sp": "Käseverkäufer",
         "de": "Einen milden Käse? … Tja, da gibt es viele. … Möchten Sie lieber einen weichen Käse oder einen harten?",
-        "ar": "جبنة خفيفة؟ ... في منها كتير. ... حضرتك تحب جبنة طرية ولا ناشفة؟"
+        "ar": "جبنة خفيفة؟ ... في منها كتير. ... حضرتك تحب جبنة طرية ولا ناشفة؟",
+        "start": 15.56,
+        "end": 22.82
       },
       {
         "sp": "Otto",
         "de": "Das ist eine gute Frage! … Ich weiß leider auch nicht, was er mag … Warten Sie mal, ich frage meinen Mitbewohner schnell … Hach! Jetzt habe ich mein Handy vergessen! …",
-        "ar": "ده سؤال حلو! ... أنا للأسف مش عارف هو بيحب إيه... لحظة من فضلك، أسأل اللي ساكن معايا... آه! نسيت موبايلي!"
+        "ar": "ده سؤال حلو! ... أنا للأسف مش عارف هو بيحب إيه... لحظة من فضلك، أسأل اللي ساكن معايا... آه! نسيت موبايلي!",
+        "start": 23.38,
+        "end": 36.96
       },
       {
         "sp": "Otto",
         "de": "Na gut, ich glaube, ich nehme einen weichen und einen harten Käse … Geben Sie mir doch bitte je 200 Gramm von dem da und von dem da.",
-        "ar": "طيب، أظن هاخد واحدة طرية وواحدة ناشفة... ممكن حضرتك تديني 200 جرام من ده و200 من ده."
+        "ar": "طيب، أظن هاخد واحدة طرية وواحدة ناشفة... ممكن حضرتك تديني 200 جرام من ده و200 من ده.",
+        "start": 38.22,
+        "end": 47.84
       },
       {
         "sp": "Käseverkäufer",
         "de": "Das ist eine sehr gute Wahl! … Die sind beide superlecker!",
-        "ar": "اختيار جميل أوي! ... الاتنين طعمهم تحفة!"
+        "ar": "اختيار جميل أوي! ... الاتنين طعمهم تحفة!",
+        "start": 48.5,
+        "end": 51.74
       },
       {
         "sp": "Otto",
         "de": "Aha …",
-        "ar": "آها..."
+        "ar": "آها...",
+        "start": 53.32,
+        "end": 53.6
       }
     ]
   },
@@ -1095,22 +1465,30 @@
       {
         "sp": "Otto",
         "de": "Drei Liter normale Milch … Hmm … Ähh, hallo? … Entschuldigung!?",
-        "ar": "تلات لتر لبن عادي... أمم... إحم، حد هنا؟ ... لو سمحت!"
+        "ar": "تلات لتر لبن عادي... أمم... إحم، حد هنا؟ ... لو سمحت!",
+        "start": 6.98,
+        "end": 14.14
       },
       {
         "sp": "Otto",
         "de": "Haben Sie denn keine normale Milch?",
-        "ar": "ما عندكمش لبن عادي؟"
+        "ar": "ما عندكمش لبن عادي؟",
+        "start": 15.42,
+        "end": 17.6
       },
       {
         "sp": "Mitarbeiterin",
         "de": "Normale Milch? … Was meinen Sie mit ‚normal‘? … Meinen Sie Vollmilch mit 3,5% Fett? … Oder fettarme Milch mit 1,5% Fett? … Oder Magermilch mit 0,5% Fett?",
-        "ar": "لبن عادي؟ ... يعني إيه «عادي»؟ ... حضرتك تقصد اللبن الكامل اللي فيه 3.5% دسم؟ ... ولا اللبن القليل الدسم 1.5%؟ ... ولا اللبن منزوع الدسم 0.5%؟"
+        "ar": "لبن عادي؟ ... يعني إيه «عادي»؟ ... حضرتك تقصد اللبن الكامل اللي فيه 3.5% دسم؟ ... ولا اللبن القليل الدسم 1.5%؟ ... ولا اللبن منزوع الدسم 0.5%؟",
+        "start": 18.96,
+        "end": 33.72
       },
       {
         "sp": "Otto",
         "de": "Keine Ahnung! … Ähmm … Wissen Sie was? … Ich nehme einfach zwei von jeder …",
-        "ar": "معرفش! ... أمم... تعرف إيه؟ ... خلاص هاخد اتنين من كل نوع..."
+        "ar": "معرفش! ... أمم... تعرف إيه؟ ... خلاص هاخد اتنين من كل نوع...",
+        "start": 34.12,
+        "end": 40.12
       }
     ]
   },
@@ -1123,17 +1501,23 @@
       {
         "sp": "Wurstfachverkäuferin",
         "de": "Hallo! … Was darf es sein?",
-        "ar": "أهلاً! ... حضرتك عايز إيه؟"
+        "ar": "أهلاً! ... حضرتك عايز إيه؟",
+        "start": 3.32,
+        "end": 5.82
       },
       {
         "sp": "Otto",
         "de": "Ich hätte gern einen mageren Schinken.",
-        "ar": "أنا عايز هام مش فيه دهن كتير."
+        "ar": "أنا عايز هام مش فيه دهن كتير.",
+        "start": 6.38,
+        "end": 8.42
       },
       {
         "sp": "Wurstfachverkäuferin",
         "de": "Gern. … Soll‘s ein roher Schinken sein … oder ein gekochter Schinken? …",
-        "ar": "حاضر. ... عايزه نيّ ولا مطبوخ؟ ..."
+        "ar": "حاضر. ... عايزه نيّ ولا مطبوخ؟ ...",
+        "start": 8.88,
+        "end": 14.04
       },
       {
         "sp": "Otto",
@@ -1143,12 +1527,16 @@
       {
         "sp": "Wurstfachverkäuferin",
         "de": "Hier, sehen Sie mal: Die sind heute beide im Angebot.",
-        "ar": "اتفضل شوف: الاتنين النهاردة في العرض."
+        "ar": "اتفضل شوف: الاتنين النهاردة في العرض.",
+        "start": 15.1,
+        "end": 19.96
       },
       {
         "sp": "Otto",
         "de": "Tja, … dann geben Sie mir doch einfach von beiden je 250 Gramm. … Äh, … und 200 Gramm Knoblauchsalami!",
-        "ar": "طيب... يبقى حضرتك تديني من الاتنين 250 جرام من كل واحد. ... آه، و200 جرام سلامي بالثوم!"
+        "ar": "طيب... يبقى حضرتك تديني من الاتنين 250 جرام من كل واحد. ... آه، و200 جرام سلامي بالثوم!",
+        "start": 21.5,
+        "end": 28.3
       }
     ]
   },
@@ -1161,72 +1549,100 @@
       {
         "sp": "Jochen",
         "de": "WAS?! … 87 Euro und 30 Cent? …",
-        "ar": "إيه؟! ... 87 يورو و30 سنت؟"
+        "ar": "إيه؟! ... 87 يورو و30 سنت؟",
+        "start": 4.68,
+        "end": 9.26
       },
       {
         "sp": "Otto",
         "de": "Ja, … ich bekomme 29 Euro und 10 Cent von jedem von euch.",
-        "ar": "أيوه... وهاخد من كل واحد فيكم 29 يورو و10 سنت."
+        "ar": "أيوه... وهاخد من كل واحد فيكم 29 يورو و10 سنت.",
+        "start": 9.8,
+        "end": 14.54
       },
       {
         "sp": "Bruno",
         "de": "Bist du verrückt!? …",
-        "ar": "انت اتجننت؟!"
+        "ar": "انت اتجننت؟!",
+        "start": 14.98,
+        "end": 16.08
       },
       {
         "sp": "Jochen",
         "de": "Warum hast Du denn so viel eingekauft, Otto?",
-        "ar": "ليه اشتريت كل ده يا أوتو؟"
+        "ar": "ليه اشتريت كل ده يا أوتو؟",
+        "start": 16.74,
+        "end": 19.26
       },
       {
         "sp": "Otto",
         "de": "Ihr habt ja keine genauen Angaben gemacht.",
-        "ar": "إنتوا ما كتبتوش حاجة مظبوطة."
+        "ar": "إنتوا ما كتبتوش حاجة مظبوطة.",
+        "start": 19.98,
+        "end": 22.2
       },
       {
         "sp": "Bruno",
         "de": "Keine genauen Angaben? … Quatsch!",
-        "ar": "مش مظبوطة؟ ... كلام فاضي!"
+        "ar": "مش مظبوطة؟ ... كلام فاضي!",
+        "start": 22.6,
+        "end": 26.4
       },
       {
         "sp": "Otto",
         "de": "Hier, seht euch mal eure Einkaufsliste an! … Was ist eine ‚normale Milch‘, hä? … Es gibt Vollmilch, es gibt fettarme Milch, es gibt Magermilch … Aber es gibt keine normale Milch! …",
-        "ar": "بصوا على ليستة المشتريات بتاعتكم! ... يعني إيه «لبن عادي»؟ ... فيه لبن كامل، وفيه قليل الدسم، وفيه منزوع الدسم... بس مفيش حاجة اسمها لبن عادي! ..."
+        "ar": "بصوا على ليستة المشتريات بتاعتكم! ... يعني إيه «لبن عادي»؟ ... فيه لبن كامل، وفيه قليل الدسم، وفيه منزوع الدسم... بس مفيش حاجة اسمها لبن عادي! ...",
+        "start": 27.1,
+        "end": 38.56
       },
       {
         "sp": "Bruno",
         "de": "Doch! … Für mich ist Vollmilch normal.",
-        "ar": "لأ فيه! ... بالنسبة لي اللبن الكامل هو العادي."
+        "ar": "لأ فيه! ... بالنسبة لي اللبن الكامل هو العادي.",
+        "start": 39.0,
+        "end": 41.74
       },
       {
         "sp": "Otto",
         "de": "Ach Ja!? … Und woher soll ICH das wissen, lieber Bruno? … Ich wohne seit gestern Abend hier … Seit genau … Moment!… seit genau 18 Stunden.",
-        "ar": "آها بجد؟! ... وأنا أعرف منين يا برونو العزيز؟ ... أنا ساكن هنا من امبارح بالليل... من بالظبط... لحظة!... من 18 ساعة بالظبط."
+        "ar": "آها بجد؟! ... وأنا أعرف منين يا برونو العزيز؟ ... أنا ساكن هنا من امبارح بالليل... من بالظبط... لحظة!... من 18 ساعة بالظبط.",
+        "start": 42.5,
+        "end": 53.7
       },
       {
         "sp": "Jochen",
         "de": "Das stimmt, Otto. … Aber warum hast Du uns denn nicht angerufen und gefragt?",
-        "ar": "ده صحيح يا أوتو... بس ليه ما كلمتناش تسألنا؟"
+        "ar": "ده صحيح يا أوتو... بس ليه ما كلمتناش تسألنا؟",
+        "start": 53.7,
+        "end": 59.56
       },
       {
         "sp": "Otto",
         "de": "Tut mir ja SO leid, Jochen! … Ich hab mein Handy vergessen!",
-        "ar": "أنا آسف أوي يا يوخن! ... نسيت موبايلي!"
+        "ar": "أنا آسف أوي يا يوخن! ... نسيت موبايلي!",
+        "start": 60.26,
+        "end": 63.98
       },
       {
         "sp": "Bruno",
         "de": "Ach komm! … Otto! … Kann man mit dir kein kleines Späßchen machen?",
-        "ar": "بلاش كده! ... يا أوتو! ... ما ينفعش نهزر معاك شوية؟"
+        "ar": "بلاش كده! ... يا أوتو! ... ما ينفعش نهزر معاك شوية؟",
+        "start": 67.34,
+        "end": 72.72
       },
       {
         "sp": "Jochen",
         "de": "Otto! … Willst du etwa kein Frühstück?",
-        "ar": "يا أوتو! ... انت مش عايز تفطر ولا إيه؟"
+        "ar": "يا أوتو! ... انت مش عايز تفطر ولا إيه؟",
+        "start": 73.68,
+        "end": 76.34
       },
       {
         "sp": "Bruno",
         "de": "Leider hat er keine guten Nerven …",
-        "ar": "للأسف أعصابه ضعيفة..."
+        "ar": "للأسف أعصابه ضعيفة...",
+        "start": 77.24,
+        "end": 79.5
       }
     ]
   },
@@ -1239,57 +1655,79 @@
       {
         "sp": "Radioreporter",
         "de": "Heute sind wir bei Familie Schneider zu Besuch. Die Familie bereitet alles für ein Foto vor. Eine Zeitschrift will über ihre Essgewohnheiten berichten. Was isst eine deutsche Familie innerhalb einer Woche? Familie Schneider ist eine deutsche Durchschnittsfamilie. Vater, Mutter, eine 10jährige Tochter, ein vierzehnjähriger Sohn. Gemeinsam stellen sie ihre Wocheneinkäufe auf den Tisch.",
-        "ar": "النهاردة إحنا عند عيلة شنايدر في زيارة. العيلة بتحضر كل حاجة لصورة. فيه مجلة عايزة تعمل تقرير عن عاداتهم في الأكل. أسرة ألمانية بتاكل إيه في الأسبوع؟ عيلة شنايدر عيلة ألمانية عادية. أب وأم وبنت عندها 10 سنين وابن عنده 14 سنة. مع بعض بيحطوا مشتريات الأسبوع على الطرابيزة."
+        "ar": "النهاردة إحنا عند عيلة شنايدر في زيارة. العيلة بتحضر كل حاجة لصورة. فيه مجلة عايزة تعمل تقرير عن عاداتهم في الأكل. أسرة ألمانية بتاكل إيه في الأسبوع؟ عيلة شنايدر عيلة ألمانية عادية. أب وأم وبنت عندها 10 سنين وابن عنده 14 سنة. مع بعض بيحطوا مشتريات الأسبوع على الطرابيزة.",
+        "start": 9.34,
+        "end": 35.4
       },
       {
         "sp": "Sohn",
         "de": "Wo soll das Gemüse hin?",
-        "ar": "الخضار أحطه فين؟"
+        "ar": "الخضار أحطه فين؟",
+        "start": 38.94,
+        "end": 40.94
       },
       {
         "sp": "Mutter",
         "de": "Leg es auf die rechte Seite. Da ist noch Platz.",
-        "ar": "حطه على الناحية اليمين. لسه فيه مكان."
+        "ar": "حطه على الناحية اليمين. لسه فيه مكان.",
+        "start": 41.52,
+        "end": 44.18
       },
       {
         "sp": "Tochter",
         "de": "Ich stell den Saft auf den Tisch.",
-        "ar": "أنا هحط العصير على الطرابيزة."
+        "ar": "أنا هحط العصير على الطرابيزة.",
+        "start": 46.1,
+        "end": 48.3
       },
       {
         "sp": "Vater",
         "de": "Okay. Am besten zwischen das Bier und die Pizza.",
-        "ar": "تمام. أحسن حاجة بين البيرة والبيتزا."
+        "ar": "تمام. أحسن حاجة بين البيرة والبيتزا.",
+        "start": 49.42,
+        "end": 53.06
       },
       {
         "sp": "Mutter",
         "de": "Prima. So sieht es gut aus.",
-        "ar": "جامد. كده شكله حلو."
+        "ar": "جامد. كده شكله حلو.",
+        "start": 55.76,
+        "end": 58.42
       },
       {
         "sp": "Vater",
         "de": "Fertig?",
-        "ar": "خلصتوا؟"
+        "ar": "خلصتوا؟",
+        "start": 59.06,
+        "end": 59.58
       },
       {
         "sp": "Sohn & Tochter",
         "de": "Ja!",
-        "ar": "أيوه!"
+        "ar": "أيوه!",
+        "start": 60.64,
+        "end": 60.98
       },
       {
         "sp": "Mutter",
         "de": "Kommt zu mir. Wir stellen uns hinter den Tisch.",
-        "ar": "تعالوا عندي. نقف ورا الطرابيزة."
+        "ar": "تعالوا عندي. نقف ورا الطرابيزة.",
+        "start": 61.7,
+        "end": 64.7
       },
       {
         "sp": "Sohn",
         "de": "Wir sind die Familie Schneider und DAS essen wir alles in einer Woche",
-        "ar": "إحنا عيلة شنايدر، وده كل اللي بناكلوا في أسبوع."
+        "ar": "إحنا عيلة شنايدر، وده كل اللي بناكلوا في أسبوع.",
+        "start": 67.62,
+        "end": 73.96
       },
       {
         "sp": "Radioreporter",
         "de": "Auf dem Tisch sieht man nun 10 Liter Saft...",
-        "ar": "على الطرابيزة دلوقتي فيه 10 لتر عصير..."
+        "ar": "على الطرابيزة دلوقتي فيه 10 لتر عصير...",
+        "start": 75.34,
+        "end": 78.18
       }
     ]
   },
@@ -1302,12 +1740,16 @@
       {
         "sp": "Mutter",
         "de": "Ich koche gern. Unter der Woche gibt es oft Gemüse, Nudeln oder Suppe. Und wenn es schnell gehen muss, auch mal Pizza.",
-        "ar": "أنا بحب أطبخ. في أيام الأسبوع بنعمل خضار أو مكرونة أو شوربة كتير. ولو محتاجين حاجة سريعة، ساعات بيتزا."
+        "ar": "أنا بحب أطبخ. في أيام الأسبوع بنعمل خضار أو مكرونة أو شوربة كتير. ولو محتاجين حاجة سريعة، ساعات بيتزا.",
+        "start": 3.98,
+        "end": 13.96
       },
       {
         "sp": "Mutter",
         "de": "Im Sommer, wenn es warm ist, essen wir meist Salat. Am Wochenende brate ich oft Fleisch und Fisch. Vor allem wenn Gäste kommen. Dann probiere ich oft neue Rezepte aus.",
-        "ar": "في الصيف، لما يكون الجو حر، بناكل سلطة أكتر حاجة. في الويك إند بشوي لحمة وسمك كتير. خصوصاً لما ييجي ضيوف. وقتها بجرب وصفات جديدة كتير."
+        "ar": "في الصيف، لما يكون الجو حر، بناكل سلطة أكتر حاجة. في الويك إند بشوي لحمة وسمك كتير. خصوصاً لما ييجي ضيوف. وقتها بجرب وصفات جديدة كتير.",
+        "start": 14.88,
+        "end": 27.72
       }
     ]
   },
@@ -1320,12 +1762,16 @@
       {
         "sp": "Vater",
         "de": "Ich bin fürs Frühstück zuständig. Unter der Woche frühstücken wir Müsli. Am Wochenende hole ich Brötchen, mache Spiegeleier und decke den Tisch.",
-        "ar": "أنا مسؤول عن الفطار. في أيام الأسبوع بنفطر ميزلي. في الويك إند بجيب عيش وبعمل بيض مقلي وبجهز الطرابيزة."
+        "ar": "أنا مسؤول عن الفطار. في أيام الأسبوع بنفطر ميزلي. في الويك إند بجيب عيش وبعمل بيض مقلي وبجهز الطرابيزة.",
+        "start": 1.34,
+        "end": 13.1
       },
       {
         "sp": "Vater",
         "de": "Außerdem backe ich den Kuchen, wenn jemand Geburtstag hat. Ich liebe es, wenn wir alle zusammen sitzen. Dann reden und essen wir oft zwei Stunden lang. Ab und zu gehen meine Frau und ich auch ins Restaurant.",
-        "ar": "وكمان بعمل الكيكة لما يكون فيه عيد ميلاد. أنا بحب لما نقعد كلنا مع بعض. وقتها بنتكلم ونأكل ساعتين كاملين. وساعات أنا ومراتي بنروح مطعم كمان."
+        "ar": "وكمان بعمل الكيكة لما يكون فيه عيد ميلاد. أنا بحب لما نقعد كلنا مع بعض. وقتها بنتكلم ونأكل ساعتين كاملين. وساعات أنا ومراتي بنروح مطعم كمان.",
+        "start": 14.08,
+        "end": 29.32
       }
     ]
   },
@@ -1338,12 +1784,16 @@
       {
         "sp": "Sohn",
         "de": "Mama kocht viel zu oft Gemüse. Aber wenn ich Geburtstag habe, dann darf ich mir ein Essen aussuchen.",
-        "ar": "ماما بتطبخ خضار كتير أوي. بس لما يكون عيد ميلادي، أنا اللي أختار الأكل."
+        "ar": "ماما بتطبخ خضار كتير أوي. بس لما يكون عيد ميلادي، أنا اللي أختار الأكل.",
+        "start": 1.82,
+        "end": 8.76
       },
       {
         "sp": "Sohn",
         "de": "Und dann wünsche ich mir Lasagne oder Pizza. Das sind meine Lieblingsessen. Wenn meine Freunde kommen, dann dürfen wir uns auch mal ein Eis aus dem Kühlschrank holen.",
-        "ar": "وساعتها بطلب لازانيا أو بيتزا. دول أكلي المفضل. ولما ييجي أصحابي، ينفع ناخد آيس كريم من التلاجة."
+        "ar": "وساعتها بطلب لازانيا أو بيتزا. دول أكلي المفضل. ولما ييجي أصحابي، ينفع ناخد آيس كريم من التلاجة.",
+        "start": 9.38,
+        "end": 20.82
       }
     ]
   },
@@ -1356,12 +1806,16 @@
       {
         "sp": "Tochter",
         "de": "Ich esse gern Süßigkeiten, Bananen und Schnitzel. Aber nicht gleichzeitig.",
-        "ar": "أنا بحب آكل حلويات وموز وشنيتزل. بس مش مع بعض."
+        "ar": "أنا بحب آكل حلويات وموز وشنيتزل. بس مش مع بعض.",
+        "start": 2.04,
+        "end": 7.06
       },
       {
         "sp": "Tochter",
         "de": "Wenn wir uns abends einen Film ansehen, dann macht Mama oft einen Teller mit Obst und Schokolade. Manchmal gibt es auch Chips dazu.",
-        "ar": "لما نتفرج على فيلم بالليل، ماما بتعمل طبق فاكهة وشوكولاتة كتير. وساعات فيه شيبسي كمان."
+        "ar": "لما نتفرج على فيلم بالليل، ماما بتعمل طبق فاكهة وشوكولاتة كتير. وساعات فيه شيبسي كمان.",
+        "start": 7.9,
+        "end": 14.98
       }
     ]
   },
@@ -1374,97 +1828,135 @@
       {
         "sp": "Paul",
         "de": "Und wer ist das?",
-        "ar": "ومين ده؟"
+        "ar": "ومين ده؟",
+        "start": 5.9,
+        "end": 7.52
       },
       {
         "sp": "Opa",
         "de": "Das sind meine Eltern vor ihrer Bäckerei. Das bin ich...das ist meine Schwester Lilli...und das da war unser Opa.",
-        "ar": "دول أبوي وأمي قدام المخبز بتاعهم. ده أنا... ودي أختي ليلي... وده كان جدنا."
+        "ar": "دول أبوي وأمي قدام المخبز بتاعهم. ده أنا... ودي أختي ليلي... وده كان جدنا.",
+        "start": 8.66,
+        "end": 22.02
       },
       {
         "sp": "Paul",
         "de": "Aber du bist doch unser Opa!",
-        "ar": "بس انت جدنا!"
+        "ar": "بس انت جدنا!",
+        "start": 22.82,
+        "end": 25.08
       },
       {
         "sp": "Opa",
         "de": "Ja, ich bin euer Opa ... Aber das auf dem Foto, das war mein Opa, versteht ihr? Ich habe auch einen Opa gehabt und der war auch schon Bäcker. Mein Opa hat seine Bäckerei dann seinem Schwiegersohn übergeben. Meinem Vater.",
-        "ar": "أيوه، أنا جدكم... بس اللي في الصورة ده كان جدي، فاهمين؟ أنا كمان كان لي جد، وكان هو كمان خباز. جدي سلّم المخبز بتاعه لنسيبه. لأبويا."
+        "ar": "أيوه، أنا جدكم... بس اللي في الصورة ده كان جدي، فاهمين؟ أنا كمان كان لي جد، وكان هو كمان خباز. جدي سلّم المخبز بتاعه لنسيبه. لأبويا.",
+        "start": 26.02,
+        "end": 49.24
       },
       {
         "sp": "Paul",
         "de": "Muss ich auch mal Bäcker werden?",
-        "ar": "وأنا كمان لازم أبقى خباز؟"
+        "ar": "وأنا كمان لازم أبقى خباز؟",
+        "start": 49.94,
+        "end": 52.16
       },
       {
         "sp": "Opa",
         "de": "Nur wenn du willst.",
-        "ar": "بس لو انت عايز."
+        "ar": "بس لو انت عايز.",
+        "start": 53.0,
+        "end": 55.06
       },
       {
         "sp": "Paul",
         "de": "Lieber nicht. Sonst muss ich so früh aufstehen und ich bin morgens immer so müde.",
-        "ar": "لأ بلاش. وإلا لازم أصحى بدري أوي، وأنا الصبح دايماً تعبان."
+        "ar": "لأ بلاش. وإلا لازم أصحى بدري أوي، وأنا الصبح دايماً تعبان.",
+        "start": 56.0,
+        "end": 61.52
       },
       {
         "sp": "Franka",
         "de": "Dann werde ich Bäckerin! Dann bekomme ich immer alle Brezeln kostenlos!",
-        "ar": "يبقى أنا هبقى خبازة! وساعتها هاخد كل البريتزل ببلاش!"
+        "ar": "يبقى أنا هبقى خبازة! وساعتها هاخد كل البريتزل ببلاش!",
+        "start": 62.16,
+        "end": 66.68
       },
       {
         "sp": "Paul",
         "de": "Und wer ist der Mann mit dem dicken Bauch? Der sieht lustig aus!",
-        "ar": "ومين الراجل اللي بكرش ده؟ شكله مضحك!"
+        "ar": "ومين الراجل اللي بكرش ده؟ شكله مضحك!",
+        "start": 68.1,
+        "end": 72.84
       },
       {
         "sp": "Opa",
         "de": "Das ist Onkel Willi.",
-        "ar": "ده عم ويللي."
+        "ar": "ده عم ويللي.",
+        "start": 73.52,
+        "end": 74.76
       },
       {
         "sp": "Paul",
         "de": "Ist das unser Onkel?",
-        "ar": "ده عمنا؟"
+        "ar": "ده عمنا؟",
+        "start": 75.8,
+        "end": 77.26
       },
       {
         "sp": "Franka",
         "de": "Nein, Paul. Unser Onkel heißt doch nicht Willi.",
-        "ar": "لأ يا بول. عمنا اسمه مش ويللي."
+        "ar": "لأ يا بول. عمنا اسمه مش ويللي.",
+        "start": 77.64,
+        "end": 79.6
       },
       {
         "sp": "Opa",
         "de": "Franka hat recht. Willi war mein Onkel.",
-        "ar": "فرانكا صح. ويللي كان عمي أنا."
+        "ar": "فرانكا صح. ويللي كان عمي أنا.",
+        "start": 80.82,
+        "end": 85.12
       },
       {
         "sp": "Franka",
         "de": "Unser Onkel heißt Albert.",
-        "ar": "عمنا اسمه ألبرت."
+        "ar": "عمنا اسمه ألبرت.",
+        "start": 85.6,
+        "end": 87.24
       },
       {
         "sp": "Paul",
         "de": "Aber dein Onkel Willi sieht viel lustiger aus als unser Onkel Albert.",
-        "ar": "بس عمك ويللي شكله مضحك أكتر من عمنا ألبرت."
+        "ar": "بس عمك ويللي شكله مضحك أكتر من عمنا ألبرت.",
+        "start": 88.1,
+        "end": 92.86
       },
       {
         "sp": "Opa",
         "de": "Ja, er war auch lustig. Er hat viel Quatsch gemacht...",
-        "ar": "أيوه، كان مضحك برضه. كان بيعمل هبل كتير..."
+        "ar": "أيوه، كان مضحك برضه. كان بيعمل هبل كتير...",
+        "start": 93.56,
+        "end": 98.32
       },
       {
         "sp": "Franka",
         "de": "Was denn? … Erzähl mal!",
-        "ar": "إيه هو؟ ... احكي لنا!"
+        "ar": "إيه هو؟ ... احكي لنا!",
+        "start": 98.8,
+        "end": 100.16
       },
       {
         "sp": "Opa",
         "de": "Onkel Willi hat...",
-        "ar": "عم ويللي كان..."
+        "ar": "عم ويللي كان...",
+        "start": 100.94,
+        "end": 102.4
       },
       {
         "sp": "Opa",
         "de": "Moment. Die Brezeln sind fertig. Ich erzähle euch die Geschichte später...",
-        "ar": "لحظة. البريتزل استوت. أحكيلكم الحكاية بعدين..."
+        "ar": "لحظة. البريتزل استوت. أحكيلكم الحكاية بعدين...",
+        "start": 104.48,
+        "end": 112.46
       }
     ]
   },
@@ -1477,22 +1969,30 @@
       {
         "sp": "Paul",
         "de": "Und wer ist das?",
-        "ar": "ومين ده؟"
+        "ar": "ومين ده؟",
+        "start": 6.02,
+        "end": 7.62
       },
       {
         "sp": "Opa",
         "de": "Das sind meine Eltern vor ihrer Bäckerei. Das bin ich...das ist meine Schwester Lilli...und das da war unser Opa.",
-        "ar": "دول أبوي وأمي قدام المخبز بتاعهم. ده أنا... ودي أختي ليلي... وده كان جدنا."
+        "ar": "دول أبوي وأمي قدام المخبز بتاعهم. ده أنا... ودي أختي ليلي... وده كان جدنا.",
+        "start": 7.62,
+        "end": 22.08
       },
       {
         "sp": "Paul",
         "de": "Aber du bist doch unser Opa!",
-        "ar": "بس انت جدنا!"
+        "ar": "بس انت جدنا!",
+        "start": 22.08,
+        "end": 25.14
       },
       {
         "sp": "Opa",
         "de": "Ja, ich bin euer Opa ... Aber das auf dem Foto, das war mein Opa, versteht ihr? Ich habe auch einen Opa gehabt und der war auch schon Bäcker. Mein Opa hat seine Bäckerei dann seinem Schwiegersohn übergeben. Meinem Vater.",
-        "ar": "أيوه، أنا جدكم... بس اللي في الصورة ده كان جدي، فاهمين؟ أنا كمان كان لي جد، وكان هو كمان خباز. جدي سلّم المخبز بتاعه لنسيبه. لأبويا."
+        "ar": "أيوه، أنا جدكم... بس اللي في الصورة ده كان جدي، فاهمين؟ أنا كمان كان لي جد، وكان هو كمان خباز. جدي سلّم المخبز بتاعه لنسيبه. لأبويا.",
+        "start": 25.14,
+        "end": 49.3
       }
     ]
   }
