@@ -1,0 +1,1018 @@
+{
+  "assets/kb-a12-cd3-track17.mp3": {
+    "cd": 3,
+    "track": 17,
+    "aufgabe": "1",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Prüferin",
+        "de": "Als Nächste kommt jetzt bitte Frau Lisa Schwan.",
+        "ar": "التالية من فضلك فراو ليزا شفان."
+      },
+      {
+        "sp": "Cherry",
+        "de": "Viel Glück! Mach’s gut!",
+        "ar": "بالتوفيق! كوني بخير!"
+      },
+      {
+        "sp": "Lisa",
+        "de": "Danke!",
+        "ar": "شكراً!"
+      },
+      {
+        "sp": "Prüferin",
+        "de": "Hallo, Frau Schwan!",
+        "ar": "أهلاً يا فراو شفان!"
+      },
+      {
+        "sp": "Lisa",
+        "de": "Hallo!",
+        "ar": "أهلاً!"
+      },
+      {
+        "sp": "Cherry",
+        "de": "Puh … das dauert! Oder?",
+        "ar": "أوف … ده بياخد وقت! مش كده؟"
+      },
+      {
+        "sp": "Fabian",
+        "de": "H-hm …",
+        "ar": "أيوه …"
+      }
+    ]
+  },
+  "assets/kb-a12-cd3-track18.mp3": {
+    "cd": 3,
+    "track": 18,
+    "aufgabe": "1b",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Frau Brehm",
+        "de": "Hallo! Schwester Angelika!",
+        "ar": "أهلاً! يا ممرضة أنجليكا!"
+      },
+      {
+        "sp": "Schwester Angelika",
+        "de": "Ach! Hallo, Frau Brehm! Wie geht es Ihnen?",
+        "ar": "آه! أهلاً يا فراو بريم! حضرتك عاملة إيه؟"
+      },
+      {
+        "sp": "Frau Brehm",
+        "de": "Mir geht’s gut, danke. Aber mein Mann ist leider krank.",
+        "ar": "أنا كويسة، شكراً. بس جوزي للأسف تعبان."
+      },
+      {
+        "sp": "Schwester Angelika",
+        "de": "So? Was hat er denn?",
+        "ar": "إيه؟ عنده إيه؟"
+      },
+      {
+        "sp": "Frau Brehm",
+        "de": "Er hat seit zwei Tagen Fieber und Kopfschmerzen. Soll er zum Arzt gehen? Oder haben Sie etwas für ihn?",
+        "ar": "عنده حمى وصداع من يومين. يروح للدكتور؟ ولا عند حضرتك حاجة ليه؟"
+      },
+      {
+        "sp": "Schwester Angelika",
+        "de": "Kommen Sie mit!",
+        "ar": "تعالي معايا!"
+      }
+    ]
+  },
+  "assets/kb-a12-cd3-track19.mp3": {
+    "cd": 3,
+    "track": 19,
+    "aufgabe": "2",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Frau Brehm",
+        "de": "Hallo Schatz! Da bin ich wieder. Wie geht’s?",
+        "ar": "أهلاً يا حبيبي! أنا رجعت. عامل إيه؟"
+      },
+      {
+        "sp": "Herr Brehm",
+        "de": "Nicht so toll. Mein Kopf tut immer noch weh. Aber das Fieber ist nicht mehr so hoch.",
+        "ar": "مش أوي. راسي لسه بتوجعني. بس الحمى مبقتش عالية زي الأول."
+      },
+      {
+        "sp": "Frau Brehm",
+        "de": "Das ist gut. Warst du bei Schwester Angelika?",
+        "ar": "ده كويس. كنت عند الممرضة أنجليكا؟"
+      },
+      {
+        "sp": "Frau Brehm",
+        "de": "H-hm. Sie sagt, du sollst im Bett bleiben, du sollst wenig essen und du sollst viel trinken.",
+        "ar": "أيوه. بتقول لازم تفضل في السرير، وتاكل قليل، وتشرب كتير."
+      },
+      {
+        "sp": "Herr Brehm",
+        "de": "Aha. Und was hast du da mitgebracht?",
+        "ar": "آها. وإيه اللي جبتيه ده؟"
+      },
+      {
+        "sp": "Frau Brehm",
+        "de": "Einen Kräutertee. Den sollst du morgens, mittags und abends trinken.",
+        "ar": "شاي أعشاب. لازم تشربه الصبح والضهر والمسا."
+      },
+      {
+        "sp": "Herr Brehm",
+        "de": "Ich mache mir gleich eine Tasse.",
+        "ar": "هعمل لنفسي كوباية حالاً."
+      },
+      {
+        "sp": "Frau Brehm",
+        "de": "N-n! Ich mach‘ das. Du bleibst im Bett!",
+        "ar": "لأ! أنا هعملها. إنت فضل في السرير!"
+      },
+      {
+        "sp": "Herr Brehm",
+        "de": "Na schön!",
+        "ar": "طيب!"
+      }
+    ]
+  },
+  "assets/kb-a12-cd3-track20.mp3": {
+    "cd": 3,
+    "track": 20,
+    "aufgabe": "2",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Schwester Angelika",
+        "de": "Hat Ihr Mann auch Schmerzen in den Armen oder Beinen?",
+        "ar": "جوز حضرتك عنده ألم في دراعاته أو رجليه كمان؟"
+      },
+      {
+        "sp": "Frau Brehm",
+        "de": "Nein, er hat nur Kopfschmerzen.",
+        "ar": "لأ، عنده صداع بس."
+      },
+      {
+        "sp": "Schwester Angelika",
+        "de": "Und wie hoch ist das Fieber?",
+        "ar": "والحمى كام؟"
+      },
+      {
+        "sp": "Frau Brehm",
+        "de": "Nicht sehr hoch. Zwischen 38 und 39.",
+        "ar": "مش عالية أوي. بين 38 و39."
+      },
+      {
+        "sp": "Schwester Angelika",
+        "de": "Hm. Tut ihm die Brust weh? Hustet er?",
+        "ar": "همم. صدره بيوجعه؟ بيكح؟"
+      },
+      {
+        "sp": "Frau Brehm",
+        "de": "Nein, gar nicht.",
+        "ar": "لأ، خالص."
+      },
+      {
+        "sp": "Schwester Angelika",
+        "de": "So so … Geben Sie ihm doch diesen Tee! Dreimal pro Tag – morgens, mittags und abends.",
+        "ar": "طيب … إدّيله الشاي ده! 3 مرات في اليوم – الصبح والضهر والمسا."
+      },
+      {
+        "sp": "Frau Brehm",
+        "de": "Vielen Dank, Schwester Angelika!",
+        "ar": "متشكرة جداً يا ممرضة أنجليكا!"
+      }
+    ]
+  },
+  "assets/kb-cd3-track01.mp3": {
+    "cd": 3,
+    "track": 1,
+    "aufgabe": "1",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Navigator",
+        "de": "Nach 600 Metern bitte rechts abbiegen.",
+        "ar": "بعد 600 متر لف يمين من فضلك."
+      },
+      {
+        "sp": "Er",
+        "de": "600 Meter? … Ach, das ist da unten, vor der Brücke.",
+        "ar": "600 متر؟ … آه، ده تحت هناك، قبل الكوبري."
+      },
+      {
+        "sp": "Sie",
+        "de": "Jetzt schon nach rechts? Meinst du? … Nein, nein, das ist falsch.",
+        "ar": "دلوقتي يمين؟ إنت متأكد؟ … لأ لأ، ده غلط."
+      },
+      {
+        "sp": "Er",
+        "de": "Was? Warum denn?",
+        "ar": "إيه؟ ليه؟"
+      },
+      {
+        "sp": "Navigator",
+        "de": "Nach 400 Metern bitte rechts abbiegen.",
+        "ar": "بعد 400 متر لف يمين من فضلك."
+      },
+      {
+        "sp": "Sie",
+        "de": "Hier auf meinem Plan steht das ganz anders.",
+        "ar": "هنا في الخريطة بتاعتي مكتوب حاجة تانية خالص."
+      },
+      {
+        "sp": "Er",
+        "de": "Ganz anders? Ja, wie denn? Was steht denn da?",
+        "ar": "حاجة تانية؟ إزاي يعني؟ مكتوب إيه؟"
+      },
+      {
+        "sp": "Navigator",
+        "de": "Nach 200 Metern bitte rechts abbiegen.",
+        "ar": "بعد 200 متر لف يمين من فضلك."
+      },
+      {
+        "sp": "Sie",
+        "de": "Nein, das kann einfach nicht sein. Hier geht es noch ein oder zwei Kilometer geradeaus weiter.",
+        "ar": "لأ، مستحيل. هنا الطريق بيكمل مستقيم كيلومتر أو اتنين."
+      },
+      {
+        "sp": "Er",
+        "de": "Ja … was jetzt?",
+        "ar": "طيب … نعمل إيه دلوقتي؟"
+      },
+      {
+        "sp": "Navigator",
+        "de": "Jetzt bitte rechts abbiegen.",
+        "ar": "لف يمين دلوقتي من فضلك."
+      },
+      {
+        "sp": "Sie",
+        "de": "Nein, nein! Nicht abbiegen! Fahr geradeaus weiter!",
+        "ar": "لأ لأ! متلفش! كمل مستقيم!"
+      },
+      {
+        "sp": "Er",
+        "de": "Und wenn dein Plan falsch ist?",
+        "ar": "وإذا كانت خريطتك غلط؟"
+      },
+      {
+        "sp": "Navigator",
+        "de": "Bitte wenden Sie.",
+        "ar": "لف للخلف من فضلك."
+      },
+      {
+        "sp": "Er",
+        "de": "Hörst du?",
+        "ar": "سامعة؟"
+      },
+      {
+        "sp": "Navigator",
+        "de": "Bitte wenden Sie.",
+        "ar": "لف للخلف من فضلك."
+      },
+      {
+        "sp": "Er",
+        "de": "Was machen wir dann?",
+        "ar": "وبعدين نعمل إيه؟"
+      },
+      {
+        "sp": "Sie",
+        "de": "SO! SCHLUSS!!",
+        "ar": "خلاص! كفاية!!"
+      },
+      {
+        "sp": "Navigator",
+        "de": "Bitte wend…",
+        "ar": "لف للخل…"
+      },
+      {
+        "sp": "Sie",
+        "de": "Mein Plan ist nicht falsch.",
+        "ar": "خريطتي مش غلط."
+      },
+      {
+        "sp": "Er",
+        "de": "Hmm …",
+        "ar": "همم …"
+      }
+    ]
+  },
+  "assets/kb-cd3-track02.mp3": {
+    "cd": 3,
+    "track": 2,
+    "aufgabe": "4",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Er",
+        "de": "Hallo? Entschuldigung? Können Sie uns helfen?",
+        "ar": "ألو؟ لو سمحت؟ تقدر تساعدنا؟"
+      },
+      {
+        "sp": "Passant",
+        "de": "Ja, bitte?",
+        "ar": "أيوه، اتفضل؟"
+      },
+      {
+        "sp": "Er",
+        "de": "Wo ist denn hier die Altenburger Landstraße?",
+        "ar": "فين شارع ألتنبورجر لاندشتراسه هنا؟"
+      },
+      {
+        "sp": "Passant",
+        "de": "Altenburger Landstraße? Oje! Ich bin auch fremd hier",
+        "ar": "شارع ألتنبورجر لاندشتراسه؟ يا نهار! أنا كمان غريب هنا"
+      },
+      {
+        "sp": "Sie",
+        "de": "Wir suchen das Hotel „Maritim“. Kennen Sie das?",
+        "ar": "إحنا بندور على فندق «ماريتيم». حضرتك تعرفه؟"
+      },
+      {
+        "sp": "Passant",
+        "de": "Hotel Maritim? Nein, tut mir leid. Wie gesagt: Ich bin nicht von hier.",
+        "ar": "فندق ماريتيم؟ لأ، آسف. زي ما قلت: أنا مش من هنا."
+      },
+      {
+        "sp": "Er",
+        "de": "Trotzdem: Dankeschön! Vielen Dank!",
+        "ar": "ومع كده: شكراً! متشكر جداً!"
+      },
+      {
+        "sp": "Passant",
+        "de": "Bitte! Gerne!",
+        "ar": "العفو! بكل سرور!"
+      },
+      {
+        "sp": "Sie",
+        "de": "Entschuldigung?",
+        "ar": "لو سمحتي؟"
+      },
+      {
+        "sp": "Passantin",
+        "de": "Ja?",
+        "ar": "أيوه؟"
+      },
+      {
+        "sp": "Sie",
+        "de": "Kennen Sie das Hotel „Maritim“?",
+        "ar": "حضرتك تعرفي فندق «ماريتيم»؟"
+      },
+      {
+        "sp": "Passantin",
+        "de": "Das „Maritim“? Hach, da sind Sie hier aber ganz falsch! Das ist ja in der Stadtmitte.",
+        "ar": "«ماريتيم»؟ آه، إنتو هنا في المكان الغلط خالص! ده في وسط البلد."
+      },
+      {
+        "sp": "Sie",
+        "de": "Ach, das „Maritim“ ist im Zentrum?",
+        "ar": "آه، «ماريتيم» في المركز؟"
+      },
+      {
+        "sp": "Passantin",
+        "de": "Ja, zwischen dem Bahnhof und dem Dom.",
+        "ar": "أيوه، بين محطة القطر والكاتدرائية."
+      },
+      {
+        "sp": "Sie",
+        "de": "Und wie kommen wir da hin?",
+        "ar": "وإزاي نوصل هناك؟"
+      },
+      {
+        "sp": "Passantin",
+        "de": "Also, jetzt wenden Sie zuerst mal und dann fahren Sie einen Kilometer zurück …",
+        "ar": "يعني، دلوقتي لفوا الأول وبعدين ارجعوا كيلومتر …"
+      }
+    ]
+  },
+  "assets/kb-cd3-track03.mp3": {
+    "cd": 3,
+    "track": 3,
+    "aufgabe": "5",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Sie",
+        "de": "Kennen Sie das Hotel „Maritim“?",
+        "ar": "حضرتك تعرفي فندق «ماريتيم»؟"
+      },
+      {
+        "sp": "Passantin",
+        "de": "Das „Maritim“? Hach, da sind Sie hier aber ganz falsch! Das ist ja in der Stadtmitte.",
+        "ar": "«ماريتيم»؟ آه، إنتو هنا في المكان الغلط خالص! ده في وسط البلد."
+      },
+      {
+        "sp": "Sie",
+        "de": "Ach, das „Maritim“ ist im Zentrum?",
+        "ar": "آه، «ماريتيم» في المركز؟"
+      },
+      {
+        "sp": "Passantin",
+        "de": "Ja, zwischen dem Bahnhof und dem Dom …",
+        "ar": "أيوه، بين محطة القطر والكاتدرائية …"
+      },
+      {
+        "sp": "Sie",
+        "de": "Und wie kommen wir da hin?",
+        "ar": "وإزاي نوصل هناك؟"
+      },
+      {
+        "sp": "Passantin",
+        "de": "Also, jetzt wenden Sie zuerst mal und dann fahren Sie einen Kilometer zurück.",
+        "ar": "يعني، دلوقتي لفوا الأول وبعدين ارجعوا كيلومتر."
+      },
+      {
+        "sp": "Sie",
+        "de": "Einfach zurück? Immer geradeaus?",
+        "ar": "يعني نرجع بس؟ على طول مستقيم؟"
+      },
+      {
+        "sp": "Passantin",
+        "de": "Ja, genau, immer geradeaus, dann kommen Sie unter einer Brücke durch und dann warten Sie mal …",
+        "ar": "أيوه بالظبط، على طول مستقيم، وبعدين هتعدوا تحت كوبري وبعدين استنوا …"
+      },
+      {
+        "sp": "Sie",
+        "de": "Unter einer Brücke …?",
+        "ar": "تحت كوبري …؟"
+      },
+      {
+        "sp": "Er",
+        "de": "Ja-ja, die Brücke! Die haben wir gerade schon mal gesehen …",
+        "ar": "أيوه أيوه، الكوبري! إحنا شفناه من شوية …"
+      },
+      {
+        "sp": "Passantin",
+        "de": "Ah ja, und gleich hinter der Brücke ist eine Ampel. An der Ampel fahren Sie nach links.",
+        "ar": "آه أيوه، وبعد الكوبري على طول فيه إشارة. عند الإشارة لفوا شمال."
+      },
+      {
+        "sp": "Sie",
+        "de": "Nach links, hm.",
+        "ar": "شمال، همم."
+      },
+      {
+        "sp": "Passantin",
+        "de": "Dann sehen Sie eine Bank und ein Restaurant. Und jetzt: Achtung! VOR dem Restaurant fahren Sie nach rechts.",
+        "ar": "بعدين هتشوفوا بنك ومطعم. ودلوقتي: انتباه! قبل المطعم لفوا يمين."
+      },
+      {
+        "sp": "Sie",
+        "de": "Vor dem Restaurant nach rechts.",
+        "ar": "قبل المطعم يمين."
+      },
+      {
+        "sp": "Passantin",
+        "de": "Richtig! Dann sind Sie in der Altenburger Straße, da sind viele kleine Cafés. An den Cafés fahren Sie vorbei und dann sehen Sie ihn schon, den Dom.",
+        "ar": "صح! بعدين هتبقوا في شارع ألتنبورجر، فيه كافيهات صغيرة كتير. عدوا الكافيهات وبعدين هتشوفوا الكاتدرائية."
+      },
+      {
+        "sp": "Sie",
+        "de": "Und das Hotel „Maritim“ …?",
+        "ar": "وفندق «ماريتيم» …؟"
+      },
+      {
+        "sp": "Passantin",
+        "de": "Das ist auch dort in der Nähe, gleich neben dem Dom.",
+        "ar": "هو كمان قريب من هناك، جنب الكاتدرائية على طول."
+      },
+      {
+        "sp": "Sie",
+        "de": "Super! Sehr nett! Vielen Dank! …",
+        "ar": "ممتاز! لطيف جداً! متشكرة جداً! …"
+      },
+      {
+        "sp": "Passantin",
+        "de": "Kein Problem! Schönen Tag noch!",
+        "ar": "مفيش مشكلة! يوم سعيد!"
+      },
+      {
+        "sp": "Sie",
+        "de": "Tschüs! … Hast du gehört?",
+        "ar": "سلام! … سمعت؟"
+      },
+      {
+        "sp": "Er",
+        "de": "Ja …",
+        "ar": "أيوه …"
+      },
+      {
+        "sp": "Sie",
+        "de": "Warum schaltest du denn den Navi wieder an? Jetzt wissen wir doch alles … Also: Zuerst hier wenden …",
+        "ar": "ليه شغلت الملاحة تاني؟ دلوقتي عارفين كل حاجة … يلا: الأول نلف هنا …"
+      },
+      {
+        "sp": "Navigator",
+        "de": "Bitte wenden Sie.",
+        "ar": "لف للخلف من فضلك."
+      },
+      {
+        "sp": "Sie",
+        "de": "Und jetzt geradeaus und nach einem Kilometer …",
+        "ar": "ودلوقتي مستقيم وبعد كيلومتر …"
+      },
+      {
+        "sp": "Navigator",
+        "de": "Nach einem Kilometer bitte links abbiegen.",
+        "ar": "بعد كيلومتر لف شمال من فضلك."
+      },
+      {
+        "sp": "Sie",
+        "de": "Hm …",
+        "ar": "همم …"
+      },
+      {
+        "sp": "Navigator",
+        "de": "Nach 800 Metern bitte links abbiegen.",
+        "ar": "بعد 800 متر لف شمال من فضلك."
+      }
+    ]
+  },
+  "assets/kb-cd3-track05.mp3": {
+    "cd": 3,
+    "track": 5,
+    "aufgabe": "1",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Stimme 1",
+        "de": "Oh, hallo!",
+        "ar": "أوه، أهلاً!"
+      },
+      {
+        "sp": "Stimme 2",
+        "de": "Hallo, schön dich zu sehen!",
+        "ar": "أهلاً، حلو إني أشوفك!"
+      },
+      {
+        "sp": "Stimme 1",
+        "de": "Oh, das finde ich auch. Schön dich zu sehen.",
+        "ar": "أوه، أنا كمان. حلو إني أشوفك."
+      },
+      {
+        "sp": "Stimme 2",
+        "de": "Oh, wie toll, du siehst gut aus.",
+        "ar": "أوه، يا سلام، شكلك حلو."
+      },
+      {
+        "sp": "Stimme 1",
+        "de": "Na gut, dann mach’s gut.",
+        "ar": "طيب، خلي بالك من نفسك."
+      },
+      {
+        "sp": "Stimme 2",
+        "de": "Du auch. Bis bald.",
+        "ar": "وإنت كمان. نشوفك قريب."
+      },
+      {
+        "sp": "Stimme 1",
+        "de": "Tschüs!",
+        "ar": "سلام!"
+      },
+      {
+        "sp": "Stimme 2",
+        "de": "Tschüs! Alles Gute!",
+        "ar": "سلام! كل خير!"
+      }
+    ]
+  },
+  "assets/kb-cd3-track06.mp3": {
+    "cd": 3,
+    "track": 6,
+    "aufgabe": "4/5",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Maria",
+        "de": "Das ist Ottos Haus.",
+        "ar": "ده بيت أوتو."
+      },
+      {
+        "sp": "Elena",
+        "de": "Hey. Das ist aber groß! Wie viele Zimmer hat sein Haus denn?",
+        "ar": "يا سلام. ده كبير! بيته فيه كام أوضة؟"
+      },
+      {
+        "sp": "Maria",
+        "de": "Das weiß ich nicht. Warte mal! Hier vorne links ist die Küche, dahinter ist Ottos Arbeitszimmer und rechts ist sein Wohnzimmer.",
+        "ar": "معرفش. استني! هنا قدام ناحية الشمال المطبخ، ورا منه أوضة مكتب أوتو، وناحية اليمين أوضة المعيشة بتاعته."
+      },
+      {
+        "sp": "Elena",
+        "de": "Also drei Zimmer unten im Erdgeschoss. Und oben?",
+        "ar": "يعني 3 أوض تحت في الدور الأرضي. وفوق؟"
+      },
+      {
+        "sp": "Maria",
+        "de": "Im ersten Stock gibt‘s zwei Schlafzimmer und zwei Kinderzimmer.",
+        "ar": "في الدور الأول فيه أوضتين نوم وأوضتين أطفال."
+      },
+      {
+        "sp": "Elena",
+        "de": "Vier oben plus drei unten … das sind sieben … sieben Zimmer! Boah, ganz schön viele!",
+        "ar": "4 فوق زائد 3 تحت … يبقى 7 … 7 أوض! يا سلام، كتير أوي!"
+      },
+      {
+        "sp": "Maria",
+        "de": "Da oben ist sein Balkon. Und da hinten ist seine Garage und sein Auto!",
+        "ar": "هناك فوق البلكونة بتاعته. وهناك ورا الجراج والعربية بتاعته!"
+      },
+      {
+        "sp": "Elena",
+        "de": "Wow, Ottos Auto sieht cool aus!",
+        "ar": "يا سلام، عربية أوتو شكلها جامد!"
+      },
+      {
+        "sp": "Maria",
+        "de": "Und sein Haus? Wie findest du Ottos Haus?",
+        "ar": "وبيته؟ إيه رأيك في بيت أوتو؟"
+      },
+      {
+        "sp": "Elena",
+        "de": "Sein Haus finde ich schön. Aber seinen Garten mag ich nicht so.",
+        "ar": "بيته حلو. بس الجنينة مش حلوة أوي."
+      },
+      {
+        "sp": "Maria",
+        "de": "Warum nicht?",
+        "ar": "ليه لأ؟"
+      },
+      {
+        "sp": "Elena",
+        "de": "Na ja, weißt du, da sind ja nicht mal Blumen!",
+        "ar": "يعني، عارفة، مفيش فيها ولا ورد!"
+      },
+      {
+        "sp": "Maria",
+        "de": "Genau das hat meine Mama auch gesagt. Sie meint, hier fehlt ’ne Frau.",
+        "ar": "ده بالظبط اللي ماما قالته. بتقول إن هنا ناقص ست."
+      },
+      {
+        "sp": "Elena",
+        "de": "Was ist denn mit Ottos Frau? Ist er geschieden oder was?",
+        "ar": "طب فين مرات أوتو؟ هو مطلق ولا إيه؟"
+      },
+      {
+        "sp": "Maria",
+        "de": "Seine Frau? Otto hat keine Frau.",
+        "ar": "مراته؟ أوتو معندوش مراة."
+      },
+      {
+        "sp": "Elena",
+        "de": "Was? Aber von wem sind denn dann seine Kinder?",
+        "ar": "إيه؟ طب أولاده من مين إذن؟"
+      },
+      {
+        "sp": "Maria",
+        "de": "Seine Kinder?",
+        "ar": "أولاده؟"
+      },
+      {
+        "sp": "Elena",
+        "de": "Naja, da sind doch zwei Kinderzimmer, oder?",
+        "ar": "يعني، فيه أوضتين أطفال، مش كده؟"
+      },
+      {
+        "sp": "Maria",
+        "de": "Ja, aber er hat noch keine Kinder. Er möchte gerne welche, aber …",
+        "ar": "أيوه، بس لسه معندوش أطفال. نفسه يبقى عنده، بس …"
+      },
+      {
+        "sp": "Elena",
+        "de": "Okay! Dann braucht er jetzt eine Frau! Zum Beispiel seine Nachbarin",
+        "ar": "تمام! يبقى محتاج مراة دلوقتي! مثلاً جارته"
+      },
+      {
+        "sp": "Maria",
+        "de": "Vanilla? Meinst du?",
+        "ar": "فانيلا؟ إنتي شايفة كده؟"
+      },
+      {
+        "sp": "Elena",
+        "de": "Die ist doch lieb, oder?",
+        "ar": "هي لطيفة، مش كده؟"
+      },
+      {
+        "sp": "Maria",
+        "de": "Na ja, schon.",
+        "ar": "يعني، أيوه."
+      },
+      {
+        "sp": "Elena",
+        "de": "Und sieh mal, da! Vanillas Garten! Die vielen Blumen!",
+        "ar": "وبصي هناك! جنينة فانيلا! الورد الكتير!"
+      },
+      {
+        "sp": "Maria",
+        "de": "Du, weißt du, was ich glaube? …",
+        "ar": "عارفة أنا مفكرة في إيه؟ …"
+      }
+    ]
+  },
+  "assets/kb-cd3-track07.mp3": {
+    "cd": 3,
+    "track": 7,
+    "aufgabe": "1b",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "",
+        "de": "Ich lebe in Kassel. Von meiner Wohnung aus kann ich das Schloss Wilhelmshöhe und den Schlosspark sehen. Aber leider, leider nur aus dem Badezimmer.",
+        "ar": "أنا عايش في كاسل. من شقتي أقدر أشوف قصر فيلهلمسهويه وحديقة القصر. بس للأسف، للأسف من الحمام بس."
+      }
+    ]
+  },
+  "assets/kb-cd3-track08.mp3": {
+    "cd": 3,
+    "track": 8,
+    "aufgabe": "1b",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "",
+        "de": "Ich wohne in Halle. Mein Appartement ist genau in der Stadtmitte. Von meinem Fenster aus sehe ich den Marktplatz, den „Roten Turm“ und die Marktkirche.",
+        "ar": "أنا ساكن في هاله. شقتي في وسط البلد بالظبط. من شباكي بشوف ميدان السوق و«البرج الأحمر» وكنيسة السوق."
+      }
+    ]
+  },
+  "assets/kb-cd3-track09.mp3": {
+    "cd": 3,
+    "track": 9,
+    "aufgabe": "1b",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "",
+        "de": "Ich wohne in Kiel an der Ostsee. Der Blick aus meinem Fenster ist super, finden Sie nicht? Von hier aus kann ich den Hafen und die Schiffe sehen.",
+        "ar": "أنا ساكن في كيل على بحر البلطيق. المنظر من شباكي حلو أوي، مش شايف كده؟ من هنا أقدر أشوف الميناء والمراكب."
+      }
+    ]
+  },
+  "assets/kb-cd3-track10.mp3": {
+    "cd": 3,
+    "track": 10,
+    "aufgabe": "1b",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "",
+        "de": "Ich wohne in Hatzenbühl, das ist ein Ort in der Pfalz. Zum Rhein sind es von hier nur ein paar Kilometer. Aber den Fluss kann ich leider nicht sehen, nur unser Rathaus.",
+        "ar": "أنا ساكن في هاتسنبول، ده مكان في منطقة بفالتس. نهر الراين على بعد كام كيلومتر بس من هنا. بس للأسف مش بشوف النهر، بشوف بس مبنى البلدية بتاعنا."
+      }
+    ]
+  },
+  "assets/kb-cd3-track11.mp3": {
+    "cd": 3,
+    "track": 11,
+    "aufgabe": "1b",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "",
+        "de": "Ich wohne zurzeit in Zürich. Der Fluss da unten, das ist die Limmat. Hinten links sehen Sie die ETH, die Eidgenössische Technische Hochschule und in der Mitte, hinter der Kirche, das ist die Universität. Dort studiere ich.",
+        "ar": "أنا ساكن دلوقتي في زيورخ. النهر اللي تحت ده نهر ليمات. ورا ناحية الشمال شايف ETH، المعهد الفيدرالي للتكنولوجيا، وفي النص، ورا الكنيسة، دي الجامعة. أنا بدرس هناك."
+      }
+    ]
+  },
+  "assets/kb-cd3-track12.mp3": {
+    "cd": 3,
+    "track": 12,
+    "aufgabe": "1b",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "",
+        "de": "Ich wohne auf dem Land. In Hallbergmoos. Den Ort kennen Sie sicher nicht. … Es ist ein Dorf in der Nähe von München. Direkt neben dem Flughafen.",
+        "ar": "أنا ساكن في الريف. في هالبرجموس. أكيد حضرتك متعرفش المكان ده. … ده قرية قريبة من ميونخ. جنب المطار على طول."
+      }
+    ]
+  },
+  "assets/kb-cd3-track15.mp3": {
+    "cd": 3,
+    "track": 15,
+    "aufgabe": "1a",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Frau",
+        "de": "Entschuldigung, … äh … fahren Sie ins Erdgeschoss?",
+        "ar": "لو سمحت، … أمم … نازل للدور الأرضي؟"
+      },
+      {
+        "sp": "Mann",
+        "de": "H-hm …",
+        "ar": "أيوه …"
+      },
+      {
+        "sp": "Frau",
+        "de": "Gut, danke!",
+        "ar": "كويس، شكراً!"
+      },
+      {
+        "sp": "Frau",
+        "de": "Huch! Was war denn das jetzt?",
+        "ar": "يا نهار! إيه ده؟"
+      },
+      {
+        "sp": "Mann",
+        "de": "Moment mal, bitte! … Na sowas! … Das gibt’s doch nicht, oder?",
+        "ar": "لحظة لو سمحتي! … يا سلام! … ده مش معقول، صح؟"
+      },
+      {
+        "sp": "Frau",
+        "de": "Stecken wir fest?",
+        "ar": "إحنا عالقين؟"
+      },
+      {
+        "sp": "Mann",
+        "de": "H-hm … Ich glaube schon.",
+        "ar": "أيوه … أعتقد كده."
+      },
+      {
+        "sp": "Frau",
+        "de": "Na super!",
+        "ar": "حلو أوي!"
+      }
+    ]
+  },
+  "assets/kb-cd3-track16.mp3": {
+    "cd": 3,
+    "track": 16,
+    "aufgabe": "3/4",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Frau",
+        "de": "Was machen wir jetzt?",
+        "ar": "نعمل إيه دلوقتي؟"
+      },
+      {
+        "sp": "Mann",
+        "de": "Warten, oder? Der Aufzug geht ja sicher gleich wieder.",
+        "ar": "نستنى، صح؟ أكيد الأسانسير هيشتغل تاني حالاً."
+      },
+      {
+        "sp": "Frau",
+        "de": "Naja, wer weiß? Gibt‘s hier keinen Alarmknopf?",
+        "ar": "يعني مين عارف؟ مفيش هنا زرار إنذار؟"
+      },
+      {
+        "sp": "Mitarbeiter",
+        "de": "Hotel International, Technischer Service. Was kann ich für Sie tun?",
+        "ar": "فندق إنترناشيونال، الخدمة الفنية. أقدر أساعد حضرتك إزاي؟"
+      },
+      {
+        "sp": "Frau",
+        "de": "Hallo? Äh, wir haben ein Problem hier: Der Aufzug steckt fest. Wir brauchen Ihre Hilfe.",
+        "ar": "ألو؟ أمم، عندنا مشكلة هنا: الأسانسير واقف. محتاجين مساعدة حضرتك."
+      },
+      {
+        "sp": "Mitarbeiter",
+        "de": "Verstehe …",
+        "ar": "فاهم …"
+      },
+      {
+        "sp": "Mann",
+        "de": "Ich glaube, wir sind zwischen Etage elf und zwölf.",
+        "ar": "أعتقد إننا بين الدور 11 والدور 12."
+      },
+      {
+        "sp": "Mitarbeiter",
+        "de": "Elf und zwölf … gut, ich komme sofort.",
+        "ar": "11 و12 … كويس، جاي حالاً."
+      },
+      {
+        "sp": "Mann",
+        "de": "Danke! … Hm, diese MUSIK!",
+        "ar": "شكراً! … همم، الموسيقى دي!"
+      },
+      {
+        "sp": "Frau",
+        "de": "Die gefällt Ihnen nicht, hm? Mir gefällt sie auch nicht so. …Und es ist kalt hier, finden Sie nicht?",
+        "ar": "مش عاجباك، صح؟ وأنا كمان مش عاجباني أوي. … وكمان هنا برد، مش شايف كده؟"
+      },
+      {
+        "sp": "Mann",
+        "de": "Tja, das ist die Klimaanlage … Hier! Möchten Sie meine Jacke? …",
+        "ar": "يعني ده التكييف … اتفضلي! تحبي جاكتي؟ …"
+      },
+      {
+        "sp": "Frau",
+        "de": "Oh! Das ist sehr nett! … Aber Sie …?",
+        "ar": "أوه! ده لطيف أوي! … بس حضرتك …؟"
+      },
+      {
+        "sp": "Mann",
+        "de": "Mir ist nicht so kalt. Na los, nun nehmen Sie sie schon!",
+        "ar": "أنا مش بردان أوي. يلا بقى خديها!"
+      },
+      {
+        "sp": "Frau",
+        "de": "Also dann: Vielen Dank, … ähh …",
+        "ar": "يبقى كده: متشكرة جداً، … أمم …"
+      },
+      {
+        "sp": "Mann",
+        "de": "Martin. Ich heiße Martin. Wir können „DU“ sagen, oder?",
+        "ar": "مارتن. اسمي مارتن. نقدر نقول «إنت»، صح؟"
+      },
+      {
+        "sp": "Frau",
+        "de": "Na klar! Ich bin Gina.",
+        "ar": "طبعاً! أنا جينا."
+      },
+      {
+        "sp": "Mann",
+        "de": "Gina? Hm, der Name gefällt mir. Er ist so … so … Hallo? Hallo!? Hallo!!",
+        "ar": "جينا؟ همم، الاسم عاجبني. هو … هو … ألو؟ ألو!؟ ألو!!"
+      },
+      {
+        "sp": "Mitarbeiter",
+        "de": "Äh … Ja hallo? … Hören Sie mich?",
+        "ar": "أمم … أيوه ألو؟ … سامعني؟"
+      },
+      {
+        "sp": "Mann",
+        "de": "Ja?",
+        "ar": "أيوه؟"
+      },
+      {
+        "sp": "Mitarbeiter",
+        "de": "Es tut mir leid, aber ich glaube, ich kann das nicht selbst reparieren.",
+        "ar": "آسف، بس أعتقد إني مقدرش أصلحه بنفسي."
+      },
+      {
+        "sp": "Mann und Frau",
+        "de": "Was?!",
+        "ar": "إيه؟!"
+      },
+      {
+        "sp": "Mitarbeiter",
+        "de": "Tut mir leid, das kann wohl nur die Aufzugfirma machen.",
+        "ar": "آسف، ده غالباً شركة الأسانسيرات بس اللي تقدر تعمله."
+      },
+      {
+        "sp": "Frau",
+        "de": "Und wann kommen die?",
+        "ar": "وهيجوا إمتى؟"
+      },
+      {
+        "sp": "Mitarbeiter",
+        "de": "In einer halben Stunde, denke ich. Jetzt ist es zwanzig nach drei … also um kurz vor vier sind die da. Und dann geht‘s sicher ganz schnell.",
+        "ar": "بعد نص ساعة، أعتقد. دلوقتي الساعة 3 وتلت … يعني قبل 4 بشوية هيكونوا هنا. وبعدين أكيد هيخلصوا بسرعة."
+      },
+      {
+        "sp": "Frau",
+        "de": "Moment! Eine Bitte noch: Können Sie die Klimaanlage ausmachen? Es ist sehr kalt hier!",
+        "ar": "لحظة! طلب كمان: ممكن تطفي التكييف؟ هنا برد أوي!"
+      },
+      {
+        "sp": "Mitarbeiter",
+        "de": "Okay okay! Mach ich. … Gut so?",
+        "ar": "ماشي ماشي! حاضر. … كده كويس؟"
+      },
+      {
+        "sp": "Mann",
+        "de": "Ja, und noch ‘ne Bitte: Die Musik … können Sie die auch ausmachen?",
+        "ar": "أيوه، وطلب كمان: الموسيقى … ممكن تطفيها هي كمان؟"
+      },
+      {
+        "sp": "Mitarbeiter",
+        "de": "Jupp! … So … Also bis gleich!",
+        "ar": "تمام! … كده … نشوفكم حالاً!"
+      },
+      {
+        "sp": "Frau",
+        "de": "Warten Sie! Halt! Jetzt ist das Licht auch aus.",
+        "ar": "استنى! وقف! دلوقتي النور اتطفى كمان."
+      },
+      {
+        "sp": "Mann",
+        "de": "He! Machen Sie das Licht wieder an! Hallo!",
+        "ar": "يا! شغل النور تاني! ألو!"
+      },
+      {
+        "sp": "Frau",
+        "de": "Hör auf, Martin! Er ist weg.",
+        "ar": "بطل يا مارتن! هو مشي."
+      },
+      {
+        "sp": "Mann",
+        "de": "Tja, Gina … Was tun wir jetzt?",
+        "ar": "يعني يا جينا … نعمل إيه دلوقتي؟"
+      },
+      {
+        "sp": "Frau",
+        "de": "Ich weiß nicht. … Erzähl‘ mir was aus deinem Leben …",
+        "ar": "معرفش. … احكيلي عن حياتك …"
+      },
+      {
+        "sp": "Mann",
+        "de": "Du, das ist aber lang.",
+        "ar": "دي طويلة أوي."
+      },
+      {
+        "sp": "Frau",
+        "de": "Du hast Zeit bis kurz vor vier …",
+        "ar": "عندك وقت لحد قبل 4 بشوية …"
+      }
+    ]
+  }
+}
