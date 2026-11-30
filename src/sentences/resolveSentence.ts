@@ -56,6 +56,34 @@ function splitSentences(text: string): [number, number][] {
 /** Every tapWord under `root` mapped to its full sentence. One pass per page. */
 export function resolveAll(root: Element): Map<HTMLElement, ResolvedSentence> {
   const toks = tokens(root);
+  // Repair DOM order into visual reading order: some renderers emit a wrapped
+  // line's pieces out of order, so a token printing ABOVE its DOM successor in
+  // the same column must move up first. Bubble-swap adjacent out-of-order pairs
+  // (x-ranges overlap -> same column; clear vertical gap -> different lines).
+  const cy = (t: Tok) => t.r.top + t.r.height / 2;
+  // Column bands: union-find over tokens on nearby lines whose x-ranges overlap.
+  // A wrapped line's pieces can be out of order within the band; bands keep
+  // side-by-side columns separate so repairs never jump across columns.
+  const parent = toks.map((_, i) => i);
+  const find = (x: number): number => { while (parent[x] !== x) { parent[x] = parent[parent[x]]; x = parent[x]; } return x; };
+  for (let k = 0; k < toks.length; k++) for (let l = k + 1; l < toks.length; l++) {
+    const a = toks[k], b = toks[l];
+    const h = Math.max(a.r.height, b.r.height, 8);
+    if (Math.abs(cy(b) - cy(a)) > h * 2.1) continue;
+    if (a.r.left < b.r.right - h * 0.3 && b.r.left < a.r.right - h * 0.3) parent[find(k)] = find(l);
+  }
+  toks.forEach((t, k) => { (t as Tok & {band: number}).band = find(k); });
+  // Bubble-swap adjacent out-of-order pairs inside the same band.
+  let moved = true, guard = 0;
+  while (moved && guard++ < toks.length * 2) {
+    moved = false;
+    for (let k = 0; k + 1 < toks.length; k++) {
+      const a = toks[k], b = toks[k + 1];
+      if ((a as Tok & {band: number}).band !== (b as Tok & {band: number}).band) continue;
+      const h = Math.max(a.r.height, b.r.height, 8);
+      if (cy(b) < cy(a) - h * 0.45) { toks[k] = b; toks[k + 1] = a; moved = true; }
+    }
+  }
   const result = new Map<HTMLElement, ResolvedSentence>();
   let i = 0;
   while (i < toks.length) {
@@ -67,6 +95,8 @@ export function resolveAll(root: Element): Map<HTMLElement, ResolvedSentence> {
     for (let k = i; k <= j; k++) {
       const t = clean(toks[k].text);
       if (!t) continue;
+      // Cross-reference labels ("KB 6c", "AB 12a") are print metadata, not sentence text.
+      if (/^(KB|AB)\s*\d{1,2}[a-z]?$/.test(t)) { if (text && !text.endsWith(HARD)) text += HARD; continue; }
       const prev = k > i ? toks[k - 1] : null;
       const newLine = !!prev && (toks[k].r.top + toks[k].r.height / 2) - (prev.r.top + prev.r.height / 2) > Math.max(prev.r.height, 8) * 0.45;
       if (prev && newLine && /[A-Za-zÄÖÜäöüß]-$/.test(text) && /^[a-zäöüß]/.test(t) && !/^(und|oder|bzw)\b/.test(t)) text = text.slice(0, -1); // Sekre- + tärin
