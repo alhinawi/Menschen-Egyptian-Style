@@ -1422,5 +1422,889 @@
     "end": 97.34
    }
   ]
+ },
+ "assets/kb-b12-cd2-track15.mp3": {
+  "cd": 2,
+  "track": 15,
+  "aufgabe": "1b",
+  "source": "printed",
+  "lines": [
+   {
+    "sp": "Fahrgast 1",
+    "de": "Entschuldigung, ich habe am Fenster reserviert.",
+    "ar": "معلش، أنا حاجز عند الشباك.",
+    "start": 16.0,
+    "end": 18.36
+   },
+   {
+    "sp": "Fahrgast 2",
+    "de": "Könnten Sie mich bitte kurz rauslassen?",
+    "ar": "ممكن تخلّيني أعدّي لحظة لو سمحت؟",
+    "start": 19.8,
+    "end": 21.84
+   },
+   {
+    "sp": "Fahrgast 3",
+    "de": "Gern.",
+    "ar": "اتفضل."
+   },
+   {
+    "sp": "Fahrgast 4",
+    "de": "Dürfte ich Sie bitten, mir mit der Tasche zu helfen?",
+    "ar": "ممكن أطلب منك تساعدني في الشنطة؟",
+    "start": 27.88,
+    "end": 30.62
+   },
+   {
+    "sp": "Junger Mann",
+    "de": "Entschuldigen Sie, ist der Platz hier am Fenster noch frei?",
+    "ar": "لو سمحتِ، المكان ده عند الشباك لسه فاضي؟",
+    "start": 35.18,
+    "end": 38.26
+   },
+   {
+    "sp": "Ältere Dame",
+    "de": "Ja, bitte, setzen Sie sich doch.",
+    "ar": "أيوه، اتفضل اقعد.",
+    "start": 38.84,
+    "end": 41.14
+   },
+   {
+    "sp": "Junger Mann",
+    "de": "Danke schön … Puh, gerade noch geschafft!",
+    "ar": "شكراً … هوف، لحقت في آخر لحظة!"
+   },
+   {
+    "sp": "Ältere Dame",
+    "de": "Ach, könnten Sie so nett sein und mir noch meine Tasche herunterreichen?",
+    "ar": "آه، ممكن تكون لطيف وتنزّلي شنطتي؟",
+    "start": 46.28,
+    "end": 50.3
+   },
+   {
+    "sp": "Junger Mann",
+    "de": "Natürlich, gern! Diese braune hier?",
+    "ar": "طبعاً، بكل سرور! الشنطة البني دي؟",
+    "start": 50.74,
+    "end": 53.44
+   },
+   {
+    "sp": "Ältere Dame",
+    "de": "Ja, genau! Huch!",
+    "ar": "أيوه، بالظبط! أوه!",
+    "start": 53.64,
+    "end": 54.3
+   },
+   {
+    "sp": "Junger Mann",
+    "de": "Hoppla, da fällt gleich alles raus! Entschuldigung! So, hier, Ihre Tasche und das Buch. Und hier ist noch was, das gehört auch noch dazu.",
+    "ar": "أوبا، كله هيقع! آسف! اتفضلي، شنطتك والكتاب. وفيه حاجة كمان هنا، دي كمان بتاعتك.",
+    "start": 56.18,
+    "end": 69.1
+   },
+   {
+    "sp": "Ältere Dame",
+    "de": "Vielen Dank!",
+    "ar": "شكراً جزيلاً!",
+    "start": 69.8,
+    "end": 70.56
+   },
+   {
+    "sp": "Junger Mann",
+    "de": "Ich will ja nicht neugierig sein, aber ist das ein Foto von Ihrer Hochzeit?",
+    "ar": "مش عايز أبقى فضولي، بس هي دي صورة من فرحك؟",
+    "start": 71.94,
+    "end": 76.14
+   },
+   {
+    "sp": "Ältere Dame",
+    "de": "Ja genau, das sind mein Hans und ich! Das ist schon sehr lange her, sag’ ich Ihnen!",
+    "ar": "أيوه بالظبط، ده هانس وأنا! ده بقاله زمن طويل جداً، أقولك!",
+    "start": 76.32,
+    "end": 83.45
+   }
+  ]
+ },
+ "assets/kb-b12-cd2-track16.mp3": {
+  "cd": 2,
+  "track": 16,
+  "aufgabe": "4a",
+  "source": "printed",
+  "lines": [
+   {
+    "sp": "Junger Mann",
+    "de": "Das Foto eben von Ihrer Hochzeit: Wann war denn das, wenn ich fragen darf?",
+    "ar": "الصورة اللي من شوية من فرحك: ده كان إمتى لو ينفع أسأل؟",
+    "start": 5.66,
+    "end": 10.0
+   },
+   {
+    "sp": "Ältere Dame",
+    "de": "Das war 1959! Eine verrückte Zeit. Wir hatten damals das Gefühl, dass es endlich wieder aufwärts geht …",
+    "ar": "كان سنة ١٩٥٩! زمن مجنون. كان عندنا وقتها إحساس إن الأمور أخيراً بتتحسن …",
+    "start": 10.64,
+    "end": 19.82
+   },
+   {
+    "sp": "Junger Mann",
+    "de": "Wie meinen Sie das denn?",
+    "ar": "قصدك إيه بالظبط؟",
+    "start": 20.6,
+    "end": 21.78
+   },
+   {
+    "sp": "Ältere Dame",
+    "de": "Schauen Sie, unsere Eltern, vor allem unsere Mütter, hatten ja jahrelang hart gearbeitet, um nach dem Krieg wieder einen normalen Familienalltag möglich zu machen. Wir hatten kaum etwas zu essen, kaum etwas anzuziehen. Viele hatten ihre Väter, Männer oder Söhne und ihren ganzen Besitz verloren.",
+    "ar": "بص، أهالينا، وخصوصاً أمهاتنا، اشتغلوا سنين بجهد علشان بعد الحرب يرجّعوا حياة عيلة عادية. كان عندنا بالكاد أكل وبالكاد هدوم. وناس كتير فقدوا آباءهم أو رجالتهم أو ولادهم وكل ممتلكاتهم.",
+    "start": 21.78,
+    "end": 45.12
+   },
+   {
+    "sp": "Junger Mann",
+    "de": "Das können wir uns heute wirklich gar nicht mehr vorstellen! Wir brauchen ja nur mal keinen Empfang mit dem Handy zu haben, da jammern wir schon.",
+    "ar": "إحنا النهارده مش قادرين نتخيل ده خالص! يكفي مرة مفيش شبكة في الموبايل ونبدأ نشتكي.",
+    "start": 45.66,
+    "end": 53.34
+   },
+   {
+    "sp": "Ältere Dame",
+    "de": "Ja, manchmal kann ich es selbst nicht glauben, wie wir damals gelebt haben. Aber irgendwann ging es mit der Wirtschaft wieder aufwärts und wir gingen guten Zeiten entgegen.",
+    "ar": "أيوه، أحياناً أنا نفسي مش مصدقة إزاي كنا عايشين وقتها. بس في وقت من الأوقات الاقتصاد اتحسن وبقينا رايحين لأيام حلوة.",
+    "start": 53.92,
+    "end": 67.48
+   },
+   {
+    "sp": "Ältere Dame",
+    "de": "Aber ach, was rede ich! Das interessiert Sie sicher nicht!",
+    "ar": "بس إيه اللي بقوله ده! أكيد ده مش بيهمك!",
+    "start": 68.46,
+    "end": 72.42
+   },
+   {
+    "sp": "Junger Mann",
+    "de": "Doch, sehr sogar. Erzählen Sie ruhig weiter!",
+    "ar": "لأ، بيهمني جداً. كمّلي براحتك!",
+    "start": 73.06,
+    "end": 75.9
+   },
+   {
+    "sp": "Ältere Dame",
+    "de": "Wie alt sind Sie denn?",
+    "ar": "إنت عندك كام سنة؟",
+    "start": 76.64,
+    "end": 78.28
+   },
+   {
+    "sp": "Junger Mann",
+    "de": "Ich bin jetzt 21 Jahre alt.",
+    "ar": "أنا دلوقتي عندي ٢١ سنة.",
+    "start": 79.1,
+    "end": 81.14
+   },
+   {
+    "sp": "Ältere Dame",
+    "de": "Ja, sehen Sie, mit 21 habe ich gerade meinen Hans kennengelernt. Schauen Sie: Das ist er in Ihrem Alter. Wir gingen so oft wir konnten in die Galerie zum Tanztee.",
+    "ar": "أيوه، شايف، وأنا عندي ٢١ سنة كنت لسه متعرفة على هانس. بصّ: ده هو في سنك. كنا بنروح كل ما نقدر الجاليري لـ«Tanztee» (حفلة الرقص بعد الضهر).",
+    "start": 81.34,
+    "end": 96.64
+   },
+   {
+    "sp": "Junger Mann",
+    "de": "Wie kann ich mir das vorstellen? Gab es dort tatsächlich Tee für alle?",
+    "ar": "أتخيل ده إزاي؟ كان فيه فعلاً شاي للكل هناك؟",
+    "start": 97.14,
+    "end": 101.18
+   },
+   {
+    "sp": "Ältere Dame",
+    "de": "Nein, es hieß Tanztee, weil es nachmittags war, meistens am Wochenende. Es war die einzige Veranstaltung für die Jugend damals und da gingen wir alle hin. Der Tanzlehrer legte Musik auf und wir tanzten dazu. Und dann kam der Rock ’n’ Roll aus den USA nach Deutschland und mit ihm ein neues Lebensgefühl. Ach, das war eine herrliche Zeit! Und, wo gehen Sie so hin?",
+    "ar": "لأ، اسمه «Tanztee» لأنه كان بعد الضهر، غالباً في الويك إند. كان ده الحدث الوحيد للشباب وقتها وكلنا كنا بنروح. مدرس الرقص كان بيشغّل موسيقى واحنا بنرقص عليها. وبعدين جه الروك أند رول من أمريكا لألمانيا ومعاه إحساس جديد بالحياة. آه، كان زمن رائع! وإنت بتروح فين؟",
+    "start": 101.18,
+    "end": 133.6
+   },
+   {
+    "sp": "Junger Mann",
+    "de": "Ich gehe fast jeden Freitag und Samstag in einen Club. Vor 23 Uhr braucht man da allerdings gar nicht erst aufzutauchen. So gegen Mitternacht wird es dann langsam voll.",
+    "ar": "أنا بروح كلوب تقريباً كل جمعة وسبت. بس مفيش داعي تيجي قبل ١١ بالليل. حوالي نص الليل بيبدأ يزحم شوية شوية.",
+    "start": 134.72,
+    "end": 145.42
+   },
+   {
+    "sp": "Ältere Dame",
+    "de": "Tatsächlich erst um Mitternacht? Das werde ich nie verstehen. Und welche Musik wird da gespielt?",
+    "ar": "فعلاً عند نص الليل بس؟ ده عمري ما هفهمه. وبيشغلوا موسيقى إيه هناك؟",
+    "start": 146.46,
+    "end": 153.88
+   },
+   {
+    "sp": "Junger Mann",
+    "de": "Ach, da werden alle möglichen Musikrichtungen gespielt. Als ich noch bei meinen Eltern gewohnt habe, kam es mir vor allem darauf an, möglichst lang wegzubleiben. Und am nächsten Tag bin ich dann erst um drei Uhr nachmittags aus meinem Zimmer gekommen. Da waren meine Eltern ganz schön sauer.",
+    "ar": "آه، بيشغلوا كل أنواع الموسيقى. لما كنت لسه عايش مع أهلي، كان المهم عندي أفضل برا أطول وقت ممكن. وتاني يوم مكنتش بخرج من أوضتي غير الساعة تلاتة بعد الضهر. وأهلي كانوا متضايقين جداً.",
+    "start": 153.88,
+    "end": 171.76
+   },
+   {
+    "sp": "Ältere Dame",
+    "de": "Ja, das erzählt meine Tochter von ihren Kindern auch. Bei uns kam das damals gar nicht infrage. Meine Mutter war nicht so streng und ich durfte auch ausgehen, aber sie legte größten Wert darauf, dass ich vor Mitternacht zu Hause war. Sonst war der Tanztee am nächsten Wochenende mit Sicherheit gestrichen.",
+    "ar": "أيوه، بنتي بتحكي نفس الكلام عن ولادها. عندنا ده كان مستحيل وقتها. أمي مكانتش صارمة قوي وكانوا بيسمحولي أخرج، بس كانت مصممة إني أكون في البيت قبل نص الليل. وإلا الـ«Tanztee» في الويك إند اللي بعده كان أكيد بيتلغي.",
+    "start": 172.74,
+    "end": 195.64
+   },
+   {
+    "sp": "Junger Mann",
+    "de": "Puh, das klingt hart!",
+    "ar": "هوف، ده شكله صعب!",
+    "start": 196.14,
+    "end": 197.52
+   },
+   {
+    "sp": "Ältere Dame",
+    "de": "Außerdem hatte jedes Familienmitglied täglich seine Aufgaben zu erledigen, auch am Wochenende. Ich war zuständig für die Kleidung: bügeln und waschen. Mein Bruder musste kleine Reparaturen im Haus erledigen.",
+    "ar": "وكمان كل فرد في العيلة كان عليه مهام يومية، حتى في الويك إند. أنا كنت مسؤولة عن الهدوم: كوي وغسيل. وأخويا كان لازم يعمل إصلاحات صغيرة في البيت.",
+    "start": 198.18,
+    "end": 213.6
+   },
+   {
+    "sp": "Junger Mann",
+    "de": "Also, im Haushalt brauchte ich in den Jahren vor dem Abitur nicht zu helfen. Meine Eltern wollten, dass ich so viel wie möglich für die Schule lerne. Ich musste mein Zimmer in Ordnung halten. Aber selbst das hab ich nicht geschafft. Bei mir sah es wirklich immer schrecklich aus. Bis ich meine erste Freundin hatte.",
+    "ar": "أنا في السنين قبل الثانوية العامة مكنتش محتاج أساعد في البيت. أهلي كانوا عايزيني أذاكر أكتر ما أقدر. كان لازم أحافظ على أوضتي مرتبة. بس حتى ده معرفتش أعمله. أوضتي كانت دايماً شكلها وحش. لحد ما بقى عندي أول حبيبة.",
+    "start": 214.16,
+    "end": 233.12
+   },
+   {
+    "sp": "Ältere Dame",
+    "de": "Wann war das, wenn ich so neugierig sein darf?",
+    "ar": "ده كان إمتى، لو ينفع أكون فضولية؟",
+    "start": 233.12,
+    "end": 236.82
+   },
+   {
+    "sp": "Junger Mann",
+    "de": "Na klar, das war mit knapp 17.",
+    "ar": "طبعاً، كان وأنا تقريباً ١٧.",
+    "start": 237.28,
+    "end": 239.7
+   },
+   {
+    "sp": "Ältere Dame",
+    "de": "Das war bei uns natürlich nicht vorstellbar, dass ein Mann und eine Frau sich gegenseitig besuchten, bevor sie verheiratet waren. Deshalb haben wir ja alle so früh geheiratet.",
+    "ar": "عندنا ده كان طبعاً مش متخيل إن راجل وست يزوروا بعض قبل الجواز. علشان كده كلنا اتجوزنا بدري.",
+    "start": 240.42,
+    "end": 253.86
+   },
+   {
+    "sp": "Junger Mann",
+    "de": "Meine Eltern haben erst mit 35 geheiratet und ein Jahr später kam ich auf die Welt.",
+    "ar": "أهلي اتجوزوا وهما عندهم ٣٥ سنة وبعدها بسنة اتولدت.",
+    "start": 254.26,
+    "end": 259.38
+   },
+   {
+    "sp": "Ältere Dame",
+    "de": "Haben Sie auch Geschwister?",
+    "ar": "عندك إخوات؟",
+    "start": 260.22,
+    "end": 261.48
+   },
+   {
+    "sp": "Junger Mann",
+    "de": "Ja, eine jüngere Schwester, die wird nächsten Monat 18. Sie kann es kaum erwarten.",
+    "ar": "أيوه، أخت أصغر، هتبقى ١٨ الشهر الجاي. مش قادرة تستنى.",
+    "start": 262.36,
+    "end": 268.4
+   },
+   {
+    "sp": "Ältere Dame",
+    "de": "Was kann sie kaum erwarten?",
+    "ar": "مش قادرة تستنى إيه؟",
+    "start": 268.94,
+    "end": 270.48
+   },
+   {
+    "sp": "Junger Mann",
+    "de": "Na, dass sie volljährig wird, dass unsere Eltern ihr nichts mehr zu sagen haben, zum Beispiel, wann sie nach Hause kommen soll und so weiter.",
+    "ar": "يعني إنها تبقى بالغة، وأهلنا ميبقاش ليهم كلمة عليها، زي مثلاً إمتى ترجع البيت وهكذا.",
+    "start": 271.56,
+    "end": 280.44
+   },
+   {
+    "sp": "Ältere Dame",
+    "de": "Ja, aber wissen Sie: Genau das kann ich ehrlich gesagt schwer verstehen. Ich nehme einmal an, Ihre Familie ist finanziell gut versorgt und hat alles, was heute so dazugehört: Auto, Fernseher, Computer usw.",
+    "ar": "أيوه، بس تعرف: ده بالذات أنا بصراحة صعب أفهمه. أفترض إن عيلتك ظروفها المادية كويسة وعندها كل اللي لازم النهارده: عربية وتليفزيون وكمبيوتر وهكذا.",
+    "start": 281.46,
+    "end": 295.13
+   },
+   {
+    "sp": "Junger Mann",
+    "de": "Ja, das stimmt!",
+    "ar": "أيوه، صح!",
+    "start": 297.16,
+    "end": 298.34
+   },
+   {
+    "sp": "Ältere Dame",
+    "de": "Und Sie hatten vermutlich auch eine schöne Kindheit ohne große Probleme, oder?",
+    "ar": "وغالباً كان عندك طفولة حلوة من غير مشاكل كبيرة، مش كده؟",
+    "start": 299.26,
+    "end": 304.4
+   },
+   {
+    "sp": "Junger Mann",
+    "de": "Auf jeden Fall!",
+    "ar": "أكيد!",
+    "start": 304.98,
+    "end": 305.74
+   },
+   {
+    "sp": "Ältere Dame",
+    "de": "Und deshalb verstehe ich einfach nicht, warum viele junge Leute so unzufrieden sind und immer noch mehr Freiheiten wollen.",
+    "ar": "وعلشان كده مش فاهمة ببساطة ليه شباب كتير مش راضيين ولسه عايزين حريات أكتر.",
+    "start": 306.46,
+    "end": 315.02
+   },
+   {
+    "sp": "Junger Mann",
+    "de": "Ja, da haben Sie schon recht. Und ich kann das jetzt auch anders sehen als noch vor fünf Jahren. Tatsächlich ist meine Generation fast sorglos aufgewachsen, wir brauchten uns um nichts zu kümmern. Und trotzdem müssen wir uns von unseren Eltern abgrenzen. Das ist heute nicht viel anders als früher.",
+    "ar": "أيوه، عندك حق. وأنا دلوقتي أشوف ده بشكل مختلف عن من خمس سنين. فعلاً جيلي اتربى تقريباً من غير هم، مكناش محتاجين نشغل بالنا بأي حاجة. ومع كده لازم نبعد نفسنا عن أهلنا. وده النهارده مش بيختلف كتير عن زمان.",
+    "start": 315.5,
+    "end": 333.96
+   },
+   {
+    "sp": "Ältere Dame",
+    "de": "Ja, das stimmt. Jede Generation hat einfach ihre eigenen Strategien. Puh, da haben wir uns jetzt richtig die Köpfe heiß geredet.",
+    "ar": "أيوه، صح. كل جيل ليه استراتيجياته. هوف، إحنا اتكلمنا لحد ما دماغنا سخنت.",
+    "start": 334.86,
+    "end": 346.94
+   },
+   {
+    "sp": "Junger Mann",
+    "de": "Allerdings! Das war wirklich ein interessantes Gespräch.",
+    "ar": "فعلاً! كان كلام مشوّق جداً.",
+    "start": 347.6,
+    "end": 350.76
+   },
+   {
+    "sp": "Ältere Dame",
+    "de": "Ja, das fand ich auch.",
+    "ar": "أيوه، أنا كمان شايفة كده.",
+    "start": 351.02,
+    "end": 352.68
+   },
+   {
+    "sp": "Junger Mann",
+    "de": "Jetzt muss ich leider gleich aussteigen.",
+    "ar": "للأسف لازم أنزل دلوقتي.",
+    "start": 355.14,
+    "end": 357.16
+   },
+   {
+    "sp": "Ältere Dame",
+    "de": "Na, dann alles Gute für Sie!",
+    "ar": "طيب، كل خير ليك!",
+    "start": 357.8,
+    "end": 359.4
+   },
+   {
+    "sp": "Junger Mann",
+    "de": "Danke, ebenfalls! Gute Reise noch! Tschüs!",
+    "ar": "شكراً، ولك كمان! رحلة سعيدة! سلام!",
+    "start": 359.66,
+    "end": 362.47
+   },
+   {
+    "sp": "Ältere Dame",
+    "de": "Auf Wiedersehen!",
+    "ar": "مع السلامة!",
+    "start": 363.3,
+    "end": 364.38
+   }
+  ]
+ },
+ "assets/kb-b12-cd2-track17.mp3": {
+  "cd": 2,
+  "track": 17,
+  "aufgabe": "4b",
+  "source": "printed",
+  "lines": [
+   {
+    "sp": "Junger Mann",
+    "de": "Das Foto eben von Ihrer Hochzeit: Wann war denn das, wenn ich fragen darf?",
+    "ar": "الصورة اللي من شوية من فرحك: ده كان إمتى لو ينفع أسأل؟",
+    "start": 4.84,
+    "end": 9.22
+   },
+   {
+    "sp": "Ältere Dame",
+    "de": "Das war 1959! Eine verrückte Zeit. Wir hatten damals das Gefühl, dass es endlich wieder aufwärts geht …",
+    "ar": "كان سنة ١٩٥٩! زمن مجنون. كان عندنا وقتها إحساس إن الأمور أخيراً بتتحسن …",
+    "start": 9.92,
+    "end": 19.02
+   },
+   {
+    "sp": "Junger Mann",
+    "de": "Wie meinen Sie das denn?",
+    "ar": "قصدك إيه بالظبط؟",
+    "start": 19.78,
+    "end": 20.98
+   },
+   {
+    "sp": "Ältere Dame",
+    "de": "Schauen Sie, unsere Eltern, vor allem unsere Mütter, hatten ja jahrelang hart gearbeitet, um nach dem Krieg wieder einen normalen Familienalltag möglich zu machen. Wir hatten kaum etwas zu essen, kaum etwas anzuziehen. Viele hatten ihre Väter, Männer oder Söhne und ihren ganzen Besitz verloren.",
+    "ar": "بص، أهالينا، وخصوصاً أمهاتنا، اشتغلوا سنين بجهد علشان بعد الحرب يرجّعوا حياة عيلة عادية. كان عندنا بالكاد أكل وبالكاد هدوم. وناس كتير فقدوا آباءهم أو رجالتهم أو ولادهم وكل ممتلكاتهم.",
+    "start": 21.8,
+    "end": 44.34
+   },
+   {
+    "sp": "Junger Mann",
+    "de": "Das können wir uns heute wirklich gar nicht mehr vorstellen! Wir brauchen ja nur mal keinen Empfang mit dem Handy zu haben, da jammern wir schon.",
+    "ar": "إحنا النهارده مش قادرين نتخيل ده خالص! يكفي مرة مفيش شبكة في الموبايل ونبدأ نشتكي.",
+    "start": 45.02,
+    "end": 52.54
+   },
+   {
+    "sp": "Ältere Dame",
+    "de": "Ja, manchmal kann ich es selbst nicht glauben, wie wir damals gelebt haben. Aber irgendwann ging es mit der Wirtschaft wieder aufwärts und wir gingen guten Zeiten entgegen.",
+    "ar": "أيوه، أحياناً أنا نفسي مش مصدقة إزاي كنا عايشين وقتها. بس في وقت من الأوقات الاقتصاد اتحسن وبقينا رايحين لأيام حلوة.",
+    "start": 52.54,
+    "end": 66.66
+   },
+   {
+    "sp": "Ältere Dame",
+    "de": "Aber ach, was rede ich! Das interessiert Sie sicher nicht!",
+    "ar": "بس إيه اللي بقوله ده! أكيد ده مش بيهمك!",
+    "start": 67.64,
+    "end": 71.62
+   },
+   {
+    "sp": "Junger Mann",
+    "de": "Doch, sehr sogar. Erzählen Sie ruhig weiter!",
+    "ar": "لأ، بيهمني جداً. كمّلي براحتك!",
+    "start": 72.22,
+    "end": 75.1
+   }
+  ]
+ },
+ "assets/kb-b12-cd2-track18.mp3": {
+  "cd": 2,
+  "track": 18,
+  "aufgabe": "4c",
+  "source": "printed",
+  "lines": [
+   {
+    "sp": "Ältere Dame",
+    "de": "Aber ach, was rede ich! Das interessiert Sie sicher nicht!",
+    "ar": "بس إيه اللي بقوله ده! أكيد ده مش بيهمك!",
+    "start": 4.34,
+    "end": 8.56
+   },
+   {
+    "sp": "Junger Mann",
+    "de": "Doch, sehr sogar. Erzählen Sie ruhig weiter!",
+    "ar": "لأ، بيهمني جداً. كمّلي براحتك!",
+    "start": 9.22,
+    "end": 12.04
+   },
+   {
+    "sp": "Ältere Dame",
+    "de": "Wie alt sind Sie denn?",
+    "ar": "إنت عندك كام سنة؟",
+    "start": 13.14,
+    "end": 14.38
+   },
+   {
+    "sp": "Junger Mann",
+    "de": "Ich bin jetzt 21 Jahre alt.",
+    "ar": "أنا دلوقتي عندي ٢١ سنة.",
+    "start": 15.22,
+    "end": 17.24
+   },
+   {
+    "sp": "Ältere Dame",
+    "de": "Ja, sehen Sie, mit 21 habe ich gerade meinen Hans kennengelernt. Schauen Sie: Das ist er in Ihrem Alter. Wir gingen so oft wir konnten in die Galerie zum Tanztee.",
+    "ar": "أيوه، شايف، وأنا عندي ٢١ سنة كنت لسه متعرفة على هانس. بصّ: ده هو في سنك. كنا بنروح كل ما نقدر الجاليري لـ«Tanztee» (حفلة الرقص بعد الضهر).",
+    "start": 17.48,
+    "end": 32.74
+   },
+   {
+    "sp": "Junger Mann",
+    "de": "Wie kann ich mir das vorstellen? Gab es dort tatsächlich Tee für alle?",
+    "ar": "أتخيل ده إزاي؟ كان فيه فعلاً شاي للكل هناك؟",
+    "start": 33.28,
+    "end": 37.32
+   },
+   {
+    "sp": "Ältere Dame",
+    "de": "Nein, es hieß Tanztee, weil es nachmittags war, meistens am Wochenende. Es war die einzige Veranstaltung für die Jugend damals und da gingen wir alle hin. Der Tanzlehrer legte Musik auf und wir tanzten dazu. Und dann kam der Rock ’n’ Roll aus den USA nach Deutschland und mit ihm ein neues Lebensgefühl. Ach, das war eine herrliche Zeit! Und, wo gehen Sie so hin?",
+    "ar": "لأ، اسمه «Tanztee» لأنه كان بعد الضهر، غالباً في الويك إند. كان ده الحدث الوحيد للشباب وقتها وكلنا كنا بنروح. مدرس الرقص كان بيشغّل موسيقى واحنا بنرقص عليها. وبعدين جه الروك أند رول من أمريكا لألمانيا ومعاه إحساس جديد بالحياة. آه، كان زمن رائع! وإنت بتروح فين؟",
+    "start": 37.54,
+    "end": 69.74
+   },
+   {
+    "sp": "Junger Mann",
+    "de": "Ich gehe fast jeden Freitag und Samstag in einen Club. Vor 23 Uhr braucht man da allerdings gar nicht erst aufzutauchen. So gegen Mitternacht wird es dann langsam voll.",
+    "ar": "أنا بروح كلوب تقريباً كل جمعة وسبت. بس مفيش داعي تيجي قبل ١١ بالليل. حوالي نص الليل بيبدأ يزحم شوية شوية.",
+    "start": 70.74,
+    "end": 81.56
+   },
+   {
+    "sp": "Ältere Dame",
+    "de": "Tatsächlich erst um Mitternacht? Das werde ich nie verstehen. Und welche Musik wird da gespielt?",
+    "ar": "فعلاً عند نص الليل بس؟ ده عمري ما هفهمه. وبيشغلوا موسيقى إيه هناك؟",
+    "start": 82.72,
+    "end": 90.02
+   },
+   {
+    "sp": "Junger Mann",
+    "de": "Ach, da werden alle möglichen Musikrichtungen gespielt. Als ich noch bei meinen Eltern gewohnt habe, kam es mir vor allem darauf an, möglichst lang wegzubleiben. Und am nächsten Tag bin ich dann erst um drei Uhr nachmittags aus meinem Zimmer gekommen. Da waren meine Eltern ganz schön sauer.",
+    "ar": "آه، بيشغلوا كل أنواع الموسيقى. لما كنت لسه عايش مع أهلي، كان المهم عندي أفضل برا أطول وقت ممكن. وتاني يوم مكنتش بخرج من أوضتي غير الساعة تلاتة بعد الضهر. وأهلي كانوا متضايقين جداً.",
+    "start": 90.8,
+    "end": 107.9
+   },
+   {
+    "sp": "Ältere Dame",
+    "de": "Ja, das erzählt meine Tochter von ihren Kindern auch. Bei uns kam das damals gar nicht infrage. Meine Mutter war nicht so streng und ich durfte auch ausgehen, aber sie legte größten Wert darauf, dass ich vor Mitternacht zu Hause war. Sonst war der Tanztee am nächsten Wochenende mit Sicherheit gestrichen.",
+    "ar": "أيوه، بنتي بتحكي نفس الكلام عن ولادها. عندنا ده كان مستحيل وقتها. أمي مكانتش صارمة قوي وكانوا بيسمحولي أخرج، بس كانت مصممة إني أكون في البيت قبل نص الليل. وإلا الـ«Tanztee» في الويك إند اللي بعده كان أكيد بيتلغي.",
+    "start": 107.9,
+    "end": 131.76
+   },
+   {
+    "sp": "Junger Mann",
+    "de": "Puh, das klingt hart!",
+    "ar": "هوف، ده شكله صعب!",
+    "start": 132.4,
+    "end": 133.68
+   },
+   {
+    "sp": "Ältere Dame",
+    "de": "Außerdem hatte jedes Familienmitglied täglich seine Aufgaben zu erledigen, auch am Wochenende. Ich war zuständig für die Kleidung: bügeln und waschen. Mein Bruder musste kleine Reparaturen im Haus erledigen.",
+    "ar": "وكمان كل فرد في العيلة كان عليه مهام يومية، حتى في الويك إند. أنا كنت مسؤولة عن الهدوم: كوي وغسيل. وأخويا كان لازم يعمل إصلاحات صغيرة في البيت.",
+    "start": 133.68,
+    "end": 149.74
+   },
+   {
+    "sp": "Junger Mann",
+    "de": "Also, im Haushalt brauchte ich in den Jahren vor dem Abitur nicht zu helfen. Meine Eltern wollten, dass ich so viel wie möglich für die Schule lerne. Ich musste mein Zimmer in Ordnung halten. Aber selbst das hab ich nicht geschafft. Bei mir sah es wirklich immer schrecklich aus. Bis ich meine erste Freundin hatte.",
+    "ar": "أنا في السنين قبل الثانوية العامة مكنتش محتاج أساعد في البيت. أهلي كانوا عايزيني أذاكر أكتر ما أقدر. كان لازم أحافظ على أوضتي مرتبة. بس حتى ده معرفتش أعمله. أوضتي كانت دايماً شكلها وحش. لحد ما بقى عندي أول حبيبة.",
+    "start": 150.46,
+    "end": 169.24
+   },
+   {
+    "sp": "Ältere Dame",
+    "de": "Wann war das, wenn ich so neugierig sein darf?",
+    "ar": "ده كان إمتى، لو ينفع أكون فضولية؟",
+    "start": 169.88,
+    "end": 172.92
+   },
+   {
+    "sp": "Junger Mann",
+    "de": "Na klar, das war mit knapp 17.",
+    "ar": "طبعاً، كان وأنا تقريباً ١٧.",
+    "start": 173.42,
+    "end": 175.82
+   },
+   {
+    "sp": "Ältere Dame",
+    "de": "Das war bei uns natürlich nicht vorstellbar, dass ein Mann und eine Frau sich gegenseitig besuchten, bevor sie verheiratet waren. Deshalb haben wir ja alle so früh geheiratet.",
+    "ar": "عندنا ده كان طبعاً مش متخيل إن راجل وست يزوروا بعض قبل الجواز. علشان كده كلنا اتجوزنا بدري.",
+    "start": 176.56,
+    "end": 190.0
+   },
+   {
+    "sp": "Junger Mann",
+    "de": "Meine Eltern haben erst mit 35 geheiratet und ein Jahr später kam ich auf die Welt.",
+    "ar": "أهلي اتجوزوا وهما عندهم ٣٥ سنة وبعدها بسنة اتولدت.",
+    "start": 190.0,
+    "end": 195.54
+   },
+   {
+    "sp": "Ältere Dame",
+    "de": "Haben Sie auch Geschwister?",
+    "ar": "عندك إخوات؟",
+    "start": 196.26,
+    "end": 197.66
+   }
+  ]
+ },
+ "assets/kb-b12-cd2-track19.mp3": {
+  "cd": 2,
+  "track": 19,
+  "aufgabe": "4d",
+  "source": "printed",
+  "lines": [
+   {
+    "sp": "Ältere Dame",
+    "de": "Haben Sie auch Geschwister?",
+    "ar": "عندك إخوات؟",
+    "start": 4.28,
+    "end": 5.92
+   },
+   {
+    "sp": "Junger Mann",
+    "de": "Ja, eine jüngere Schwester, die wird nächsten Monat 18. Sie kann es kaum erwarten.",
+    "ar": "أيوه، أخت أصغر، هتبقى ١٨ الشهر الجاي. مش قادرة تستنى.",
+    "start": 7.1,
+    "end": 12.8
+   },
+   {
+    "sp": "Ältere Dame",
+    "de": "Was kann sie kaum erwarten?",
+    "ar": "مش قادرة تستنى إيه؟",
+    "start": 13.62,
+    "end": 15.42
+   },
+   {
+    "sp": "Junger Mann",
+    "de": "Na, dass sie volljährig wird, dass unsere Eltern ihr nichts mehr zu sagen haben, zum Beispiel, wann sie nach Hause kommen soll und so weiter.",
+    "ar": "يعني إنها تبقى بالغة، وأهلنا ميبقاش ليهم كلمة عليها، زي مثلاً إمتى ترجع البيت وهكذا.",
+    "start": 15.96,
+    "end": 24.8
+   },
+   {
+    "sp": "Ältere Dame",
+    "de": "Ja, aber wissen Sie: Genau das kann ich ehrlich gesagt schwer verstehen. Ich nehme einmal an, Ihre Familie ist finanziell gut versorgt und hat alles, was heute so dazugehört: Auto, Fernseher, Computer usw.",
+    "ar": "أيوه، بس تعرف: ده بالذات أنا بصراحة صعب أفهمه. أفترض إن عيلتك ظروفها المادية كويسة وعندها كل اللي لازم النهارده: عربية وتليفزيون وكمبيوتر وهكذا.",
+    "start": 25.5,
+    "end": 39.51
+   },
+   {
+    "sp": "Junger Mann",
+    "de": "Ja, das stimmt!",
+    "ar": "أيوه، صح!",
+    "start": 41.64,
+    "end": 42.72
+   },
+   {
+    "sp": "Ältere Dame",
+    "de": "Und Sie hatten vermutlich auch eine schöne Kindheit ohne große Probleme, oder?",
+    "ar": "وغالباً كان عندك طفولة حلوة من غير مشاكل كبيرة، مش كده؟",
+    "start": 43.74,
+    "end": 48.8
+   },
+   {
+    "sp": "Junger Mann",
+    "de": "Auf jeden Fall!",
+    "ar": "أكيد!",
+    "start": 49.38,
+    "end": 50.14
+   },
+   {
+    "sp": "Ältere Dame",
+    "de": "Und deshalb verstehe ich einfach nicht, warum viele junge Leute so unzufrieden sind und immer noch mehr Freiheiten wollen.",
+    "ar": "وعلشان كده مش فاهمة ببساطة ليه شباب كتير مش راضيين ولسه عايزين حريات أكتر.",
+    "start": 50.14,
+    "end": 59.4
+   },
+   {
+    "sp": "Junger Mann",
+    "de": "Ja, da haben Sie schon recht. Und ich kann das jetzt auch anders sehen als noch vor fünf Jahren. Tatsächlich ist meine Generation fast sorglos aufgewachsen, wir brauchten uns um nichts zu kümmern. Und trotzdem müssen wir uns von unseren Eltern abgrenzen. Das ist heute nicht viel anders als früher.",
+    "ar": "أيوه، عندك حق. وأنا دلوقتي أشوف ده بشكل مختلف عن من خمس سنين. فعلاً جيلي اتربى تقريباً من غير هم، مكناش محتاجين نشغل بالنا بأي حاجة. ومع كده لازم نبعد نفسنا عن أهلنا. وده النهارده مش بيختلف كتير عن زمان.",
+    "start": 59.92,
+    "end": 78.36
+   },
+   {
+    "sp": "Ältere Dame",
+    "de": "Ja, das stimmt. Jede Generation hat einfach ihre eigenen Strategien. Puh, da haben wir uns jetzt richtig die Köpfe heiß geredet.",
+    "ar": "أيوه، صح. كل جيل ليه استراتيجياته. هوف، إحنا اتكلمنا لحد ما دماغنا سخنت.",
+    "start": 79.36,
+    "end": 91.3
+   },
+   {
+    "sp": "Junger Mann",
+    "de": "Allerdings! Das war wirklich ein interessantes Gespräch.",
+    "ar": "فعلاً! كان كلام مشوّق جداً.",
+    "start": 92.08,
+    "end": 95.16
+   },
+   {
+    "sp": "Ältere Dame",
+    "de": "Ja, das fand ich auch.",
+    "ar": "أيوه، أنا كمان شايفة كده.",
+    "start": 95.42,
+    "end": 97.06
+   },
+   {
+    "sp": "Junger Mann",
+    "de": "Jetzt muss ich leider gleich aussteigen.",
+    "ar": "للأسف لازم أنزل دلوقتي.",
+    "start": 99.54,
+    "end": 101.54
+   },
+   {
+    "sp": "Ältere Dame",
+    "de": "Na, dann alles Gute für Sie!",
+    "ar": "طيب، كل خير ليك!",
+    "start": 102.2,
+    "end": 103.82
+   },
+   {
+    "sp": "Junger Mann",
+    "de": "Danke, ebenfalls! Gute Reise noch! Tschüs!",
+    "ar": "شكراً، ولك كمان! رحلة سعيدة! سلام!",
+    "start": 104.04,
+    "end": 106.71
+   },
+   {
+    "sp": "Ältere Dame",
+    "de": "Auf Wiedersehen!",
+    "ar": "مع السلامة!",
+    "start": 107.24,
+    "end": 108.76
+   }
+  ]
+ },
+ "assets/kb-b12-cd2-track20.mp3": {
+  "cd": 2,
+  "track": 20,
+  "aufgabe": "8a",
+  "source": "printed",
+  "lines": [
+   {
+    "sp": "Sprecherin",
+    "de": "Schließen Sie die Augen und hören Sie. Erinnern Sie sich an Ihre Jugend. Sie machen eine große Reise. Der Zug fährt ein und Sie steigen ein.",
+    "ar": "اقفلوا عينيكم واسمعوا. افتكروا شبابكم. إنتم رايحين في رحلة كبيرة. القطر داخل المحطة وإنتم بتركبوه.",
+    "start": 16.06,
+    "end": 42.58
+   },
+   {
+    "sp": "Sprecherin",
+    "de": "Wohin möchten Sie reisen? Wie ist die Reise? Wie fühlen Sie sich? Wo kommen Sie an? Wie sieht es dort aus? Gefällt es Ihnen dort? Wem begegnen Sie? Was machen Sie? Wie geht es Ihnen? Bleiben Sie oder möchten Sie weiterreisen?",
+    "ar": "عايزين تسافروا فين؟ الرحلة عاملة إزاي؟ حاسين بإيه؟ بتوصلوا فين؟ المكان هناك شكله إيه؟ عاجبكم هناك؟ بتقابلوا مين؟ بتعملوا إيه؟ حالكم إيه؟ هتفضلوا ولا عايزين تكمّلوا سفر؟",
+    "start": 45.96,
+    "end": 109.0
+   },
+   {
+    "sp": "Sprecherin",
+    "de": "Behalten Sie Ihre Eindrücke und reisen Sie weiter. Öffnen Sie langsam die Augen. Fangen Sie dann an, zu schreiben.",
+    "ar": "احتفظوا بانطباعاتكم وكمّلوا سفر. افتحوا عينيكم براحة. وبعدين ابدأوا اكتبوا.",
+    "start": 115.78,
+    "end": 131.44
+   }
+  ]
+ },
+ "assets/kb-b12-cd2-track21.mp3": {
+  "cd": 2,
+  "track": 21,
+  "aufgabe": "1b",
+  "source": "printed",
+  "lines": [
+   {
+    "sp": "Frau",
+    "de": "Guck mal, das Bild ist doch schön!",
+    "ar": "بصّ، الصورة دي حلوة بجد!",
+    "start": 23.0,
+    "end": 25.86
+   },
+   {
+    "sp": "Mann",
+    "de": "Münter, oder?",
+    "ar": "مونتر، مش كده؟"
+   },
+   {
+    "sp": "Frau",
+    "de": "Genau. Gabriele Münter hat es 1910 gemalt. Es heißt „Landschaft mit weißer Mauer“.",
+    "ar": "بالظبط. جابرييله مونتر رسمتها سنة ١٩١٠. اسمها «منظر طبيعي مع حيطة بيضا».",
+    "start": 27.44,
+    "end": 37.72
+   },
+   {
+    "sp": "Mann",
+    "de": "Und wo ist das?",
+    "ar": "وده فين؟",
+    "start": 38.6,
+    "end": 39.72
+   },
+   {
+    "sp": "Frau",
+    "de": "Es zeigt die bayerischen Voralpen in Murnau. Die Gegend war ja häufig ein Motiv für sie, weil sie dort gewohnt hat. Wie findest du es?",
+    "ar": "بتصوّر سفوح جبال الألب البافارية في مورناو. المنطقة دي كانت كتير موضوع للوحاتها لأنها كانت ساكنة هناك. إيه رأيك فيها؟",
+    "start": 40.62,
+    "end": 50.32
+   },
+   {
+    "sp": "Mann",
+    "de": "Hm. Gefällt mir gut. Auch wenn die Farben nicht so leuchten wie auf den anderen Bildern. Wahrscheinlich, weil es eher bewölkt war. Oder es ist schon Abend.",
+    "ar": "همم. عجباني. حتى لو الألوان مش منوّرة زي باقي اللوحات. غالباً لأن الجو كان غايم. أو يمكن الوقت بقى مغرب.",
+    "start": 52.36,
+    "end": 63.64
+   },
+   {
+    "sp": "Frau",
+    "de": "Vielleicht hat es auch kurz vorher geregnet? Ich finde jedenfalls, es strahlt eine große Ruhe aus. Wusstest du, dass Gabriele Münter mit Wassily Kandinsky verheiratet war?",
+    "ar": "يمكن كمان كانت مطرت قبلها بشوية؟ أنا شايفاها على أي حال بتدّي هدوء كبير. تعرف إن جابرييله مونتر كانت متجوزة فاسيلي كاندينسكي؟",
+    "start": 64.98,
+    "end": 78.98
+   },
+   {
+    "sp": "Mann",
+    "de": "Nein! Echt?",
+    "ar": "لأ! بجد؟"
+   }
+  ]
+ },
+ "assets/kb-b12-cd2-track22.mp3": {
+  "cd": 2,
+  "track": 22,
+  "aufgabe": "2",
+  "source": "printed",
+  "lines": [
+   {
+    "sp": "Abgeordneter",
+    "de": "Frau Präsidentin, meine sehr verehrten Kolleginnen und Kollegen! Am 3. Oktober 1990 wurde der Beitritt der Deutschen Demokratischen Republik zur Bundesrepublik Deutschland wirksam. Nach der Wiedervereinigung versprach Bundeskanzler Helmut Kohl den Menschen „blühende Landschaften“. Kanzler Gerhard Schröder wollte den Osten zur „Chefsache“ machen. Heute, am Jahrestag der deutschen Einheit, wollen wir einmal überprüfen, was aus all den Versprechungen geworden ist. Ob wirklich „zusammengewachsen ist, was zusammengehört“.",
+    "ar": "السيدة الرئيسة، زملائي وزميلاتي المحترمين! يوم ٣ أكتوبر ١٩٩٠ بدأ سريان انضمام جمهورية ألمانيا الديمقراطية لجمهورية ألمانيا الاتحادية. بعد إعادة التوحيد وعد المستشار هيلموت كول الناس بـ«مناظر طبيعية مزدهرة». والمستشار جيرهارد شرودر كان عايز يخلّي الشرق «مسألة تخصّه شخصياً». النهارده، في ذكرى الوحدة الألمانية، عايزين نراجع إيه اللي حصل في كل الوعود دي. وهل فعلاً «اتلمّ شمل اللي ينتمي لبعضه».",
+    "start": 16.0,
+    "end": 54.28
+   }
+  ]
+ },
+ "assets/kb-b12-cd2-track23.mp3": {
+  "cd": 2,
+  "track": 23,
+  "aufgabe": "4b",
+  "source": "printed",
+  "lines": [
+   {
+    "sp": "Moderatorin",
+    "de": "Herzlich willkommen zum politischen Feuilleton. Bis zur nächsten Wahl ist zwar noch etwas Zeit, aber wir stellen uns heute die Frage: Wer geht überhaupt noch zur Wahl? Vor allem junge Leute scheinen sich immer weniger für Politik zu interessieren, sodass viele Menschen von der großen „Politikverdrossenheit der Jugend“ sprechen. Aber stimmt das wirklich? Wir sind der Sache einmal nachgegangen. Eine Reportage von Felix Wenzel.",
+    "ar": "أهلاً بيكم في الفقرة الثقافية السياسية. لسه فيه وقت لحد الانتخابات الجاية، بس النهارده بنسأل: مين لسه بيروح ينتخب أصلاً؟ الشباب خصوصاً شكلهم بيهتموا بالسياسة أقل وأقل، لدرجة إن ناس كتير بتتكلم عن «زهق الشباب من السياسة». بس هل ده صحيح فعلاً؟ بحثنا في الموضوع. تقرير من فيليكس فينتسل.",
+    "start": 10.36,
+    "end": 39.18
+   }
+  ]
+ },
+ "assets/kb-b12-cd2-track24.mp3": {
+  "cd": 2,
+  "track": 24,
+  "aufgabe": "4c_4d",
+  "source": "printed",
+  "lines": [
+   {
+    "sp": "Reporter",
+    "de": "Regelmäßig interviewen Forscher Jugendliche zwischen 12 und 25 Jahren, um sowohl etwas über ihre Werte als auch über ihr Sozialverhalten herauszufinden. Dabei stellten sie ein immer weiter sinkendes Interesse an Politik fest. Während es zum Beispiel in den 80er-Jahren noch „in“ war „politisch“ zu sein, wurde die Wahlbeteiligung ab den 90ern immer geringer, bis sich schließlich nur noch eine Minderheit der jungen Leute als „politisch interessiert“ bezeichnete. Dafür gab es verschiedene Gründe.",
+    "ar": "الباحثين بيعملوا مقابلات بانتظام مع شباب من ١٢ لـ٢٥ سنة، علشان يعرفوا حاجة عن قيمهم وعن سلوكهم الاجتماعي. ولاحظوا اهتمام بيقل أكتر وأكتر بالسياسة. مثلاً في الثمانينات كان لسه «موضة» إنك تكون «سياسي»، لكن نسبة المشاركة في الانتخابات بدأت تقل من التسعينات، لحد ما بقت أقلية بس من الشباب بتقول عن نفسها «مهتمة بالسياسة». وكان فيه أسباب مختلفة لده.",
+    "start": 5.1,
+    "end": 39.02
+   },
+   {
+    "sp": "Reporter",
+    "de": "Entweder waren es nicht eingehaltene Wahlversprechen oder die Skandale einiger Minister. Weder waren den jungen Leuten die Volksvertreter volksnah genug, noch konnten sie die Parteien gut genug voneinander unterscheiden. Die Forscher stellten also eher eine Parteien- als eine Politikverdrossenheit fest. Vor allem die beiden großen Parteien CDU und SPD verloren an Stimmen, während die kleineren Parteien Stimmen gewinnen konnten.",
+    "ar": "يا إما وعود انتخابية ماتنفذتش، يا إما فضايح بعض الوزرا. لا ممثلي الشعب كانوا قريبين كفاية من الناس في نظر الشباب، ولا قدروا يفرّقوا بين الأحزاب كويس كفاية. فالباحثين لاحظوا زهق من الأحزاب أكتر من زهق من السياسة. وخصوصاً الحزبين الكبار CDU وSPD خسروا أصوات، في حين الأحزاب الأصغر كسبت أصوات.",
+    "start": 40.08,
+    "end": 70.48
+   },
+   {
+    "sp": "Reporter",
+    "de": "Seit einigen Jahren aber stellen die Forscher eine Trendwende fest. Nicht nur Unterschriftenlisten werden wieder häufiger unterschrieben und Waren boykottiert, sondern auch die Teilnehmerzahlen von Protesten, Demonstrationen und Bürgerinitiativen steigen. Jugendliche sind wieder häufiger politisch aktiv. Vor allem engagieren sie sich für „ihre“ Themen, wie z.B. Frieden, Bildung, Umwelt- oder Tierschutz. Der Tiefpunkt der Politikverdrossenheit scheint überwunden, sodass die Forscher von einer „Repolitisierung der Jugend“ sprechen.",
+    "ar": "بس من كام سنة الباحثين لاحظوا تغيّر في الاتجاه. مش بس قوايم التوقيع بقت بتتوقّع أكتر ومقاطعة البضايع بقت أكتر، لكن كمان أعداد المشاركين في الاحتجاجات والمظاهرات والمبادرات الشعبية بتزيد. الشباب بقوا نشطين سياسياً أكتر تاني. وخصوصاً بيشتغلوا على «موضوعاتهم» هم، زي السلام والتعليم وحماية البيئة أو الحيوانات. يبدو إن أدنى نقطة في الزهق من السياسة عدّت، لدرجة إن الباحثين بيتكلموا عن «عودة تسييس الشباب».",
+    "start": 71.6,
+    "end": 108.64
+   },
+   {
+    "sp": "Reporter",
+    "de": "Zwar hält die eindeutige Mehrheit der Jugendlichen die Demokratie in Deutschland immer noch für die beste Staatsform, aber die etablierten Parteien profitieren kaum davon. Zeit für die Parteien, das verlorene Vertrauen junger Menschen zurückzugewinnen!",
+    "ar": "صحيح إن الأغلبية الواضحة من الشباب لسه شايفة الديمقراطية في ألمانيا أحسن شكل للدولة، بس الأحزاب القائمة بتستفيد من ده بالكاد. جه الوقت إن الأحزاب تسترجع الثقة اللي ضاعت من الشباب!",
+    "start": 109.88,
+    "end": 125.91
+   }
+  ]
  }
 }
