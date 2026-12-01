@@ -19,7 +19,7 @@ const A2: Record<string, {n: number; title: string; id: string}> = {
  'kb-a22:54': {n: 7, title: 'In der Werkstatt / Christians Tipp', id: '18Y64QLCImk'},
  'kb-a22:70': {n: 8, title: 'Vor der Bank / Überraschung', id: '6yIEj-zVTtk'},
 };
-const BOOK_KEY: Record<string, string> = {'A1.1': 'kb-a11', 'A1.2': 'kb-a12', 'A2.1': 'kb-a21', 'A2.2': 'kb-a22'};
+const BOOK_KEY: Record<string, string> = {'A1.1': 'kb-a11', 'A1.2': 'kb-a12', 'A2.1': 'kb-a21', 'A2.2': 'kb-a22', 'B1.1': 'kb-b11'};
 
 // Film-Stationen clips shown under the page image: one card per clip with its
 // thumbnail and title. Tapping a card plays the clip right there (YouTube
