@@ -1051,5 +1051,95 @@
     "reactExercises": true,
     "batchcss": true,
     "bookcss": true
+  },
+  "kb-b11-m1.html": {
+    "slug": "kb-b11-m1",
+    "title": "Menschen B1.1 · Kursbuch · Lektion 1-3",
+    "reader": true,
+    "themes": true,
+    "styles": [],
+    "initializers": [
+      "glossary",
+      "pronunciation-index",
+      "base-vocab",
+      "meanings",
+      "kb-b11-m1"
+    ],
+    "bodyAttrs": {},
+    "reactExercises": true,
+    "batchcss": true,
+    "bookcss": true
+  },
+  "kb-b11-m2.html": {
+    "slug": "kb-b11-m2",
+    "title": "Menschen B1.1 · Kursbuch · Lektion 4-6",
+    "reader": true,
+    "themes": true,
+    "styles": [],
+    "initializers": [
+      "glossary",
+      "pronunciation-index",
+      "base-vocab",
+      "meanings",
+      "kb-b11-m2"
+    ],
+    "bodyAttrs": {},
+    "reactExercises": true,
+    "batchcss": true,
+    "bookcss": true
+  },
+  "kb-b11-m3.html": {
+    "slug": "kb-b11-m3",
+    "title": "Menschen B1.1 · Kursbuch · Lektion 7-9",
+    "reader": true,
+    "themes": true,
+    "styles": [],
+    "initializers": [
+      "glossary",
+      "pronunciation-index",
+      "base-vocab",
+      "meanings",
+      "kb-b11-m3"
+    ],
+    "bodyAttrs": {},
+    "reactExercises": true,
+    "batchcss": true,
+    "bookcss": true
+  },
+  "kb-b11-m4.html": {
+    "slug": "kb-b11-m4",
+    "title": "Menschen B1.1 · Kursbuch · Lektion 10-12",
+    "reader": true,
+    "themes": true,
+    "styles": [],
+    "initializers": [
+      "glossary",
+      "pronunciation-index",
+      "base-vocab",
+      "meanings",
+      "kb-b11-m4"
+    ],
+    "bodyAttrs": {},
+    "reactExercises": true,
+    "batchcss": true,
+    "bookcss": true
+  },
+  "kb-b11-m5.html": {
+    "slug": "kb-b11-m5",
+    "title": "Menschen B1.1 · Kursbuch · Aktionsseiten + Wortliste",
+    "reader": true,
+    "themes": true,
+    "styles": [],
+    "initializers": [
+      "glossary",
+      "pronunciation-index",
+      "base-vocab",
+      "meanings",
+      "kb-b11-m5"
+    ],
+    "bodyAttrs": {},
+    "reactExercises": true,
+    "batchcss": true,
+    "bookcss": true
   }
 }
