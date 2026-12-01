@@ -210,6 +210,216 @@
       }
     ]
   },
+  "assets/ab-a12-cd2-track04.mp3": {
+    "cd": 2,
+    "track": 4,
+    "aufgabe": "2",
+    "source": "printed",
+    "lines": [
+      {
+        "de": "nein",
+        "ar": "لأ",
+        "start": 2.08,
+        "end": 2.78
+      },
+      {
+        "de": "beschreiben",
+        "ar": "يوصف",
+        "start": 4.3,
+        "end": 5.14
+      },
+      {
+        "de": "Polizei",
+        "ar": "البوليس",
+        "start": 6.8,
+        "end": 7.68
+      },
+      {
+        "de": "beide",
+        "ar": "الاتنين",
+        "start": 9.3,
+        "end": 10.28
+      },
+      {
+        "de": "vorbei",
+        "ar": "عدّى",
+        "start": 11.4,
+        "end": 12.1
+      },
+      {
+        "de": "ankreuzen",
+        "ar": "يعلّم",
+        "start": 13.7,
+        "end": 14.84
+      },
+      {
+        "de": "deutsch",
+        "ar": "ألماني",
+        "start": 16.3,
+        "end": 17.0
+      },
+      {
+        "de": "Freund",
+        "ar": "صاحب",
+        "start": 18.7,
+        "end": 19.4
+      },
+      {
+        "de": "neun",
+        "ar": "تسعة",
+        "start": 21.2,
+        "end": 21.8
+      },
+      {
+        "de": "Euro",
+        "ar": "يورو",
+        "start": 23.6,
+        "end": 24.2
+      },
+      {
+        "de": "Auto",
+        "ar": "عربية",
+        "start": 26.0,
+        "end": 26.8
+      },
+      {
+        "de": "auch",
+        "ar": "كمان",
+        "start": 27.8,
+        "end": 29.0
+      },
+      {
+        "de": "Frau",
+        "ar": "ست",
+        "start": 30.8,
+        "end": 31.7
+      },
+      {
+        "de": "geradeaus",
+        "ar": "على طول",
+        "start": 32.8,
+        "end": 34.5
+      },
+      {
+        "de": "auf",
+        "ar": "على",
+        "start": 35.8,
+        "end": 36.4
+      }
+    ]
+  },
+  "assets/ab-a12-cd2-track05.mp3": {
+    "cd": 2,
+    "track": 5,
+    "aufgabe": "3",
+    "source": "printed",
+    "lines": [
+      {
+        "de": "Seid ihr verheiratet?",
+        "ar": "إنتوا متجوزين؟",
+        "start": 3.54,
+        "end": 5.16
+      },
+      {
+        "de": "Nein, nur Arbeitskollegen.",
+        "ar": "لأ، زمايل شغل بس.",
+        "start": 6.3,
+        "end": 8.52
+      },
+      {
+        "de": "Zur Polizei?",
+        "ar": "للبوليس؟",
+        "start": 12.24,
+        "end": 13.0
+      },
+      {
+        "de": "Zuerst geradeaus und dann am Hotel vorbei.",
+        "ar": "الأول على طول وبعدين تعدّي الفندق.",
+        "start": 14.22,
+        "end": 17.94
+      },
+      {
+        "de": "Was kostet das Auto?",
+        "ar": "العربية بكام؟",
+        "start": 21.72,
+        "end": 23.0
+      },
+      {
+        "de": "Neunzehntausend Euro.",
+        "ar": "تسعتاشر ألف يورو.",
+        "start": 23.94,
+        "end": 25.58
+      },
+      {
+        "de": "Wie heißt das auf Deutsch?",
+        "ar": "ده اسمه إيه بالألماني؟",
+        "start": 28.76,
+        "end": 30.3
+      },
+      {
+        "de": "Tut mir leid. Das weiß ich auch nicht.",
+        "ar": "متأسف. أنا كمان مش عارف.",
+        "start": 31.44,
+        "end": 34.02
+      }
+    ]
+  },
+  "assets/ab-a12-cd2-track06.mp3": {
+    "cd": 2,
+    "track": 6,
+    "aufgabe": "3",
+    "source": "printed",
+    "lines": [
+      {
+        "de": "Seid ihr verheiratet?",
+        "ar": "إنتوا متجوزين؟",
+        "start": 3.56,
+        "end": 5.16
+      },
+      {
+        "de": "Nein, nur Arbeitskollegen.",
+        "ar": "لأ، زمايل شغل بس.",
+        "start": 11.5,
+        "end": 13.8
+      },
+      {
+        "de": "Zur Polizei?",
+        "ar": "للبوليس؟",
+        "start": 22.64,
+        "end": 23.86
+      },
+      {
+        "de": "Zuerst geradeaus und dann am Hotel vorbei.",
+        "ar": "الأول على طول وبعدين تعدّي الفندق.",
+        "start": 25.02,
+        "end": 28.86
+      },
+      {
+        "de": "Was kostet das Auto?",
+        "ar": "العربية بكام؟",
+        "start": 41.18,
+        "end": 42.54
+      },
+      {
+        "de": "Neunzehntausend Euro.",
+        "ar": "تسعتاشر ألف يورو.",
+        "start": 48.06,
+        "end": 50.26
+      },
+      {
+        "de": "Wie heißt das auf Deutsch?",
+        "ar": "ده اسمه إيه بالألماني؟",
+        "start": 58.2,
+        "end": 59.64
+      },
+      {
+        "de": "Tut mir leid. Das weiß ich auch nicht.",
+        "ar": "متأسف. أنا كمان مش عارف.",
+        "start": 65.66,
+        "end": 68.58
+      }
+    ]
+  },
   "assets/ab-a12-cd2-track07.mp3": {
     "cd": 2,
     "track": 7,
@@ -313,6 +523,86 @@
         "ar": "وده الحمّام. صغير شوية، بس ماشي. رأيك إيه؟",
         "start": 81.6,
         "end": 88.32
+      }
+    ]
+  },
+  "assets/ab-a12-cd2-track08.mp3": {
+    "cd": 2,
+    "track": 8,
+    "aufgabe": "2",
+    "source": "printed",
+    "lines": [
+      {
+        "de": "das Bad",
+        "ar": "الحمام",
+        "start": 5.02,
+        "end": 6.26
+      },
+      {
+        "de": "die Bäder",
+        "ar": "الحمامات",
+        "start": 6.58,
+        "end": 7.88
+      },
+      {
+        "de": "der Wald",
+        "ar": "الغابة",
+        "start": 14.14,
+        "end": 15.38
+      },
+      {
+        "de": "die Wälder",
+        "ar": "الغابات",
+        "start": 16.06,
+        "end": 18.02
+      },
+      {
+        "de": "der Garten",
+        "ar": "الجنينة",
+        "start": 22.42,
+        "end": 24.5
+      },
+      {
+        "de": "die Gärten",
+        "ar": "الجناين",
+        "start": 25.02,
+        "end": 26.92
+      },
+      {
+        "de": "das Haus",
+        "ar": "البيت",
+        "start": 32.78,
+        "end": 34.88
+      },
+      {
+        "de": "die Häuser",
+        "ar": "البيوت",
+        "start": 35.76,
+        "end": 37.18
+      },
+      {
+        "de": "der Baum",
+        "ar": "الشجرة",
+        "start": 43.18,
+        "end": 45.06
+      },
+      {
+        "de": "die Bäume",
+        "ar": "الشجر",
+        "start": 45.86,
+        "end": 49.32
+      },
+      {
+        "de": "der Raum",
+        "ar": "الأوضة",
+        "start": 49.32,
+        "end": 54.28
+      },
+      {
+        "de": "die Räume",
+        "ar": "الأوض",
+        "start": 54.7,
+        "end": 55.96
       }
     ]
   },
@@ -455,6 +745,32 @@
       }
     ]
   },
+  "assets/ab-a12-cd2-track14.mp3": {
+    "cd": 2,
+    "track": 14,
+    "aufgabe": "3",
+    "source": "printed",
+    "lines": [
+      {
+        "de": "Marlene lebt in Giesing. Das ist ihr Lieblingsviertel.",
+        "ar": "مارلينه عايشة في جيزينج. دي الحتة اللي بتحبها أكتر.",
+        "start": 3.6,
+        "end": 8.06
+      },
+      {
+        "de": "Die Wohnung ist möbliert.",
+        "ar": "الشقة مفروشة.",
+        "start": 11.3,
+        "end": 13.32
+      },
+      {
+        "de": "Im Kino sehen wir viele schöne Spielfilme.",
+        "ar": "في السينما بنشوف أفلام حلوة كتير.",
+        "start": 17.4,
+        "end": 21.02
+      }
+    ]
+  },
   "assets/ab-a12-cd2-track15.mp3": {
     "cd": 2,
     "track": 15,
@@ -537,6 +853,80 @@
         "ar": "وأنا كمان. سلام.",
         "start": 81.84,
         "end": 82.98
+      }
+    ]
+  },
+  "assets/ab-a12-cd2-track17.mp3": {
+    "cd": 2,
+    "track": 17,
+    "aufgabe": "2",
+    "source": "printed",
+    "lines": [
+      {
+        "de": "Problem",
+        "ar": "مشكلة",
+        "start": 2.8,
+        "end": 3.64
+      },
+      {
+        "de": "Hotel",
+        "ar": "فندق",
+        "start": 8.2,
+        "end": 8.8
+      },
+      {
+        "de": "Museum",
+        "ar": "متحف",
+        "start": 13.4,
+        "end": 14.16
+      },
+      {
+        "de": "Musik",
+        "ar": "مزيكا",
+        "start": 19.1,
+        "end": 19.7
+      },
+      {
+        "de": "Dusche",
+        "ar": "دش",
+        "start": 24.7,
+        "end": 25.5
+      },
+      {
+        "de": "Telefon",
+        "ar": "تليفون",
+        "start": 29.9,
+        "end": 31.3
+      },
+      {
+        "de": "Aufzug",
+        "ar": "أسانسير",
+        "start": 36.1,
+        "end": 37.5
+      },
+      {
+        "de": "Monat",
+        "ar": "شهر",
+        "start": 41.2,
+        "end": 42.6
+      },
+      {
+        "de": "Uhr",
+        "ar": "ساعة",
+        "start": 46.1,
+        "end": 47.5
+      },
+      {
+        "de": "Kino",
+        "ar": "سينما",
+        "start": 51.6,
+        "end": 52.4
+      },
+      {
+        "de": "Handtuch",
+        "ar": "فوطة",
+        "start": 56.4,
+        "end": 57.8
       }
     ]
   },
@@ -1171,6 +1561,118 @@
         "ar": "أنا فاهمك كويس. أنا كمان موبايلي مفتوح على طول. أنا عادةً مع القواعد، بس عندي بنت صغيرة. هي في الحضانة. لو تعبت، لازم الحضانة تقدر تكلمني.",
         "start": 59.8,
         "end": 74.64
+      }
+    ]
+  },
+  "assets/ab-cd2-track31.mp3": {
+    "cd": 2,
+    "track": 31,
+    "aufgabe": "1",
+    "source": "printed",
+    "lines": [
+      {
+        "de": "Geschäft",
+        "ar": "محل",
+        "start": 6.88,
+        "end": 7.58
+      },
+      {
+        "de": "Zeiten",
+        "ar": "أوقات",
+        "start": 15.72,
+        "end": 17.12
+      },
+      {
+        "de": "Helm",
+        "ar": "خوذة",
+        "start": 17.96,
+        "end": 19.32
+      },
+      {
+        "de": "Fußgänger",
+        "ar": "اللي ماشي على رجليه",
+        "start": 23.42,
+        "end": 24.82
+      },
+      {
+        "de": "Nähe",
+        "ar": "قرب",
+        "start": 31.04,
+        "end": 33.5
+      },
+      {
+        "de": "Weg",
+        "ar": "طريق",
+        "start": 38.2,
+        "end": 38.7
+      },
+      {
+        "de": "Fahrräder",
+        "ar": "عجل",
+        "start": 45.8,
+        "end": 47.2
+      },
+      {
+        "de": "Regel",
+        "ar": "قاعدة",
+        "start": 49.6,
+        "end": 51.0
+      }
+    ]
+  },
+  "assets/ab-cd2-track32.mp3": {
+    "cd": 2,
+    "track": 32,
+    "aufgabe": "2",
+    "source": "printed",
+    "lines": [
+      {
+        "de": "Geschäft",
+        "ar": "محل",
+        "start": 4.1,
+        "end": 4.96
+      },
+      {
+        "de": "Zeiten",
+        "ar": "أوقات",
+        "start": 6.3,
+        "end": 7.16
+      },
+      {
+        "de": "Helm",
+        "ar": "خوذة",
+        "start": 8.6,
+        "end": 9.7
+      },
+      {
+        "de": "Fußgänger",
+        "ar": "اللي ماشي على رجليه",
+        "start": 10.6,
+        "end": 11.62
+      },
+      {
+        "de": "Nähe",
+        "ar": "قرب",
+        "start": 15.4,
+        "end": 16.28
+      },
+      {
+        "de": "Weg",
+        "ar": "طريق",
+        "start": 17.6,
+        "end": 18.44
+      },
+      {
+        "de": "Fahrräder",
+        "ar": "عجل",
+        "start": 19.9,
+        "end": 21.06
+      },
+      {
+        "de": "Regel",
+        "ar": "قاعدة",
+        "start": 22.7,
+        "end": 23.6
       }
     ]
   },
