@@ -1559,7 +1559,7 @@
       {
         "sp": "Mutter",
         "de": "Ach, hier bist du. Du sollst jetzt nicht Tagebuch schreiben, das weißt du ganz genau! Komm sofort runter da!",
-        "ar": "آه، إنتي هنا. المفروض متكتبيش في المذكرات دلوقتي، وإنتي عارفة ده كويس! انزلي حالاً!",
+        "ar": "آه، إنتي هنا. المفروض ماتكتبيش في المذكرات دلوقتي، وإنتي عارفة ده كويس! انزلي حالاً!",
         "start": 47.06,
         "end": 53.56
       }
@@ -1610,7 +1610,7 @@
       {
         "sp": "Fabian",
         "de": "Du? Mama?",
-        "ar": "إنتي؟ يا ماما؟",
+        "ar": "يا ماما؟ إنتي!",
         "start": 24.08,
         "end": 25.92
       },
