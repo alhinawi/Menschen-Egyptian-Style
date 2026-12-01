@@ -29,7 +29,7 @@ export const MODULE_ORDER: string[] = [
   'kb-a12-l13-16', 'kb-a12-l17-20', 'l21-24',
   'ab1', 'ab2', 'ab3', 'abm1', 'ab4-6', 'ab-l7-9', 'ab-l10-12',
   'ab-a12-l13-16', 'ab-a12-l17-20', 'ab-a12-l21-24',
-  'kb-a21-m1', 'kb-a21-m2', 'kb-a21-m3', 'kb-a21-m4', 'kb-a21-m5', 'ab-a21-m1', 'ab-a21-m2', 'ab-a21-m3', 'ab-a21-m4', 'ab-a21-m5', 'kb-a22-m1', 'kb-a22-m2', 'kb-a22-m3', 'kb-a22-m4', 'kb-a22-m5', 'kb-b11-m1', 'kb-b11-m2', 'kb-b11-m3', 'kb-b11-m4', 'kb-b11-m5', 'kb-b12-m1', 'kb-b12-m2', 'kb-b12-m3', 'kb-b12-m4', 'kb-b12-m5', 'ab-b12-m1', 'ab-b12-m2', 'ab-b12-m3', 'ab-b12-m4', 'ab-b12-m5', 'ab-a22-m1', 'ab-a22-m2', 'ab-a22-m3', 'ab-a22-m4', 'ab-a22-m5',
+  'kb-a21-m1', 'kb-a21-m2', 'kb-a21-m3', 'kb-a21-m4', 'kb-a21-m5', 'ab-a21-m1', 'ab-a21-m2', 'ab-a21-m3', 'ab-a21-m4', 'ab-a21-m5', 'kb-a22-m1', 'kb-a22-m2', 'kb-a22-m3', 'kb-a22-m4', 'kb-a22-m5', 'kb-b11-m1', 'kb-b11-m2', 'kb-b11-m3', 'kb-b11-m4', 'kb-b11-m5', 'kb-b12-m1', 'kb-b12-m2', 'kb-b12-m3', 'kb-b12-m4', 'kb-b12-m5', 'ab-a22-m1', 'ab-a22-m2', 'ab-a22-m3', 'ab-a22-m4', 'ab-a22-m5', 'ab-b12-m1', 'ab-b12-m2', 'ab-b12-m3', 'ab-b12-m4', 'ab-b12-m5',
 ];
 
 export const MODULES: Record<string, ModuleInfo> = {
