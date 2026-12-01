@@ -2285,28 +2285,28 @@
         "sp": "Sie",
         "de": "Doch, das ist Walter.",
         "ar": "لأ، ده والتر.",
-        "start": 5.65,
+        "start": 7.65,
         "end": 10.36
       },
       {
         "sp": "Er",
         "de": "Ach was! Walter hatte auch keinen Bart.",
         "ar": "يا سلام! ووالتر ماكانش عنده دقن.",
-        "start": 11.08,
-        "end": 14.78
+        "start": 11.55,
+        "end": 14.82
       },
       {
         "sp": "Sie",
         "de": "Was sagst du da!? Natürlich hatte er 'nen Bart!",
         "ar": "إنت بتقول إيه!؟ طبعاً كان عنده دقن!",
-        "start": 15.16,
+        "start": 15.26,
         "end": 20.38
       },
       {
         "sp": "Er",
         "de": "Wann war das denn?",
         "ar": "إمتى كان ده؟",
-        "start": 30.52,
+        "start": 31.0,
         "end": 32.04
       },
       {
