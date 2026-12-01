@@ -1374,6 +1374,396 @@
       }
     ]
   },
+  "assets/kb-a12-cd3-track24.mp3": {
+    "cd": 3,
+    "track": 24,
+    "aufgabe": "2/3",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Sie",
+        "de": "Du! … Guck doch mal!",
+        "ar": "إنت! … بص بقى!",
+        "start": 10.86,
+        "end": 13.2
+      },
+      {
+        "sp": "Er",
+        "de": "Was ist denn los?",
+        "ar": "فيه إيه؟",
+        "start": 14.28,
+        "end": 15.2
+      },
+      {
+        "sp": "Sie",
+        "de": "Sieh nicht gleich hin! Da drüben … am Eingang.",
+        "ar": "متلفتش على طول! هناك… عند المدخل.",
+        "start": 15.76,
+        "end": 20.42
+      },
+      {
+        "sp": "Er",
+        "de": "Ja?",
+        "ar": "أيوه؟",
+        "start": 21.32,
+        "end": 21.62
+      },
+      {
+        "sp": "Sie",
+        "de": "Der Mann da, das ist doch Walter Backes.",
+        "ar": "الراجل ده، ده والتر باكِس.",
+        "start": 22.12,
+        "end": 25.42
+      },
+      {
+        "sp": "Er",
+        "de": "Walter Backes? Nee, der hatte doch eine Brille.",
+        "ar": "والتر باكِس؟ لأ، ده كان لابس نضارة.",
+        "start": 27.14,
+        "end": 32.06
+      },
+      {
+        "sp": "Sie",
+        "de": "Doch, das ist Walter.",
+        "ar": "لأ، ده والتر.",
+        "start": 32.56,
+        "end": 35.26
+      },
+      {
+        "sp": "Er",
+        "de": "Ach was! Walter hatte auch keinen Bart.",
+        "ar": "يا سلام! ووالتر ماكانش عنده دقن.",
+        "start": 36.52,
+        "end": 39.74
+      },
+      {
+        "sp": "Sie",
+        "de": "Was sagst du da!? Natürlich hatte er 'nen Bart!",
+        "ar": "إنت بتقول إيه!؟ طبعاً كان عنده دقن!",
+        "start": 40.28,
+        "end": 45.3
+      },
+      {
+        "sp": "Er",
+        "de": "Und einen Bauch hatte er auch nicht.",
+        "ar": "وكمان ماكانش عنده كرش.",
+        "start": 46.14,
+        "end": 48.24
+      },
+      {
+        "sp": "Sie",
+        "de": "Komm, komm, komm! Ein bisschen dick war er schon.",
+        "ar": "لا لا لا! كان تخين شوية.",
+        "start": 48.96,
+        "end": 52.46
+      },
+      {
+        "sp": "Er",
+        "de": "Dick!? Walter hatte eine Figur wie ein Marathonläufer.",
+        "ar": "تخين!؟ والتر كان جسمه زي العدّاء!",
+        "start": 53.35,
+        "end": 57.24
+      },
+      {
+        "sp": "Sie",
+        "de": "Pff! Ich war mal mit ihm im Schwimmbad.",
+        "ar": "بِف! أنا كنت معاه في حمام السباحة مرة.",
+        "start": 58.0,
+        "end": 61.4
+      },
+      {
+        "sp": "Er",
+        "de": "Du warst mit Walter im Schwimmbad?",
+        "ar": "إنتي كنتي مع والتر في حمام السباحة؟",
+        "start": 61.66,
+        "end": 64.04
+      },
+      {
+        "sp": "Sie",
+        "de": "Ja, und da hatte er 'nen Bauch.",
+        "ar": "أيوه، وكان عنده كرش.",
+        "start": 64.44,
+        "end": 67.16
+      },
+      {
+        "sp": "Er",
+        "de": "Wann war das denn?",
+        "ar": "إمتى كان ده؟",
+        "start": 67.7,
+        "end": 69.2
+      },
+      {
+        "sp": "Sie",
+        "de": "Vor acht Jahren vielleicht?",
+        "ar": "من تمن سنين تقريباً؟",
+        "start": 69.8,
+        "end": 71.3
+      },
+      {
+        "sp": "Er",
+        "de": "Ach komm! Da hatten wir ja schon gar keinen Kontakt mehr.",
+        "ar": "بلاش! وقتها كنا خلاص مابقناش على تواصل.",
+        "start": 71.68,
+        "end": 75.32
+      },
+      {
+        "sp": "Sie",
+        "de": "Oh! Jetzt hat er uns gesehen! Er kommt!",
+        "ar": "آه! دلوقتي شافنا! جاي!",
+        "start": 75.68,
+        "end": 78.8
+      },
+      {
+        "sp": "Er",
+        "de": "Ach du liebe Zeit! Er ist es wirklich!",
+        "ar": "يا ساتر! ده هو بجد!",
+        "start": 79.74,
+        "end": 83.22
+      },
+      {
+        "sp": "Sie",
+        "de": "Hallo, Walter! Lange nicht gesehen, was?",
+        "ar": "أهلاً يا والتر! من زمان ما شفناك، إيه الأخبار؟",
+        "start": 83.84,
+        "end": 87.06
+      }
+    ]
+  },
+  "assets/kb-a12-cd3-track31.mp3": {
+    "cd": 3,
+    "track": 31,
+    "aufgabe": "2",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Line",
+        "de": "Mann, Mann, Mann, was für ein Tag!",
+        "ar": "يا ربي، إيه اليوم ده!",
+        "start": 15.71,
+        "end": 18.22
+      },
+      {
+        "sp": "Mutter",
+        "de": "Line, Line, wo steckst du denn schon wieder? Line!!!",
+        "ar": "لاين، لاين، إنتي فين تاني؟ لاين!!!",
+        "start": 31.44,
+        "end": 38.72
+      },
+      {
+        "sp": "Line",
+        "de": "Oh Mann, was will sie denn jetzt schon wieder? Das gibt's doch nicht!",
+        "ar": "يا ربي، هي عايزة إيه تاني؟ مش معقول!",
+        "start": 40.2,
+        "end": 44.62
+      },
+      {
+        "sp": "Mutter",
+        "de": "Ach, hier bist du. Du sollst jetzt nicht Tagebuch schreiben, das weißt du ganz genau! Komm sofort runter da!",
+        "ar": "آه، إنتي هنا. المفروض ماتكتبيش في المذكرات دلوقتي، وإنتي عارفة ده كويس! انزلي حالاً!",
+        "start": 47.06,
+        "end": 53.56
+      }
+    ]
+  },
+  "assets/kb-cd3-track32.mp3": {
+    "cd": 3,
+    "track": 32,
+    "aufgabe": "1",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Junge",
+        "de": "Hey Papa! Guck mal: Die gehen bei Rot! Das darf man doch gar nicht!",
+        "ar": "بابا! بص، دول بيعدّوا والإشارة حمرا! ده مش مسموح خالص!",
+        "start": 16.73,
+        "end": 21.6
+      },
+      {
+        "sp": "Papa",
+        "de": "Richtig Leo! Wie heißt die Regel? Weißt du das noch?",
+        "ar": "صح يا ليو! إيه القاعدة؟ فاكرها؟",
+        "start": 21.96,
+        "end": 26.12
+      },
+      {
+        "sp": "Junge",
+        "de": "H-hm, natürlich! „Bei Rot musst du stehen, bei Grün darfst du gehen.“",
+        "ar": "أه، طبعاً! «الأحمر تقف، والأخضر تعدّي.»",
+        "start": 26.9,
+        "end": 30.9
+      },
+      {
+        "sp": "Papa",
+        "de": "Sehr gut!",
+        "ar": "برافو عليك!",
+        "start": 31.56,
+        "end": 32.18
+      }
+    ]
+  },
+  "assets/kb-cd3-track34.mp3": {
+    "cd": 3,
+    "track": 34,
+    "aufgabe": "1a",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Fabian",
+        "de": "Du? Mama?",
+        "ar": "يا ماما؟ إنتي!",
+        "start": 24.08,
+        "end": 25.92
+      },
+      {
+        "sp": "Mama",
+        "de": "Ja, was ist denn, Fabi?",
+        "ar": "أيوه، فيه إيه يا فابي؟",
+        "start": 26.52,
+        "end": 28.24
+      },
+      {
+        "sp": "Fabian",
+        "de": "Sieh doch mal! Da-da-da-daaa!?",
+        "ar": "بصي بقى! دا-دا-دا-دااا!؟",
+        "start": 29.0,
+        "end": 31.7
+      },
+      {
+        "sp": "Mama",
+        "de": "Hhh, Fabian!",
+        "ar": "هه، فابيان!",
+        "start": 35.4,
+        "end": 36.3
+      },
+      {
+        "sp": "Fabian",
+        "de": "Was sagst du jetzt? Naa? Wie findest du das?",
+        "ar": "هتقولي إيه دلوقتي؟ ها؟ إيه رأيك؟",
+        "start": 36.92,
+        "end": 40.1
+      },
+      {
+        "sp": "Mama",
+        "de": "Mein Gott! Die Schuhe! Die Strümpfe! Die Hose … und das Hemd! … Das ist alles so … so … so …",
+        "ar": "يا إلهي! الجزمة! الشرابات! البنطلون… والقميص! … ده كله… كده… كده…",
+        "start": 40.68,
+        "end": 50.28
+      },
+      {
+        "sp": "Fabian",
+        "de": "… hässlich?",
+        "ar": "… وحش؟",
+        "start": 50.28,
+        "end": 53.36
+      },
+      {
+        "sp": "Mama",
+        "de": "Ja. Genau. Das ist wahnsinnig hässlich!",
+        "ar": "أيوه. بالظبط. ده وحش جداً!",
+        "start": 53.7,
+        "end": 57.32
+      },
+      {
+        "sp": "Fabian",
+        "de": "Na super! Total cool! Also: Tschüs dann, Mama, bis später!",
+        "ar": "عظيم! جامد جداً! يبقى باي يا ماما، أشوفك بعدين!",
+        "start": 57.32,
+        "end": 62.84
+      },
+      {
+        "sp": "Mama",
+        "de": "Fabi! … Fabian!? Warte! Du gehst doch nicht etwa so auf die Straße? … Na sowas! Wohin geht er denn bloß?",
+        "ar": "فابي! … فابيان!؟ استنى! إنت مش نازل الشارع كده؟ … يا سلام! رايح فين بقى؟",
+        "start": 65.92,
+        "end": 74.88
+      }
+    ]
+  },
+  "assets/kb-cd3-track37.mp3": {
+    "cd": 3,
+    "track": 37,
+    "aufgabe": "1",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Laura",
+        "de": "Hach, Regen, Regen, Regen … Wie lange soll das denn NOCH weitergehen? Ach Mann! Das ist unmöglich!",
+        "ar": "آه يا مطر، مطر، مطر… لحد إمتى ده كمان؟ يا ربي! ده مش معقول!",
+        "start": 24.0,
+        "end": 40.1
+      },
+      {
+        "sp": "Sandra",
+        "de": "Guten Morgen, Laura!",
+        "ar": "صباح الخير يا لورا!",
+        "start": 41.98,
+        "end": 43.22
+      },
+      {
+        "sp": "Laura",
+        "de": "Morgen, Sandra. Himmel nochmal, ist das kalt! Bitte, kannst du nicht ein bisschen Sonnenschein für mich machen?",
+        "ar": "صباح الخير يا ساندرا. يا ساتر، الجو بارد أوي! لو سمحتي، مش ممكن تعمليلي شوية شمس؟",
+        "start": 44.64,
+        "end": 53.02
+      },
+      {
+        "sp": "Sandra",
+        "de": "Sonnenschein? Tut mir leid, Laura. Aber das ist unmöglich.",
+        "ar": "شمس؟ متأسفة يا لورا. بس ده مش ممكن.",
+        "start": 53.02,
+        "end": 56.96
+      },
+      {
+        "sp": "Laura",
+        "de": "Unmöglich? Warum denn? Du musst nur die Regenwolken wegmachen.",
+        "ar": "مش ممكن؟ ليه؟ إنتي بس شِيلي سحاب المطر.",
+        "start": 57.66,
+        "end": 63.1
+      },
+      {
+        "sp": "Sandra",
+        "de": "Tja, tut mir leid. Das ist sinnlos. Es sind viel zu viele.",
+        "ar": "للأسف، متأسفة. مفيش فايدة. هما كتير أوي.",
+        "start": 63.56,
+        "end": 68.08
+      },
+      {
+        "sp": "Laura",
+        "de": "Hach, das ist blöd! Kannst du es denn gar nicht wärmer machen? Nicht mal ein bisschen?",
+        "ar": "آه، ده وحش! مش ممكن تعملي الجو حر شوية؟ ولا حتى شوية صغيرة؟",
+        "start": 68.7,
+        "end": 75.66
+      },
+      {
+        "sp": "Sandra",
+        "de": "Ein bisschen? Ich denke, das ist machbar. … Hier, bitte!",
+        "ar": "شوية؟ أعتقد ده ينفع. … اتفضلي!",
+        "start": 76.4,
+        "end": 83.7
+      },
+      {
+        "sp": "Laura",
+        "de": "Du bist lieb! Danke!",
+        "ar": "إنتي طيبة! شكراً!",
+        "start": 84.8,
+        "end": 87.2
+      },
+      {
+        "sp": "Sandra",
+        "de": "Vorsicht, heiß! … Na, schon besser?",
+        "ar": "خدي بالك، سخن! … إيه، أحسن دلوقتي؟",
+        "start": 88.0,
+        "end": 94.28
+      },
+      {
+        "sp": "Laura",
+        "de": "Hm, ja! Viel besser! Du bist ein Schatz!",
+        "ar": "أه، أيوه! أحسن كتير! إنتي قمر!",
+        "start": 94.8,
+        "end": 98.5
+      }
+    ]
+  },
   "assets/kb-cd3-track14.mp3": {
     "cd": 3,
     "track": 14,
