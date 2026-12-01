@@ -52,7 +52,7 @@ export function AudioMarkerButtons(){
     if(!r.width||!r.height||!p.width||!p.height||getComputedStyle(el).visibility==='hidden')continue;
     const label=el.getAttribute('aria-label')||el.title||el.textContent?.trim()||'Originalaudio';
     const source=el.dataset.audioSrc||el.dataset.src||'';
-    const track=source.match(/track(\d+)/)?.[1]||label.match(/(?:Originalaudio|Audio)\s*(?:\d\s+)?(\d{1,3})/i)?.[1]||el.textContent?.match(/\d+/g)?.pop()||'';
+    const track=source.match(/(?:track|pista)(\d+)/)?.[1]||label.match(/(?:Originalaudio|Audio)\s*(?:\d\s+)?(\d{1,3})/i)?.[1]||el.textContent?.match(/\d+/g)?.pop()||'';
     const cd=source.match(/cd(\d+)/)?.[1]||label.match(/(?:Originalaudio|Audio|CD)\D*(\d+)/i)?.[1]||'1';
     tracks.push({el,label,track,cd,y:r.top+sy+r.height/2-22,cx:r.left+sx+r.width/2-22,page:page.dataset.page||''});
    }

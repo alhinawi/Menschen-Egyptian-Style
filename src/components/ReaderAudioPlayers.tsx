@@ -18,10 +18,13 @@ function Player({audio}:{audio:HTMLAudioElement}){
  const src=attrSrc&&!attrSrc.startsWith('blob:')?attrSrc:audio.dataset.originalSrc||attrSrc;
  const track=src.match(/cd(\d+)-track(\d+)/i);
  const bareTrack=track?null:src.match(/track(\d+)\.(?:mp3|wav|ogg)$/i);
+ // AB B1.2 names its CD2 files pistaNN (peer-approved naming), so the panel
+ // label parses that too; the printed CD for these is "CD 2".
+ const pista=track||bareTrack?null:src.match(/pista(\d+)\.(?:mp3|wav|ogg)$/i);
  // The printed CD and track number come from the file name; the exercise
  // number from the page. Both are shown, so the reader can always tell which
  // CD track is playing, not only the exercise.
- const cdLabel=track?`CD${track[1]} · Track ${track[2]}`:bareTrack?`Track ${bareTrack[1]}`:null;
+ const cdLabel=track?`CD${track[1]} · Track ${track[2]}`:bareTrack?`Track ${bareTrack[1]}`:pista?`CD2 · Track ${pista[1]}`:null;
  const [transcript,setTranscript]=useState<AudioTranscript|null|undefined>(()=>transcriptFor(src));
  useEffect(()=>{let live=true;const known=transcriptFor(src);setTranscript(known);if(!known)void loadTranscript(src).then(t=>{if(live)setTranscript(t||null)});return()=>{live=false}},[src]);
  // The printed exercise id comes from the page marker; when a player is
