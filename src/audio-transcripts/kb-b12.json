@@ -1,0 +1,1426 @@
+{
+ "assets/kb-b12-cd2-track01.mp3": {
+  "cd": 2,
+  "track": 1,
+  "aufgabe": "2a",
+  "source": "printed",
+  "lines": [
+   {
+    "sp": "Mann",
+    "de": "Also, ich nehme das Schnitzel. Und du? Worauf hast du Appetit?",
+    "ar": "أنا هاخد الشنيتسل. وانتي؟ نفسك في إيه؟",
+    "start": 17.0,
+    "end": 22.06
+   },
+   {
+    "sp": "Frau",
+    "de": "Hm ... Ich glaube, ich nehme den Rechtsanwalt an Essigsoße.",
+    "ar": "مممم... أظن هاخد المحامي بصلصة الخل.",
+    "start": 25.0,
+    "end": 28.2
+   },
+   {
+    "sp": "Mann",
+    "de": "Wie bitte? Rechtsanwalt an Essigsoße? Das steht in der Karte?",
+    "ar": "نعم؟ محامي بصلصة الخل؟ ده مكتوب في المنيو؟",
+    "start": 28.66,
+    "end": 35.9
+   },
+   {
+    "sp": "Frau",
+    "de": "Ja, schau hier!",
+    "ar": "أيوه، بصّ هنا!",
+    "start": 36.34,
+    "end": 37.68
+   },
+   {
+    "sp": "Mann",
+    "de": "Tatsächlich! Verzeihen Sie?",
+    "ar": "فعلاً! لو سمحتِ؟",
+    "start": 38.76,
+    "end": 41.58
+   },
+   {
+    "sp": "Dame",
+    "de": "Ja, bitte? Sie bekommen?",
+    "ar": "أيوه، اتفضلوا؟ تحبوا تطلبوا إيه؟",
+    "start": 43.24,
+    "end": 44.72
+   },
+   {
+    "sp": "Mann",
+    "de": "Können Sie uns bitte erklären, was das bedeutet: „Rechtsanwalt an Essigsoße“?",
+    "ar": "ممكن توضحيلنا لو سمحتِ يعني إيه: «محامي بصلصة الخل»؟",
+    "start": 45.82,
+    "end": 50.38
+   },
+   {
+    "sp": "Dame",
+    "de": "Ah ja, ist sehr lecker! Und ganz frisch. „Avocat mit Vinaigrette“!",
+    "ar": "آه أيوه، ده لذيذ جداً! وطازة خالص. «أفوكات بالفينيجريت»!",
+    "start": 51.2,
+    "end": 56.64
+   },
+   {
+    "sp": "Frau",
+    "de": "Ach, Sie meinen wahrscheinlich „Avocado mit Essigsoße“?",
+    "ar": "آه، قصدك غالباً «أفوكادو بصلصة الخل»؟",
+    "start": 56.64,
+    "end": 60.46
+   },
+   {
+    "sp": "Dame",
+    "de": "Ja! Genau!",
+    "ar": "أيوه! بالظبط!",
+    "start": 61.52,
+    "end": 62.02
+   },
+   {
+    "sp": "Mann",
+    "de": "Verstehe! Dann ist das ein Übersetzungsfehler. „Avocat“ heißt auf Deutsch auch Avocado. Nicht Rechtsanwalt. Ein Rechtsanwalt ist ein „Advokat“.",
+    "ar": "فهمت! يبقى ده غلطة ترجمة. «Avocat» معناها بالألماني برضه أفوكادو، مش محامي. المحامي اسمه «Advokat».",
+    "start": 62.84,
+    "end": 74.88
+   },
+   {
+    "sp": "Dame",
+    "de": "Ach so! Danke für den Hinweis! Das werde ich ändern. Wissen Sie schon, was Sie nehmen?",
+    "ar": "آه كده! شكراً على التنبيه! هغيّرها. عرفتوا هتاخدوا إيه؟",
+    "start": 75.42,
+    "end": 81.84
+   },
+   {
+    "sp": "Frau",
+    "de": "Ja. Ich nehme den frischen Rechtsanwalt. Klingt lecker!",
+    "ar": "أيوه. أنا هاخد المحامي الطازة. يبان لذيذ!",
+    "start": 81.84,
+    "end": 86.52
+   }
+  ]
+ },
+ "assets/kb-b12-cd2-track02.mp3": {
+  "cd": 2,
+  "track": 2,
+  "aufgabe": "3a",
+  "source": "printed",
+  "lines": [
+   {
+    "sp": "Radiomoderator",
+    "de": "Hallo und herzlich willkommen. Hier ist Roland vom Uni-Radio.",
+    "ar": "أهلاً وسهلاً بيكم. معاكم رولاند من راديو الجامعة.",
+    "start": 4.0,
+    "end": 7.56
+   },
+   {
+    "de": "Das hat sicher jeder schon mal erlebt: ein Missverständnis, das mit Sprache zu tun hat.",
+    "ar": "أكيد كل واحد مرّ بيها: سوء فهم بسبب اللغة.",
+    "start": 8.42,
+    "end": 13.14
+   },
+   {
+    "de": "Peinlich, wenn es passiert, aber hinterher oft ein Grund zum Lachen.",
+    "ar": "محرج وقت ما بيحصل، بس بعدها كتير بيبقى سبب للضحك.",
+    "start": 13.94,
+    "end": 18.02
+   },
+   {
+    "de": "Heute Vormittag habe ich Deutschlerner an einer Sprachenschule befragt und sie gebeten, mir ihre Geschichte zu erzählen.",
+    "ar": "النهارده الصبح سألت دارسين ألماني في معهد لغات وطلبت منهم يحكولي حكايتهم.",
+    "start": 18.74,
+    "end": 25.5
+   }
+  ]
+ },
+ "assets/kb-b12-cd2-track03.mp3": {
+  "cd": 2,
+  "track": 3,
+  "aufgabe": "3b und c, 1",
+  "source": "printed",
+  "lines": [
+   {
+    "sp": "Jennifer",
+    "de": "Hi, mein Name ist Jennifer und ich komme aus Portland, Oregon.",
+    "ar": "أهلاً، اسمي جينيفر وأنا من بورتلاند، أوريجون.",
+    "start": 8.04,
+    "end": 12.18
+   },
+   {
+    "de": "Folgendes habe ich erlebt:",
+    "ar": "ده اللي حصلي:",
+    "start": 13.22,
+    "end": 14.46
+   },
+   {
+    "de": "Als ich nach Deutschland gezogen bin, hat mich mein Chef zum Essen eingeladen.",
+    "ar": "لما انتقلت ألمانيا، مديري عزمني على الأكل.",
+    "start": 15.48,
+    "end": 19.48
+   },
+   {
+    "de": "Aber ausgerechnet am Nachmittag der Einladung hat mich meine Mutter angerufen und mir erzählt, dass mein Onkel gestorben ist.",
+    "ar": "بس في نفس بعد ضهر يوم العزومة، ماما اتصلت بيا وقالتلي إن عمي مات.",
+    "start": 20.64,
+    "end": 27.82
+   },
+   {
+    "de": "Ich war sehr, sehr traurig.",
+    "ar": "كنت زعلانة جداً جداً.",
+    "start": 28.5,
+    "end": 30.26
+   },
+   {
+    "de": "Darum habe ich bei meinem Chef angerufen und das Essen kurzfristig abgesagt.",
+    "ar": "علشان كده اتصلت بمديري وألغيت الأكل في آخر لحظة.",
+    "start": 31.28,
+    "end": 36.06
+   },
+   {
+    "de": "Mein Chef hat sich gewundert und gefragt: „Aber warum denn?“",
+    "ar": "مديري استغرب وسأل: «بس ليه؟»",
+    "start": 36.7,
+    "end": 40.52
+   },
+   {
+    "de": "Deshalb habe ich es ihm erklärt: „Ich habe heute einfach keine Lust zum Feiern, denn ich bin so blau.“",
+    "ar": "علشان كده شرحتله: «أنا النهارده مليش نفس أحتفل خالص، لأني «blau» أوي.»",
+    "start": 41.34,
+    "end": 47.64
+   },
+   {
+    "de": "Mein Chef war ganz entsetzt und hat gesagt: „Können Sie das wiederholen? Ich glaube, ich habe Sie nicht richtig verstanden.“",
+    "ar": "مديري اتصدم جداً وقال: «ممكن تعيدي؟ أظن مسمعتكيش صح.»",
+    "start": 48.86,
+    "end": 55.92
+   },
+   {
+    "de": "Deswegen habe ich noch mal gesagt: „Bitte entschuldigen Sie, aber ich kann nicht kommen, weil ich so blau bin.“",
+    "ar": "علشان كده قلت تاني: «من فضلك اعذرني، بس مش هقدر آجي لأني blau أوي.»",
+    "start": 57.74,
+    "end": 64.22
+   },
+   {
+    "de": "„Wie bitte!?“, hat mein Chef gerufen. „Jetzt schon? Sie trinken mitten am Nachmittag Alkohol?“",
+    "ar": "«نعم؟!» مديري صرخ. «من دلوقتي؟ بتشربي كحول في نص بعد الضهر؟»",
+    "start": 65.46,
+    "end": 71.14
+   },
+   {
+    "de": "Da habe ich gemerkt, dass ich einen Fehler gemacht habe.",
+    "ar": "ساعتها أدركت إني غلطت.",
+    "start": 71.9,
+    "end": 74.9
+   },
+   {
+    "de": "In meiner Sprache bedeutet „blau sein“ nämlich „traurig sein“ und nicht „betrunken sein“.",
+    "ar": "في لغتي «blau sein» معناها «زعلان» مش «سكران».",
+    "start": 75.6,
+    "end": 80.64
+   },
+   {
+    "de": "Aus diesem Grund gab es ein Missverständnis.",
+    "ar": "وعشان كده حصل سوء فهم.",
+    "start": 81.56,
+    "end": 84.02
+   },
+   {
+    "de": "Deshalb habe ich ganz schnell korrigiert: „Entschuldigung. Ich meine nicht, dass ich getrunken habe. Ich bin traurig, weil mein Onkel gestorben ist.“",
+    "ar": "علشان كده صححت بسرعة: «آسفة. قصدي مش إني شربت. أنا زعلانة لأن عمي مات.»",
+    "start": 84.86,
+    "end": 93.76
+   },
+   {
+    "de": "Dann hat mich mein Chef verstanden.",
+    "ar": "وساعتها مديري فهمني.",
+    "start": 94.96,
+    "end": 96.72
+   },
+   {
+    "de": "Das war so peinlich! Aber später haben wir noch oft über dieses Missverständnis gelacht!",
+    "ar": "كان محرج جداً! بس بعدين ضحكنا كتير على سوء الفهم ده!",
+    "start": 97.54,
+    "end": 103.24
+   }
+  ]
+ },
+ "assets/kb-b12-cd2-track04.mp3": {
+  "cd": 2,
+  "track": 4,
+  "aufgabe": "3b und c, 2",
+  "source": "printed",
+  "lines": [
+   {
+    "sp": "Julie",
+    "de": "Hallo, mein Name ist Julie. Ich komme aus Frankreich, wohne aber seit sieben Jahren in Deutschland, weil mein Mann Deutscher ist.",
+    "ar": "أهلاً، اسمي جولي. أنا من فرنسا، بس ساكنة في ألمانيا بقالي سبع سنين لأن جوزي ألماني.",
+    "start": 4.66,
+    "end": 14.16
+   },
+   {
+    "de": "Ich gebe Trommelkurse in Schulen.",
+    "ar": "بدّي كورسات طبول في المدارس.",
+    "start": 15.34,
+    "end": 17.32
+   },
+   {
+    "de": "Damit die Lehrer sich ein Bild von mir machen können, habe ich eine Homepage.",
+    "ar": "علشان المدرسين يكوّنوا فكرة عني، عندي صفحة على الإنترنت.",
+    "start": 17.32,
+    "end": 23.51
+   },
+   {
+    "de": "Dort veröffentliche ich auch gern Erfahrungsberichte.",
+    "ar": "وبحب أنشر فيها تقييمات وتجارب.",
+    "start": 23.51,
+    "end": 26.49
+   },
+   {
+    "de": "Deswegen bitte ich die Lehrer, ein paar Sätze über mich zu schreiben, wenn ihnen der Kurs gefallen hat.",
+    "ar": "علشان كده بطلب من المدرسين يكتبوا كام جملة عني لو الكورس عجبهم.",
+    "start": 26.49,
+    "end": 34.54
+   },
+   {
+    "de": "Einmal, ich war noch nicht lange in Deutschland, schrieb eine Lehrerin: „Julie brachte viel Engagement und große „Bega-bung“ mit.“",
+    "ar": "مرة، ولسه مبقالي كتير في ألمانيا، مدرسة كتبت: «جولي جابت حماس كبير و«بيجا-بونج» كبيرة.»",
+    "start": 34.54,
+    "end": 43.96
+   },
+   {
+    "de": "„Bega-bung?“ habe ich gedacht und nicht verstanden.",
+    "ar": "«بيجا-بونج؟» فكرت وماعرفتش أفهم.",
+    "start": 43.96,
+    "end": 47.66
+   },
+   {
+    "de": "Deshalb bin ich zu ihr gegangen und habe gesagt: „Verzeihen Sie. Meinten Sie mit „Bega-bung“ meine Trommel? Die heißt aber nicht Begabung, sondern Bongo.“",
+    "ar": "علشان كده رحتلها وقلتلها: «لو سمحتي. قصدك بـ«Bega-bung» الطبلة بتاعتي؟ بس هي اسمها مش Begabung، اسمها Bongo.»",
+    "start": 47.66,
+    "end": 60.38
+   },
+   {
+    "de": "Doch wegen meiner falschen Betonung hat mich die Lehrerin auch nicht verstanden.",
+    "ar": "بس بسبب نطقي الغلط المدرسة برضه ماعرفتش تفهمني.",
+    "start": 60.38,
+    "end": 65.1
+   },
+   {
+    "de": "Aus diesem Grund hat sie den Text noch einmal gelesen.",
+    "ar": "علشان كده قريت النص تاني.",
+    "start": 66.02,
+    "end": 69.76
+   },
+   {
+    "de": "Sie hat gelacht, denn jetzt hat sie verstanden, was ich meine.",
+    "ar": "ضحكت، لأنها فهمت دلوقتي قصدي إيه.",
+    "start": 69.76,
+    "end": 74.18
+   },
+   {
+    "de": "„Nein“, hat sie gesagt und besonders deutlich betont: „Das heißt nicht „Bega-bung“. Das heißt „Begabung“. Begabung bedeutet, dass Sie eine sehr gute Musikerin sind.“",
+    "ar": "«لأ»، قالت وشدّدت على النطق: «ده مش «Bega-bung». ده «Begabung». Begabung معناها إنك موسيقية موهوبة جداً.»",
+    "start": 74.18,
+    "end": 84.33
+   }
+  ]
+ },
+ "assets/kb-b12-cd2-track05.mp3": {
+  "cd": 2,
+  "track": 5,
+  "aufgabe": "3b und c, 3",
+  "source": "printed",
+  "lines": [
+   {
+    "sp": "Leyla",
+    "de": "Guten Tag, mein Name ist Leyla. Ich erzähle heute von meinem Missverständnis.",
+    "ar": "نهارك سعيد، اسمي ليلى. هحكيلكم النهارده عن سوء الفهم اللي حصلي.",
+    "start": 4.18,
+    "end": 10.84
+   },
+   {
+    "de": "Also passt auf: Ich war einmal in München zu Besuch.",
+    "ar": "يلا اسمعوا: مرة كنت زيارة في ميونخ.",
+    "start": 10.84,
+    "end": 15.35
+   },
+   {
+    "de": "Ich war ganz allein und wusste nicht, was ich in der Stadt ansehen sollte.",
+    "ar": "كنت لوحدي خالص ومعرفتش أتفرج على إيه في المدينة.",
+    "start": 15.35,
+    "end": 19.8
+   },
+   {
+    "de": "Deshalb bin ich in ein Café gegangen und habe ein Mädchen, das neben mir am Tisch saß, gefragt: „Entschuldige. Ich kenne mich hier nicht aus, ich bin ganz alleine in der Stadt. Hast du vielleicht einen „Typ“ für mich?“",
+    "ar": "علشان كده دخلت كافيه وسألت بنت كانت قاعدة جنبي على الترابيزة: «معلش. أنا مش عارفة المكان هنا، أنا لوحدي خالص في المدينة. عندك «Typ» ليّا؟»",
+    "start": 20.62,
+    "end": 34.36
+   },
+   {
+    "de": "Das Mädchen hat mich angesehen und angefangen zu kichern.",
+    "ar": "البنت بصتلي وبدأت تضحك ضحكة خفيفة.",
+    "start": 35.56,
+    "end": 39.17
+   },
+   {
+    "de": "Sie hat auf den Kellner gedeutet und gesagt: „Der vielleicht?“",
+    "ar": "أشارت على الجرسون وقالت: «هو مثلاً؟»",
+    "start": 39.17,
+    "end": 43.18
+   },
+   {
+    "de": "Ich habe gedacht, ich soll den Kellner fragen.",
+    "ar": "افتكرت إني المفروض أسأل الجرسون.",
+    "start": 44.08,
+    "end": 46.93
+   },
+   {
+    "de": "Deswegen habe ich den Kellner gerufen und wiederholt: „Ich möchte gern etwas unternehmen. Haben Sie einen „Typ“ für mich?“",
+    "ar": "علشان كده ندهت الجرسون وكررت: «أنا عايزة أعمل حاجة. عندك «Typ» ليّا؟»",
+    "start": 46.93,
+    "end": 54.88
+   },
+   {
+    "de": "Augenblicklich ist der Kellner ganz rot geworden.",
+    "ar": "في لحظتها الجرسون وشه احمر خالص.",
+    "start": 54.88,
+    "end": 58.12
+   },
+   {
+    "de": "Aber ich habe nicht verstanden, warum.",
+    "ar": "بس أنا مافهمتش ليه.",
+    "start": 58.72,
+    "end": 61.37
+   },
+   {
+    "de": "Darum habe ich gesagt: „Ein schöner Platz oder ein Museum oder so was.“",
+    "ar": "علشان كده قلتله: «مكان حلو أو متحف أو حاجة زي كده.»",
+    "start": 61.37,
+    "end": 66.22
+   },
+   {
+    "de": "Da haben die beiden mich verstanden.",
+    "ar": "ساعتها الاتنين فهموني.",
+    "start": 67.8,
+    "end": 70.76
+   },
+   {
+    "de": "„Ah!“, hat der Kellner gelacht. „Du willst einen „Tipp“! Keinen „Typ“.“",
+    "ar": "«آه!» الجرسون ضحك. «إنتي عايزة «Tipp»! مش «Typ».»",
+    "start": 70.76,
+    "end": 76.18
+   },
+   {
+    "de": "Als ich meinen Fehler verstanden habe, bin ich total rot geworden.",
+    "ar": "لما فهمت غلطتي، وشي احمر خالص.",
+    "start": 77.18,
+    "end": 81.86
+   },
+   {
+    "de": "Der Kellner hat mir vorgeschlagen, das „Valentin-Museum“ am Isartor zu besuchen.",
+    "ar": "الجرسون اقترح عليا أزور «متحف فالنتين» عند بوابة إيزار.",
+    "start": 83.02,
+    "end": 87.52
+   },
+   {
+    "de": "Das war ein guter Tipp.",
+    "ar": "كان ده «Tipp» حلو.",
+    "start": 87.52,
+    "end": 89.02
+   },
+   {
+    "de": "Karl Valentin war ein deutscher Komiker.",
+    "ar": "كارل فالنتين كان كوميديان ألماني.",
+    "start": 89.96,
+    "end": 92.41
+   },
+   {
+    "de": "In dem Museum gab es noch mehr Missverständnisse und Sprachspiele.",
+    "ar": "وفي المتحف كان فيه سوء فهم وألعاب لغوية أكتر.",
+    "start": 92.41,
+    "end": 96.5
+   }
+  ]
+ },
+ "assets/kb-b12-cd2-track06.mp3": {
+  "cd": 2,
+  "track": 6,
+  "aufgabe": "3b und c, 4",
+  "source": "printed",
+  "lines": [
+   {
+    "sp": "Phuong",
+    "de": "Hi, ich bin Phuong. Ich war einmal bei einem Schüleraustausch in Deutschland.",
+    "ar": "أهلاً، أنا فونج. مرة كنت في تبادل طلابي في ألمانيا.",
+    "start": 5.12,
+    "end": 9.94
+   },
+   {
+    "de": "An einem Sonntag war sehr schönes Wetter.",
+    "ar": "يوم أحد كان الجو حلو جداً.",
+    "start": 9.94,
+    "end": 13.2
+   },
+   {
+    "de": "Daher wollte meine Gast-Familie einen Ausflug machen.",
+    "ar": "علشان كده عيلتي المضيفة عايزة تعمل خروجة.",
+    "start": 13.2,
+    "end": 16.06
+   },
+   {
+    "de": "Der Vater meines Austauschpartners hat gefragt: „Wollen wir in den Zoo?“",
+    "ar": "أبو شريكي في التبادل سأل: «نروح الزوو؟»",
+    "start": 16.82,
+    "end": 19.86
+   },
+   {
+    "de": "Und ich habe gerufen: „Au ja! Das ist eine gute Idee.“",
+    "ar": "وأنا صرخت: «أيوه! فكرة حلوة.»",
+    "start": 20.62,
+    "end": 24.87
+   },
+   {
+    "de": "Denn ich gehe sehr gern in den Zoo.",
+    "ar": "لأني بحب أروح الزوو جداً.",
+    "start": 24.87,
+    "end": 26.43
+   },
+   {
+    "de": "Nur meine Gast-Mutter wollte nicht, wegen der langen Schlange vor dem Zoo.",
+    "ar": "بس أمي المضيفة مش عايزة، بسبب «Schlange» الطويلة قدام الزوو.",
+    "start": 27.59,
+    "end": 31.95
+   },
+   {
+    "de": "Als ich das gehört habe, bin ich sehr erschrocken.",
+    "ar": "لما سمعت كده اتخضيت جداً.",
+    "start": 31.95,
+    "end": 35.42
+   },
+   {
+    "de": "Als Kind bin ich nämlich einmal von einer Schlange gebissen worden.",
+    "ar": "لأني وأنا طفلة التعبان عضني مرة.",
+    "start": 35.42,
+    "end": 39.2
+   },
+   {
+    "de": "Deshalb habe ich große Angst vor Reptilien.",
+    "ar": "علشان كده بخاف جداً من الزواحف.",
+    "start": 39.78,
+    "end": 41.86
+   },
+   {
+    "de": "Plötzlich wollte ich auch nicht mehr in den Zoo und habe gesagt: „Ich finde das doch nicht so gut.“",
+    "ar": "فجأة معدتش عايزة أروح الزوو وقلت: «أنا شايفة إنها مش فكرة حلوة قوي.»",
+    "start": 42.55,
+    "end": 48.28
+   },
+   {
+    "de": "Mein Gast-Vater hat gefragt: „Bedeutet das, dass du lieber zu Hause bleiben willst?“",
+    "ar": "أبويا المضيف سأل: «يعني إنتي عايزة تفضلي في البيت؟»",
+    "start": 48.28,
+    "end": 53.44
+   },
+   {
+    "de": "Er hat sich sehr gewundert.",
+    "ar": "استغرب جداً.",
+    "start": 53.44,
+    "end": 55.1
+   },
+   {
+    "de": "Darum habe ich die Geschichte von dem Schlangenbiss erzählt.",
+    "ar": "علشان كده حكيتله قصة عضة التعبان.",
+    "start": 55.1,
+    "end": 59.09
+   },
+   {
+    "de": "Da haben alle gelacht und das Missverständnis aufgeklärt.",
+    "ar": "ساعتها الكل ضحك واتوضح سوء الفهم.",
+    "start": 59.09,
+    "end": 62.98
+   },
+   {
+    "de": "Seither weiß ich, dass mit „Schlange“ die wartenden Leute vor der Kasse gemeint sind.",
+    "ar": "ومن وقتها عرفت إن «Schlange» معناها كمان الناس اللي مستنية في الطابور قدام الشباك.",
+    "start": 62.98,
+    "end": 68.08
+   }
+  ]
+ },
+ "assets/kb-b12-cd2-track07.mp3": {
+  "cd": 2,
+  "track": 7,
+  "aufgabe": "1b",
+  "source": "printed",
+  "lines": [
+   {
+    "sp": "Coach",
+    "de": "So, ich habe noch eine Übung für euch, bevor wir dann zur Kletterwand rübergehen.",
+    "ar": "طيب، عندي لسه تمرين ليكم قبل ما نروح لحيطة التسلق.",
+    "start": 12.28,
+    "end": 17.36
+   },
+   {
+    "de": "Ihr wisst, das Wichtigste beim Klettern ist, dass ihr euch aufeinander verlassen könnt.",
+    "ar": "إنتو عارفين إن أهم حاجة في التسلق إنكم تعتمدوا على بعض.",
+    "start": 18.26,
+    "end": 24.12
+   },
+   {
+    "de": "Darum machen wir als Erstes eine Vertrauensübung.",
+    "ar": "علشان كده هنعمل الأول تمرين ثقة.",
+    "start": 24.12,
+    "end": 28.1
+   },
+   {
+    "de": "Und dazu gehen wir bitte jetzt alle zum Podest dort drüben.",
+    "ar": "ولده هنروح كلنا دلوقتي للمنصة اللي هناك.",
+    "start": 29.04,
+    "end": 32.58
+   },
+   {
+    "de": "Was passiert hier? Einer oder eine von euch lässt sich rückwärts in die Arme von allen anderen fallen.",
+    "ar": "إيه اللي هيحصل هنا؟ واحد أو واحدة منكم هيسيب نفسه يقع لورا في إيدين كل الباقيين.",
+    "start": 35.68,
+    "end": 44.84
+   },
+   {
+    "de": "Gibt es jemanden, der sich vorstellen kann, das auszuprobieren? Dann kann ich die Übung besser erklären.",
+    "ar": "فيه حد يقدر يتخيل إنه يجرّب ده؟ ساعتها أقدر أشرح التمرين أحسن.",
+    "start": 46.02,
+    "end": 53.5
+   },
+   {
+    "sp": "Jutta",
+    "de": "Ja, ich würde es gern versuchen!",
+    "ar": "أيوه، أنا عايزة أجرّب!",
+    "start": 54.18,
+    "end": 56.3
+   },
+   {
+    "sp": "Coach",
+    "de": "Ok, Jutta, dann stell dich doch bitte oben auf das Podest. Die anderen kommen bitte alle zu mir.",
+    "ar": "تمام يا يوتا، يبقى قفي فوق على المنصة. والباقيين كلهم يجولي.",
+    "start": 57.6,
+    "end": 64.14
+   },
+   {
+    "de": "Ihr bildet zwei Reihen und stellt euch dabei Schulter an Schulter. Ja, so ist es gut!",
+    "ar": "هتعملوا صفين وتقفوا كتف في كتف. أيوه كده حلو!",
+    "start": 67.56,
+    "end": 74.78
+   },
+   {
+    "de": "Jetzt haltet ihr euch ganz fest an den Händen. Schaut, so: immer über Kreuz, ja, so ist es gut.",
+    "ar": "دلوقتي أمسكوا إيدين بعض جامد. بصّوا، كده: دايماً بالعكس، أيوه كده حلو.",
+    "start": 75.72,
+    "end": 86.12
+   },
+   {
+    "de": "Auf diese Weise könnt ihr Jutta auf jeden Fall auffangen.",
+    "ar": "بالطريقة دي تقدروا تمسكوا يوتا أكيد.",
+    "start": 87.36,
+    "end": 91.02
+   },
+   {
+    "de": "Jutta, du schaust dir jetzt das Ganze in Ruhe an und sagst uns, ob du dich fallen lassen möchtest.",
+    "ar": "يوتا، بصّي على الموضوع كله براحتك وقوليلنا لو عايزة تسيبي نفسك تقعي.",
+    "start": 95.06,
+    "end": 101.98
+   },
+   {
+    "sp": "Jutta",
+    "de": "Ja, das kann ich jetzt schon sagen!",
+    "ar": "أيوه، أقدر أقول دلوقتي!",
+    "start": 101.98,
+    "end": 104.66
+   },
+   {
+    "sp": "Coach",
+    "de": "Ok, dann frag bitte zunächst die Gruppe, ob sie bereit ist und dann gib uns das Zeichen, dass du fällst und sag dann bitte deutlich: „Ich falle jetzt!“ Gutes Gelingen!",
+    "ar": "تمام، يبقى اسألي الأول المجموعة لو جاهزة وبعدين ادّينا العلامة إنك هتقعي وقولي بوضوح: «أنا هقع دلوقتي!» بالتوفيق!",
+    "start": 105.35,
+    "end": 118.34
+   },
+   {
+    "sp": "Jutta",
+    "de": "Ok! Seid Ihr bereit?",
+    "ar": "تمام! إنتو جاهزين؟",
+    "start": 124.56,
+    "end": 125.9
+   },
+   {
+    "sp": "Gruppe",
+    "de": "Ja!",
+    "ar": "أيوه!",
+    "start": 126.76,
+    "end": 127.2
+   },
+   {
+    "sp": "Jutta",
+    "de": "Ich falle jetzt!",
+    "ar": "أنا هقع دلوقتي!",
+    "start": 128.6,
+    "end": 130.14
+   },
+   {
+    "sp": "Gruppe",
+    "de": "Puuhh!",
+    "ar": "هووف!"
+   },
+   {
+    "sp": "Jutta",
+    "de": "Super! Ich danke euch!",
+    "ar": "ممتاز! شكراً ليكم!",
+    "start": 134.42,
+    "end": 136.92
+   }
+  ]
+ },
+ "assets/kb-b12-cd2-track08.mp3": {
+  "cd": 2,
+  "track": 8,
+  "aufgabe": "1b",
+  "source": "printed",
+  "lines": [
+   {
+    "sp": "Frau 1",
+    "de": "Komm, Jens, jetzt mach du mal weiter! Ich möchte jetzt auch was essen.",
+    "ar": "يلا يا ينس، كمّل إنت بقى! أنا كمان عايزة آكل.",
+    "start": 10.1,
+    "end": 15.1
+   },
+   {
+    "sp": "Jens",
+    "de": "Oh, ich weiß nicht, was ich fragen soll, ich hab doch so was noch nie gemacht!",
+    "ar": "آه، مش عارف أسأل إيه، أنا عمري ما عملت حاجة زي دي!",
+    "start": 15.52,
+    "end": 20.9
+   },
+   {
+    "sp": "Frau 2",
+    "de": "Ich weiß noch was: Also, Herr Bode, dann nennen Sie mir doch zum Schluss bitte drei Gründe, warum Sie für diese Stelle besonders geeignet sind!",
+    "ar": "أنا فاكرة حاجة: يعني يا أستاذ بوده، قولّي في الآخر تلات أسباب تخليك مناسب جداً للوظيفة دي!",
+    "start": 21.24,
+    "end": 32.2
+   },
+   {
+    "sp": "Julian",
+    "de": "Ja, zunächst einmal passe ich sehr in Ihr Unternehmen, da ich …",
+    "ar": "أيوه، أولاً أنا مناسب جداً لشركتكم، لأني …",
+    "start": 32.84,
+    "end": 36.42
+   },
+   {
+    "sp": "Frau 2",
+    "de": "Kann jemand bitte mal den Kaffee vom Herd nehmen? Der brennt gleich an. Also, Herr Bode, bitte noch mal von vorne.",
+    "ar": "حد ممكن يشيل القهوة من على النار؟ هتتحرق. يلا يا أستاذ بوده، من الأول تاني.",
+    "start": 36.42,
+    "end": 44.46
+   },
+   {
+    "sp": "Julian",
+    "de": "Ja, wie ich schon sagen wollte: Ich passe sehr gut in Ihr Unternehmen, da ich durch meinen einjährigen Aufenthalt in …",
+    "ar": "أيوه، زي ما كنت عايز أقول: أنا مناسب جداً لشركتكم، لأني بسبب إقامتي لمدة سنة في …",
+    "start": 45.16,
+    "end": 52.3
+   },
+   {
+    "sp": "Frau 1",
+    "de": "Hallo Pepe! Ja, gut dass du anrufst, Moment, ich geh mal raus.",
+    "ar": "ألو بيبي! أيوه، كويس إنك اتصلت، لحظة، هطلع بره.",
+    "start": 53.66,
+    "end": 58.84
+   },
+   {
+    "sp": "Julian",
+    "de": "Wo war ich stehengeblieben? Gut, also: Ich denke, ich bin sehr gut geeignet, als Fremdsprachenkorrespondent …",
+    "ar": "كنت وقفت فين؟ تمام، يعني: أنا شايف إني مناسب جداً كمراسل لغات أجنبية …",
+    "start": 60.06,
+    "end": 67.14
+   },
+   {
+    "sp": "Jens",
+    "de": "Ach, Herr Bode, wären Sie bitte so freundlich und reichen mir den Toast herüber!",
+    "ar": "آه يا أستاذ بوده، ممكن تناولني التوست لو سمحت!",
+    "start": 68.8,
+    "end": 73.98
+   },
+   {
+    "sp": "Julian",
+    "de": "Wisst ihr was? Ich glaube nicht, dass ich diese Frage heute noch einmal am Stück beantworten darf. Ich muss jetzt los. Schwieriger als hier mit euch kann das Bewerbungsgespräch auch nicht werden!",
+    "ar": "تعرفوا إيه؟ مظنش إني هعرف أجاوب السؤال ده النهارده مرة كمان من غير ما حد يقاطعني. لازم أمشي دلوقتي. مقابلة التوظيف مش ممكن تبقى أصعب من كده معاكم!",
+    "start": 75.19,
+    "end": 85.72
+   }
+  ]
+ },
+ "assets/kb-b12-cd2-track09.mp3": {
+  "cd": 2,
+  "track": 9,
+  "aufgabe": "7a",
+  "source": "printed",
+  "lines": [
+   {
+    "sp": "Herr Dr. Stürmer",
+    "de": "Guten Tag, Herr Bode, schön, dass Sie da sind.",
+    "ar": "نهارك سعيد يا أستاذ بوده، سعيد إنك جيت.",
+    "start": 11.58,
+    "end": 14.54
+   },
+   {
+    "sp": "Julian Bode",
+    "de": "Guten Tag, Herr Dr. Stürmer, danke für die Einladung zum Gespräch. Ich freue mich, hier zu sein.",
+    "ar": "نهارك سعيد يا دكتور شتورمر، شكراً على الدعوة للمقابلة. أنا مبسوط إني هنا.",
+    "start": 15.12,
+    "end": 21.2
+   },
+   {
+    "sp": "Herr Dr. Stürmer",
+    "de": "Setzen Sie sich doch! Möchten Sie etwas trinken?",
+    "ar": "اتفضل اقعد! تحب تشرب حاجة؟",
+    "start": 22.56,
+    "end": 27.44
+   },
+   {
+    "sp": "Julian Bode",
+    "de": "Oh, ja, sehr gern ein Wasser, wenn es möglich ist.",
+    "ar": "آه، أيوه، ياريت مياه لو ممكن.",
+    "start": 28.44,
+    "end": 31.8
+   },
+   {
+    "sp": "Herr Dr. Stürmer",
+    "de": "Kein Problem, hier bitte schön!",
+    "ar": "مفيش مشكلة، اتفضل!",
+    "start": 32.2,
+    "end": 34.76
+   },
+   {
+    "sp": "Julian Bode",
+    "de": "Vielen Dank!",
+    "ar": "شكراً جزيلاً!",
+    "start": 37.84,
+    "end": 38.76
+   },
+   {
+    "sp": "Herr Dr. Stürmer",
+    "de": "So, Herr Bode, Ihre Bewerbungsunterlagen haben uns richtig gut gefallen. Und wir haben Sie eingeladen, um Sie noch ein bisschen besser kennenzulernen.",
+    "ar": "طيب يا أستاذ بوده، ورق التقديم بتاعك عجبنا جداً. وعزمناك علشان نتعرف عليك أكتر شوية.",
+    "start": 39.82,
+    "end": 49.44
+   },
+   {
+    "sp": "Herr Dr. Stürmer",
+    "de": "Erzählen Sie doch bitte etwas über sich. Woher kommt denn Ihr Interesse an Fremdsprachen?",
+    "ar": "احكيلنا لو سمحت شوية عن نفسك. اهتمامك باللغات الأجنبية جه منين؟",
+    "start": 50.16,
+    "end": 55.02
+   },
+   {
+    "sp": "Julian Bode",
+    "de": "Also, ich bin ja zweisprachig aufgewachsen. Meine Mutter ist Spanierin und hat von Anfang an Spanisch mit mir gesprochen.",
+    "ar": "يعني أنا اتربيت بلغتين. أمي إسبانية وكلمتني إسباني من الأول.",
+    "start": 55.02,
+    "end": 63.5
+   },
+   {
+    "sp": "Julian Bode",
+    "de": "Während meiner Kindergartenzeit haben wir sogar zwei Jahre in Barcelona gelebt.",
+    "ar": "وأيام الحضانة عشنا سنتين في برشلونة كمان.",
+    "start": 64.34,
+    "end": 68.6
+   },
+   {
+    "sp": "Julian Bode",
+    "de": "Später dann, als wir wieder in Deutschland waren, ist meine Familie oft ins Ausland gereist.",
+    "ar": "وبعدين لما رجعنا ألمانيا، عيلتي كانت بتسافر برا كتير.",
+    "start": 69.34,
+    "end": 74.8
+   },
+   {
+    "sp": "Julian Bode",
+    "de": "So habe ich mich schon sehr früh für andere Länder und Kulturen interessiert.",
+    "ar": "فاهتميت من بدري جداً ببلاد وثقافات تانية.",
+    "start": 75.44,
+    "end": 79.26
+   },
+   {
+    "sp": "Julian Bode",
+    "de": "Mir war damals schon klar, dass ich später unbedingt mit Menschen auf der ganzen Welt zu tun haben wollte …",
+    "ar": "وكان واضح ليا وقتها إني عايز في المستقبل أتعامل مع ناس من كل العالم …",
+    "start": 79.26,
+    "end": 85.12
+   },
+   {
+    "sp": "Herr Dr. Stürmer",
+    "de": "Das hat ja auch gleich geklappt.",
+    "ar": "وده نجح على طول.",
+    "start": 85.28,
+    "end": 86.76
+   },
+   {
+    "sp": "Herr Dr. Stürmer",
+    "de": "Die Firma, für die Sie nach der Ausbildung gearbeitet haben, hat Sie ja direkt nach Kanada geschickt. Was haben Sie dort gemacht?",
+    "ar": "الشركة اللي اشتغلت فيها بعد التدريب بعتتك على طول كندا. عملت إيه هناك؟",
+    "start": 87.5,
+    "end": 95.2
+   },
+   {
+    "sp": "Julian Bode",
+    "de": "Unsere Firma hat Computerspiele entwickelt.",
+    "ar": "شركتنا كانت بتطوّر ألعاب كمبيوتر.",
+    "start": 96.24,
+    "end": 98.42
+   },
+   {
+    "sp": "Julian Bode",
+    "de": "Ich war bei den Verhandlungen mit dem kanadischen Kunden als Dolmetscher dabei und habe dann für dieses Projekt alle Übersetzungsaufträge koordiniert und betreut.",
+    "ar": "كنت موجود في المفاوضات مع العميل الكندي كمترجم فوري، وبعدين نسّقت وتابعت كل طلبات الترجمة للمشروع ده.",
+    "start": 99.28,
+    "end": 108.12
+   },
+   {
+    "sp": "Herr Dr. Stürmer",
+    "de": "Das hört sich doch nach einem Traumjob an, warum bleiben Sie denn nicht bei dieser Firma?",
+    "ar": "ده شكله وظيفة أحلام، ليه مش مكمّل في الشركة دي؟",
+    "start": 108.74,
+    "end": 113.5
+   },
+   {
+    "sp": "Julian Bode",
+    "de": "Ja, das Kanada-Projekt ist leider zu Ende.",
+    "ar": "أيوه، مشروع كندا للأسف خلص.",
+    "start": 114.02,
+    "end": 116.92
+   },
+   {
+    "sp": "Julian Bode",
+    "de": "Das möchte ich jetzt zum Anlass nehmen, etwas Neues zu machen und mich weiterzuentwickeln.",
+    "ar": "وعايز أستغل ده كفرصة أعمل حاجة جديدة وأتطور.",
+    "start": 117.76,
+    "end": 122.18
+   },
+   {
+    "sp": "Herr Dr. Stürmer",
+    "de": "Und warum haben Sie sich gerade unser Unternehmen für eine Neuorientierung ausgesucht, Herr Bode?",
+    "ar": "وليه اخترت شركتنا بالذات لتغيير مسارك يا أستاذ بوده؟",
+    "start": 122.98,
+    "end": 128.42
+   },
+   {
+    "sp": "Julian Bode",
+    "de": "Ich habe mir Ihr Unternehmen im Internet angeschaut und gesehen, dass Sie in die ganze Welt exportieren und auch Kontakte in die ganze Welt haben.",
+    "ar": "بصّيت على شركتكم على الإنترنت وشفت إنكم بتصدّروا لكل العالم وعندكم علاقات في كل العالم.",
+    "start": 129.38,
+    "end": 137.14
+   },
+   {
+    "sp": "Julian Bode",
+    "de": "Mich reizt eine Aufgabe in so einem großen Unternehmen, weil ich dort viele Möglichkeiten habe und meine Sprachkenntnisse voll einsetzen kann.",
+    "ar": "بيجذبني شغل في شركة كبيرة زي دي، لأن هناك فرص كتير وأقدر أستخدم لغاتي بالكامل.",
+    "start": 137.14,
+    "end": 145.64
+   },
+   {
+    "sp": "Herr Dr. Stürmer",
+    "de": "Verstehe! Was können Sie mir noch über sich erzählen? Können Sie mir zum Beispiel noch drei persönliche Stärken nennen?",
+    "ar": "فهمت! إيه كمان تقدر تحكيهولي عن نفسك؟ ممكن مثلاً تقولّي تلات نقاط قوة شخصية؟",
+    "start": 146.56,
+    "end": 157.3
+   },
+   {
+    "sp": "Julian Bode",
+    "de": "Ja, gern. Also, ich erledige meine Aufgaben sehr zuverlässig, auch unter Zeitdruck kann man sich auf mich verlassen.",
+    "ar": "أيوه، بكل سرور. أنا بخلّص شغلي بشكل موثوق جداً، وحتى تحت ضغط الوقت تقدر تعتمد عليا.",
+    "start": 158.32,
+    "end": 166.48
+   },
+   {
+    "sp": "Julian Bode",
+    "de": "Ich kann Zusammenhänge sehr schnell verstehen.",
+    "ar": "بفهم الروابط بين الحاجات بسرعة.",
+    "start": 166.48,
+    "end": 169.58
+   },
+   {
+    "sp": "Julian Bode",
+    "de": "Außerdem kann ich sehr gut mit Menschen aus anderen Kulturen kommunizieren und arbeiten. Und das alles gilt natürlich auch für die Arbeit im Team.",
+    "ar": "وكمان بعرف أتواصل وأشتغل كويس مع ناس من ثقافات تانية. وده كله طبعاً بينطبق على الشغل في فريق.",
+    "start": 170.34,
+    "end": 178.62
+   },
+   {
+    "sp": "Herr Dr. Stürmer",
+    "de": "Was würden Sie denn als Ihre Schwächen bezeichnen?",
+    "ar": "إيه اللي تعتبره نقاط ضعفك؟",
+    "start": 179.7,
+    "end": 182.8
+   },
+   {
+    "sp": "Julian Bode",
+    "de": "Manchmal bin ich recht ungeduldig und möchte alles gleichzeitig erledigen.",
+    "ar": "أحياناً بكون قليل الصبر وعايز أخلّص كل حاجة في نفس الوقت.",
+    "start": 184.02,
+    "end": 188.12
+   },
+   {
+    "sp": "Herr Dr. Stürmer",
+    "de": "Ja, das kenne ich auch zu gut. Bitte nennen Sie mir doch abschließend die Gründe, warum wir genau Sie einstellen sollten.",
+    "ar": "أيوه، ده أنا عارفه كويس. قولّي لو سمحت في الآخر أسباب إننا نعيّنك إنت بالذات.",
+    "start": 189.36,
+    "end": 205.12
+   },
+   {
+    "sp": "Julian Bode",
+    "de": "Hm … Also, ich erfülle alle Voraussetzungen für die Stelle und habe außerdem noch Berufserfahrung im Ausland.",
+    "ar": "مممم… يعني أنا بحقق كل شروط الوظيفة وعندي كمان خبرة شغل في الخارج.",
+    "start": 207.26,
+    "end": 214.22
+   },
+   {
+    "sp": "Julian Bode",
+    "de": "Ich arbeite selbstständig und finde auch in Problemsituationen flexible Lösungen. Dabei fällt es mir leicht, auf andere Menschen zuzugehen.",
+    "ar": "بشتغل باستقلالية وبلاقي حلول مرنة حتى في المواقف الصعبة. وسهل عليا أقرّب من الناس التانية.",
+    "start": 215.24,
+    "end": 223.66
+   },
+   {
+    "sp": "Herr Dr. Stürmer",
+    "de": "Danke, Herr Bode! Haben Sie denn noch eine Frage an mich?",
+    "ar": "شكراً يا أستاذ بوده! عندك سؤال ليّا؟",
+    "start": 224.66,
+    "end": 227.9
+   },
+   {
+    "sp": "Julian Bode",
+    "de": "Ja, und zwar interessiert mich noch, wie groß das Team ist, in dem ich arbeiten würde.",
+    "ar": "أيوه، يهمني أعرف الفريق اللي هشتغل فيه كبير قد إيه.",
+    "start": 229.5,
+    "end": 235.14
+   },
+   {
+    "sp": "Herr Dr. Stürmer",
+    "de": "Zurzeit arbeiten fünf Mitarbeiter in diesem Team, zwei Frauen und drei Männer.",
+    "ar": "دلوقتي بيشتغل في الفريق ده خمس موظفين، اتنين ستات وتلات رجالة.",
+    "start": 236.76,
+    "end": 240.7
+   },
+   {
+    "sp": "Herr Dr. Stürmer",
+    "de": "Jeder von ihnen hat einen anderen Schwerpunkt. Und Sie, Herr Bode, würden zunächst die Projekte für Nordamerika betreuen.",
+    "ar": "كل واحد فيهم ليه تخصص مختلف. وإنت يا أستاذ بوده هتتابع في الأول مشاريع أمريكا الشمالية.",
+    "start": 241.46,
+    "end": 248.68
+   },
+   {
+    "sp": "Julian Bode",
+    "de": "Oh, das klingt gut!",
+    "ar": "آه، ده شكله حلو!",
+    "start": 249.28,
+    "end": 250.74
+   },
+   {
+    "sp": "Herr Dr. Stürmer",
+    "de": "Dann noch eine letzte Frage von mir: Welches Einstiegsgehalt stellen Sie sich denn für diese Stelle vor?",
+    "ar": "وبعدين سؤال أخير مني: إيه راتب البداية اللي متخيله للوظيفة دي؟",
+    "start": 251.62,
+    "end": 258.36
+   },
+   {
+    "sp": "Julian Bode",
+    "de": "Hm, ich denke da an ein Monatsgehalt von ungefähr 2000 Euro.",
+    "ar": "مممم، أفكر في مرتب شهري حوالي ٢٠٠٠ يورو.",
+    "start": 260.66,
+    "end": 264.58
+   },
+   {
+    "sp": "Herr Dr. Stürmer",
+    "de": "Gut, Herr Bode, ich denke, ich konnte heute einen recht guten Eindruck von Ihnen bekommen. Wir melden uns dann in ein paar Tagen bei Ihnen. Vielen Dank, dass Sie hier waren.",
+    "ar": "تمام يا أستاذ بوده، أظن إني خدت عنك انطباع كويس النهارده. هنتواصل معاك كمان كام يوم. شكراً إنك جيت.",
+    "start": 265.46,
+    "end": 275.16
+   },
+   {
+    "sp": "Julian Bode",
+    "de": "Ja, herzlichen Dank auch an Sie, Herr Dr. Stürmer. Auf Wiedersehen!",
+    "ar": "أيوه، شكراً جزيلاً ليك كمان يا دكتور شتورمر. مع السلامة!",
+    "start": 275.84,
+    "end": 279.84
+   },
+   {
+    "sp": "Herr Dr. Stürmer",
+    "de": "Auf Wiedersehen, Herr Bode, einen schönen Tag noch!",
+    "ar": "مع السلامة يا أستاذ بوده، يوم سعيد!",
+    "start": 280.74,
+    "end": 283.62
+   }
+  ]
+ },
+ "assets/kb-b12-cd2-track10.mp3": {
+  "cd": 2,
+  "track": 10,
+  "aufgabe": "7b, 1",
+  "source": "printed",
+  "lines": [
+   {
+    "sp": "Herr Dr. Stürmer",
+    "de": "Guten Tag, Herr Bode, schön, dass Sie da sind.",
+    "ar": "نهارك سعيد يا أستاذ بوده، سعيد إنك جيت.",
+    "start": 12.24,
+    "end": 15.36
+   },
+   {
+    "sp": "Julian Bode",
+    "de": "Guten Tag, Herr Dr. Stürmer, danke für die Einladung zum Gespräch. Ich freue mich, hier zu sein.",
+    "ar": "نهارك سعيد يا دكتور شتورمر، شكراً على الدعوة للمقابلة. أنا مبسوط إني هنا.",
+    "start": 16.04,
+    "end": 22.02
+   },
+   {
+    "sp": "Herr Dr. Stürmer",
+    "de": "Setzen Sie sich doch! Möchten Sie etwas trinken?",
+    "ar": "اتفضل اقعد! تحب تشرب حاجة؟",
+    "start": 23.38,
+    "end": 28.28
+   },
+   {
+    "sp": "Julian Bode",
+    "de": "Oh, ja, sehr gern ein Wasser, wenn es möglich ist.",
+    "ar": "آه، أيوه، ياريت مياه لو ممكن.",
+    "start": 29.28,
+    "end": 32.64
+   },
+   {
+    "sp": "Herr Dr. Stürmer",
+    "de": "Kein Problem, hier bitte schön!",
+    "ar": "مفيش مشكلة، اتفضل!",
+    "start": 33.02,
+    "end": 35.6
+   },
+   {
+    "sp": "Julian Bode",
+    "de": "Vielen Dank!",
+    "ar": "شكراً جزيلاً!",
+    "start": 38.68,
+    "end": 39.6
+   },
+   {
+    "sp": "Herr Dr. Stürmer",
+    "de": "So, Herr Bode, Ihre Bewerbungsunterlagen haben uns richtig gut gefallen. Und wir haben Sie eingeladen, um Sie noch ein bisschen besser kennenzulernen.",
+    "ar": "طيب يا أستاذ بوده، ورق التقديم بتاعك عجبنا جداً. وعزمناك علشان نتعرف عليك أكتر شوية.",
+    "start": 40.66,
+    "end": 50.28
+   },
+   {
+    "sp": "Herr Dr. Stürmer",
+    "de": "Erzählen Sie doch bitte etwas über sich. Woher kommt denn Ihr Interesse an Fremdsprachen?",
+    "ar": "احكيلنا لو سمحت شوية عن نفسك. اهتمامك باللغات الأجنبية جه منين؟",
+    "start": 51.0,
+    "end": 55.28
+   },
+   {
+    "sp": "Julian Bode",
+    "de": "Also, ich bin ja zweisprachig aufgewachsen. Meine Mutter ist Spanierin und hat von Anfang an Spanisch mit mir gesprochen.",
+    "ar": "يعني أنا اتربيت بلغتين. أمي إسبانية وكلمتني إسباني من الأول.",
+    "start": 56.28,
+    "end": 64.36
+   },
+   {
+    "sp": "Julian Bode",
+    "de": "Während meiner Kindergartenzeit haben wir sogar zwei Jahre in Barcelona gelebt.",
+    "ar": "وأيام الحضانة عشنا سنتين في برشلونة كمان.",
+    "start": 65.18,
+    "end": 69.46
+   },
+   {
+    "sp": "Julian Bode",
+    "de": "Später dann, als wir wieder in Deutschland waren, ist meine Familie oft ins Ausland gereist.",
+    "ar": "وبعدين لما رجعنا ألمانيا، عيلتي كانت بتسافر برا كتير.",
+    "start": 70.18,
+    "end": 75.62
+   },
+   {
+    "sp": "Julian Bode",
+    "de": "So habe ich mich schon sehr früh für andere Länder und Kulturen interessiert.",
+    "ar": "فاهتميت من بدري جداً ببلاد وثقافات تانية.",
+    "start": 76.3,
+    "end": 80.1
+   },
+   {
+    "sp": "Julian Bode",
+    "de": "Mir war damals schon klar, dass ich später unbedingt mit Menschen auf der ganzen Welt zu tun haben wollte …",
+    "ar": "وكان واضح ليا وقتها إني عايز في المستقبل أتعامل مع ناس من كل العالم …",
+    "start": 80.1,
+    "end": 85.96
+   },
+   {
+    "sp": "Herr Dr. Stürmer",
+    "de": "Das hat ja auch gleich geklappt.",
+    "ar": "وده نجح على طول.",
+    "start": 86.12,
+    "end": 88.26
+   },
+   {
+    "sp": "Herr Dr. Stürmer",
+    "de": "Die Firma, für die Sie nach der Ausbildung gearbeitet haben, hat Sie ja direkt nach Kanada geschickt. Was haben Sie dort gemacht?",
+    "ar": "الشركة اللي اشتغلت فيها بعد التدريب بعتتك على طول كندا. عملت إيه هناك؟",
+    "start": 88.26,
+    "end": 96.04
+   }
+  ]
+ },
+ "assets/kb-b12-cd2-track11.mp3": {
+  "cd": 2,
+  "track": 11,
+  "aufgabe": "7b, 2",
+  "source": "printed",
+  "lines": [
+   {
+    "sp": "Herr Dr. Stürmer",
+    "de": "Das hat ja auch gleich geklappt.",
+    "ar": "وده نجح على طول.",
+    "start": 2.0,
+    "end": 4.16
+   },
+   {
+    "sp": "Herr Dr. Stürmer",
+    "de": "Die Firma, für die Sie nach der Ausbildung gearbeitet haben, hat Sie ja direkt nach Kanada geschickt. Was haben Sie dort gemacht?",
+    "ar": "الشركة اللي اشتغلت فيها بعد التدريب بعتتك على طول كندا. عملت إيه هناك؟",
+    "start": 4.16,
+    "end": 12.06
+   },
+   {
+    "sp": "Julian Bode",
+    "de": "Unsere Firma hat Computerspiele entwickelt.",
+    "ar": "شركتنا كانت بتطوّر ألعاب كمبيوتر.",
+    "start": 13.1,
+    "end": 15.22
+   },
+   {
+    "sp": "Julian Bode",
+    "de": "Ich war bei den Verhandlungen mit dem kanadischen Kunden als Dolmetscher dabei und habe dann für dieses Projekt alle Übersetzungsaufträge koordiniert und betreut.",
+    "ar": "كنت موجود في المفاوضات مع العميل الكندي كمترجم فوري، وبعدين نسّقت وتابعت كل طلبات الترجمة للمشروع ده.",
+    "start": 15.22,
+    "end": 25.0
+   },
+   {
+    "sp": "Herr Dr. Stürmer",
+    "de": "Das hört sich doch nach einem Traumjob an, warum bleiben Sie denn nicht bei dieser Firma?",
+    "ar": "ده شكله وظيفة أحلام، ليه مش مكمّل في الشركة دي؟",
+    "start": 25.62,
+    "end": 30.38
+   },
+   {
+    "sp": "Julian Bode",
+    "de": "Ja, das Kanada-Projekt ist leider zu Ende.",
+    "ar": "أيوه، مشروع كندا للأسف خلص.",
+    "start": 30.9,
+    "end": 33.62
+   },
+   {
+    "sp": "Julian Bode",
+    "de": "Das möchte ich jetzt zum Anlass nehmen, etwas Neues zu machen und mich weiterzuentwickeln.",
+    "ar": "وعايز أستغل ده كفرصة أعمل حاجة جديدة وأتطور.",
+    "start": 33.62,
+    "end": 39.06
+   },
+   {
+    "sp": "Herr Dr. Stürmer",
+    "de": "Und warum haben Sie sich gerade unser Unternehmen für eine Neuorientierung ausgesucht, Herr Bode?",
+    "ar": "وليه اخترت شركتنا بالذات لتغيير مسارك يا أستاذ بوده؟",
+    "start": 39.84,
+    "end": 45.3
+   },
+   {
+    "sp": "Julian Bode",
+    "de": "Ich habe mir Ihr Unternehmen im Internet angeschaut und gesehen, dass Sie in die ganze Welt exportieren und auch Kontakte in die ganze Welt haben.",
+    "ar": "بصّيت على شركتكم على الإنترنت وشفت إنكم بتصدّروا لكل العالم وعندكم علاقات في كل العالم.",
+    "start": 46.1,
+    "end": 54.04
+   },
+   {
+    "sp": "Julian Bode",
+    "de": "Mich reizt eine Aufgabe in so einem großen Unternehmen, weil ich dort viele Möglichkeiten habe und meine Sprachkenntnisse voll einsetzen kann.",
+    "ar": "بيجذبني شغل في شركة كبيرة زي دي، لأن هناك فرص كتير وأقدر أستخدم لغاتي بالكامل.",
+    "start": 54.72,
+    "end": 62.54
+   },
+   {
+    "sp": "Herr Dr. Stürmer",
+    "de": "Verstehe!",
+    "ar": "فهمت!",
+    "start": 63.7,
+    "end": 64.28
+   }
+  ]
+ },
+ "assets/kb-b12-cd2-track12.mp3": {
+  "cd": 2,
+  "track": 12,
+  "aufgabe": "7b, 3",
+  "source": "printed",
+  "lines": [
+   {
+    "sp": "Herr Dr. Stürmer",
+    "de": "Verstehe!",
+    "ar": "فهمت!",
+    "start": 1.76,
+    "end": 3.52
+   },
+   {
+    "sp": "Herr Dr. Stürmer",
+    "de": "Was können Sie mir noch über sich erzählen? Können Sie mir zum Beispiel noch drei persönliche Stärken nennen?",
+    "ar": "إيه كمان تقدر تحكيهولي عن نفسك؟ ممكن مثلاً تقولّي تلات نقاط قوة شخصية؟",
+    "start": 6.7,
+    "end": 13.48
+   },
+   {
+    "sp": "Julian Bode",
+    "de": "Ja, gern. Also, ich erledige meine Aufgaben sehr zuverlässig, auch unter Zeitdruck kann man sich auf mich verlassen.",
+    "ar": "أيوه، بكل سرور. أنا بخلّص شغلي بشكل موثوق جداً، وحتى تحت ضغط الوقت تقدر تعتمد عليا.",
+    "start": 14.52,
+    "end": 22.68
+   },
+   {
+    "sp": "Julian Bode",
+    "de": "Ich kann Zusammenhänge sehr schnell verstehen.",
+    "ar": "بفهم الروابط بين الحاجات بسرعة.",
+    "start": 23.48,
+    "end": 25.72
+   },
+   {
+    "sp": "Julian Bode",
+    "de": "Außerdem kann ich sehr gut mit Menschen aus anderen Kulturen kommunizieren und arbeiten. Und das alles gilt natürlich auch für die Arbeit im Team.",
+    "ar": "وكمان بعرف أتواصل وأشتغل كويس مع ناس من ثقافات تانية. وده كله طبعاً بينطبق على الشغل في فريق.",
+    "start": 26.36,
+    "end": 34.82
+   },
+   {
+    "sp": "Herr Dr. Stürmer",
+    "de": "Was würden Sie denn als Ihre Schwächen bezeichnen?",
+    "ar": "إيه اللي تعتبره نقاط ضعفك؟",
+    "start": 35.86,
+    "end": 39.0
+   },
+   {
+    "sp": "Julian Bode",
+    "de": "Manchmal bin ich recht ungeduldig und möchte alles gleichzeitig erledigen.",
+    "ar": "أحياناً بكون قليل الصبر وعايز أخلّص كل حاجة في نفس الوقت.",
+    "start": 40.24,
+    "end": 43.72
+   },
+   {
+    "sp": "Herr Dr. Stürmer",
+    "de": "Ja, das kenne ich auch zu gut.",
+    "ar": "أيوه، ده أنا عارفه كويس.",
+    "start": 44.76,
+    "end": 47.96
+   }
+  ]
+ },
+ "assets/kb-b12-cd2-track13.mp3": {
+  "cd": 2,
+  "track": 13,
+  "aufgabe": "7b, 4",
+  "source": "printed",
+  "lines": [
+   {
+    "sp": "Herr Dr. Stürmer",
+    "de": "Ja, das kenne ich auch zu gut.",
+    "ar": "أيوه، ده أنا عارفه كويس.",
+    "start": 2.06,
+    "end": 5.52
+   },
+   {
+    "sp": "Herr Dr. Stürmer",
+    "de": "Bitte nennen Sie mir doch abschließend die Gründe, warum wir genau Sie einstellen sollten.",
+    "ar": "قولّي لو سمحت في الآخر أسباب إننا نعيّنك إنت بالذات.",
+    "start": 13.52,
+    "end": 18.82
+   },
+   {
+    "sp": "Julian Bode",
+    "de": "Hm … Also, ich erfülle alle Voraussetzungen für die Stelle und habe außerdem noch Berufserfahrung im Ausland.",
+    "ar": "مممم… يعني أنا بحقق كل شروط الوظيفة وعندي كمان خبرة شغل في الخارج.",
+    "start": 20.92,
+    "end": 27.94
+   },
+   {
+    "sp": "Julian Bode",
+    "de": "Ich arbeite selbstständig und finde auch in Problemsituationen flexible Lösungen. Dabei fällt es mir leicht, auf andere Menschen zuzugehen.",
+    "ar": "بشتغل باستقلالية وبلاقي حلول مرنة حتى في المواقف الصعبة. وسهل عليا أقرّب من الناس التانية.",
+    "start": 28.6,
+    "end": 37.36
+   },
+   {
+    "sp": "Herr Dr. Stürmer",
+    "de": "Danke, Herr Bode! Haben Sie denn noch eine Frage an mich?",
+    "ar": "شكراً يا أستاذ بوده! عندك سؤال ليّا؟",
+    "start": 38.12,
+    "end": 41.62
+   },
+   {
+    "sp": "Julian Bode",
+    "de": "Ja, und zwar interessiert mich noch, wie groß das Team ist, in dem ich arbeiten würde.",
+    "ar": "أيوه، يهمني أعرف الفريق اللي هشتغل فيه كبير قد إيه.",
+    "start": 43.5,
+    "end": 48.84
+   },
+   {
+    "sp": "Herr Dr. Stürmer",
+    "de": "Zurzeit arbeiten fünf Mitarbeiter in diesem Team, zwei Frauen und drei Männer.",
+    "ar": "دلوقتي بيشتغل في الفريق ده خمس موظفين، اتنين ستات وتلات رجالة.",
+    "start": 49.7,
+    "end": 54.42
+   },
+   {
+    "sp": "Herr Dr. Stürmer",
+    "de": "Jeder von ihnen hat einen anderen Schwerpunkt. Und Sie, Herr Bode, würden zunächst die Projekte für Nordamerika betreuen.",
+    "ar": "كل واحد فيهم ليه تخصص مختلف. وإنت يا أستاذ بوده هتتابع في الأول مشاريع أمريكا الشمالية.",
+    "start": 54.42,
+    "end": 62.46
+   },
+   {
+    "sp": "Julian Bode",
+    "de": "Oh, das klingt gut!",
+    "ar": "آه، ده شكله حلو!",
+    "start": 62.9,
+    "end": 64.48
+   },
+   {
+    "sp": "Herr Dr. Stürmer",
+    "de": "Dann noch eine letzte Frage von mir: Welches Einstiegsgehalt stellen Sie sich denn für diese Stelle vor?",
+    "ar": "وبعدين سؤال أخير مني: إيه راتب البداية اللي متخيله للوظيفة دي؟",
+    "start": 65.42,
+    "end": 72.08
+   },
+   {
+    "sp": "Julian Bode",
+    "de": "Hm, ich denke da an ein Monatsgehalt von ungefähr 2000 Euro.",
+    "ar": "مممم، أفكر في مرتب شهري حوالي ٢٠٠٠ يورو.",
+    "start": 74.72,
+    "end": 78.32
+   },
+   {
+    "sp": "Herr Dr. Stürmer",
+    "de": "Gut, Herr Bode, ich denke, ich konnte heute einen recht guten Eindruck von Ihnen bekommen. Wir melden uns dann in ein paar Tagen bei Ihnen. Vielen Dank, dass Sie hier waren.",
+    "ar": "تمام يا أستاذ بوده، أظن إني خدت عنك انطباع كويس النهارده. هنتواصل معاك كمان كام يوم. شكراً إنك جيت.",
+    "start": 78.98,
+    "end": 88.88
+   },
+   {
+    "sp": "Julian Bode",
+    "de": "Ja, herzlichen Dank auch an Sie, Herr Dr. Stürmer. Auf Wiedersehen!",
+    "ar": "أيوه، شكراً جزيلاً ليك كمان يا دكتور شتورمر. مع السلامة!",
+    "start": 89.58,
+    "end": 93.58
+   },
+   {
+    "sp": "Herr Dr. Stürmer",
+    "de": "Auf Wiedersehen, Herr Bode, einen schönen Tag noch!",
+    "ar": "مع السلامة يا أستاذ بوده، يوم سعيد!",
+    "start": 94.36,
+    "end": 97.34
+   }
+  ]
+ }
+}
