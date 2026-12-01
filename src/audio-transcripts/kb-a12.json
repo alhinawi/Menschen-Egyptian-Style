@@ -1767,7 +1767,7 @@
   "assets/kb-cd3-track14.mp3": {
     "cd": 3,
     "track": 14,
-    "aufgabe": "Ausklang",
+    "aufgabe": "2",
     "source": "printed",
     "lines": [
       {
@@ -2034,7 +2034,7 @@
       {
         "sp": "Alisa",
         "de": "Ja … Sylvies Bruder hat's mir erzählt. Es war das totale Chaos, mit Polizei und so.",
-        "ar": "أيوه… أخو سيلفي حكالي. كانت دنيا وسخة، بوليس وكل حاجة.",
+        "ar": "أيوه… أخو سيلفي حكالي. الدنيا كانت مقلوبة، بوليس وكل حاجة.",
         "start": 34.2,
         "end": 41.22
       },
@@ -2055,7 +2055,7 @@
       {
         "sp": "Svenja",
         "de": "Wahnsinn!",
-        "ar": "جنون!",
+        "ar": "جنان!",
         "start": 51.76,
         "end": 52.44
       }
@@ -2119,7 +2119,9 @@
       {
         "sp": "Bekki",
         "de": "H-hm.",
-        "ar": "أه."
+        "ar": "أه.",
+        "start": 39.28,
+        "end": 39.66
       }
     ]
   },
@@ -2267,7 +2269,7 @@
       {
         "sp": "Svenja",
         "de": "Wahnsinn!",
-        "ar": "جنون!",
+        "ar": "جنان!",
         "start": 9.2,
         "end": 10.6
       }
@@ -2283,7 +2285,7 @@
         "sp": "Sie",
         "de": "Doch, das ist Walter.",
         "ar": "لأ، ده والتر.",
-        "start": 3.86,
+        "start": 5.65,
         "end": 10.36
       },
       {
@@ -2395,7 +2397,7 @@
       {
         "sp": "Elena",
         "de": "H-hm. Hey, guck mal: Veras Strumpfhose ist auch nicht schlecht: Rosa und lila – das gefällt mir. Dir nicht?",
-        "ar": "أه. هاي، بص: الاسترتش بتاع فيرا مش وحش برضه: روز وموف، ده عاجبني. مش عاجبك؟",
+        "ar": "أه. هاي، بص: الكولون بتاع فيرا مش وحش برضه: روز وموف، ده عاجبني. مش عاجبك؟",
         "start": 36.74,
         "end": 48.6
       },
@@ -2423,7 +2425,7 @@
       {
         "sp": "Elena",
         "de": "Echt? Beige? So wie Harrys Jacke oder sein Hut? Sieh doch mal! Findest du diesen Hut wirklich gut, Meike?",
-        "ar": "بجد؟ بيج؟ زي جاكيت هاري أو الطاقية بتاعته؟ بص بقى! إنتي شايفة الطاقية دي حلوة بجد يا مايكه؟",
+        "ar": "بجد؟ بيج؟ زي جاكيت هاري أو القبعة بتاعته؟ بص بقى! إنتي شايفة القبعة دي حلوة بجد يا مايكه؟",
         "start": 55.86,
         "end": 66.58
       },
@@ -2472,7 +2474,7 @@
       {
         "sp": "Jasmin",
         "de": "Na, wie findet ihr mein Outfit?",
-        "ar": "إيه، إيه رأيكم في الأوتفيت بتاعي؟",
+        "ar": "إيه رأيكم في الأوتفيت بتاعي؟",
         "start": 91.42,
         "end": 93.6
       },
@@ -2576,6 +2578,13 @@
         "end": 18.86
       },
       {
+        "sp": "Meike",
+        "de": "Uähh!",
+        "ar": "يِعع!",
+        "start": 19.88,
+        "end": 20.66
+      },
+      {
         "sp": "Elena",
         "de": "Total lustig!",
         "ar": "مضحك أوي!",
@@ -2649,7 +2658,7 @@
       {
         "sp": "Nick",
         "de": "Ja! Mit einer Zwei!",
-        "ar": "أيوه! بدرجة ٢!",
+        "ar": "أيوه! بتقدير جيد جداً!",
         "start": 61.24,
         "end": 63.06
       },
