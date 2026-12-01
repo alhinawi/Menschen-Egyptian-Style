@@ -125,7 +125,7 @@ export function NativeAB12P21_24({page}:{page:string}){
   {text(154,1300,150,'mehr Museum','naF21')}
   {text(329,1299,180,'viele Spiele fehlen','naF21')}
   {text(154,1325,140,'das lieben wir','naF21')}
-  {audio('assets/ab-a12-cd2-track14.mp3',599,1196,'2 14','2')}
+  {audio('assets/ab-a12-cd2-track14.mp3',599,1196,'2 14','3')}
   <div className="naTitle naLSm" style={{left:664,top:1193}}><Words text="Hören Sie und vergleichen Sie."/></div>
   {text(816,1392,170,'einundzwanzig | 21','naFooter naNw')}
   {art('modul',998,1386,73,26)}

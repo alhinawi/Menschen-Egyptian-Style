@@ -37,3 +37,21 @@ transcript block instead of an empty or invented one.
 
 - `assets/kb-cd1-track01.mp3` is a 48-byte stub, not a playable mp3.
 - CD1 track 05 (2:27) contains only "Eins. Zwei. Drei. Vier. Fünf."
+- `assets/kb-cd1-track01.mp3` as served by the audio host
+  (`https://menscheny-audio.pages.dev/assets/kb-cd1-track01.mp3`, checked
+  2026-12-01 with a plain GET): HTTP 200, 48 bytes, body
+  `<!doctype html><title>menscheny-audio</title>ok`. That is the host's
+  placeholder reply, not audio. The key is not in `src/audio-cdn-manifest.json`
+  and the file is not in git. No transcript entry exists, and none is correct.
+
+## Tracks with no transcript entry
+
+- `assets/ab-cd2-track36.mp3` (AB A1.2, 75.7 s): no entry in
+  `src/audio-transcripts/ab-a12.json`. It is listed in
+  `src/audio-cdn-manifest.json` and plays from the audio host. Its absence was
+  stated in #1223 ("Track 36 is absent (blank) and stays absent") without a
+  reason, and no reason is recorded anywhere in the repo. Audio observation,
+  not a statement of intent: a local Whisper pass (2026-12-01) heard the spoken
+  announcement "Lektion 23. Basistraining. Übung 6", then a weather report, so
+  the track holds speech, not silence. It was not checked against a printed
+  text and not listened to by ear.
