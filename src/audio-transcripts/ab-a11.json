@@ -242,6 +242,32 @@
       }
     ]
   },
+  "assets/ab-cd1-track07.mp3": {
+    "cd": 1,
+    "track": 7,
+    "aufgabe": "3",
+    "source": "printed",
+    "lines": [
+      {
+        "de": "Hallo.",
+        "ar": "أهلاً.",
+        "start": 2.8,
+        "end": 3.1
+      },
+      {
+        "de": "Hallo, Paco. Wie geht es dir?",
+        "ar": "أهلاً يا باكو. عامل إيه؟",
+        "start": 3.7,
+        "end": 5.9
+      },
+      {
+        "de": "Danke. Gut. Und dir?",
+        "ar": "شكراً. كويس. وإنت؟",
+        "start": 6.6,
+        "end": 9.3
+      }
+    ]
+  },
   "assets/ab-cd1-track08.mp3": {
     "cd": 1,
     "track": 8,
@@ -305,6 +331,162 @@
         "ar": "طالب – صحفي – مهندس – ممثل – دكتور – مدرس – بائع – جرسون – كوافير – تلميذ – ممرضة",
         "start": 2.5,
         "end": 57.4
+      }
+    ]
+  },
+  "assets/ab-cd1-track11.mp3": {
+    "cd": 1,
+    "track": 11,
+    "aufgabe": "1",
+    "source": "printed",
+    "lines": [
+      {
+        "de": "Wer ist das?",
+        "ar": "مين ده؟",
+        "start": 7.3,
+        "end": 8.7
+      },
+      {
+        "de": "Ist das deine Frau?",
+        "ar": "دي مراتك؟",
+        "start": 10.5,
+        "end": 11.6
+      },
+      {
+        "de": "Bist du verheiratet?",
+        "ar": "إنت متجوز؟",
+        "start": 13.4,
+        "end": 14.8
+      },
+      {
+        "de": "Wie heißt deine Frau?",
+        "ar": "اسم مراتك إيه؟",
+        "start": 16.6,
+        "end": 18.1
+      },
+      {
+        "de": "Heißt deine Frau Steffi?",
+        "ar": "مراتك اسمها ستيفي؟",
+        "start": 19.7,
+        "end": 21.6
+      },
+      {
+        "de": "Was ist sie von Beruf?",
+        "ar": "بتشتغل إيه؟",
+        "start": 23.1,
+        "end": 24.8
+      }
+    ]
+  },
+  "assets/ab-cd1-track12.mp3": {
+    "cd": 1,
+    "track": 12,
+    "aufgabe": "3",
+    "source": "printed",
+    "lines": [
+      {
+        "de": "Das ist deine Freundin, oder?",
+        "ar": "دي صاحبتك، صح؟",
+        "start": 2.3,
+        "end": 4.9
+      },
+      {
+        "de": "Nein, das ist nicht meine Freundin. Das ist meine Schwester.",
+        "ar": "لأ، دي مش صاحبتي. دي أختي.",
+        "start": 6.2,
+        "end": 10.6
+      },
+      {
+        "de": "Wohnt sie auch in Deutschland?",
+        "ar": "هي كمان ساكنة في ألمانيا؟",
+        "start": 12.0,
+        "end": 13.5
+      },
+      {
+        "de": "Nein, sie wohnt in Polen.",
+        "ar": "لأ، هي ساكنة في بولندا.",
+        "start": 14.6,
+        "end": 17.1
+      },
+      {
+        "de": "Aha, aber sie spricht Deutsch, oder?",
+        "ar": "آها، بس هي بتتكلم ألماني، صح؟",
+        "start": 18.2,
+        "end": 21.3
+      },
+      {
+        "de": "Sie spricht Polnisch, Deutsch und Englisch.",
+        "ar": "بتتكلم بولندي وألماني وإنجليزي.",
+        "start": 22.4,
+        "end": 25.9
+      },
+      {
+        "de": "Ist sie verheiratet?",
+        "ar": "هي متجوزة؟",
+        "start": 26.8,
+        "end": 28.5
+      },
+      {
+        "de": "Nein, sie ist nicht verheiratet.",
+        "ar": "لأ، هي مش متجوزة.",
+        "start": 28.5,
+        "end": 31.9
+      }
+    ]
+  },
+  "assets/ab-cd1-track13.mp3": {
+    "cd": 1,
+    "track": 13,
+    "aufgabe": "3",
+    "source": "printed",
+    "lines": [
+      {
+        "de": "Das ist deine Freundin, oder?",
+        "ar": "دي صاحبتك، صح؟",
+        "start": 2.2,
+        "end": 4.8
+      },
+      {
+        "de": "Nein, das ist nicht meine Freundin. Das ist meine Schwester.",
+        "ar": "لأ، دي مش صاحبتي. دي أختي.",
+        "start": 12.2,
+        "end": 17.0
+      },
+      {
+        "de": "Wohnt sie auch in Deutschland?",
+        "ar": "هي كمان ساكنة في ألمانيا؟",
+        "start": 26.6,
+        "end": 28.3
+      },
+      {
+        "de": "Nein, sie wohnt in Polen.",
+        "ar": "لأ، هي ساكنة في بولندا.",
+        "start": 34.0,
+        "end": 36.6
+      },
+      {
+        "de": "Aha, aber sie spricht Deutsch, oder?",
+        "ar": "آها، بس هي بتتكلم ألماني، صح؟",
+        "start": 41.7,
+        "end": 45.8
+      },
+      {
+        "de": "Sie spricht Polnisch, Deutsch und Englisch.",
+        "ar": "بتتكلم بولندي وألماني وإنجليزي.",
+        "start": 50.8,
+        "end": 56.3
+      },
+      {
+        "de": "Ist sie verheiratet?",
+        "ar": "هي متجوزة؟",
+        "start": 62.4,
+        "end": 65.1
+      },
+      {
+        "de": "Nein, sie ist nicht verheiratet.",
+        "ar": "لأ، هي مش متجوزة.",
+        "start": 70.0,
+        "end": 73.5
       }
     ]
   },
@@ -946,6 +1128,68 @@
         "ar": "أيوه بكل سرور. بس للأسف معييش وقت كتير …",
         "start": 30.36,
         "end": 33.92
+      }
+    ]
+  },
+  "assets/ab-cd1-track29.mp3": {
+    "cd": 1,
+    "track": 29,
+    "aufgabe": "1",
+    "source": "printed",
+    "lines": [
+      {
+        "de": "viele",
+        "ar": "كتير",
+        "start": 7.2,
+        "end": 7.8
+      },
+      {
+        "de": "Grüße",
+        "ar": "تحيات",
+        "start": 11.3,
+        "end": 12.3
+      },
+      {
+        "de": "Drucker",
+        "ar": "طابعة",
+        "start": 15.7,
+        "end": 16.6
+      },
+      {
+        "de": "Schlüssel",
+        "ar": "مفتاح",
+        "start": 19.8,
+        "end": 20.5
+      },
+      {
+        "de": "Bildschirm",
+        "ar": "شاشة",
+        "start": 24.1,
+        "end": 25.1
+      },
+      {
+        "de": "Stuhl",
+        "ar": "كرسي",
+        "start": 27.5,
+        "end": 29.5
+      },
+      {
+        "de": "Stift",
+        "ar": "قلم",
+        "start": 33.1,
+        "end": 34.5
+      },
+      {
+        "de": "Stühle",
+        "ar": "كراسي",
+        "start": 37.5,
+        "end": 38.7
+      },
+      {
+        "de": "fünf",
+        "ar": "خمسة",
+        "start": 45.5,
+        "end": 46.6
       }
     ]
   },
@@ -2037,6 +2281,106 @@
         "ar": "2001",
         "start": 28.62,
         "end": 29.32
+      }
+    ]
+  },
+  "assets/ab-cd1-track53.mp3": {
+    "cd": 1,
+    "track": 53,
+    "aufgabe": "1",
+    "source": "printed",
+    "lines": [
+      {
+        "de": "Straße",
+        "ar": "شارع",
+        "start": 5.0,
+        "end": 5.9
+      },
+      {
+        "de": "Silvester",
+        "ar": "ليلة رأس السنة",
+        "start": 7.6,
+        "end": 9.0
+      },
+      {
+        "de": "Freund",
+        "ar": "صديق",
+        "start": 10.9,
+        "end": 11.7
+      },
+      {
+        "de": "Reise",
+        "ar": "رحلة",
+        "start": 13.5,
+        "end": 14.9
+      },
+      {
+        "de": "Besucher",
+        "ar": "زائر",
+        "start": 20.3,
+        "end": 21.2
+      },
+      {
+        "de": "Ring",
+        "ar": "خاتم",
+        "start": 23.5,
+        "end": 24.2
+      },
+      {
+        "de": "Bier",
+        "ar": "بيرة",
+        "start": 26.3,
+        "end": 27.0
+      }
+    ]
+  },
+  "assets/ab-cd1-track54.mp3": {
+    "cd": 1,
+    "track": 54,
+    "aufgabe": "1",
+    "source": "printed",
+    "lines": [
+      {
+        "de": "Straße",
+        "ar": "شارع",
+        "start": 5.0,
+        "end": 5.9
+      },
+      {
+        "de": "Silvester",
+        "ar": "ليلة رأس السنة",
+        "start": 10.4,
+        "end": 11.8
+      },
+      {
+        "de": "Freund",
+        "ar": "صديق",
+        "start": 15.7,
+        "end": 16.6
+      },
+      {
+        "de": "Reise",
+        "ar": "رحلة",
+        "start": 20.5,
+        "end": 21.9
+      },
+      {
+        "de": "Besucher",
+        "ar": "زائر",
+        "start": 34.9,
+        "end": 36.3
+      },
+      {
+        "de": "Ring",
+        "ar": "خاتم",
+        "start": 36.3,
+        "end": 37.8
+      },
+      {
+        "de": "Bier",
+        "ar": "بيرة",
+        "start": 41.3,
+        "end": 42.7
       }
     ]
   },
