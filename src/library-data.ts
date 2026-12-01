@@ -74,7 +74,7 @@ export const MODULES: Record<string, ModuleInfo> = {
   'kb-b11-m2': {slug: 'kb-b11-m2', book: 'kb', level: 'B1.1', lessons: [lesson(4, range(27, 30)), lesson(5, range(31, 34)), lesson(6, range(35, 40)), lesson('Modul-Plus', range(41, 44))], extras: []},
   'kb-b11-m3': {slug: 'kb-b11-m3', book: 'kb', level: 'B1.1', lessons: [lesson(7, range(45, 48)), lesson(8, range(49, 52)), lesson(9, range(53, 58)), lesson('Modul-Plus', range(59, 62))], extras: []},
   'kb-b11-m4': {slug: 'kb-b11-m4', book: 'kb', level: 'B1.1', lessons: [lesson(10, range(63, 66)), lesson(11, range(67, 70)), lesson(12, range(71, 76)), lesson('Modul-Plus', range(77, 80))], extras: []},
-  'kb-b11-m5': {slug: 'kb-b11-m5', book: 'kb', level: 'B1.1', lessons: [lesson('Aktionsseiten', range(81, 92)), lesson('Wortliste', range(93, 99)), lesson('Anhang', [101, 103], 'S101')], extras: []},
+  'kb-b11-m5': {slug: 'kb-b11-m5', book: 'kb', level: 'B1.1', lessons: [lesson('Aktionsseiten', range(81, 92)), lesson('Wortliste', range(93, 99)), lesson('Anhang', [101, 103], 'Anhang')], extras: []},
   'ab-a12-l21-24': {slug: 'ab-a12-l21-24', book: 'ab', level: 'A1.2', lessons: [lesson(21, range(66, 71)), lesson(22, range(72, 77)), lesson(23, range(78, 83)), lesson(24, range(84, 89)), lesson('Modul-Plus', range(90, 95))], extras: range(96, 105)},
 };
 
