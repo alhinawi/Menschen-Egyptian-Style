@@ -2474,5 +2474,1959 @@
     "end": 125.91
    }
   ]
+ },
+ "assets/kb-b12-cd3-track01.mp3": {
+  "cd": 3,
+  "track": 1,
+  "aufgabe": "2",
+  "source": "printed",
+  "lines": [
+   {
+    "sp": "Vorgänger-Heidekönigin",
+    "de": "Ja, vielen Dank an unsere Stadtkapelle, eure Musik macht immer richtig gute Laune. Wobei mir das Herz trotzdem ein wenig schwer ist, denn ich werde jetzt diese Krone an meine Nachfolgerin übergeben. Hier kommt die neue Heidekönigin von Schneverdingen: Inga Malin Peters!",
+    "ar": "أيوه، شكراً جزيلاً لفرقتنا الموسيقية البلدية، موسيقاكم دايماً بتحسّن المزاج جداً. مع إن قلبي تقيل شوية برضه، لأني دلوقتي هسلّم التاج ده لخليفتي. وها هي ملكة الهايد الجديدة لشنايفردينجن: إنجا مالين بيترز!",
+    "start": 28.62,
+    "end": 52.48
+   }
+  ]
+ },
+ "assets/kb-b12-cd3-track02.mp3": {
+  "cd": 3,
+  "track": 2,
+  "aufgabe": "5a",
+  "source": "printed",
+  "lines": [
+   {
+    "sp": "Inga Malin Peters",
+    "de": "Ja, guten Tag, meine Damen und Herren, ich freue mich, dass Sie so zahlreich zu unserer Pressekonferenz hier ins Rathaus gekommen sind. Ich freue mich, als Heidekönigin unser schönes Schneverdingen und die Lüneburger Heide vertreten zu dürfen.",
+    "ar": "أيوه، يوم سعيد، سيداتي وسادتي. أنا مبسوطة إنكم جيتوا بالعدد ده في مؤتمرنا الصحفي هنا في دار البلدية. وأنا مبسوطة إني أمثّل، كملكة الهايد، شنايفردينجن الجميلة بتاعتنا ومنطقة لونيبورجر هايد.",
+    "start": 7.32,
+    "end": 22.58
+   },
+   {
+    "sp": "Inga Malin Peters",
+    "de": "Kurz zu meiner Person: Ich bin Bewohnerin der Heide in sechster Generation und habe schon als Kind mit Begeisterung die Krönung der neuen Heidekönigin verfolgt. Je älter ich wurde, desto mehr habe ich mir gewünscht, selbst einmal Heidekönigin zu werden. Also geht heute für mich ein Kindheitstraum in Erfüllung. Die einmalige Landschaft der Lüneburger Heide möchte ich Ihnen heute gern vorstellen.",
+    "ar": "بسرعة عن نفسي: أنا ساكنة في الهايد من الجيل السادس، ومن وأنا طفلة كنت بتابع بحماس تتويج ملكة الهايد الجديدة. وكل ما كبرت كنت أتمنى أكتر إني أبقى أنا نفسي ملكة الهايد في يوم من الأيام. فالنهارده حلم طفولتي بيتحقق. والطبيعة الفريدة لمنطقة لونيبورجر هايد عايزة أعرّفكم بيها النهارده.",
+    "start": 22.58,
+    "end": 48.45
+   },
+   {
+    "sp": "Inga Malin Peters",
+    "de": "Zunächst möchte ich Ihnen etwas über die Entstehung der Lüneburger Heide erzählen. Dann möchte ich Ihnen erläutern, warum Mensch und Vieh lebenswichtig sind für die Heide. Anschließend stelle ich Ihnen die vielen Möglichkeiten vor, eine wunderschöne Zeit in unserer Heide zu verbringen. Am Ende können Sie mir gern Fragen stellen.",
+    "ar": "الأول عايزة أحكيلكم شوية عن إزاي اتكوّنت لونيبورجر هايد. وبعدين عايزة أشرحلكم ليه الإنسان والماشية أساسيين لحياة الهايد. وبعد كده هعرض عليكم الإمكانيات الكتير لقضاء وقت جميل في الهايد بتاعتنا. وفي الآخر تقدروا تسألوني أسئلة براحتكم.",
+    "start": 48.45,
+    "end": 69.56
+   },
+   {
+    "sp": "Inga Malin Peters",
+    "de": "Zuerst komme ich zur Entstehung der Lüneburger Heide: Die Heide sah nicht immer so aus wie heute. Ganz früher waren hier überall Waldflächen, Moore und Bäche. In der Steinzeit kamen die ersten Bauern in diese Gegend. Sie fällten die Bäume und betrieben Ackerbau. Der Wald verschwand und das Heidekraut begann zu wachsen.",
+    "ar": "الأول هاجي لتكوّن لونيبورجر هايد: الهايد ماكانتش دايماً شكلها زي النهارده. زمان قوي كان هنا في كل مكان مساحات غابات ومستنقعات وجداول. وفي العصر الحجري جه أول الفلاحين للمنطقة دي. قطعوا الشجر وزرعوا الأرض. الغابة اختفت وعشب الهايد بدأ ينمو.",
+    "start": 69.56,
+    "end": 93.73
+   },
+   {
+    "sp": "Inga Malin Peters",
+    "de": "Bis Anfang des 18. Jahrhunderts lebten die Bauern von ihren Schafen und Bienen und deren Wolle, Bienenwachs und Honig. Doch je internationaler die Handelsbeziehungen wurden, desto größer wurde die Konkurrenz für die Heideprodukte. Die Heidebauern mussten ihr Land verkaufen und auf den Heideflächen wurden wieder viele Bäume gepflanzt.",
+    "ar": "لحد بداية القرن الـ١٨ كان الفلاحين عايشين على الغنم والنحل وعلى صوفهم وشمع العسل والعسل. بس كل ما العلاقات التجارية بقت أكتر عالمية، كل ما المنافسة على منتجات الهايد زادت. فلاحين الهايد اضطروا يبيعوا أرضهم، واتزرع شجر كتير تاني على مساحات الهايد.",
+    "start": 93.73,
+    "end": 118.15
+   },
+   {
+    "sp": "Inga Malin Peters",
+    "de": "Das hätte das Ende der Heide sein können. Bei uns gründete sich aber vor circa 100 Jahren einer der ersten Naturschutzvereine Deutschlands. Es ist derselbe Verein, der sich auch heute noch um die Heideflächen kümmert.",
+    "ar": "كان ممكن ده يبقى نهاية الهايد. بس عندنا اتأسس من حوالي ١٠٠ سنة واحد من أوائل جمعيات حماية الطبيعة في ألمانيا. وهي نفس الجمعية اللي لسه بتهتم بمساحات الهايد لحد النهارده.",
+    "start": 118.15,
+    "end": 133.89
+   },
+   {
+    "sp": "Inga Malin Peters",
+    "de": "Die Pflanze, die in der Heide hauptsächlich wächst, heißt „Besenheide”. Sie wächst und blüht nur dann in großen Flächen, wenn die Landschaft von Menschen und Tieren intensiv gepflegt wird. Aber wie funktioniert das nun im Einzelnen? Unsere wichtigsten Helfer sind dabei die Heidschnucken, eine alte Schafrasse. Täglich ziehen sechs Schafherden durch die Lüneburger Heide. Die Tiere fressen alles weg, was in die Höhe wachsen will. So bleibt die Heide kurz und bietet Lebensraum für viele seltene Tiere und Pflanzen.",
+    "ar": "النبات اللي بينمو في الهايد أساساً اسمه «Besenheide» (الخلنج). وبينمو ويزهر على مساحات كبيرة بس لو الطبيعة بتتعامل معاها بعناية مكثفة من الناس والحيوانات. بس ده بيشتغل إزاي بالتفصيل؟ أهم مساعدينا هما الـ«Heidschnucken»، وده سلالة غنم قديمة. كل يوم ست قطعان غنم بتعدّي في لونيبورجر هايد. الحيوانات بتاكل كل حاجة بتحاول تطلع لفوق. فالهايد بتفضل قصيرة وبتوفّر مكان عيش لحيوانات ونباتات نادرة كتير.",
+    "start": 133.89,
+    "end": 167.98
+   },
+   {
+    "sp": "Inga Malin Peters",
+    "de": "Sehr geehrte Damen und Herren, so funktioniert die Erhaltung der Heide. Bevor ich gleich zum letzten Punkt komme: Haben Sie denn an dieser Stelle bereits Fragen? Bitte!",
+    "ar": "سيداتي وسادتي، كده بتشتغل عملية الحفاظ على الهايد. قبل ما أوصل للنقطة الأخيرة: عندكم أسئلة لحد هنا؟ اتفضلوا!",
+    "start": 174.36,
+    "end": 185.84
+   },
+   {
+    "sp": "Journalist 1",
+    "de": "Ich würde gern wissen, wer denn all die Arbeiten koordiniert und organisiert, die für die Erhaltung der Heide nötig sind?",
+    "ar": "كنت عايز أعرف مين اللي بينسّق وينظّم كل الشغل اللازم للحفاظ على الهايد؟",
+    "start": 186.94,
+    "end": 194.93
+   },
+   {
+    "sp": "Inga Malin Peters",
+    "de": "Ich habe Ihnen ja vorhin vom Naturschutzverein erzählt. Dieser Verein übernimmt und koordiniert die wichtigen Pflegemaßnahmen in der Heide. Aber dieser Verein lebt von unserer Mithilfe, auch finanziell. Je mehr Menschen aus der Region sich engagieren, desto besser kann er seine Arbeit machen. Auch Sie könnten doch zum Beispiel eine Patenschaft für eine Heidschnucke übernehmen.",
+    "ar": "أنا حكيتلكم من شوية عن جمعية حماية الطبيعة. الجمعية دي بتاخد على عاتقها وبتنسّق أعمال الرعاية المهمة في الهايد. بس الجمعية دي عايشة على مساعدتنا، حتى مادياً. كل ما ناس أكتر من المنطقة اشتركوا، كل ما قدرت تعمل شغلها أحسن. وإنتم كمان ممكن مثلاً تكفلوا «Heidschnucke» (تتبنّوا واحدة).",
+    "start": 194.93,
+    "end": 219.64
+   },
+   {
+    "sp": "Journalist 1",
+    "de": "Aha, so etwas gibt es? Das kann ich mir ja wirklich mal überlegen!",
+    "ar": "آه، فيه حاجة زي دي؟ ده ممكن فعلاً أفكر فيه!",
+    "start": 220.46,
+    "end": 225.22
+   },
+   {
+    "sp": "Inga Malin Peters",
+    "de": "Das wäre schön! Gibt es denn noch weitere Fragen? Nein? Gut, dann möchte ich nun zum letzten Punkt kommen: Welche Aktivitäten und besonderen Reiseziele können Sie Ihren Lesern, Zuhörern oder Zuschauern empfehlen? Das Wichtigste erleben Sie ja gerade alle selbst: Die schönste Zeit in der Lüneburger Heide ist die Heideblüte. Sie dauert von Anfang August bis Anfang September. Dann blüht die Heide lila. Aber auch außerhalb der Hauptsaison hat man viele Urlaubsmöglichkeiten. Sie können ein Hotel, eine Pension oder eine Ferienwohnung buchen oder auch auf einem der 20 Campingplätze mitten in der Heide zelten.",
+    "ar": "ده يبقى جميل! فيه أسئلة تانية؟ لأ؟ تمام، يبقى عايزة أوصل دلوقتي للنقطة الأخيرة: إيه الأنشطة والوجهات السياحية الخاصة اللي تقدروا تنصحوا بيها قرّاءكم أو مستمعيكم أو مشاهديكم؟ أهم حاجة إنتم بتعيشوها دلوقتي بنفسكم: أجمل وقت في لونيبورجر هايد هو وقت إزهار الهايد. بيستمر من بداية أغسطس لحد بداية سبتمبر. وقتها الهايد بتزهر بنفسجي. بس حتى برا الموسم الرئيسي فيه إمكانيات إجازة كتير. تقدروا تحجزوا فندق أو بنسيون أو شقة إجازة، أو كمان تنصبوا خيمة في واحد من ٢٠ مكان تخييم في قلب الهايد.",
+    "start": 225.92,
+    "end": 273.79
+   },
+   {
+    "sp": "Inga Malin Peters",
+    "de": "Die Lüneburger Heide ist flach und daher ideal für eine Fahrradtour. Sie können auch zum Wandern hierher kommen! Die Lüneburger Heide eignet sich besonders für Wander-Anfänger oder Familien mit Kindern. Oder Sie erleben die Heide vom Pferd aus und reiten durch die herrliche Heidelandschaft. Egal, ob Sie wandern, Rad fahren oder reiten: Wenn Sie dann doch mal Hunger bekommen, finden Sie überall kleine Cafés oder Restaurants.",
+    "ar": "لونيبورجر هايد مسطّحة، وعلشان كده مثالية لجولة بالعجل. وتقدروا كمان تيجوا هنا علشان المشي في الطبيعة! لونيبورجر هايد مناسبة بالذات للمبتدئين في المشي أو للعائلات اللي معاها أطفال. أو تعيشوا الهايد من على ضهر الحصان وتركبوا في وسط المنظر الجميل. سواء مشيتوا أو ركبتوا عجل أو حصان: لو جعتوا في أي وقت، هتلاقوا في كل مكان كافيهات أو مطاعم صغيرة.",
+    "start": 273.79,
+    "end": 303.66
+   },
+   {
+    "sp": "Inga Malin Peters",
+    "de": "Und nun möchte ich zum Schluss kommen. Gibt es noch Fragen von Ihrer Seite? Ja, bitte!",
+    "ar": "والنهارده عايزة أختم. فيه أسئلة تانية من ناحيتكم؟ أيوه، اتفضلي!",
+    "start": 303.66,
+    "end": 311.14
+   },
+   {
+    "sp": "Journalistin 1",
+    "de": "Liebe Frau Peters, ich möchte mich zunächst mal herzlich bedanken, Sie haben uns Ihre Heimat ganz wunderbar vorgestellt. Ich würde am liebsten gleich noch ein paar Tage hierbleiben. Gibt es denn auch ein Heimatmuseum, in dem man sich ansehen kann, wie die Menschen hier früher gelebt haben?",
+    "ar": "عزيزتي السيدة بيترز، الأول عايزة أشكرك من قلبي، إنتِ عرّفتينا ببلدك بشكل رائع. أنا كنت أحب أفضل هنا كام يوم كمان. هل فيه كمان متحف تراث محلي نقدر نشوف فيه الناس هنا كانوا عايشين إزاي زمان؟",
+    "start": 311.14,
+    "end": 331.32
+   },
+   {
+    "sp": "Inga Malin Peters",
+    "de": "Ach, das hätte ich fast vergessen: Ja, wir haben hier eines der ältesten Heimatmuseen in Deutschland: „Dat ole Hus“ in Wilsede. Dort wird gezeigt, wie die Heidebauern um 1850 lebten und arbeiteten.",
+    "ar": "آه، كنت هنسى: أيوه، عندنا هنا واحد من أقدم متاحف التراث المحلي في ألمانيا: «Dat ole Hus» في فيلزيده. هناك بيتعرض إزاي كان فلاحين الهايد عايشين وبيشتغلوا حوالي سنة ١٨٥٠.",
+    "start": 331.32,
+    "end": 346.56
+   },
+   {
+    "sp": "Journalist 2",
+    "de": "Ich hätte auch noch eine Frage: Wissen Sie eigentlich schon, wo Sie Ihren nächsten Auftritt haben?",
+    "ar": "كان عندي كمان سؤال: هل عارفة أصلاً فين هيكون ظهورك الجاي؟",
+    "start": 346.56,
+    "end": 353.29
+   },
+   {
+    "sp": "Inga Malin Peters",
+    "de": "Auf jeden Fall werde ich bei der Tourismusmesse in Berlin dabei sein. So, vielen Dank fürs Zuhören. Nun darf ich Sie noch in den kleinen Saal bitten, wir haben ein paar Getränke und einen kleinen Imbiss vorbereitet.",
+    "ar": "أكيد هكون موجودة في معرض السياحة في برلين. طيب، شكراً جزيلاً على الاستماع. دلوقتي أطلب منكم تتفضلوا القاعة الصغيرة، حضّرنا شوية مشروبات ووجبة خفيفة.",
+    "start": 353.29,
+    "end": 368.18
+   }
+  ]
+ },
+ "assets/kb-b12-cd3-track03.mp3": {
+  "cd": 3,
+  "track": 3,
+  "aufgabe": "5b",
+  "source": "printed",
+  "lines": [
+   {
+    "sp": "Inga Malin Peters",
+    "de": "Ja, guten Tag, meine Damen und Herren, ich freue mich, dass Sie so zahlreich zu unserer Pressekonferenz hier ins Rathaus gekommen sind. Ich freue mich, als Heidekönigin unser schönes Schneverdingen und die Lüneburger Heide vertreten zu dürfen.",
+    "ar": "أيوه، يوم سعيد، سيداتي وسادتي. أنا مبسوطة إنكم جيتوا بالعدد ده في مؤتمرنا الصحفي هنا في دار البلدية. وأنا مبسوطة إني أمثّل، كملكة الهايد، شنايفردينجن الجميلة بتاعتنا ومنطقة لونيبورجر هايد.",
+    "start": 9.16,
+    "end": 23.78
+   },
+   {
+    "sp": "Inga Malin Peters",
+    "de": "Kurz zu meiner Person: Ich bin Bewohnerin der Heide in sechster Generation und habe schon als Kind mit Begeisterung die Krönung der neuen Heidekönigin verfolgt. Je älter ich wurde, desto mehr habe ich mir gewünscht, selbst einmal Heidekönigin zu werden. Also geht heute für mich ein Kindheitstraum in Erfüllung. Die einmalige Landschaft der Lüneburger Heide möchte ich Ihnen heute gern vorstellen.",
+    "ar": "بسرعة عن نفسي: أنا ساكنة في الهايد من الجيل السادس، ومن وأنا طفلة كنت بتابع بحماس تتويج ملكة الهايد الجديدة. وكل ما كبرت كنت أتمنى أكتر إني أبقى أنا نفسي ملكة الهايد في يوم من الأيام. فالنهارده حلم طفولتي بيتحقق. والطبيعة الفريدة لمنطقة لونيبورجر هايد عايزة أعرّفكم بيها النهارده.",
+    "start": 24.64,
+    "end": 49.96
+   },
+   {
+    "sp": "Inga Malin Peters",
+    "de": "Zunächst möchte ich Ihnen etwas über die Entstehung der Lüneburger Heide erzählen. Dann möchte ich Ihnen erläutern, warum Mensch und Vieh lebenswichtig sind für die Heide. Anschließend stelle ich Ihnen die vielen Möglichkeiten vor, eine wunderschöne Zeit in unserer Heide zu verbringen. Am Ende können Sie mir gern Fragen stellen.",
+    "ar": "الأول عايزة أحكيلكم شوية عن إزاي اتكوّنت لونيبورجر هايد. وبعدين عايزة أشرحلكم ليه الإنسان والماشية أساسيين لحياة الهايد. وبعد كده هعرض عليكم الإمكانيات الكتير لقضاء وقت جميل في الهايد بتاعتنا. وفي الآخر تقدروا تسألوني أسئلة براحتكم.",
+    "start": 51.16,
+    "end": 70.68
+   },
+   {
+    "sp": "Inga Malin Peters",
+    "de": "Zuerst komme ich zur Entstehung der Lüneburger Heide: Die Heide sah nicht immer so aus wie heute. Ganz früher waren hier überall Waldflächen, Moore und Bäche. In der Steinzeit kamen die ersten Bauern in diese Gegend. Sie fällten die Bäume und betrieben Ackerbau. Der Wald verschwand und das Heidekraut begann zu wachsen.",
+    "ar": "الأول هاجي لتكوّن لونيبورجر هايد: الهايد ماكانتش دايماً شكلها زي النهارده. زمان قوي كان هنا في كل مكان مساحات غابات ومستنقعات وجداول. وفي العصر الحجري جه أول الفلاحين للمنطقة دي. قطعوا الشجر وزرعوا الأرض. الغابة اختفت وعشب الهايد بدأ ينمو.",
+    "start": 71.82,
+    "end": 95.16
+   },
+   {
+    "sp": "Inga Malin Peters",
+    "de": "Bis Anfang des 18. Jahrhunderts lebten die Bauern von ihren Schafen und Bienen und deren Wolle, Bienenwachs und Honig. Doch je internationaler die Handelsbeziehungen wurden, desto größer wurde die Konkurrenz für die Heideprodukte. Die Heidebauern mussten ihr Land verkaufen und auf den Heideflächen wurden wieder viele Bäume gepflanzt.",
+    "ar": "لحد بداية القرن الـ١٨ كان الفلاحين عايشين على الغنم والنحل وعلى صوفهم وشمع العسل والعسل. بس كل ما العلاقات التجارية بقت أكتر عالمية، كل ما المنافسة على منتجات الهايد زادت. فلاحين الهايد اضطروا يبيعوا أرضهم، واتزرع شجر كتير تاني على مساحات الهايد.",
+    "start": 96.3,
+    "end": 119.16
+   },
+   {
+    "sp": "Inga Malin Peters",
+    "de": "Das hätte das Ende der Heide sein können. Bei uns gründete sich aber vor circa 100 Jahren einer der ersten Naturschutzvereine Deutschlands. Es ist derselbe Verein, der sich auch heute noch um die Heideflächen kümmert.",
+    "ar": "كان ممكن ده يبقى نهاية الهايد. بس عندنا اتأسس من حوالي ١٠٠ سنة واحد من أوائل جمعيات حماية الطبيعة في ألمانيا. وهي نفس الجمعية اللي لسه بتهتم بمساحات الهايد لحد النهارده.",
+    "start": 120.82,
+    "end": 135.68
+   },
+   {
+    "sp": "Inga Malin Peters",
+    "de": "Die Pflanze, die in der Heide hauptsächlich wächst, heißt „Besenheide”. Sie wächst und blüht nur dann in großen Flächen, wenn die Landschaft von Menschen und Tieren intensiv gepflegt wird. Aber wie funktioniert das nun im Einzelnen? Unsere wichtigsten Helfer sind dabei die Heidschnucken, eine alte Schafrasse. Täglich ziehen sechs Schafherden durch die Lüneburger Heide. Die Tiere fressen alles weg, was in die Höhe wachsen will. So bleibt die Heide kurz und bietet Lebensraum für viele seltene Tiere und Pflanzen.",
+    "ar": "النبات اللي بينمو في الهايد أساساً اسمه «Besenheide» (الخلنج). وبينمو ويزهر على مساحات كبيرة بس لو الطبيعة بتتعامل معاها بعناية مكثفة من الناس والحيوانات. بس ده بيشتغل إزاي بالتفصيل؟ أهم مساعدينا هما الـ«Heidschnucken»، وده سلالة غنم قديمة. كل يوم ست قطعان غنم بتعدّي في لونيبورجر هايد. الحيوانات بتاكل كل حاجة بتحاول تطلع لفوق. فالهايد بتفضل قصيرة وبتوفّر مكان عيش لحيوانات ونباتات نادرة كتير.",
+    "start": 136.66,
+    "end": 169.86
+   }
+  ]
+ },
+ "assets/kb-b12-cd3-track04.mp3": {
+  "cd": 3,
+  "track": 4,
+  "aufgabe": "6a und b",
+  "source": "printed",
+  "lines": [
+   {
+    "sp": "Inga Malin Peters",
+    "de": "Sehr geehrte Damen und Herren, so funktioniert die Erhaltung der Heide. Bevor ich gleich zum letzten Punkt komme: Haben Sie denn an dieser Stelle bereits Fragen? Bitte!",
+    "ar": "سيداتي وسادتي، كده بتشتغل عملية الحفاظ على الهايد. قبل ما أوصل للنقطة الأخيرة: عندكم أسئلة لحد هنا؟ اتفضلوا!",
+    "start": 8.38,
+    "end": 19.94
+   },
+   {
+    "sp": "Journalist 1",
+    "de": "Ich würde gern wissen, wer denn all die Arbeiten koordiniert und organisiert, die für die Erhaltung der Heide nötig sind?",
+    "ar": "كنت عايز أعرف مين اللي بينسّق وينظّم كل الشغل اللازم للحفاظ على الهايد؟",
+    "start": 21.04,
+    "end": 28.4
+   },
+   {
+    "sp": "Inga Malin Peters",
+    "de": "Ich habe Ihnen ja vorhin vom Naturschutzverein erzählt. Dieser Verein übernimmt und koordiniert die wichtigen Pflegemaßnahmen in der Heide. Aber dieser Verein lebt von unserer Mithilfe, auch finanziell. Je mehr Menschen aus der Region sich engagieren, desto besser kann er seine Arbeit machen. Auch Sie könnten doch zum Beispiel eine Patenschaft für eine Heidschnucke übernehmen.",
+    "ar": "أنا حكيتلكم من شوية عن جمعية حماية الطبيعة. الجمعية دي بتاخد على عاتقها وبتنسّق أعمال الرعاية المهمة في الهايد. بس الجمعية دي عايشة على مساعدتنا، حتى مادياً. كل ما ناس أكتر من المنطقة اشتركوا، كل ما قدرت تعمل شغلها أحسن. وإنتم كمان ممكن مثلاً تكفلوا «Heidschnucke» (تتبنّوا واحدة).",
+    "start": 29.8,
+    "end": 53.68
+   },
+   {
+    "sp": "Journalist 1",
+    "de": "Aha, so etwas gibt es? Das kann ich mir ja wirklich mal überlegen!",
+    "ar": "آه، فيه حاجة زي دي؟ ده ممكن فعلاً أفكر فيه!",
+    "start": 54.6,
+    "end": 59.32
+   },
+   {
+    "sp": "Inga Malin Peters",
+    "de": "Das wäre schön! Gibt es denn noch weitere Fragen? Nein? Gut, dann möchte ich nun zum letzten Punkt kommen: Welche Aktivitäten und besonderen Reiseziele können Sie Ihren Lesern, Zuhörern oder Zuschauern empfehlen? Das Wichtigste erleben Sie ja gerade alle selbst: Die schönste Zeit in der Lüneburger Heide ist die Heideblüte. Sie dauert von Anfang August bis Anfang September. Dann blüht die Heide lila. Aber auch außerhalb der Hauptsaison hat man viele Urlaubsmöglichkeiten. Sie können ein Hotel, eine Pension oder eine Ferienwohnung buchen oder auch auf einem der 20 Campingplätze mitten in der Heide zelten.",
+    "ar": "ده يبقى جميل! فيه أسئلة تانية؟ لأ؟ تمام، يبقى عايزة أوصل دلوقتي للنقطة الأخيرة: إيه الأنشطة والوجهات السياحية الخاصة اللي تقدروا تنصحوا بيها قرّاءكم أو مستمعيكم أو مشاهديكم؟ أهم حاجة إنتم بتعيشوها دلوقتي بنفسكم: أجمل وقت في لونيبورجر هايد هو وقت إزهار الهايد. بيستمر من بداية أغسطس لحد بداية سبتمبر. وقتها الهايد بتزهر بنفسجي. بس حتى برا الموسم الرئيسي فيه إمكانيات إجازة كتير. تقدروا تحجزوا فندق أو بنسيون أو شقة إجازة، أو كمان تنصبوا خيمة في واحد من ٢٠ مكان تخييم في قلب الهايد.",
+    "start": 59.96,
+    "end": 107.2
+   },
+   {
+    "sp": "Inga Malin Peters",
+    "de": "Die Lüneburger Heide ist flach und daher ideal für eine Fahrradtour. Sie können auch zum Wandern hierher kommen! Die Lüneburger Heide eignet sich besonders für Wander-Anfänger oder Familien mit Kindern. Oder Sie erleben die Heide vom Pferd aus und reiten durch die herrliche Heidelandschaft. Egal, ob Sie wandern, Rad fahren oder reiten: Wenn Sie dann doch mal Hunger bekommen, finden Sie überall kleine Cafés oder Restaurants.",
+    "ar": "لونيبورجر هايد مسطّحة، وعلشان كده مثالية لجولة بالعجل. وتقدروا كمان تيجوا هنا علشان المشي في الطبيعة! لونيبورجر هايد مناسبة بالذات للمبتدئين في المشي أو للعائلات اللي معاها أطفال. أو تعيشوا الهايد من على ضهر الحصان وتركبوا في وسط المنظر الجميل. سواء مشيتوا أو ركبتوا عجل أو حصان: لو جعتوا في أي وقت، هتلاقوا في كل مكان كافيهات أو مطاعم صغيرة.",
+    "start": 108.0,
+    "end": 138.1
+   },
+   {
+    "sp": "Inga Malin Peters",
+    "de": "Und nun möchte ich zum Schluss kommen. Gibt es noch Fragen von Ihrer Seite? Ja, bitte!",
+    "ar": "والنهارده عايزة أختم. فيه أسئلة تانية من ناحيتكم؟ أيوه، اتفضلي!",
+    "start": 138.88,
+    "end": 145.44
+   },
+   {
+    "sp": "Journalistin 1",
+    "de": "Liebe Frau Peters, ich möchte mich zunächst mal herzlich bedanken, Sie haben uns Ihre Heimat ganz wunderbar vorgestellt. Ich würde am liebsten gleich noch ein paar Tage hierbleiben. Gibt es denn auch ein Heimatmuseum, in dem man sich ansehen kann, wie die Menschen hier früher gelebt haben?",
+    "ar": "عزيزتي السيدة بيترز، الأول عايزة أشكرك من قلبي، إنتِ عرّفتينا ببلدك بشكل رائع. أنا كنت أحب أفضل هنا كام يوم كمان. هل فيه كمان متحف تراث محلي نقدر نشوف فيه الناس هنا كانوا عايشين إزاي زمان؟",
+    "start": 146.52,
+    "end": 164.62
+   },
+   {
+    "sp": "Inga Malin Peters",
+    "de": "Ach, das hätte ich fast vergessen: Ja, wir haben hier eines der ältesten Heimatmuseen in Deutschland: „Dat ole Hus“ in Wilsede. Dort wird gezeigt, wie die Heidebauern um 1850 lebten und arbeiteten.",
+    "ar": "آه، كنت هنسى: أيوه، عندنا هنا واحد من أقدم متاحف التراث المحلي في ألمانيا: «Dat ole Hus» في فيلزيده. هناك بيتعرض إزاي كان فلاحين الهايد عايشين وبيشتغلوا حوالي سنة ١٨٥٠.",
+    "start": 164.62,
+    "end": 180.54
+   },
+   {
+    "sp": "Journalist 2",
+    "de": "Ich hätte auch noch eine Frage: Wissen Sie eigentlich schon, wo Sie Ihren nächsten Auftritt haben?",
+    "ar": "كان عندي كمان سؤال: هل عارفة أصلاً فين هيكون ظهورك الجاي؟",
+    "start": 181.52,
+    "end": 187.4
+   },
+   {
+    "sp": "Inga Malin Peters",
+    "de": "Auf jeden Fall werde ich bei der Tourismusmesse in Berlin dabei sein. So, vielen Dank fürs Zuhören. Nun darf ich Sie noch in den kleinen Saal bitten, wir haben ein paar Getränke und einen kleinen Imbiss vorbereitet.",
+    "ar": "أكيد هكون موجودة في معرض السياحة في برلين. طيب، شكراً جزيلاً على الاستماع. دلوقتي أطلب منكم تتفضلوا القاعة الصغيرة، حضّرنا شوية مشروبات ووجبة خفيفة.",
+    "start": 188.38,
+    "end": 202.26
+   }
+  ]
+ },
+ "assets/kb-b12-cd3-track05.mp3": {
+  "cd": 3,
+  "track": 5,
+  "aufgabe": "1b",
+  "source": "printed",
+  "lines": [
+   {
+    "sp": "Jupp",
+    "de": "Hallo! Guten Tag!",
+    "ar": "أهلاً! نهارك سعيد!",
+    "start": 21.22,
+    "end": 27.36
+   },
+   {
+    "sp": "Franz",
+    "de": "Grüezi!",
+    "ar": "أهلاً بيك!",
+    "start": 28.7,
+    "end": 29.18
+   },
+   {
+    "sp": "Jupp",
+    "de": "Ach, schön haben Sie es hier!",
+    "ar": "آه، المكان عند حضرتك حلو خالص!",
+    "start": 29.97,
+    "end": 31.14
+   },
+   {
+    "sp": "Franz",
+    "de": "Schön hast du es hier.",
+    "ar": "المكان عندك حلو، مش كده؟",
+    "start": 31.56,
+    "end": 32.84
+   },
+   {
+    "sp": "Jupp",
+    "de": "Wie bitte?",
+    "ar": "نعم؟ مش فاهم.",
+    "start": 33.54,
+    "end": 34.02
+   },
+   {
+    "sp": "Franz",
+    "de": "Auf dem Berg duzt man sich. Ich bin der Franz, der Hüttenwirt.",
+    "ar": "على الجبل كلنا بنقول لبعض «انت». أنا فرانتس، صاحب البيت الريفي ده.",
+    "start": 34.4,
+    "end": 38.15
+   },
+   {
+    "sp": "Jupp",
+    "de": "Aha. Wie nett! Ich bin der Jupp. Ich hätte gern ein Schnitzel und einen Schlafplatz für heute Nacht.",
+    "ar": "آها. لطيف! أنا يوب. عايز شنيتسل ومكان أنام فيه الليلة.",
+    "start": 39.26,
+    "end": 44.72
+   },
+   {
+    "sp": "Franz",
+    "de": "Hast nicht reserviert?",
+    "ar": "ما حجزتش؟",
+    "start": 45.34,
+    "end": 46.48
+   },
+   {
+    "sp": "Jupp",
+    "de": "Nein, leider nicht.",
+    "ar": "لأ، للأسف.",
+    "start": 46.92,
+    "end": 47.88
+   },
+   {
+    "sp": "Franz",
+    "de": "Na, da hast aber Glück gehabt, dass noch etwas frei ist.",
+    "ar": "طيب، يبقى حظك حلو إن لسه فيه حاجة فاضية.",
+    "start": 48.52,
+    "end": 51.98
+   },
+   {
+    "sp": "Jupp",
+    "de": "Schön. Dann geh ich am besten gleich nach oben, mir ein Plätzchen suchen.",
+    "ar": "تمام. يبقى أطلع فوق على طول أدوّر على مكان أنام فيه.",
+    "start": 52.52,
+    "end": 56.54
+   },
+   {
+    "sp": "Franz",
+    "de": "Moment. Erst die Schuhe ausziehen.",
+    "ar": "استنى. الأول تقلع الجزمة.",
+    "start": 56.54,
+    "end": 59.28
+   },
+   {
+    "sp": "Franz",
+    "de": "Am allerbesten ist, du liest dir erst einmal die Hüttenregeln durch.",
+    "ar": "الأحسن إنك تقرا قواعد البيت الأول.",
+    "start": 59.9,
+    "end": 64.34
+   }
+  ]
+ },
+ "assets/kb-b12-cd3-track06.mp3": {
+  "cd": 3,
+  "track": 6,
+  "aufgabe": "1b",
+  "source": "printed",
+  "lines": [
+   {
+    "sp": "Julia",
+    "de": "Barbara, pack doch den kleinen Koffer oben links hin. Dann passt die Conga vielleicht da drüben noch rein.",
+    "ar": "باربارا، حطّي الشنطة الصغيرة فوق على الشمال. يمكن كده الكونجا تلاقي مكانها هناك.",
+    "start": 17.0,
+    "end": 22.76
+   },
+   {
+    "sp": "Barbara",
+    "de": "Okay. So, ja, wunderbar. Die Congas sind auch drin. Dann kann’s ja losgehen.",
+    "ar": "ماشي. كده، أيوه، تحفة. الكونجا كمان دخلت. يبقى نقدر ننطلق.",
+    "start": 23.42,
+    "end": 32.66
+   },
+   {
+    "sp": "Fotograf",
+    "de": "Moment, ich schieß’ noch ein Foto. Stellt euch alle drei noch mal vor das Auto. So kommt gut raus, dass die Reise losgeht. Das wäre doch ein tolles erstes Foto für euren Blog.",
+    "ar": "استنوا، هاخد صورة كمان. قفوا انتو التلاتة قدام العربية تاني. كده يبان حلو إن الرحلة بتبدأ. دي هتبقى أول صورة تحفة للبلوج بتاعكم.",
+    "start": 33.1,
+    "end": 44.84
+   },
+   {
+    "sp": "Julia",
+    "de": "Ja, gute Idee. Andrea, komm doch mal her.",
+    "ar": "أيوه، فكرة حلوة. أندريا، تعالي هنا.",
+    "start": 45.4,
+    "end": 48.78
+   },
+   {
+    "sp": "Andrea",
+    "de": "Bin schon da.",
+    "ar": "أنا هنا خلاص.",
+    "start": 50.54,
+    "end": 51.18
+   },
+   {
+    "sp": "Fotograf",
+    "de": "Super! Und jetzt lächeln!",
+    "ar": "جامد! ودلوقتي ابتسموا!",
+    "start": 52.3,
+    "end": 54.98
+   },
+   {
+    "sp": "Julia",
+    "de": "Oder noch besser, wir singen: eins, zwei, drei ...",
+    "ar": "أو أحسن، نغني: واحد، اتنين، تلاتة...",
+    "start": 55.64,
+    "end": 60.88
+   },
+   {
+    "sp": "Alle drei",
+    "de": "Jetzt fahr’n wir durch das Land, durch das Land, jetzt fahr’n wir durch das Land. Jetzt sind wir auf Tournee, auf Tournee, jetzt sind wir auf Tournee – juchhe!",
+    "ar": "دلوقتي بنلف البلد، بنلف البلد، دلوقتي بنلف البلد. دلوقتي احنا في الجولة، في الجولة، دلوقتي احنا في الجولة – ييهو!",
+    "start": 61.68,
+    "end": 73.54
+   }
+  ]
+ },
+ "assets/kb-b12-cd3-track07.mp3": {
+  "cd": 3,
+  "track": 7,
+  "aufgabe": "5b",
+  "source": "printed",
+  "lines": [
+   {
+    "sp": "Sprecherin",
+    "de": "Im Zentrum, innerhalb der Stadtmauer, liegt die schöne mittelalterliche Altstadt unseres Dorfes.",
+    "ar": "في المركز، جوه سور البلد، فيه البلدة القديمة الحلوة من العصور الوسطى بتاعة قريتنا.",
+    "start": 4.0,
+    "end": 13.04
+   },
+   {
+    "de": "Zwischen der Kirche und dem Rathaus ist der Marktplatz.",
+    "ar": "بين الكنيسة ومبنى البلدية فيه ساحة السوق.",
+    "start": 14.0,
+    "end": 17.94
+   },
+   {
+    "de": "Hier verkaufen die Bauern der Region zweimal in der Woche ihre Produkte.",
+    "ar": "هنا فلاحين المنطقة بيبيعوا منتجاتهم مرتين في الأسبوع.",
+    "start": 22.0,
+    "end": 26.54
+   },
+   {
+    "de": "Vom Marktplatz aus führt eine Fußgängerzone Richtung Norden.",
+    "ar": "من ساحة السوق فيه منطقة للمشاة بتروح ناحية الشمال.",
+    "start": 27.98,
+    "end": 34.62
+   },
+   {
+    "de": "An der Fußgängerzone entlang gibt es auf beiden Seiten viele Geschäfte.",
+    "ar": "على جنبي منطقة المشاة فيه دكاكين كتير.",
+    "start": 36.04,
+    "end": 41.98
+   },
+   {
+    "de": "Dort kann man gut shoppen gehen und dort ist auch unser großes Kaufhaus.",
+    "ar": "هناك تقدر تتسوّق كويس، وهناك كمان المحل الكبير بتاعنا.",
+    "start": 43.54,
+    "end": 49.14
+   },
+   {
+    "de": "Durch unser Dorf führt ein Fluss, der außerhalb der Stadtmauern zu einem See gestaut ist.",
+    "ar": "فيه نهر بيعدّي في قريتنا، وبره السور بيتحوّل لبحيرة بسبب السد.",
+    "start": 52.3,
+    "end": 59.92
+   },
+   {
+    "de": "Um diesen See herum führt ein breiter Weg mit Bänken zum Ausruhen.",
+    "ar": "حوالين البحيرة دي فيه طريق واسع فيه دكك تقدر تستريح عليها.",
+    "start": 61.42,
+    "end": 67.08
+   },
+   {
+    "de": "Westlich des Sees ist ein Sportplatz.",
+    "ar": "غرب البحيرة فيه ملعب رياضي.",
+    "start": 71.98,
+    "end": 74.88
+   },
+   {
+    "de": "Hinter dem Sportplatz ist das Hallenbad zum Baden und Schwimmen, wenn es für den See noch zu kalt ist.",
+    "ar": "ورا الملعب فيه حمام سباحة مغطى للعوم، لو البحيرة لسه برد عليها.",
+    "start": 76.3,
+    "end": 83.24
+   },
+   {
+    "de": "Unser Dorf ist gut erreichbar, denn es hat auch einen Bahnhof.",
+    "ar": "قريتنا سهل توصلها، لأن فيها محطة قطر كمان.",
+    "start": 85.86,
+    "end": 90.54
+   },
+   {
+    "de": "Er liegt am südwestlichen Rand des Dorfes.",
+    "ar": "المحطة على الطرف الجنوبي الغربي للقرية.",
+    "start": 91.7,
+    "end": 94.8
+   },
+   {
+    "de": "Hinter dem Bahnhof steht ein Parkhaus.",
+    "ar": "ورا المحطة فيه جراج متعدد الأدوار.",
+    "start": 97.0,
+    "end": 99.98
+   },
+   {
+    "de": "Hier parken die Pendler der Umgebung, die mit dem Zug in die Stadt fahren.",
+    "ar": "هنا بيركن الناس اللي بيروحوا الشغل كل يوم بالقطر من المناطق اللي حوالين.",
+    "start": 99.98,
+    "end": 105.76
+   },
+   {
+    "de": "Besonders schön ist die Lage des Dorfes.",
+    "ar": "أحلى حاجة في القرية دي موقعها.",
+    "start": 111.24,
+    "end": 114.38
+   },
+   {
+    "de": "Im Süden beginnt eine Berglandschaft.",
+    "ar": "من ناحية الجنوب تبدأ منطقة جبال.",
+    "start": 115.1,
+    "end": 117.88
+   },
+   {
+    "de": "Im Norden liegt außerdem ein kleiner Wald außerhalb des Dorfes.",
+    "ar": "ومن ناحية الشمال كمان فيه غابة صغيرة بره القرية.",
+    "start": 121.98,
+    "end": 127.24
+   },
+   {
+    "de": "Es gibt also viele Möglichkeiten für Tagesausflüge in die Natur.",
+    "ar": "يبقى فيه فرص كتير لرحلات يوم واحد في الطبيعة.",
+    "start": 128.38,
+    "end": 133.62
+   }
+  ]
+ },
+ "assets/kb-b12-cd3-track08.mp3": {
+  "cd": 3,
+  "track": 8,
+  "aufgabe": "7a",
+  "source": "printed",
+  "lines": [
+   {
+    "sp": "Moderator",
+    "de": "Die drei Musikerinnen Andrea Schick, Barbara Fried und Julia Braun-Podeschwa sind seit vielen Jahren an verschiedenen musikalischen Projekten und Theaterproduktionen beteiligt. Zusammen treten sie als „Wonnebeats“ auf. Ich freue mich, dass die drei jetzt bei mir im Studio sitzen. Herzlich willkommen.",
+    "ar": "التلاتة موسيقيين أندريا شيك وباربارا فريد ويوليا براون-بوديشفا بيشاركوا من سنين طويلة في مشاريع موسيقية وإنتاجات مسرحية مختلفة. ومع بعض بينزلوا باسم «فونبيتس». أنا مبسوط إن التلاتة قاعدين معايا دلوقتي في الاستوديو. أهلاً بيكم.",
+    "start": 14.56,
+    "end": 35.56
+   },
+   {
+    "sp": "Alle drei",
+    "de": "Hallo!",
+    "ar": "أهلاً!",
+    "start": 36.0,
+    "end": 36.33
+   },
+   {
+    "sp": "Julia",
+    "de": "Wir freuen uns, hier zu sein.",
+    "ar": "احنا مبسوطين إننا هنا.",
+    "start": 36.33,
+    "end": 38.34
+   },
+   {
+    "sp": "Moderator",
+    "de": "Ihr seid jetzt hier in Augsburg. Vorher wart ihr unter anderem in Essen und in der Schweiz, in der Nähe von Basel. Wie ist denn der Ablauf so einer Tournee? Was muss vorbereitet werden und wie ist eure Aufgabenverteilung?",
+    "ar": "انتو دلوقتي هنا في أوجسبورج. وقبل كده كنتوا في إيسن وفي سويسرا، قريب من بازل. إيه نظام الجولة بقى؟ إيه اللي لازم يتجهّز وإزاي بتقسّموا المهام بينكم؟",
+    "start": 38.88,
+    "end": 53.96
+   },
+   {
+    "sp": "Julia",
+    "de": "Ja, also das Wichtigste ist: Vorher muss natürlich fleißig geübt werden. Sobald wir dann wissen, wo wir auftreten, müssen Verträge gemacht werden. Dann müssen Plakate und Informationsmaterial für die Werbung verschickt werden. Das gehört alles zu meinen Aufgaben.",
+    "ar": "أيوه، أهم حاجة: طبعاً لازم نتمرّن كويس قبلها. وأول ما نعرف هنعزف فين، لازم تتعمل عقود. وبعدها لازم نبعت بوسترات ومواد دعاية للإعلان. ده كله من شغلي أنا.",
+    "start": 53.96,
+    "end": 74.68
+   },
+   {
+    "sp": "Andrea",
+    "de": "Ich kümmere mich um unsere Kostüme. Und weil ich die Fahrerin bin, bin ich außerdem für unser Tour-Auto zuständig. Das muss gesaugt und vollgetankt werden.",
+    "ar": "أنا مسؤولة عن الأزياء بتاعتنا. وبما إني السوّاقة، فأنا كمان مسؤولة عن عربية الجولة. لازم تتنضّف بالمكنسة وتتملى بنزين.",
+    "start": 74.68,
+    "end": 85.56
+   },
+   {
+    "sp": "Julia",
+    "de": "Dann müssen natürlich die Instrumente in Ordnung sein. Jede von uns ist für ihre eigenen Instrumente verantwortlich. Beim Packen darf natürlich nichts vergessen werden, vor allem nicht der Proviant! Darum kümmert sich meistens Barbara.",
+    "ar": "وطبعاً لازم الآلات تكون تمام. كل واحدة فينا مسؤولة عن آلاتها. وطبعاً وقت التحميل مفيش حاجة تنسى، وخصوصاً الأكل! ده غالباً باربارا اللي بتتولّاه.",
+    "start": 86.42,
+    "end": 101.76
+   },
+   {
+    "sp": "Barbara",
+    "de": "Ja, ich bereite immer eine Kleinigkeit für die Fahrt vor. Ich backe Kuchen und schmiere Brote. Der Konzertveranstalter hat natürlich auch ein paar Aufgaben. Denn auch vor Ort muss so einiges vorbereitet werden. So muss beispielweise die Technik bereitgestellt werden.",
+    "ar": "أيوه، أنا دايماً بجهّز حاجة بسيطة للسكة. بعمل كيك وبحضّر سندوتشات. ومنظّم الحفلة طبعاً عنده كمان شغل. لأن في المكان نفسه حاجات كتير لازم تتجهّز. مثلاً لازم تتوفّر التقنية.",
+    "start": 101.76,
+    "end": 121.36
+   },
+   {
+    "sp": "Andrea",
+    "de": "Ja, und der Konzertveranstalter muss unsere Plakate aufhängen, denn wir brauchen ja Werbung!",
+    "ar": "أيوه، ومنظّم الحفلة لازم يعلّق البوسترات بتاعتنا، لأننا محتاجين دعاية!",
+    "start": 121.7,
+    "end": 127.56
+   },
+   {
+    "sp": "Moderator",
+    "de": "Wow! So ein Konzert bedeutet ganz schön viel Organisation. Wo hat es euch am besten gefallen?",
+    "ar": "واو! الحفلة الواحدة دي فيها تنظيم كتير خالص. فين عجبكم المكان أكتر؟",
+    "start": 127.56,
+    "end": 135.22
+   },
+   {
+    "sp": "Julia",
+    "de": "Also, am meisten überrascht hat mich persönlich das Ruhrgebiet. Da ist kulturell ganz viel los und die Leute waren total herzlich.",
+    "ar": "بصراحة، أكتر حاجة فاجأتني أنا شخصياً كانت منطقة الرور. فيه هناك نشاط ثقافي كتير والناس كانوا ودودين جداً.",
+    "start": 136.18,
+    "end": 145.08
+   },
+   {
+    "sp": "Barbara",
+    "de": "Ich fand unseren Auftritt in einem Weingut etwas außerhalb von Basel am schönsten. Dort herrschte auch die fröhlichste Stimmung. Der Wein und das gute Wetter waren sicher auch schuld daran.",
+    "ar": "أنا شايفة إن أحلى حفلة كانت في مزرعة عنب برّه بازل بشوية. وكان الجو هناك أسعد جو. أكيد النبيت والجو الحلو كان ليهم دخل في ده.",
+    "start": 145.84,
+    "end": 156.46
+   },
+   {
+    "sp": "Andrea",
+    "de": "Und Augsburg hatte den nettesten Konzertveranstalter! Er hat uns eine persönliche Stadtführung gegeben und uns die interessantesten Ecken Augsburgs gezeigt. Die „Fuggerei“ war eins der spannendsten Erlebnisse auf unserer Tournee.",
+    "ar": "وأوجسبورج كان فيها ألطف منظّم حفلات! عملّنا جولة شخصية في المدينة وورّانا أحلى حتت أوجسبورج. «الفوجراي» كانت واحدة من أحلى التجارب في الجولة بتاعتنا.",
+    "start": 157.08,
+    "end": 171.59
+   },
+   {
+    "sp": "Julia",
+    "de": "Abgesehen von den Auftritten natürlich!",
+    "ar": "طبعاً غير الحفلات نفسها!",
+    "start": 171.59,
+    "end": 173.63
+   },
+   {
+    "sp": "Andrea",
+    "de": "Ja, klar! Wobei die Schnitzel in Essen auch nicht zu verachten waren.",
+    "ar": "أيوه طبعاً! مع إن الشنيتسل في إيسن كمان كان يستاهل.",
+    "start": 173.63,
+    "end": 178.52
+   },
+   {
+    "sp": "Barbara",
+    "de": "Und mein Veggie-Burger!",
+    "ar": "والبرجر النباتي بتاعي!",
+    "start": 178.94,
+    "end": 180.22
+   },
+   {
+    "sp": "Moderator",
+    "de": "Vielen Dank für euren Besuch hier im Studio.",
+    "ar": "شكراً جزيلاً على زيارتكم للاستوديو.",
+    "start": 181.74,
+    "end": 184.3
+   },
+   {
+    "sp": "Julia",
+    "de": "Vielen Dank für die Einladung.",
+    "ar": "شكراً على الدعوة.",
+    "start": 184.94,
+    "end": 186.6
+   },
+   {
+    "sp": "Moderator",
+    "de": "Ihre Begeisterung für Rhythmus und Musik, liebe Hörerinnen und Hörer, geben die „Wonnebeats“ übrigens nicht nur auf Konzerten, sondern auch in vielfältigen Angeboten für Erwachsene und Kinder weiter. Sie bieten sowohl Firmenworkshops als auch Trommelkurse in Schulen und auf Kindergeburtstagen an. Wer neugierig geworden ist, kann sich gern bei uns in der Redaktion oder auf der Homepage der „Wonnebeats“ informieren.",
+    "ar": "حبايبنا المستمعين، «فونبيتس» بينقلوا حماسهم للإيقاع والموسيقى مش بس في الحفلات، لكن كمان في عروض متنوعة للكبار والأطفال. بيعملوا ورش للشركات وكمان دروس طبول في المدارس وفي أعياد ميلاد الأطفال. ولو حد بقى عنده فضول، يقدر يستفسر مننا في التحرير أو من الصفحة الرسمية لـ«فونبيتس».",
+    "start": 187.44,
+    "end": 214.2
+   }
+  ]
+ },
+ "assets/kb-b12-cd3-track09.mp3": {
+  "cd": 3,
+  "track": 9,
+  "aufgabe": "7b",
+  "source": "printed",
+  "lines": [
+   {
+    "sp": "Moderator",
+    "de": "Ich freue mich, dass die drei jetzt bei mir im Studio sitzen. Herzlich willkommen.",
+    "ar": "أنا مبسوط إن التلاتة قاعدين معايا دلوقتي في الاستوديو. أهلاً بيكم.",
+    "start": 3.86,
+    "end": 8.56
+   },
+   {
+    "sp": "Alle drei",
+    "de": "Hallo!",
+    "ar": "أهلاً!",
+    "start": 8.98,
+    "end": 9.32
+   },
+   {
+    "sp": "Julia",
+    "de": "Wir freuen uns, hier zu sein.",
+    "ar": "احنا مبسوطين إننا هنا.",
+    "start": 10.16,
+    "end": 11.34
+   },
+   {
+    "sp": "Moderator",
+    "de": "Ihr seid jetzt hier in Augsburg. Vorher wart ihr unter anderem in Essen und in der Schweiz, in der Nähe von Basel. Wie ist denn der Ablauf so einer Tournee? Was muss vorbereitet werden und wie ist eure Aufgabenverteilung?",
+    "ar": "انتو دلوقتي هنا في أوجسبورج. وقبل كده كنتوا في إيسن وفي سويسرا، قريب من بازل. إيه نظام الجولة بقى؟ إيه اللي لازم يتجهّز وإزاي بتقسّموا المهام بينكم؟",
+    "start": 11.88,
+    "end": 26.98
+   },
+   {
+    "sp": "Julia",
+    "de": "Ja, also das Wichtigste ist: Vorher muss natürlich fleißig geübt werden. Sobald wir dann wissen, wo wir auftreten, müssen Verträge gemacht werden. Dann müssen Plakate und Informationsmaterial für die Werbung verschickt werden. Das gehört alles zu meinen Aufgaben.",
+    "ar": "أيوه، أهم حاجة: طبعاً لازم نتمرّن كويس قبلها. وأول ما نعرف هنعزف فين، لازم تتعمل عقود. وبعدها لازم نبعت بوسترات ومواد دعاية للإعلان. ده كله من شغلي أنا.",
+    "start": 26.98,
+    "end": 47.68
+   },
+   {
+    "sp": "Andrea",
+    "de": "Ich kümmere mich um unsere Kostüme. Und weil ich die Fahrerin bin, bin ich außerdem für unser Tour-Auto zuständig. Das muss gesaugt und vollgetankt werden.",
+    "ar": "أنا مسؤولة عن الأزياء بتاعتنا. وبما إني السوّاقة، فأنا كمان مسؤولة عن عربية الجولة. لازم تتنضّف بالمكنسة وتتملى بنزين.",
+    "start": 48.36,
+    "end": 58.58
+   },
+   {
+    "sp": "Julia",
+    "de": "Dann müssen natürlich die Instrumente in Ordnung sein. Jede von uns ist für ihre eigenen Instrumente verantwortlich. Beim Packen darf natürlich nichts vergessen werden, vor allem nicht der Proviant! Darum kümmert sich meistens Barbara.",
+    "ar": "وطبعاً لازم الآلات تكون تمام. كل واحدة فينا مسؤولة عن آلاتها. وطبعاً وقت التحميل مفيش حاجة تنسى، وخصوصاً الأكل! ده غالباً باربارا اللي بتتولّاه.",
+    "start": 59.4,
+    "end": 74.76
+   },
+   {
+    "sp": "Barbara",
+    "de": "Ja, ich bereite immer eine Kleinigkeit für die Fahrt vor. Ich backe Kuchen und schmiere Brote. Der Konzertveranstalter hat natürlich auch ein paar Aufgaben. Denn auch vor Ort muss so einiges vorbereitet werden. So muss beispielweise die Technik bereitgestellt werden.",
+    "ar": "أيوه، أنا دايماً بجهّز حاجة بسيطة للسكة. بعمل كيك وبحضّر سندوتشات. ومنظّم الحفلة طبعاً عنده كمان شغل. لأن في المكان نفسه حاجات كتير لازم تتجهّز. مثلاً لازم تتوفّر التقنية.",
+    "start": 75.7,
+    "end": 94.36
+   },
+   {
+    "sp": "Andrea",
+    "de": "Ja, und der Konzertveranstalter muss unsere Plakate aufhängen, denn wir brauchen ja Werbung!",
+    "ar": "أيوه، ومنظّم الحفلة لازم يعلّق البوسترات بتاعتنا، لأننا محتاجين دعاية!",
+    "start": 94.68,
+    "end": 100.56
+   },
+   {
+    "sp": "Moderator",
+    "de": "Wow! So ein Konzert bedeutet ganz schön viel Organisation. Wo hat es euch am besten gefallen?",
+    "ar": "واو! الحفلة الواحدة دي فيها تنظيم كتير خالص. فين عجبكم المكان أكتر؟",
+    "start": 101.0,
+    "end": 108.2
+   }
+  ]
+ },
+ "assets/kb-b12-cd3-track10.mp3": {
+  "cd": 3,
+  "track": 10,
+  "aufgabe": "9",
+  "source": "printed",
+  "lines": [
+   {
+    "sp": "Moderator",
+    "de": "Wo hat es euch am besten gefallen?",
+    "ar": "فين عجبكم المكان أكتر؟",
+    "start": 3.88,
+    "end": 6.1
+   },
+   {
+    "sp": "Julia",
+    "de": "Also, am meisten überrascht hat mich persönlich das Ruhrgebiet. Da ist kulturell ganz viel los und die Leute waren total herzlich.",
+    "ar": "بصراحة، أكتر حاجة فاجأتني أنا شخصياً كانت منطقة الرور. فيه هناك نشاط ثقافي كتير والناس كانوا ودودين جداً.",
+    "start": 7.02,
+    "end": 16.02
+   },
+   {
+    "sp": "Barbara",
+    "de": "Ich fand unseren Auftritt in einem Weingut etwas außerhalb von Basel am schönsten. Dort herrschte auch die fröhlichste Stimmung. Der Wein und das gute Wetter waren sicher auch schuld daran.",
+    "ar": "أنا شايفة إن أحلى حفلة كانت في مزرعة عنب برّه بازل بشوية. وكان الجو هناك أسعد جو. أكيد النبيت والجو الحلو كان ليهم دخل في ده.",
+    "start": 16.62,
+    "end": 27.3
+   },
+   {
+    "sp": "Andrea",
+    "de": "Und Augsburg hatte den nettesten Konzertveranstalter! Er hat uns eine persönliche Stadtführung gegeben und uns die interessantesten Ecken Augsburgs gezeigt. Die „Fuggerei“ war eins der spannendsten Erlebnisse auf unserer Tournee.",
+    "ar": "وأوجسبورج كان فيها ألطف منظّم حفلات! عملّنا جولة شخصية في المدينة وورّانا أحلى حتت أوجسبورج. «الفوجراي» كانت واحدة من أحلى التجارب في الجولة بتاعتنا.",
+    "start": 27.3,
+    "end": 42.24
+   },
+   {
+    "sp": "Julia",
+    "de": "Abgesehen von den Auftritten natürlich!",
+    "ar": "طبعاً غير الحفلات نفسها!",
+    "start": 42.46,
+    "end": 44.66
+   },
+   {
+    "sp": "Andrea",
+    "de": "Ja, klar! Wobei die Schnitzel in Essen auch nicht zu verachten waren.",
+    "ar": "أيوه طبعاً! مع إن الشنيتسل في إيسن كمان كان يستاهل.",
+    "start": 44.92,
+    "end": 49.36
+   },
+   {
+    "sp": "Barbara",
+    "de": "Und mein Veggie-Burger!",
+    "ar": "والبرجر النباتي بتاعي!",
+    "start": 49.82,
+    "end": 50.44
+   },
+   {
+    "sp": "Moderator",
+    "de": "Vielen Dank für euren Besuch hier im Studio.",
+    "ar": "شكراً جزيلاً على زيارتكم للاستوديو.",
+    "start": 52.58,
+    "end": 55.12
+   },
+   {
+    "sp": "Julia",
+    "de": "Vielen Dank für die Einladung.",
+    "ar": "شكراً على الدعوة.",
+    "start": 55.12,
+    "end": 57.46
+   },
+   {
+    "sp": "Moderator",
+    "de": "Ihre Begeisterung für Rhythmus und Musik, liebe Hörerinnen und Hörer, geben die „Wonnebeats“ übrigens nicht nur auf Konzerten, sondern auch in vielfältigen Angeboten für Erwachsene und Kinder weiter. Sie bieten sowohl Firmenworkshops als auch Trommelkurse in Schulen und auf Kindergeburtstagen an. Wer neugierig geworden ist, kann sich gern bei uns in der Redaktion oder auf der Homepage der „Wonnebeats“ informieren.",
+    "ar": "حبايبنا المستمعين، «فونبيتس» بينقلوا حماسهم للإيقاع والموسيقى مش بس في الحفلات، لكن كمان في عروض متنوعة للكبار والأطفال. بيعملوا ورش للشركات وكمان دروس طبول في المدارس وفي أعياد ميلاد الأطفال. ولو حد بقى عنده فضول، يقدر يستفسر مننا في التحرير أو من الصفحة الرسمية لـ«فونبيتس».",
+    "start": 58.42,
+    "end": 85.06
+   }
+  ]
+ },
+ "assets/kb-b12-cd3-track12.mp3": {
+  "cd": 3,
+  "track": 12,
+  "aufgabe": "1b",
+  "source": "printed",
+  "lines": [
+   {
+    "sp": "Audioguide",
+    "de": "Schließen Sie die Augen und erinnern Sie sich: Die Szenen, die sich vor dieser Mauer abspielten, gingen um die Welt.",
+    "ar": "اقفلوا عينيكم وافتكروا: المشاهد اللي كانت بتحصل قدام الحيطة دي لفّت العالم.",
+    "start": 26.0,
+    "end": 38.44
+   },
+   {
+    "de": "Es ist der Abend des 9. November 1989. Ein Donnerstag.",
+    "ar": "ده مسا يوم ٩ نوفمبر ١٩٨٩. يوم خميس.",
+    "start": 39.58,
+    "end": 45.12
+   },
+   {
+    "de": "Tausende von Menschen versammeln sich vor der Berliner Mauer am Brandenburger Tor, die sich an diesem Abend zum ersten Mal seit 1961 wieder öffnet.",
+    "ar": "آلاف الناس بيتجمعوا قدام حيطة برلين عند بوابة براندنبورج، اللي بتتفتح تاني في المسا دي لأول مرة من سنة ١٩٦١.",
+    "start": 46.2,
+    "end": 57.64
+   },
+   {
+    "de": "28 Jahre lang war das Tor verschlossen und ist zum Symbol für das geteilte Berlin geworden.",
+    "ar": "٢٨ سنة كانت البوابة مقفولة وبقت رمز لبرلين المقسمة.",
+    "start": 59.02,
+    "end": 66.0
+   },
+   {
+    "de": "Doch wie kam es dazu? Drehen wir die Uhr noch ein Stückchen weiter zurück.",
+    "ar": "بس إزاي وصلنا لكده؟ خلّينا نرجّع الساعة لورا شوية كمان.",
+    "start": 67.0,
+    "end": 73.44
+   }
+  ]
+ },
+ "assets/kb-b12-cd3-track13.mp3": {
+  "cd": 3,
+  "track": 13,
+  "aufgabe": "3, 1",
+  "source": "printed",
+  "lines": [
+   {
+    "sp": "Audioguide",
+    "de": "Vom Kriegsende bis zur Teilung Deutschlands",
+    "ar": "من نهاية الحرب لتقسيم ألمانيا",
+    "start": 8.0,
+    "end": 11.74
+   },
+   {
+    "sp": "Junge",
+    "de": "Extrablatt! Extrablatt! Der Krieg ist vorbei!",
+    "ar": "نشرة خاصة! نشرة خاصة! الحرب خلصت!",
+    "start": 13.66,
+    "end": 17.14
+   },
+   {
+    "sp": "Audioguide",
+    "de": "Im Mai 1945 ist Deutschland endlich von den Alliierten befreit worden. Das Land und die Stadt Berlin wurden in vier Besatzungszonen geteilt: eine amerikanische, eine sowjetische, eine französische und eine britische.",
+    "ar": "في مايو ١٩٤٥ ألمانيا أخيراً اتحررت على إيد الحلفا. البلد ومدينة برلين اتقسموا لأربع مناطق احتلال: واحدة أمريكية وواحدة سوفيتية وواحدة فرنسية وواحدة بريطانية.",
+    "start": 18.84,
+    "end": 37.76
+   },
+   {
+    "de": "Da sich aber die westlichen Länder und die Sowjetunion nicht über die zukünftige Staatsform einigen konnten, kam es schließlich zur Teilung Deutschlands in einen West- und einen Ostteil.",
+    "ar": "بس بما إن الدول الغربية والاتحاد السوفيتي ما قدروش يتفقوا على شكل الدولة في المستقبل، وصل الأمر في الآخر لتقسيم ألمانيا لجزء غربي وجزء شرقي.",
+    "start": 39.0,
+    "end": 50.52
+   },
+   {
+    "de": "Wenn Sie mehr über die Teilung Deutschlands wissen wollen, drücken sie die 1-0-1.",
+    "ar": "لو عايزين تعرفوا أكتر عن تقسيم ألمانيا، دوسوا ١-٠-١.",
+    "start": 52.02,
+    "end": 57.94
+   }
+  ]
+ },
+ "assets/kb-b12-cd3-track14.mp3": {
+  "cd": 3,
+  "track": 14,
+  "aufgabe": "3, 2",
+  "source": "printed",
+  "lines": [
+   {
+    "sp": "Audioguide",
+    "de": "Von der Teilung Deutschlands bis zum Mauerbau",
+    "ar": "من تقسيم ألمانيا لحد بناء الحيطة",
+    "start": 5.0,
+    "end": 8.8
+   },
+   {
+    "de": "1948 waren über dem Berliner Himmel häufig Flugzeugmotoren zu hören. Was hatte das zu bedeuten?",
+    "ar": "سنة ١٩٤٨ كان كتير تسمع صوت موتورات طيارات فوق سما برلين. ده كان معناه إيه؟",
+    "start": 29.22,
+    "end": 37.08
+   },
+   {
+    "de": "Dazu muss man wissen, dass auch der Westteil von Berlin kurz zuvor von den sowjetischen Truppen besetzt worden ist.",
+    "ar": "لازم تعرفوا إن الجزء الغربي من برلين كمان كان قبلها بشوية محتل على إيد القوات السوفيتية.",
+    "start": 38.26,
+    "end": 46.54
+   },
+   {
+    "de": "Von einem Tag auf den anderen war die Berliner Bevölkerung von der Außenwelt abgeschnitten.",
+    "ar": "من يوم للتاني سكان برلين بقوا معزولين عن العالم اللي برّه.",
+    "start": 47.46,
+    "end": 53.18
+   },
+   {
+    "de": "Die westlichen Alliierten ließen sich das allerdings nicht gefallen.",
+    "ar": "بس الحلفا الغربيين ما سكتوش على كده.",
+    "start": 54.08,
+    "end": 58.08
+   },
+   {
+    "de": "Sie beschlossen, den Menschen einfach aus der Luft mit den wichtigsten Lebensmitteln zu helfen. Ihre Taktik ist später als „Berliner Luftbrücke“ bekannt geworden.",
+    "ar": "قرروا يساعدوا الناس ببساطة من الجو بأهم المواد الغذائية. الخطة دي بقت معروفة بعدين باسم «الجسر الجوي البرليني».",
+    "start": 58.9,
+    "end": 70.76
+   },
+   {
+    "de": "Schließlich zog sich die Sowjetunion wieder aus Westberlin zurück. Deutschland wurde in „West“ und „Ost“ geteilt.",
+    "ar": "في الآخر الاتحاد السوفيتي انسحب تاني من برلين الغربية. وألمانيا اتقسمت لـ«غرب» و«شرق».",
+    "start": 75.66,
+    "end": 85.34
+   },
+   {
+    "de": "Im Westen wurde 1949 die Bundesrepublik Deutschland gegründet, im Osten die Deutsche Demokratische Republik.",
+    "ar": "في الغرب اتأسست سنة ١٩٤٩ جمهورية ألمانيا الاتحادية، وفي الشرق جمهورية ألمانيا الديمقراطية.",
+    "start": 86.34,
+    "end": 95.64
+   },
+   {
+    "de": "In der BRD wurde die Demokratie eingeführt, in der DDR eine sozialistische Ein-Parteien-Diktatur.",
+    "ar": "في الاتحادية اتعملت الديمقراطية، وفي الشرقية ديكتاتورية اشتراكية بحزب واحد.",
+    "start": 96.66,
+    "end": 104.36
+   },
+   {
+    "de": "Während die BRD mithilfe der USA ein „Wirtschaftswunder“ erlebte, hatte die DDR große wirtschaftliche Probleme.",
+    "ar": "وبينما عاشت الاتحادية «معجزة اقتصادية» بمساعدة أمريكا، الشرقية كان عندها مشاكل اقتصادية كبيرة.",
+    "start": 116.62,
+    "end": 126.16
+   },
+   {
+    "de": "Immer mehr Menschen zogen in den Westen.",
+    "ar": "ناس أكتر وأكتر كانوا بيروحوا الغرب.",
+    "start": 127.24,
+    "end": 129.68
+   },
+   {
+    "de": "Die DDR musste reagieren, wenn sie nicht irgendwann ohne Einwohner dastehen wollte.",
+    "ar": "كان لازم الشرقية تتحرك، لو مش عايزة في يوم تلاقي نفسها من غير سكان.",
+    "start": 129.68,
+    "end": 136.54
+   },
+   {
+    "de": "Obwohl die DDR-Regierung noch im Juni 1961 erklärte, dass niemand vorhatte, eine Mauer zu bauen, konnte man in der Nacht vom 12. auf den 13. August 1961 plötzlich Baulärm hören.",
+    "ar": "ومع إن حكومة الشرقية كانت لسه بتقول في يونيو ١٩٦١ إن مفيش حد ناوي يبني حيطة، فجأة في ليلة ١٢-١٣ أغسطس ١٩٦١ بقى فيه دوشة بناء.",
+    "start": 137.56,
+    "end": 154.36
+   },
+   {
+    "de": "Quer durch die Hauptstadt wurde Stacheldraht gezogen.",
+    "ar": "اتمد سلك شايك على طول العاصمة.",
+    "start": 163.48,
+    "end": 166.92
+   },
+   {
+    "de": "Rund um Westberlin entstand eine drei Meter hohe Mauer.",
+    "ar": "وحوالين برلين الغربية اتبنت حيطة ارتفاعها تلات متر.",
+    "start": 167.76,
+    "end": 171.72
+   },
+   {
+    "sp": "Audioguide",
+    "de": "Wenn Sie mehr über den Alltag in der DDR wissen wollen, drücken Sie die 1-0-2.",
+    "ar": "لو عايزين تعرفوا أكتر عن الحياة اليومية في الشرقية، دوسوا ١-٠-٢.",
+    "start": 173.76,
+    "end": 179.72
+   }
+  ]
+ },
+ "assets/kb-b12-cd3-track15.mp3": {
+  "cd": 3,
+  "track": 15,
+  "aufgabe": "3, 3",
+  "source": "printed",
+  "lines": [
+   {
+    "sp": "Audioguide",
+    "de": "Alltag in der DDR",
+    "ar": "الحياة اليومية في ألمانيا الشرقية",
+    "start": 5.34,
+    "end": 7.12
+   },
+   {
+    "de": "Nachdem 1961 die Berliner Mauer gebaut wurde, glaubte kaum einer mehr an die Wiedervereinigung.",
+    "ar": "بعد ما اتبنت حيطة برلين سنة ١٩٦١، بقى محدش تقريباً بيصدّق إن فيه إعادة توحيد.",
+    "start": 9.16,
+    "end": 16.4
+   },
+   {
+    "de": "Die Menschen gewöhnten sich an den DDR-Alltag.",
+    "ar": "الناس اتعوّدوا على حياة الشرقية اليومية.",
+    "start": 17.38,
+    "end": 20.3
+   },
+   {
+    "de": "Ein- bis dreijährige Kinder wurden ganztägig in Krippen betreut, denn oft waren beide Partner berufstätig.",
+    "ar": "الأطفال من سنة لـ٣ سنين كانوا بيتربّوا طول اليوم في حضانات، لأن الاتنين غالباً كانوا شغالين.",
+    "start": 21.16,
+    "end": 28.62
+   },
+   {
+    "de": "Trotzdem hatten die Menschen nicht viel.",
+    "ar": "ومع كده الناس ما كانش عندهم كتير.",
+    "start": 29.62,
+    "end": 32.34
+   },
+   {
+    "de": "Lebensmittel waren oft knapp.",
+    "ar": "الأكل كان كتير منه قليل.",
+    "start": 33.44,
+    "end": 35.34
+   },
+   {
+    "de": "Viele Produkte wurden so selten angeboten, dass es vor den Geschäften lange Schlangen gab.",
+    "ar": "منتجات كتير كانت بتتعرض قليل لدرجة إن كان فيه طوابير طويلة قدام المحلات.",
+    "start": 36.02,
+    "end": 42.34
+   },
+   {
+    "de": "Sehr beliebt war ein Auto, das in der DDR gebaut wurde: der Trabant.",
+    "ar": "عربية كانت محبوبة جداً وكانت بتتبني في الشرقية: الترابانت.",
+    "start": 43.48,
+    "end": 49.02
+   },
+   {
+    "de": "Sogar gebraucht war er fast noch so viel wert wie neu.",
+    "ar": "حتى مستعملة كانت قيمتها تقريباً زي الجديدة.",
+    "start": 49.86,
+    "end": 53.86
+   },
+   {
+    "de": "Wer es sich leisten konnte, hatte ein Wochenendhaus.",
+    "ar": "اللي كان يقدر يدفع كان عنده بيت للويك إند.",
+    "start": 59.0,
+    "end": 62.2
+   },
+   {
+    "de": "Die sogenannte „Datsche“ lag meist am Rand der Stadt oder auf dem Land.",
+    "ar": "الـ«داتشه» — كده كانوا بيسمّوها — كانت غالباً على طرف المدينة أو في الريف.",
+    "start": 63.38,
+    "end": 68.62
+   },
+   {
+    "de": "Im Garten wurden Obst und Gemüse angebaut.",
+    "ar": "في الجنينة كانوا بيزرعوا فواكه وخضار.",
+    "start": 69.6,
+    "end": 72.32
+   },
+   {
+    "de": "Aber die Datsche wurde vor allem auch nicht so streng kontrolliert.",
+    "ar": "بس الداتشه كمان ما كانتش بتتراقب بشدة.",
+    "start": 73.4,
+    "end": 76.98
+   },
+   {
+    "de": "Denn vergessen wir nicht: Freie Meinungsäußerung war in DDR unmöglich.",
+    "ar": "وما ننساش: حرية التعبير عن الرأي كانت مستحيلة في الشرقية.",
+    "start": 77.78,
+    "end": 83.9
+   },
+   {
+    "de": "In 40 Jahren DDR wurden etwa 250 000 Menschen aus politischen Gründen verhaftet.",
+    "ar": "في ٤٠ سنة من عمر الشرقية اتقبض على حوالي ٢٥٠ ألف واحد لأسباب سياسية.",
+    "start": 83.9,
+    "end": 92.2
+   },
+   {
+    "de": "Ehemalige „Stasi-Gefängnisse“ sind später in Gedenkstätten umgewandelt worden, die man noch heute besichtigen kann.",
+    "ar": "سجون «الشتازي» القديمة اتحوّلت بعدين لمتاحف تذكارية تقدر تزورها لحد النهارده.",
+    "start": 92.88,
+    "end": 100.76
+   },
+   {
+    "de": "Sie erinnern uns an diese schwierige Zeit, die erst 1989 endete.",
+    "ar": "بتفكّرنا بالوقت الصعب ده اللي خلص سنة ١٩٨٩ بس.",
+    "start": 101.58,
+    "end": 108.18
+   },
+   {
+    "sp": "Audioguide",
+    "de": "Wenn Sie mehr über die Friedliche Revolution in der DDR und die deutsche Wiedervereinigung wissen wollen, drücken Sie die 1-0-3.",
+    "ar": "لو عايزين تعرفوا أكتر عن الثورة السلمية في الشرقية وإعادة توحيد ألمانيا، دوسوا ١-٠-٣.",
+    "start": 108.94,
+    "end": 118.08
+   }
+  ]
+ },
+ "assets/kb-b12-cd3-track16.mp3": {
+  "cd": 3,
+  "track": 16,
+  "aufgabe": "3, 4",
+  "source": "printed",
+  "lines": [
+   {
+    "sp": "Audioguide",
+    "de": "Friedliche Revolution und deutsche Wiedervereinigung",
+    "ar": "الثورة السلمية وإعادة توحيد ألمانيا",
+    "start": 5.18,
+    "end": 9.24
+   },
+   {
+    "de": "1989 öffnete zunächst Ungarn seine Grenze in den Westen. Das sprach sich schnell herum.",
+    "ar": "سنة ١٩٨٩ المجر فتحت حدودها للغرب الأول. والخبر انتشر بسرعة.",
+    "start": 12.26,
+    "end": 19.56
+   },
+   {
+    "de": "Tausende von DDR-Bürgern reisten nach Ungarn, Polen und in die damalige Tschechoslowakei.",
+    "ar": "آلاف من مواطني الشرقية سافروا للمجر وبولندا وتشيكوسلوفاكيا اللي كانت موجودة وقتها.",
+    "start": 20.26,
+    "end": 27.06
+   },
+   {
+    "de": "Sie besetzten die westdeutschen Botschaften oder flohen über die offenen Grenzen in den Westen.",
+    "ar": "احتّلوا السفارات الألمانية الغربية أو هربوا من الحدود المفتوحة للغرب.",
+    "start": 27.06,
+    "end": 34.22
+   },
+   {
+    "de": "Durch die massenhafte Flucht verlor die Berliner Mauer mehr und mehr ihren Sinn.",
+    "ar": "بالهروب الجماعي ده حيطة برلين فقدت معناها شوية بشوية.",
+    "start": 41.64,
+    "end": 47.24
+   },
+   {
+    "de": "Doch auch in der DDR gingen immer mehr Menschen auf die Straßen.",
+    "ar": "وفي الشرقية كمان ناس أكتر وأكتر نزلوا الشوارع.",
+    "start": 48.08,
+    "end": 52.0
+   },
+   {
+    "de": "Hier hören Sie, wie die Menschen mit dem Ruf „Wir sind das Volk“ gegen das System protestieren, von dem sie 41 Jahre lang unterdrückt worden sind.",
+    "ar": "هنا هتسمعوا إزاي الناس بهتاف «احنا الشعب» بيتظاهروا ضد النظام اللي قعد ٤١ سنة بيقمعهم.",
+    "start": 61.02,
+    "end": 71.32
+   },
+   {
+    "de": "In der Leipziger Nikolaikirche fingen die Friedensgebete und die Montagsdemonstrationen an und breiteten sich von dort auch in andere Städte aus.",
+    "ar": "في كنيسة نيكولاي في لايبزيج بدأت صلوات السلام ومظاهرات الاتنين، وانتشروا من هناك لمدن تانية.",
+    "start": 72.46,
+    "end": 83.0
+   },
+   {
+    "de": "Sie wurden zum Symbol für die Friedliche Revolution.",
+    "ar": "وبقوا رمز للثورة السلمية.",
+    "start": 84.0,
+    "end": 87.32
+   },
+   {
+    "de": "Am 9. November 1989 fiel endlich die Mauer.",
+    "ar": "في ٩ نوفمبر ١٩٨٩ وقعت الحيطة أخيراً.",
+    "start": 89.54,
+    "end": 94.58
+   },
+   {
+    "de": "Und am 3. Oktober 1990 wurden die „neuen Länder“ der DDR und die „alten Länder“ der BRD gemeinsam zur Bundesrepublik Deutschland.",
+    "ar": "وفي ٣ أكتوبر ١٩٩٠ «الولايات الجديدة» بتاعة الشرقية و«الولايات القديمة» بتاعة الغربية اتوحّدوا مع بعض في جمهورية ألمانيا الاتحادية.",
+    "start": 94.58,
+    "end": 108.0
+   }
+  ]
+ },
+ "assets/kb-b12-cd3-track17.mp3": {
+  "cd": 3,
+  "track": 17,
+  "aufgabe": "2b, 1",
+  "source": "printed",
+  "lines": [
+   {
+    "sp": "Heike",
+    "de": "Uns ist es wichtig, so umweltbewusst wie möglich zu leben.",
+    "ar": "احنا مهم عندنا نعيش واعيين للبيئة بأكبر قدر ممكن.",
+    "start": 17.0,
+    "end": 21.08
+   },
+   {
+    "de": "Wir wohnen in der Stadt, da brauchen wir kein Auto.",
+    "ar": "احنا ساكنين في المدينة، فمش محتاجين عربية.",
+    "start": 21.92,
+    "end": 25.42
+   },
+   {
+    "de": "Aber ohne diesen kleinen Lastesel hier könnte ich keinen Tag leben.",
+    "ar": "بس من غير الحمار الصغير ده اللي بيشيل كل حاجة، مش هقدر أعيش يوم.",
+    "start": 26.5,
+    "end": 30.86
+   },
+   {
+    "de": "Ich habe zwei Kinder, eins davon ist erst zwei Jahre alt und fährt noch nicht selbst Fahrrad.",
+    "ar": "عندي طفلين، واحد فيهم عنده سنتين بس ولسه مش بيسوق عجلة لوحده.",
+    "start": 31.7,
+    "end": 37.76
+   },
+   {
+    "de": "Die Kleine setze ich morgens bei jedem Wetter in ihren Sitz und ab geht’s zum Kindergarten.",
+    "ar": "الصغيرة بحطها الصبح في الكرسي بتاعها في أي جو، وبعدين على الحضانة.",
+    "start": 38.98,
+    "end": 44.08
+   },
+   {
+    "de": "Auf dem Rückweg mache ich dann meine Einkäufe.",
+    "ar": "وفي السكة وأنا راجع بعمل مشترياتي.",
+    "start": 45.76,
+    "end": 48.24
+   },
+   {
+    "de": "Sie glauben gar nicht, wie viel hier reinpasst!",
+    "ar": "مش هتصدقوا قد إيه بيشيل ده!",
+    "start": 48.24,
+    "end": 51.24
+   },
+   {
+    "de": "Nur für die Treppen in den vierten Stock, da müsste noch was erfunden werden.",
+    "ar": "بس للسلم لحد الدور الرابع، لازم حد يخترع حاجة.",
+    "start": 52.58,
+    "end": 57.34
+   }
+  ]
+ },
+ "assets/kb-b12-cd3-track18.mp3": {
+  "cd": 3,
+  "track": 18,
+  "aufgabe": "2b, 2",
+  "source": "printed",
+  "lines": [
+   {
+    "sp": "Christoph",
+    "de": "Bei der Arbeit sitze ich sehr viel am Schreibtisch, abends oder am Wochenende brauche ich dringend Bewegung und frische Luft.",
+    "ar": "في الشغل بقعد كتير على المكتب، فبالليل أو في الويك إند محتاج حركة وهوا نضيف بشكل ضروري.",
+    "start": 8.3,
+    "end": 15.5
+   },
+   {
+    "de": "Ich wohne in Klagenfurt am Wörthersee – es gibt hier klare Seen, einsame Straßen und jede Menge hohe Berge drum herum.",
+    "ar": "أنا ساكن في كلاجنفورت على بحيرة فيرترزيه — هنا بحيرات صافية وطرق فاضية وجبال عالية كتير حوالين.",
+    "start": 16.3,
+    "end": 25.04
+   },
+   {
+    "de": "Ich fahre oft nach Feierabend alleine oder mit meinen Freunden eine Tour, so zwischen 50 und 100 Kilometer.",
+    "ar": "كتير بعد الشغل باخد لفة لوحدي أو مع أصحابي، حوالي ٥٠ لـ١٠٠ كيلومتر.",
+    "start": 26.04,
+    "end": 31.88
+   },
+   {
+    "de": "Zurzeit trainieren wir regelmäßig, denn im Sommer wollen wir alle zusammen von hier bis an die Adria fahren.",
+    "ar": "دلوقتي بنتمرّن بانتظام، لأننا في الصيف عايزين كلنا نروح بالعجلة من هنا لحد الأدرياتيك.",
+    "start": 33.6,
+    "end": 39.32
+   },
+   {
+    "de": "Das ist schon lange ein Traum von mir!",
+    "ar": "ده حلم من زمان عندي!",
+    "start": 40.68,
+    "end": 42.72
+   }
+  ]
+ },
+ "assets/kb-b12-cd3-track19.mp3": {
+  "cd": 3,
+  "track": 19,
+  "aufgabe": "2b, 3",
+  "source": "printed",
+  "lines": [
+   {
+    "sp": "Yvette",
+    "de": "Das ist mein Rad und das kann ruhig jeder sofort sehen.",
+    "ar": "دي عجلتي، وأي حد يقدر يشوفها على طول.",
+    "start": 4.64,
+    "end": 9.0
+   },
+   {
+    "de": "So eins gibt’s nur einmal.",
+    "ar": "زي دي مفيش غيرها واحدة.",
+    "start": 9.88,
+    "end": 11.98
+   },
+   {
+    "de": "Ich bekomme immer gleich gute Laune, wenn ich aufs Rad steige.",
+    "ar": "مزاجي بيبقى حلو على طول أول ما أركب العجلة.",
+    "start": 13.36,
+    "end": 16.74
+   },
+   {
+    "de": "Und die Leute um mich herum auch, die lachen mir zu und freuen sich.",
+    "ar": "والناس اللي حواليا كمان، بيبتسموا ليا ويفرحوا.",
+    "start": 18.08,
+    "end": 21.58
+   },
+   {
+    "de": "Klar, es gibt auch welche, die finden das blöd und kindisch.",
+    "ar": "طبعاً فيه كمان ناس شايفينها حاجة بايخة وعيال.",
+    "start": 22.32,
+    "end": 27.04
+   },
+   {
+    "de": "Egal! Ich finde es dafür langweilig, wenn alle Fahrräder gleich aussehen.",
+    "ar": "مش مهم! أنا بالعكس شايفة إنها مملة لما كل العجلات تبقى شكلها واحد.",
+    "start": 27.04,
+    "end": 32.3
+   }
+  ]
+ },
+ "assets/kb-b12-cd3-track20.mp3": {
+  "cd": 3,
+  "track": 20,
+  "aufgabe": "2b, 4",
+  "source": "printed",
+  "lines": [
+   {
+    "sp": "Bruno",
+    "de": "Ich habe schon viele Fahrräder gehabt und ich muss sagen: Ich kann mir kein besseres vorstellen als dieses hier.",
+    "ar": "كان عندي عجلات كتير، ولازم أقول: مش متخيل حاجة أحسن من دي.",
+    "start": 5.92,
+    "end": 13.0
+   },
+   {
+    "de": "Ich sitze so viel bequemer als auf meinem alten Rad und habe auch nach langem Fahren keine Schmerzen im Nacken.",
+    "ar": "بقعد عليها مرتاح أكتر بكتير من عجلتي القديمة، وحتى بعد سواقة طويلة مش بحس بألم في رقبتي.",
+    "start": 13.0,
+    "end": 20.91
+   },
+   {
+    "de": "Und wenn ich mal länger unterwegs bin, kann ich auch eine Gepäcktasche montieren, so wie heute.",
+    "ar": "ولو مشيت مشوار طويل، أقدر أركّب شنطة ورا، زي النهارده.",
+    "start": 20.91,
+    "end": 26.62
+   }
+  ]
+ },
+ "assets/kb-b12-cd3-track21.mp3": {
+  "cd": 3,
+  "track": 21,
+  "aufgabe": "3b",
+  "source": "printed",
+  "lines": [
+   {
+    "sp": "Sprecher",
+    "de": "Die Zeiten, in denen sich alles nur ums Auto drehte, sind vorbei. Immer mehr Städte in Deutschland, Österreich und der Schweiz erkennen, dass es sich lohnt, den Radverkehr zu fördern. Tobias Brunnthaler, Experte für Mobilität und Umwelt, hat in den letzten Jahren entscheidend dazu beigetragen, dass das so ist.",
+    "ar": "الأيام اللي كان كل حاجة فيها ماشية على العربية خلصت. مدن أكتر وأكتر في ألمانيا والنمسا وسويسرا بقت شايفة إنه يستاهل إنها تشجّع العجل. توبياس برونثالر، خبير في التنقل والبيئة، ساعد بشكل كبير في السنين الأخيرة إن ده يحصل.",
+    "start": 3.68,
+    "end": 24.12
+   },
+   {
+    "sp": "Moderatorin",
+    "de": "Herr Brunnthaler, gerade sind wieder die Ergebnisse für die fahrradfreundlichste Stadt in Deutschland veröffentlicht worden. Ganz oben mit dabei sind Städte wie Münster, Freiburg und Karlsruhe. Was machen diese Städte richtig?",
+    "ar": "أستاذ برونثالر، لسه نازلة نتائج أكتر مدينة صديقة للعجل في ألمانيا. وفوق القايمة مدن زي مونستر وفريبورج وكارلسروه. المدن دي بتعمل إيه صح؟",
+    "start": 25.12,
+    "end": 40.1
+   },
+   {
+    "sp": "Tobias Brunnthaler",
+    "de": "Diese Städte machen sehr viel richtig. Sie schaffen es zum Beispiel, dass ihre Bürger immer mehr aufs Fahrrad steigen, statt das Auto zu benutzen.",
+    "ar": "المدن دي بتعمل حاجات كتير صح. مثلاً قدروا يخلّوا سكانهم يركبوا العجلة أكتر وأكتر بدل العربية.",
+    "start": 40.96,
+    "end": 49.82
+   },
+   {
+    "de": "Die wichtigste Voraussetzung dafür ist natürlich der Ausbau der Radwege: Es werden breitere und neue Radstrecken eingerichtet, Straßen in reine Fahrradstraßen umgewandelt, in denen Radfahrer Vorfahrt haben, Über- oder Unterführungen für Radfahrer gebaut, damit gefährliche Kreuzungen umgangen werden können.",
+    "ar": "أهم شرط لكده طبعاً توسيع مسارات العجل: بيعملوا مسارات عجل أعرض ومسارات جديدة، وبيحوّلوا شوارع لشوارع عجل بس بتبقى فيها الأولوية لراكبي العجل، وبيبنوا كباري أو أنفاق لراكبي العجل علشان يتجنّبوا التقاطعات الخطرة.",
+    "start": 49.82,
+    "end": 71.08
+   },
+   {
+    "de": "Außerdem werden die Parkmöglichkeiten für Fahrräder in diesen Städten verbessert. Es gibt Service-Stationen, an denen man Reparaturen an Bremsen oder Klingeln durchführen lassen kann, den Reifendruck prüfen oder Ersatzteile kaufen kann, Scherben-Dienste und vieles mehr.",
+    "ar": "وكمان أماكن ركن العجل في المدن دي بقت أحسن. فيه محطات خدمة تقدر تصلّح فيها الفرامل أو الجرس، تتشيّك على ضغط الكاوتش أو تشتري قطع غيار، وفيه خدمة تنضيف الزجاج المكسور وغيرها كتير.",
+    "start": 71.92,
+    "end": 89.32
+   },
+   {
+    "sp": "Moderatorin",
+    "de": "Was ist neben der Infrastruktur noch nötig, um die Bürger zum Umsteigen zu bewegen?",
+    "ar": "غير البنية التحتية، إيه كمان لازم علشان الناس تغيّر وتستخدم العجلة؟",
+    "start": 90.52,
+    "end": 95.68
+   },
+   {
+    "sp": "Tobias Brunnthaler",
+    "de": "Wichtig ist, dass die Bürger erkennen können, dass eine fußgänger- und fahrradfreundliche Stadt eine lebenswerte Stadt ist. Dass sie spüren: Hier lebe ich in einem attraktiven Umfeld, ohne auf Komfort zu verzichten.",
+    "ar": "المهم إن الناس يحسّوا إن المدينة اللي بتحترم المشاة والعجل هي مدينة تستاهل العيشة. إنهم يحسّوا: أنا عايش هنا في مكان حلو، من غير ما أتنازل عن الراحة.",
+    "start": 96.44,
+    "end": 110.4
+   },
+   {
+    "de": "Fest steht doch: Beim Radfahren kann man das Schöne mit dem Nützlichen verbinden. Anstatt im Stau zu stehen oder einen Parkplatz zu suchen, steigere ich Fitness und Kondition und kann mich gleichzeitig entspannen.",
+    "ar": "المؤكد إن ركوب العجلة بيربط المفيد بالحلو. بدل ما تقف في الزحمة أو تدوّر على مكان تركن فيه، أنت بتحسّن لياقتك وقدرتك على التحمّل وفي نفس الوقت بترتاح.",
+    "start": 111.2,
+    "end": 126.06
+   },
+   {
+    "de": "Und nebenbei spare ich Geld und schütze aktiv die Umwelt. Bessere Argumente für das Fahrradfahren gibt es nicht!",
+    "ar": "وكمان على الهامش بتوفّر فلوس وبتحمي البيئة فعلاً. مفيش حجج أحسن من كده لركوب العجلة!",
+    "start": 126.96,
+    "end": 134.86
+   },
+   {
+    "sp": "Moderatorin",
+    "de": "Sagen Sie uns doch bitte zum Abschluss noch, wie Sie die Chancen sehen, dass in ganz Deutschland mehr und mehr Menschen aufs Fahrrad umsteigen.",
+    "ar": "قولّنا في الآخر لو سمحت، إيه فرص إن ناس أكتر وأكتر في ألمانيا كلها يبدأوا يركبوا العجلة؟",
+    "start": 136.12,
+    "end": 144.76
+   },
+   {
+    "sp": "Tobias Brunnthaler",
+    "de": "Ich sehe die Entwicklungen sehr positiv. Die Zeiten, in denen sich alles nur ums Auto drehte, sind vorbei.",
+    "ar": "أنا شايف التطورات إيجابية جداً. الأيام اللي كان كل حاجة فيها ماشية على العربية خلصت.",
+    "start": 145.8,
+    "end": 152.78
+   },
+   {
+    "de": "Zum einen hat die Politik erkannt, dass das Fahrrad eine sehr wichtige Rolle bei der Mobilität der Zukunft einnimmt.",
+    "ar": "من ناحية، السياسة فهمت إن العجلة لها دور مهم جداً في تنقلات المستقبل.",
+    "start": 153.74,
+    "end": 160.08
+   },
+   {
+    "de": "Außerdem nehmen auch die Bürger selbst die Sache in die Hand und demonstrieren für Verbesserungen im Radverkehr.",
+    "ar": "وكمان المواطنين نفسهم بقوا ياخدوا الموضوع في إيدهم ويتظاهروا علشان تحسينات في مسارات العجل.",
+    "start": 160.38,
+    "end": 167.78
+   },
+   {
+    "de": "Und schließlich kann kaum jemand leugnen, dass das Fahrrad besonders in Stadtgebieten meist die klügste Wahl ist. Und das erkennen hier offenbar auch junge Menschen immer mehr: Fahrradfahren ist in.",
+    "ar": "وأخيراً، صعب حد ينكر إن العجلة، خصوصاً في المدن، هي غالباً أذكى اختيار. ويبدو إن الشباب كمان بقوا شايفين ده أكتر وأكتر: ركوب العجلة بقى موضة.",
+    "start": 168.5,
+    "end": 181.8
+   }
+  ]
+ },
+ "assets/kb-b12-cd3-track22.mp3": {
+  "cd": 3,
+  "track": 22,
+  "aufgabe": "1",
+  "source": "printed",
+  "lines": [
+   {
+    "sp": "Mann 1",
+    "de": "So, noch ein bisschen auflockern, das dürfte tief genug sein. Jetzt könnt ihr ein bisschen von der neuen Erde ins Loch geben.",
+    "ar": "كده، نفكّك التراب شوية، كده يبقى عميق كفاية. دلوقتي تقدروا تحطوا شوية من التراب الجديد في الحفرة.",
+    "start": 26.36,
+    "end": 40.04
+   },
+   {
+    "sp": "Kind",
+    "de": "Halt mal fest.",
+    "ar": "امسك هنا شوية.",
+    "start": 40.56,
+    "end": 41.24
+   },
+   {
+    "sp": "Mann 1",
+    "de": "Das reicht erst mal, danke! Und jetzt, Rudi, ganz langsam den Baum einsetzen. Moment, ich helfe dir. Kinder, ist er so gerade?",
+    "ar": "كده كفاية، شكراً! ودلوقتي يا رودي، حطّ الشجرة بالراحة خالص. استنى، أنا هساعدك. يا ولاد، هي كده مظبوطة؟",
+    "start": 44.12,
+    "end": 58.52
+   },
+   {
+    "sp": "Kind",
+    "de": "Ein bisschen da rüber, ja, so ist es gut!",
+    "ar": "شوية على هناك، أيوه، كده تمام!",
+    "start": 59.6,
+    "end": 64.96
+   },
+   {
+    "sp": "Mann 1",
+    "de": "Ok, dann jetzt bitte das Loch mit der Erde auffüllen. Das sieht gut aus! Kinder, ihr könnt jetzt gießen, hier sind die Gießkannen.",
+    "ar": "طيب، دلوقتي املوا الحفرة بالتراب. شكلها حلو! يا ولاد، تقدروا تسقوا دلوقتي، اهو الرشاشات.",
+    "start": 65.73,
+    "end": 83.59
+   },
+   {
+    "sp": "Frau 1",
+    "de": "So, das wird also mal die Dorflinde!",
+    "ar": "كده، دي هتبقى شجرة الزيزفون بتاعة القرية!",
+    "start": 86.78,
+    "end": 89.94
+   },
+   {
+    "sp": "Mann 2",
+    "de": "Na, hoffentlich wächst die gut an!",
+    "ar": "طيب، يا رب تمسك في الأرض كويس!",
+    "start": 91.38,
+    "end": 93.34
+   },
+   {
+    "sp": "Frau 2",
+    "de": "War ja gar nicht so schwierig.",
+    "ar": "ما كانتش صعبة قوي.",
+    "start": 94.12,
+    "end": 95.56
+   }
+  ]
+ },
+ "assets/kb-b12-cd3-track23.mp3": {
+  "cd": 3,
+  "track": 23,
+  "aufgabe": "6b und c",
+  "source": "printed",
+  "lines": [
+   {
+    "sp": "Sprecher",
+    "de": "Forum Zukunft – mit Annabelle Großer",
+    "ar": "منتدى المستقبل – مع أنابيله جروسر",
+    "start": 10.84,
+    "end": 14.84
+   },
+   {
+    "sp": "Frau Großer",
+    "de": "Ja, liebe Hörerinnen und Hörer, Sie hörten einen Bericht über das „Menschendorf“ in Österreich. Also ich persönlich könnte mir ja auch gut vorstellen, dort zu leben.",
+    "ar": "أيوه، حبايبنا المستمعين، انتو سمعتوا تقرير عن «قرية الناس» في النمسا. أنا شخصياً كمان ممكن أتخيل نفسي عايشة هناك.",
+    "start": 16.14,
+    "end": 28.92
+   },
+   {
+    "de": "Aber ist das wirklich eine Wohnform, die sich in den nächsten Jahrzehnten durchsetzen wird? Hierüber und über weitere Themen möchte ich heute mit meinen Gästen sprechen.",
+    "ar": "بس هل ده فعلاً شكل سكن هيفرض نفسه في العقود الجاية؟ عن ده وعن موضوعات تانية عايزة أتكلم النهارده مع ضيوفي.",
+    "start": 28.92,
+    "end": 41.6
+   },
+   {
+    "de": "Meine Gäste sind Gabriella Granados vom „Institut 2050“ aus Wien, Dr. Konrad Fischer von der Universität Berlin und Ronald Brandes vom Herrnheimer Forschungsinstitut. Alle drei beschäftigen sich seit Jahren mit Zukunftsszenarien.",
+    "ar": "ضيوفي هما جابرييلا جرانادوس من «معهد ٢٠٥٠» في فيينا، والدكتور كونراد فيشر من جامعة برلين، ورونالد براندس من معهد هيرنهايم للأبحاث. التلاتة بقالهم سنين بيشتغلوا على سيناريوهات المستقبل.",
+    "start": 42.52,
+    "end": 61.53
+   },
+   {
+    "sp": "Frau Granados",
+    "de": "Hallo.",
+    "ar": "أهلاً.",
+    "start": 62.64,
+    "end": 63.08
+   },
+   {
+    "sp": "Herr Dr. Fischer",
+    "de": "Guten Tag.",
+    "ar": "نهارك سعيد.",
+    "start": 63.32,
+    "end": 63.87
+   },
+   {
+    "sp": "Herr Brandes",
+    "de": "Danke schön für die Einladung.",
+    "ar": "شكراً على الدعوة.",
+    "start": 63.87,
+    "end": 65.26
+   },
+   {
+    "sp": "Frau Großer",
+    "de": "Ja, Frau Granados, an Sie habe ich gleich die erste Frage: Das Modell vom Mehrgenerationen-Wohnen ist ja eigentlich eine schöne Vorstellung.",
+    "ar": "أيوه، مدام جرانادوس، ليكي أول سؤال: نموذج سكن أجيال مختلفة مع بعض هو في الحقيقة فكرة حلوة.",
+    "start": 65.96,
+    "end": 76.44
+   },
+   {
+    "de": "Aber ist es realistisch, dass wir hiermit unsere gesellschaftlichen Probleme in den Griff bekommen?",
+    "ar": "بس هل ده واقعي إننا بكده نحل مشاكلنا الاجتماعية؟",
+    "start": 77.06,
+    "end": 83.3
+   },
+   {
+    "sp": "Frau Granados",
+    "de": "Warum nicht? Die Zahl der Menschen ohne Familie nimmt ja zu. Und dann ist solch ein Projekt eine geeignete Form, um im Alter nicht allein zu sein.",
+    "ar": "ليه لأ؟ عدد الناس اللي من غير عيلة بيزيد. وساعتها مشروع زي ده يبقى شكل مناسب إن الواحد مايبقاش لوحده وهو كبير.",
+    "start": 83.3,
+    "end": 93.32
+   },
+   {
+    "sp": "Herr Dr. Fischer",
+    "de": "Also wenn ich hier mal ein paar konkrete Zahlen nennen darf …",
+    "ar": "لو تسمحوا لي أقول شوية أرقام محددة...",
+    "start": 93.36,
+    "end": 96.74
+   },
+   {
+    "sp": "Frau Großer",
+    "de": "Gern, Herr Dr. Fischer.",
+    "ar": "اتفضل، دكتور فيشر.",
+    "start": 97.42,
+    "end": 98.4
+   },
+   {
+    "sp": "Herr Dr. Fischer",
+    "de": "In wenigen Jahrzehnten wird sich die Zahl der über 60-Jährigen in Deutschland verdoppeln und die der über 90-Jährigen verdreifachen.",
+    "ar": "في كام عشر سنة، عدد اللي فوق الستين في ألمانيا هيبقى الضعف، وعدد اللي فوق التسعين هيبقى تلات أضعاف.",
+    "start": 98.8,
+    "end": 107.62
+   },
+   {
+    "de": "Da können wir nicht so tun, als ob alle alten Menschen persönlich und individuell betreut werden könnten.",
+    "ar": "ساعتها ما ينفعش نعمل نفسنا إن كل الكبار ممكن حد يرعاهم شخصياً ولوحده.",
+    "start": 108.62,
+    "end": 114.54
+   },
+   {
+    "de": "Das wird nur für wenige Menschen funktionieren.",
+    "ar": "ده هينفع مع ناس قليلة بس.",
+    "start": 115.52,
+    "end": 118.4
+   },
+   {
+    "de": "Wir müssen weiter intensiv an Lösungen aus dem Technologiebereich denken.",
+    "ar": "لازم نفضل نفكر بجدية في حلول من مجال التكنولوجيا.",
+    "start": 119.44,
+    "end": 123.98
+   },
+   {
+    "de": "Sie wissen ja, dass mehrere Hersteller Haushalts- und Pflege-Roboter entwickeln.",
+    "ar": "انتو عارفين إن كذا شركة بتطوّر روبوتات للمنزل والرعاية.",
+    "start": 124.94,
+    "end": 129.98
+   },
+   {
+    "de": "Schon in naher Zukunft sollen sie den Senioren im Alltag helfen können.",
+    "ar": "وقريب جداً المفروض يقدروا يساعدوا الكبار في حياتهم اليومية.",
+    "start": 130.88,
+    "end": 135.72
+   },
+   {
+    "sp": "Frau Großer",
+    "de": "Aber so einen Roboter können sich doch sicher nur wenige Menschen leisten, sie sind doch bestimmt wahnsinnig teuer.",
+    "ar": "بس روبوت زي ده أكيد ناس قليلة اللي تقدروا يدفعوا فيه، أكيد غالي جداً.",
+    "start": 135.72,
+    "end": 143.46
+   },
+   {
+    "sp": "Herr Dr. Fischer",
+    "de": "Ich denke hier zunächst auch nicht an einen Einsatz im privaten Haushalt, sondern zum Beispiel in Kliniken oder Pflegeheimen, wo sie vielen Menschen helfen können.",
+    "ar": "أنا في الأول مش بقصد الاستخدام في البيت، لكن مثلاً في المستشفيات أو دور الرعاية، اللي يقدروا يساعدوا فيها ناس كتير.",
+    "start": 144.08,
+    "end": 154.0
+   },
+   {
+    "de": "Die Roboter werden dann Blutdruck messen, Tabletten und Getränke verteilen, den Weg zeigen.",
+    "ar": "ساعتها الروبوتات هتقيس الضغط، وتوزّع الدوا والمشروبات، وتورّي الطريق.",
+    "start": 154.82,
+    "end": 160.5
+   },
+   {
+    "sp": "Frau Großer",
+    "de": "Herr Brandes, könnten Sie sich vorstellen, sich in 40 Jahren von einem Roboter pflegen zu lassen?",
+    "ar": "أستاذ براندس، تقدر تتخيل إن بعد ٤٠ سنة روبوت هو اللي يرعاك؟",
+    "start": 160.5,
+    "end": 168.86
+   },
+   {
+    "sp": "Herr Brandes",
+    "de": "Zunächst einmal: Natürlich kann ein Automat niemals einen Menschen ersetzen.",
+    "ar": "أول حاجة: طبعاً الجهاز الآلي عمره ما يعوّض إنسان.",
+    "start": 169.2,
+    "end": 174.64
+   },
+   {
+    "de": "Wenn aber immer mehr Menschen Hilfe brauchen und sich gleichzeitig immer weniger Personal um sie kümmern kann, dann haben wir keine andere Wahl.",
+    "ar": "بس لو ناس أكتر وأكتر محتاجين مساعدة، وفي نفس الوقت عدد اللي بيقدروا يهتموا بيهم بيقل، يبقى مفيش قدامنا اختيار تاني.",
+    "start": 175.6,
+    "end": 185.3
+   },
+   {
+    "de": "Es geht hier ja nicht nur darum, dass einem ein Roboter eine Tasse Tee einschenkt, sondern um Technologien, die uns ein unabhängiges Leben ermöglichen.",
+    "ar": "الموضوع مش بس إن روبوت يصبّ لك كوباية شاي، لكن تكنولوجيا تخلّينا نعيش مستقلين.",
+    "start": 185.3,
+    "end": 196.46
+   },
+   {
+    "sp": "Herr Dr. Fischer",
+    "de": "Da haben Sie recht, Herr Brandes.",
+    "ar": "معاك حق، أستاذ براندس.",
+    "start": 196.82,
+    "end": 199.29
+   },
+   {
+    "de": "Wir denken da zum Beispiel an ferngesteuerte Kameras, die Ärzten oder der Familie Kontakt zu den betreuten Personen ermöglichen.",
+    "ar": "إحنا بنفكر مثلاً في كاميرات بتتحكم عن بعد، بتخلّي الدكاترة أو العيلة على تواصل مع اللي بيتعاملوا معاهم.",
+    "start": 199.29,
+    "end": 207.4
+   },
+   {
+    "de": "Wir entwickeln neue Sensoren und Notrufsysteme wie z.B. eine Fußmatte vor dem Bett, die den Notarzt ruft, wenn ein Patient hinfällt und nicht mehr aufstehen kann.",
+    "ar": "بنطوّر حسّاسات جديدة وأنظمة استغاثة، زي مثلاً سجادة قدام السرير بتنادي الإسعاف لو المريض وقع ومقدرش يقوم.",
+    "start": 208.4,
+    "end": 220.04
+   },
+   {
+    "sp": "Frau Großer",
+    "de": "Die Nutzung von Elektronik nimmt ja in allen Lebensbereichen zu.",
+    "ar": "استخدام الإلكترونيات بيزيد في كل مجالات الحياة.",
+    "start": 220.48,
+    "end": 224.76
+   },
+   {
+    "de": "Herr Brandes, Sie sind heute als Experte für Mobilitätskonzepte bei uns. Welche Entwicklungen sehen Sie hier in den nächsten Jahren?",
+    "ar": "أستاذ براندس، انت معانا النهارده كخبير في مفاهيم التنقل. إيه التطورات اللي شايفها هنا في السنين الجاية؟",
+    "start": 225.52,
+    "end": 235.7
+   },
+   {
+    "de": "Wollen Sie den Deutschen das Auto wegnehmen?",
+    "ar": "عايز تشيل العربية من الألمان؟",
+    "start": 236.66,
+    "end": 240.22
+   },
+   {
+    "sp": "Herr Brandes",
+    "de": "Nein, das wird wohl schwierig. Es wird im Moment ja auch noch gebraucht, vor allem auf dem Land.",
+    "ar": "لأ، ده هيبقى صعب. دلوقتي لسه محتاجينها، خصوصاً في الريف.",
+    "start": 240.96,
+    "end": 246.98
+   },
+   {
+    "de": "Aber wir müssen noch mehr auf Elektroautos setzen.",
+    "ar": "بس لازم نعتمد أكتر على العربيات الكهربا.",
+    "start": 247.72,
+    "end": 251.08
+   },
+   {
+    "sp": "Frau Granados",
+    "de": "Entschuldigen Sie, dass ich unterbreche, Herr Brandes.",
+    "ar": "معلش إني بقطعك يا أستاذ براندس.",
+    "start": 251.28,
+    "end": 253.7
+   },
+   {
+    "de": "Aber Sie tun gerade so, als ob Elektroautos keine Energie verbrauchen würden. Das ist doch auch keine Lösung.",
+    "ar": "بس انت بتتكلم كأن العربيات الكهربا مش بتستهلك طاقة. ده كمان مش حل.",
+    "start": 254.28,
+    "end": 260.72
+   },
+   {
+    "de": "Das Stichwort der Zukunft heißt meiner Meinung nach: teilen statt besitzen.",
+    "ar": "كلمة السر بتاعة المستقبل في رأيي: المشاركة بدل الملكية.",
+    "start": 261.72,
+    "end": 266.19
+   },
+   {
+    "sp": "Herr Brandes",
+    "de": "Lassen Sie mich doch bitte ausreden, Frau Granados, ich komme gleich noch dazu: Es gibt die Vision, dass wir 2050 nicht mehr mit Benzin oder Diesel, sondern rein elektrisch fahren.",
+    "ar": "خلّيني أكمّل لو سمحتي يا مدام جرانادوس، أنا هتكلم على دي كمان: فيه رؤية إننا سنة ٢٠٥٠ مش هنمشي بنزين أو ديزل، لكن كهربا خالص.",
+    "start": 266.64,
+    "end": 280.74
+   },
+   {
+    "de": "Und ich denke, dass wir dieses Ziel erreichen können.",
+    "ar": "وأنا شايف إننا نقدر نوصل للهدف ده.",
+    "start": 281.52,
+    "end": 284.68
+   },
+   {
+    "de": "Zum anderen wird es so sein, wie Sie schon sagten: Das Teilen wird immer wichtiger werden.",
+    "ar": "ومن ناحية تانية، هيبقى زي ما انتي قلت: المشاركة هتبقى أهم وأهم.",
+    "start": 284.68,
+    "end": 290.6
+   },
+   {
+    "de": "Wie heute schon beim Carsharing, werden die Menschen auch Elektroautos gemeinschaftlich nutzen.",
+    "ar": "زي ما بيحصل دلوقتي في مشاركة العربيات، الناس هتستخدم العربيات الكهربا مع بعض.",
+    "start": 291.24,
+    "end": 297.24
+   },
+   {
+    "sp": "Frau Großer",
+    "de": "Danke, Herr Brandes. An dieser Stelle möchte ich gern direkt unseren ersten Anrufer, Herrn Unruh, zu Wort kommen lassen.",
+    "ar": "شكراً يا أستاذ براندس. هنا عايزة أدّي الكلمة لمتصلنا الأول، أستاذ أونرو.",
+    "start": 297.58,
+    "end": 305.48
+   },
+   {
+    "de": "Wie sehen Sie das Thema Mobilität der Zukunft?",
+    "ar": "شايف موضوع تنقلات المستقبل إزاي؟",
+    "start": 306.5,
+    "end": 309.92
+   },
+   {
+    "sp": "Herr Unruh",
+    "de": "Guten Tag zusammen! Also, mir fehlt vor allem eines bei all diesen Überlegungen: der aktive Klimaschutz.",
+    "ar": "نهاركوا سعيد! بصراحة، اللي ناقصني في كل الكلام ده حاجة واحدة: حماية المناخ الفعلية.",
+    "start": 309.92,
+    "end": 319.22
+   },
+   {
+    "de": "Ich habe das Gefühl, dass wir in Sachen Klimaschutz immer noch so tun, als ob wir ewig Zeit für Veränderungen hätten.",
+    "ar": "حاسس إننا في موضوع حماية المناخ لسه بنعمل نفسنا إن عندنا وقت طويل للتغيير.",
+    "start": 319.22,
+    "end": 328.49
+   },
+   {
+    "de": "Dabei ist die Sache ganz einfach: Wir müssten alle viel mehr mit dem Fahrrad fahren. Das löst mehrere Probleme auf einmal!",
+    "ar": "مع إن الموضوع بسيط خالص: كلنا لازم نركب العجلة أكتر بكتير. ده بيحل كذا مشكلة مرة واحدة!",
+    "start": 328.49,
+    "end": 337.88
+   },
+   {
+    "sp": "Frau Großer",
+    "de": "Danke für Ihren Anruf, Herr Unruh. Da hat Ihnen unser Hörer doch aus der Seele gesprochen, Frau Granados, oder?",
+    "ar": "شكراً على مكالمتك يا أستاذ أونرو. المتصل بتاعنا عبر عن اللي جواكي، صح يا مدام جرانادوس؟",
+    "start": 337.88,
+    "end": 346.48
+   },
+   {
+    "sp": "Frau Granados",
+    "de": "Ja, natürlich. Das Fahrrad ist eines der ökologischsten Verkehrsmittel überhaupt und hier können wir noch sehr viel für Klima und Geldbeutel tun.",
+    "ar": "أيوه طبعاً. العجلة واحدة من أكتر وسايل المواصلات صديقة للبيئة، وهنا نقدر نعمل كتير للمناخ وللجيب.",
+    "start": 346.9,
+    "end": 355.74
+   },
+   {
+    "de": "In diesem Zusammenhang will ich noch einen anderen Aspekt erwähnen: Lange Zeit galt Umweltschutz ja als Aufgabe der Politik.",
+    "ar": "في السياق ده عايزة أذكر نقطة تانية: فترة طويلة كانت حماية البيئة شغل السياسة.",
+    "start": 356.78,
+    "end": 365.04
+   },
+   {
+    "de": "Hier hat sich in den letzten Jahrzehnten unheimlich viel verändert, weil auch die Bevölkerung Initiative ergreift.",
+    "ar": "وهنا حصل تغيير كبير جداً في العقود الأخيرة، لأن الناس نفسهم بقوا ياخدوا زمام المبادرة.",
+    "start": 365.84,
+    "end": 372.44
+   },
+   {
+    "sp": "Frau Großer",
+    "de": "Können Sie ein Beispiel nennen, Frau Granados?",
+    "ar": "تقدري تدّي مثال يا مدام جرانادوس؟",
+    "start": 372.94,
+    "end": 375.56
+   },
+   {
+    "sp": "Frau Granados",
+    "de": "Ja, gerade im Bereich der Ernährung finden wir zahlreiche Beispiele.",
+    "ar": "أيوه، خصوصاً في مجال الأكل فيه أمثلة كتير.",
+    "start": 376.24,
+    "end": 380.22
+   },
+   {
+    "de": "Wenn Sie sich in den großen Städten umschauen, finden Sie überall Gemeinschaftsgärten und Bienenstöcke erobern die Hochhäuser.",
+    "ar": "لو بصيتوا في المدن الكبيرة، هتلاقوا جنائن مشتركة في كل حتة، وخلايا نحل بتغزو العمارات العالية.",
+    "start": 381.04,
+    "end": 388.96
+   },
+   {
+    "de": "Die Menschen wünschen sich Lebensmittel, von denen sie wissen, wo sie herkommen.",
+    "ar": "الناس عايزين أكل يعرفوا هو جاي منين.",
+    "start": 389.6,
+    "end": 394.14
+   },
+   {
+    "de": "Statt ihre Lebensmittel wie bisher im Supermarkt zu kaufen, bauen sie ihr Obst und Gemüse lieber selbst an.",
+    "ar": "بدل ما يشتروا أكلهم من السوبر ماركت زي الأول، بقوا يزرعوا فواكههم وخضارهم بنفسهم.",
+    "start": 394.8,
+    "end": 401.2
+   },
+   {
+    "sp": "Frau Großer",
+    "de": "Ja, liebe Hörerinnen und Hörer, wie ist es bei Ihnen? Was ist Ihnen wichtig? Das würden wir gern wissen.",
+    "ar": "أيوه، حبايبنا المستمعين، وانتو إيه رأيكوا؟ إيه المهم عندكم؟ ده عايزين نعرفه.",
+    "start": 401.84,
+    "end": 410.71
+   },
+   {
+    "de": "Rufen Sie uns an oder schicken Sie uns eine E-Mail.",
+    "ar": "اتصلوا بنا أو ابعتولنا إيميل.",
+    "start": 410.71,
+    "end": 414.12
+   },
+   {
+    "de": "Unsere Gäste sind auch weiterhin im Chat für Sie da. Wir machen jetzt eine kleine Pause mit Musik von den „Roaring Tomatoes“!",
+    "ar": "ضيوفنا كمان هيفضلوا معاكم في الشات. دلوقتي هناخد بريك صغير مع موسيقى من «روارينج توميتوز»!",
+    "start": 414.96,
+    "end": 425.02
+   }
+  ]
  }
 }
