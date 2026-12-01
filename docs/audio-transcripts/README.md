@@ -26,9 +26,9 @@ heading ("Aufgabe 2a · CD1 · Track 03").
 
 - `printed` - the book's own transcript (Hueber's published Transkriptionen
   for that volume). Authoritative; use wherever it exists.
-- `audio` - transcribed from the recording and cross-checked against the text
-  printed on the page that plays it. Sound effects and sung lines are left out
-  rather than guessed.
+- `audio` - German taken from an ASR (Whisper) pass over the recording, for a
+  track that has no printed text. Not checked by ear. Sound effects and sung lines
+  are left out rather than guessed.
 
 A track with no confirmed text gets no entry: the player then shows no
 transcript block instead of an empty or invented one.
@@ -61,13 +61,15 @@ recorded for A2.
   Arbeitsbuch S. N"), the text on that workbook page (PRs #1231, #1232). Line timings
   in all entries come from a local Whisper alignment and are not ear-checked.
 - `audio` (3 entries, all in `kb-a11.json`: `kb-cd1-track15`, `kb-cd1-track24`,
-  `kb-cd1-track25`) means ASR with no printed text. Track 24 is trimmed to its first
+  `kb-cd1-track25`) means ASR of the recording, with no printed text for that track (same definition as
+  above). Track 24 is trimmed to its first
   18 lines; the shuffled rest is not included (#1230).
 
 ### Tracks with no entry (A1), and why
 
 Reasons are those recorded in the batch PRs (#1230 to #1235) and in this README.
-"Not listened to" means the decision rests on the printed transcript plus ASR only.
+None of these exclusion decisions was checked by ear: every reason comes from the
+printed text and ASR output, not from listening to the audio.
 
 - Kursbuch A1.1: `kb-cd1-track09` (alphabet; Hueber says "vgl. Kursbuch", ASR letters
   unreliable); `kb-cd2-track09`, `kb-cd2-track17`, `kb-cd2-track18`, `kb-cd2-track19`
@@ -79,12 +81,13 @@ Reasons are those recorded in the batch PRs (#1230 to #1235) and in this README.
   lyrics); `kb-a12-cd3-track23` (picture-viewing intro). `kb-cd3-track38` to
   `kb-cd3-track45` (8 tracks, 15 to 54 s, ASR heard 1 to 4 words) were not in a batch
   and have no recorded decision beyond that.
-- Arbeitsbuch A1.1: `ab-cd1-track01` (14 s, no ASR run, not referenced by any page).
+- Arbeitsbuch A1.1: `ab-cd1-track01` (14 s, no ASR run; not proven blank; no page marker found in a search of `src`, the
+  only hit is the audio host list `src/audio-cdn-manifest.json`).
 - Arbeitsbuch A1.2: `ab-a12-cd2-track10`, `ab-cd2-track44` (sound pictures);
   `ab-a12-cd2-track12`, `ab-a12-cd2-track16`, `ab-cd2-track38` (items heard, not
   printed); `ab-a12-track22`, `ab-a12-track23` (the ? or ! is the exercise answer);
   `ab-cd2-track36` (see below); `ab-cd2-track45`, `ab-cd2-track46`, `ab-cd2-track47`
-  (no ASR run, never transcribed).
+  (no ASR run, never transcribed; not proven blank).
 
 ## Known defects found while building this
 
