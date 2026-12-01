@@ -350,7 +350,7 @@ export function NativeAB12P31to46({page}:{page:string}){
   {stext(498,1003,175,'Vokale: „o“ und „u“',{color:'#787a68'},'naEvalC40 naNw')}
   {audio('assets/ab-a12-cd2-track16.mp3',42,1092,'CD2 · Track16','1')}
   {title('1',109,1064,400,'Sie hören jeweils vier Wörter.','naGB naNw')}
-  {audio('assets/ab-a12-cd2-track17.mp3',573,1064,'CD2 · Track17','1')}
+  {audio('assets/ab-a12-cd2-track17.mp3',573,1064,'CD2 · Track17','2')}
   {text(680,1060,288,'Hören Sie und sprechen Sie nach.','naBold naNw')}
   {text(146,1099,422,'Wie oft hören Sie „o“, wie oft „u“? Notieren Sie.','naNw')}
   {text(147,1128,8,'1','naNw')}
