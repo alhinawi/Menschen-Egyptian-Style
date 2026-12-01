@@ -1231,5 +1231,95 @@
     "reactExercises": true,
     "batchcss": true,
     "bookcss": true
+  },
+  "ab-b12-m1.html": {
+    "slug": "ab-b12-m1",
+    "title": "Menschen B1.2 · Arbeitsbuch · Lektion 13-15",
+    "reader": true,
+    "themes": true,
+    "styles": [],
+    "initializers": [
+      "glossary",
+      "pronunciation-index",
+      "base-vocab",
+      "meanings",
+      "ab-b12-m1"
+    ],
+    "bodyAttrs": {},
+    "reactExercises": true,
+    "batchcss": true,
+    "bookcss": true
+  },
+  "ab-b12-m2.html": {
+    "slug": "ab-b12-m2",
+    "title": "Menschen B1.2 · Arbeitsbuch · Lektion 16-18",
+    "reader": true,
+    "themes": true,
+    "styles": [],
+    "initializers": [
+      "glossary",
+      "pronunciation-index",
+      "base-vocab",
+      "meanings",
+      "ab-b12-m2"
+    ],
+    "bodyAttrs": {},
+    "reactExercises": true,
+    "batchcss": true,
+    "bookcss": true
+  },
+  "ab-b12-m3.html": {
+    "slug": "ab-b12-m3",
+    "title": "Menschen B1.2 · Arbeitsbuch · Lektion 19-21",
+    "reader": true,
+    "themes": true,
+    "styles": [],
+    "initializers": [
+      "glossary",
+      "pronunciation-index",
+      "base-vocab",
+      "meanings",
+      "ab-b12-m3"
+    ],
+    "bodyAttrs": {},
+    "reactExercises": true,
+    "batchcss": true,
+    "bookcss": true
+  },
+  "ab-b12-m4.html": {
+    "slug": "ab-b12-m4",
+    "title": "Menschen B1.2 · Arbeitsbuch · Lektion 22-24",
+    "reader": true,
+    "themes": true,
+    "styles": [],
+    "initializers": [
+      "glossary",
+      "pronunciation-index",
+      "base-vocab",
+      "meanings",
+      "ab-b12-m4"
+    ],
+    "bodyAttrs": {},
+    "reactExercises": true,
+    "batchcss": true,
+    "bookcss": true
+  },
+  "ab-b12-m5.html": {
+    "slug": "ab-b12-m5",
+    "title": "Menschen B1.2 · Arbeitsbuch · Anhang: Grammatik + Lösungen",
+    "reader": true,
+    "themes": true,
+    "styles": [],
+    "initializers": [
+      "glossary",
+      "pronunciation-index",
+      "base-vocab",
+      "meanings",
+      "ab-b12-m5"
+    ],
+    "bodyAttrs": {},
+    "reactExercises": true,
+    "batchcss": true,
+    "bookcss": true
   }
 }
