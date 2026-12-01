@@ -9,8 +9,13 @@ function Player({audio}:{audio:HTMLAudioElement}){
  const [state,setState]=useState({time:audio.currentTime,duration:audio.duration,paused:audio.paused});
  useEffect(()=>{const sync=()=>setState({time:audio.currentTime,duration:audio.duration,paused:audio.paused});const events=['timeupdate','durationchange','loadedmetadata','play','pause','ended','seeked'];events.forEach(e=>audio.addEventListener(e,sync));audio.preload='metadata';sync();return()=>events.forEach(e=>audio.removeEventListener(e,sync))},[audio]);
  // After the no-range host fix swaps in a blob: URL, the track label still
- // comes from the original file path kept on the element.
- const src=audio.dataset.originalSrc||audio.getAttribute('src')||audio.querySelector('source')?.getAttribute('src')||'';
+ // comes from the original file path kept on the element. A marker tap sets a
+ // new plain src on the same element before that blob swap catches up, so the
+ // live attribute wins whenever it is not a blob: URL; reading originalSrc
+ // first would keep the previous track's label and transcript on screen until
+ // the new blob landed.
+ const attrSrc=audio.getAttribute('src')||audio.querySelector('source')?.getAttribute('src')||'';
+ const src=attrSrc&&!attrSrc.startsWith('blob:')?attrSrc:audio.dataset.originalSrc||attrSrc;
  const track=src.match(/cd(\d+)-track(\d+)/i);
  const bareTrack=track?null:src.match(/track(\d+)\.(?:mp3|wav|ogg)$/i);
  // The printed CD and track number come from the file name; the exercise
