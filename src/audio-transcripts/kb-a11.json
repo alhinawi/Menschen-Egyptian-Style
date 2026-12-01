@@ -555,6 +555,188 @@
       }
     ]
   },
+  "assets/kb-cd1-track15.mp3": {
+    "cd": 1,
+    "track": 15,
+    "aufgabe": "4a",
+    "source": "audio",
+    "lines": [
+      {
+        "de": "0",
+        "ar": "صفر",
+        "start": 2.96,
+        "end": 3.66
+      },
+      {
+        "de": "1",
+        "ar": "واحد",
+        "start": 5.74,
+        "end": 6.44
+      },
+      {
+        "de": "2",
+        "ar": "اتنين",
+        "start": 8.14,
+        "end": 8.84
+      },
+      {
+        "de": "3",
+        "ar": "تلاتة",
+        "start": 11.0,
+        "end": 11.7
+      },
+      {
+        "de": "4",
+        "ar": "أربعة",
+        "start": 13.6,
+        "end": 14.34
+      },
+      {
+        "de": "5",
+        "ar": "خمسة",
+        "start": 16.2,
+        "end": 16.9
+      },
+      {
+        "de": "6",
+        "ar": "ستة",
+        "start": 18.9,
+        "end": 19.64
+      },
+      {
+        "de": "7",
+        "ar": "سبعة",
+        "start": 21.7,
+        "end": 22.4
+      },
+      {
+        "de": "8",
+        "ar": "تمانية",
+        "start": 24.24,
+        "end": 24.94
+      },
+      {
+        "de": "9",
+        "ar": "تسعة",
+        "start": 26.88,
+        "end": 27.58
+      },
+      {
+        "de": "10",
+        "ar": "عشرة",
+        "start": 27.58,
+        "end": 30.12
+      },
+      {
+        "de": "11",
+        "ar": "احداشر",
+        "start": 30.12,
+        "end": 32.76
+      },
+      {
+        "de": "12",
+        "ar": "اتناشر",
+        "start": 34.22,
+        "end": 35.62
+      },
+      {
+        "de": "13",
+        "ar": "تلاتاشر",
+        "start": 37.12,
+        "end": 38.52
+      },
+      {
+        "de": "14",
+        "ar": "أربعتاشر",
+        "start": 39.96,
+        "end": 41.36
+      },
+      {
+        "de": "15",
+        "ar": "خمستاشر",
+        "start": 42.8,
+        "end": 44.2
+      },
+      {
+        "de": "16",
+        "ar": "ستاشر",
+        "start": 45.94,
+        "end": 47.34
+      },
+      {
+        "de": "17",
+        "ar": "سبعتاشر",
+        "start": 48.92,
+        "end": 50.32
+      },
+      {
+        "de": "18",
+        "ar": "تمنتاشر",
+        "start": 51.86,
+        "end": 53.26
+      },
+      {
+        "de": "19",
+        "ar": "تسعتاشر",
+        "start": 54.66,
+        "end": 56.06
+      },
+      {
+        "de": "20",
+        "ar": "عشرين",
+        "start": 57.96,
+        "end": 59.36
+      },
+      {
+        "de": "30",
+        "ar": "تلاتين",
+        "start": 60.26,
+        "end": 61.92
+      },
+      {
+        "de": "40",
+        "ar": "أربعين",
+        "start": 63.4,
+        "end": 64.8
+      },
+      {
+        "de": "50",
+        "ar": "خمسين",
+        "start": 66.26,
+        "end": 67.56
+      },
+      {
+        "de": "60",
+        "ar": "ستين",
+        "start": 69.6,
+        "end": 71.0
+      },
+      {
+        "de": "70",
+        "ar": "سبعين",
+        "start": 72.72,
+        "end": 74.12
+      },
+      {
+        "de": "80",
+        "ar": "تمانين",
+        "start": 75.26,
+        "end": 76.9
+      },
+      {
+        "de": "90",
+        "ar": "تسعين",
+        "start": 78.72,
+        "end": 80.12
+      },
+      {
+        "de": "100",
+        "ar": "مية",
+        "start": 80.12,
+        "end": 82.86
+      }
+    ]
+  },
   "assets/kb-cd1-track16.mp3": {
     "cd": 1,
     "track": 16,
@@ -969,6 +1151,80 @@
         "ar": "موبل شتيجمان – السرير … الترابيزة … اللمبة – موبل شتيجمان …",
         "start": 101.38,
         "end": 104.74
+      }
+    ]
+  },
+  "assets/kb-cd1-track25.mp3": {
+    "cd": 1,
+    "track": 25,
+    "aufgabe": "5",
+    "source": "audio",
+    "lines": [
+      {
+        "de": "100",
+        "ar": "مية",
+        "start": 3.0,
+        "end": 4.22
+      },
+      {
+        "de": "200",
+        "ar": "ميتين",
+        "start": 5.0,
+        "end": 6.12
+      },
+      {
+        "de": "300",
+        "ar": "تلتمية",
+        "start": 7.0,
+        "end": 8.44
+      },
+      {
+        "de": "350",
+        "ar": "تلتمية وخمسين",
+        "start": 10.62,
+        "end": 12.02
+      },
+      {
+        "de": "650",
+        "ar": "ستمية وخمسين",
+        "start": 14.08,
+        "end": 15.48
+      },
+      {
+        "de": "1000",
+        "ar": "ألف",
+        "start": 17.06,
+        "end": 18.46
+      },
+      {
+        "de": "10.000",
+        "ar": "عشرة آلاف",
+        "start": 19.7,
+        "end": 23.0
+      },
+      {
+        "de": "100.000",
+        "ar": "مية ألف",
+        "start": 23.78,
+        "end": 25.06
+      },
+      {
+        "de": "897.000",
+        "ar": "تمنمية سبعة وتسعين ألف",
+        "start": 26.92,
+        "end": 29.58
+      },
+      {
+        "de": "898.000",
+        "ar": "تمنمية تمانية وتسعين ألف",
+        "start": 31.86,
+        "end": 34.52
+      },
+      {
+        "de": "1 Million",
+        "ar": "مليون",
+        "start": 35.06,
+        "end": 36.82
       }
     ]
   },
@@ -2729,6 +2985,1108 @@
         "ar": "شكراً! … تشاو!",
         "start": 54.62,
         "end": 54.98
+      }
+    ]
+  },
+  "kb-cd1-track02": {
+    "cd": 1,
+    "track": 2,
+    "aufgabe": "1",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Frau",
+        "de": "Ja, hallo? Wer ist denn da?",
+        "ar": "أيوه، ألو؟ مين معايا؟",
+        "start": 18.68,
+        "end": 21.38
+      },
+      {
+        "sp": "Winfried",
+        "de": "Hallo! Wie geht’s? Ich heiße Winfried …",
+        "ar": "أهلاً! عاملة إيه؟ أنا اسمي وينفريد …",
+        "start": 21.62,
+        "end": 23.96
+      },
+      {
+        "sp": "Frau",
+        "de": "Ooh. Winfried!",
+        "ar": "آه. وينفريد!",
+        "start": 24.44,
+        "end": 25.86
+      },
+      {
+        "sp": "Winfried",
+        "de": "… und ich komme aus Österreich.",
+        "ar": "… وأنا من النمسا.",
+        "start": 26.32,
+        "end": 27.76
+      },
+      {
+        "sp": "Frau",
+        "de": "Aha!",
+        "ar": "آها!",
+        "start": 27.76,
+        "end": 28.6
+      },
+      {
+        "sp": "Winfried",
+        "de": "Ich bin 32 …",
+        "ar": "عندي 32 سنة …",
+        "start": 29.34,
+        "end": 30.5
+      },
+      {
+        "sp": "Frau",
+        "de": "Ja?",
+        "ar": "أيوه؟",
+        "start": 31.02,
+        "end": 31.36
+      },
+      {
+        "sp": "Winfried",
+        "de": "… nicht verheiratet …",
+        "ar": "… ومش متجوز …",
+        "start": 31.76,
+        "end": 32.86
+      },
+      {
+        "sp": "Frau",
+        "de": "Oooh!",
+        "ar": "آه!",
+        "start": 32.96,
+        "end": 33.28
+      },
+      {
+        "sp": "Winfried",
+        "de": "… und ich wohne in … tut-tut-tut",
+        "ar": "… وساكن في … تو-تو-تو",
+        "start": 33.8,
+        "end": 34.74
+      },
+      {
+        "sp": "Frau",
+        "de": "Winfried? … Winfried?",
+        "ar": "وينفريد؟ … وينفريد؟",
+        "start": 35.8,
+        "end": 38.0
+      },
+      {
+        "sp": "Chor",
+        "de": "WINFRIED! Baramm … bambam … bambam … baraa-aahh!",
+        "ar": "وينفريد! بارام … بامبام … بامبام … باراا-اااه!"
+      },
+      {
+        "sp": "Chor",
+        "de": "WINFRIED! Baramm … bambam … bambam … baraa-aahh! …",
+        "ar": "وينفريد! بارام … بامبام … بامبام … باراا-اااه! …"
+      },
+      {
+        "sp": "Frau",
+        "de": "Wo wohnt Winfried? Wohnt er in Freiburg? Wohnt er in Zürich, in Köln, in Frankfurt?",
+        "ar": "وينفريد ساكن فين؟ ساكن في فرايبورج؟ ساكن في زوريخ، في كولونيا، في فرانكفورت؟",
+        "start": 58.64,
+        "end": 64.9
+      },
+      {
+        "sp": "Frau",
+        "de": "Wohnt er in Stuttgart? Wohnt er in Hamburg? Wo wohnt Winfried? Wo wohnt Winfried?",
+        "ar": "ساكن في شتوتجارت؟ ساكن في هامبورج؟ وينفريد ساكن فين؟ وينفريد ساكن فين؟",
+        "start": 65.96,
+        "end": 73.12
+      },
+      {
+        "sp": "Chor",
+        "de": "WINFRIED! Baramm … bambam … bambam … baraa-aahh!",
+        "ar": "وينفريد! بارام … بامبام … بامبام … باراا-اااه!"
+      },
+      {
+        "sp": "Chor",
+        "de": "WINFRIED! Baramm … bambam … bambam … baraa-aahh! …",
+        "ar": "وينفريد! بارام … بامبام … بامبام … باراا-اااه! …"
+      },
+      {
+        "sp": "Frau",
+        "de": "Wo wohnt Winfried? Wohnt er in Schwerin? Wohnt er in München, in Bonn, in Berlin?",
+        "ar": "وينفريد ساكن فين؟ ساكن في شفيرين؟ ساكن في ميونخ، في بون، في برلين؟",
+        "start": 90.28,
+        "end": 96.64
+      },
+      {
+        "sp": "Frau",
+        "de": "Wohnt er in Bamberg? Wohnt er in Wien? Wo wohnt Winfried? Wo wohnt Winfried?",
+        "ar": "ساكن في بامبرج؟ ساكن في فيينا؟ وينفريد ساكن فين؟ وينفريد ساكن فين؟",
+        "start": 98.28,
+        "end": 105.14
+      },
+      {
+        "sp": "Chor",
+        "de": "WINFRIED! Baramm … bambam … bambam … baraa-aahh!",
+        "ar": "وينفريد! بارام … بامبام … بامبام … باراا-اااه!"
+      },
+      {
+        "sp": "Chor",
+        "de": "WINFRIED! Baramm … bambam … bambam … baraa-aahh! …",
+        "ar": "وينفريد! بارام … بامبام … بامبام … باراا-اااه! …"
+      }
+    ]
+  },
+  "kb-cd1-track19": {
+    "cd": 1,
+    "track": 19,
+    "aufgabe": "3a",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Herbert",
+        "de": "Elvira!",
+        "ar": "إلفيرا!",
+        "start": 3.86,
+        "end": 4.7
+      },
+      {
+        "sp": "Elvira",
+        "de": "Wer ist das? … Ist das deine Frau?",
+        "ar": "مين دي؟ … دي مراتك؟",
+        "start": 5.72,
+        "end": 8.88
+      },
+      {
+        "sp": "Herbert",
+        "de": "Nein. Das ist meine Mutter.",
+        "ar": "لأ. دي أمي.",
+        "start": 9.76,
+        "end": 12.0
+      },
+      {
+        "sp": "Elvira",
+        "de": "Deine Mutter? Das ist nicht deine Mutter.",
+        "ar": "أمك؟ دي مش أمك.",
+        "start": 13.22,
+        "end": 16.48
+      },
+      {
+        "sp": "Herbert",
+        "de": "Doch.",
+        "ar": "لأ، هي أمي.",
+        "start": 17.1,
+        "end": 17.58
+      },
+      {
+        "sp": "Elvira",
+        "de": "Sie ist nicht sehr alt, hm?",
+        "ar": "هي مش كبيرة أوي، صح؟",
+        "start": 18.64,
+        "end": 20.3
+      },
+      {
+        "sp": "Herbert",
+        "de": "Doch. Sie ist 74.",
+        "ar": "لأ، كبيرة. عندها 74 سنة.",
+        "start": 21.2,
+        "end": 23.14
+      },
+      {
+        "sp": "Elvira",
+        "de": "Ach Herbert! Ist das deine Frau?",
+        "ar": "يا هيربرت! دي مراتك؟",
+        "start": 23.88,
+        "end": 27.2
+      },
+      {
+        "sp": "Herbert",
+        "de": "Elvira! Bitte!",
+        "ar": "إلفيرا! لو سمحتي!",
+        "start": 27.2,
+        "end": 29.32
+      },
+      {
+        "sp": "Elvira",
+        "de": "Bist du verheiratet?",
+        "ar": "إنت متجوز؟",
+        "start": 30.28,
+        "end": 31.74
+      },
+      {
+        "sp": "Herbert",
+        "de": "Nein, Elvira. Ich bin nicht verheiratet.",
+        "ar": "لأ يا إلفيرا. أنا مش متجوز.",
+        "start": 32.14,
+        "end": 34.96
+      },
+      {
+        "sp": "Elvira",
+        "de": "Nein?",
+        "ar": "لأ؟",
+        "start": 35.6,
+        "end": 35.92
+      }
+    ]
+  },
+  "kb-cd1-track21": {
+    "cd": 1,
+    "track": 21,
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Frau",
+        "de": "Ja, hallo? Wer ist denn da?",
+        "ar": "أيوه، ألو؟ مين معايا؟",
+        "start": 14.02,
+        "end": 16.82
+      },
+      {
+        "sp": "Winfried",
+        "de": "Hallo! Wie geht’s? Ich heiße Winfried …",
+        "ar": "أهلاً! عاملة إيه؟ أنا اسمي وينفريد …",
+        "start": 17.06,
+        "end": 19.38
+      },
+      {
+        "sp": "Frau",
+        "de": "Ooh. Winfried!",
+        "ar": "آه. وينفريد!",
+        "start": 20.46,
+        "end": 21.3
+      },
+      {
+        "sp": "Winfried",
+        "de": "… und ich komme aus Österreich.",
+        "ar": "… وأنا من النمسا.",
+        "start": 21.76,
+        "end": 23.22
+      },
+      {
+        "sp": "Frau",
+        "de": "Aha!",
+        "ar": "آها!",
+        "start": 23.9,
+        "end": 24.32
+      },
+      {
+        "sp": "Winfried",
+        "de": "Ich bin 32 …",
+        "ar": "عندي 32 سنة …",
+        "start": 24.78,
+        "end": 25.92
+      },
+      {
+        "sp": "Frau",
+        "de": "Ja?",
+        "ar": "أيوه؟",
+        "start": 26.42,
+        "end": 26.8
+      },
+      {
+        "sp": "Winfried",
+        "de": "… nicht verheiratet …",
+        "ar": "… ومش متجوز …",
+        "start": 27.2,
+        "end": 28.3
+      },
+      {
+        "sp": "Frau",
+        "de": "Oooh!",
+        "ar": "آه!",
+        "start": 28.36,
+        "end": 28.72
+      },
+      {
+        "sp": "Winfried",
+        "de": "… und ich wohne in … tut-tut-tut",
+        "ar": "… وساكن في … تو-تو-تو",
+        "start": 28.72,
+        "end": 29.9
+      },
+      {
+        "sp": "Frau",
+        "de": "Winfried? … Winfried?",
+        "ar": "وينفريد؟ … وينفريد؟",
+        "start": 31.3,
+        "end": 33.5
+      },
+      {
+        "sp": "Chor",
+        "de": "WINFRIED! Baramm … bambam … bambam … baraa-aahh!",
+        "ar": "وينفريد! بارام … بامبام … بامبام … باراا-اااه!"
+      },
+      {
+        "sp": "Chor",
+        "de": "WINFRIED! Baramm … bambam … bambam … baraa-aahh! …",
+        "ar": "وينفريد! بارام … بامبام … بامبام … باراا-اااه! …"
+      },
+      {
+        "sp": "Frau",
+        "de": "Wo wohnt Winfried? Wohnt er in Freiburg? Wohnt er in Zürich, in Köln, in Frankfurt?",
+        "ar": "وينفريد ساكن فين؟ ساكن في فرايبورج؟ ساكن في زوريخ، في كولونيا، في فرانكفورت؟",
+        "start": 49.84,
+        "end": 55.66
+      },
+      {
+        "sp": "Frau",
+        "de": "Wohnt er in Stuttgart? Wohnt er in Hamburg? Wo wohnt Winfried? Wo wohnt Winfried?",
+        "ar": "ساكن في شتوتجارت؟ ساكن في هامبورج؟ وينفريد ساكن فين؟ وينفريد ساكن فين؟",
+        "start": 55.66,
+        "end": 71.38
+      },
+      {
+        "sp": "Chor",
+        "de": "WINFRIED! Baramm … bambam … bambam … baraa-aahh!",
+        "ar": "وينفريد! بارام … بامبام … بامبام … باراا-اااه!"
+      },
+      {
+        "sp": "Chor",
+        "de": "WINFRIED! Baramm … bambam … bambam … baraa-aahh! …",
+        "ar": "وينفريد! بارام … بامبام … بامبام … باراا-اااه! …"
+      },
+      {
+        "sp": "Frau",
+        "de": "Wo wohnt Winfried? Wohnt er in Schwerin? Wohnt er in München, in Bonn, in Berlin?",
+        "ar": "وينفريد ساكن فين؟ ساكن في شفيرين؟ ساكن في ميونخ، في بون، في برلين؟",
+        "start": 82.96,
+        "end": 92.06
+      },
+      {
+        "sp": "Frau",
+        "de": "Wohnt er in Bamberg? Wohnt er in Wien? Wo wohnt Winfried? Wo wohnt Winfried?",
+        "ar": "ساكن في بامبرج؟ ساكن في فيينا؟ وينفريد ساكن فين؟ وينفريد ساكن فين؟",
+        "start": 92.76,
+        "end": 103.38
+      },
+      {
+        "sp": "Chor",
+        "de": "WINFRIED! Baramm … bambam … bambam … baraa-aahh!",
+        "ar": "وينفريد! بارام … بامبام … بامبام … باراا-اااه!"
+      },
+      {
+        "sp": "Chor",
+        "de": "WINFRIED! Baramm … bambam … bambam … baraa-aahh! …",
+        "ar": "وينفريد! بارام … بامبام … بامبام … باراا-اااه! …"
+      }
+    ]
+  },
+  "kb-cd1-track24": {
+    "cd": 1,
+    "track": 24,
+    "aufgabe": "4b",
+    "source": "audio",
+    "lines": [
+      {
+        "de": "der Tisch",
+        "ar": "الترابيزة",
+        "start": 11.8,
+        "end": 13.16
+      },
+      {
+        "de": "das Sofa",
+        "ar": "الكنبة",
+        "start": 15.76,
+        "end": 17.38
+      },
+      {
+        "de": "der Teppich",
+        "ar": "السجادة",
+        "start": 19.92,
+        "end": 20.62
+      },
+      {
+        "de": "die Couch",
+        "ar": "الصوفا",
+        "start": 23.98,
+        "end": 24.68
+      },
+      {
+        "de": "der Stuhl",
+        "ar": "الكرسي",
+        "start": 29.34,
+        "end": 32.14
+      },
+      {
+        "de": "das Bett",
+        "ar": "السرير",
+        "start": 32.14,
+        "end": 33.3
+      },
+      {
+        "de": "der Sessel",
+        "ar": "الفوتيه",
+        "start": 35.12,
+        "end": 37.3
+      },
+      {
+        "de": "die Lampe",
+        "ar": "الأباجورة",
+        "start": 39.06,
+        "end": 41.06
+      },
+      {
+        "de": "der Schrank",
+        "ar": "الدولاب",
+        "start": 41.06,
+        "end": 45.12
+      },
+      {
+        "de": "Tisch",
+        "ar": "الترابيزة",
+        "start": 51.74,
+        "end": 53.14
+      },
+      {
+        "de": "Sofa",
+        "ar": "الكنبة",
+        "start": 55.96,
+        "end": 57.36
+      },
+      {
+        "de": "Teppich",
+        "ar": "السجادة",
+        "start": 59.64,
+        "end": 61.04
+      },
+      {
+        "de": "Couch",
+        "ar": "الصوفا",
+        "start": 63.68,
+        "end": 65.08
+      },
+      {
+        "de": "Stuhl",
+        "ar": "الكرسي",
+        "start": 68.26,
+        "end": 69.66
+      },
+      {
+        "de": "Bett",
+        "ar": "السرير",
+        "start": 71.6,
+        "end": 73.0
+      },
+      {
+        "de": "Sessel",
+        "ar": "الفوتيه",
+        "start": 75.68,
+        "end": 77.08
+      },
+      {
+        "de": "Lampe",
+        "ar": "الأباجورة",
+        "start": 79.64,
+        "end": 81.04
+      },
+      {
+        "de": "Schrank",
+        "ar": "الدولاب",
+        "start": 83.7,
+        "end": 85.1
+      },
+      {
+        "de": "Sofa",
+        "ar": "الكنبة",
+        "start": 86.64,
+        "end": 87.34
+      },
+      {
+        "de": "Stuhl",
+        "ar": "الكرسي",
+        "start": 88.66,
+        "end": 89.36
+      },
+      {
+        "de": "Sessel",
+        "ar": "الفوتيه",
+        "start": 90.64,
+        "end": 91.34
+      },
+      {
+        "de": "Teppich",
+        "ar": "السجادة",
+        "start": 94.66,
+        "end": 95.04
+      },
+      {
+        "de": "Schrank",
+        "ar": "الدولاب",
+        "start": 95.04,
+        "end": 97.26
+      },
+      {
+        "de": "Lampe",
+        "ar": "الأباجورة",
+        "start": 98.04,
+        "end": 99.12
+      },
+      {
+        "de": "Stuhl",
+        "ar": "الكرسي",
+        "start": 100.04,
+        "end": 101.34
+      },
+      {
+        "de": "Schrank",
+        "ar": "الدولاب",
+        "start": 102.04,
+        "end": 103.26
+      },
+      {
+        "de": "Bett",
+        "ar": "السرير",
+        "start": 104.04,
+        "end": 104.84
+      },
+      {
+        "de": "Teppich",
+        "ar": "السجادة",
+        "start": 106.04,
+        "end": 107.04
+      },
+      {
+        "de": "Tisch",
+        "ar": "الترابيزة",
+        "start": 108.04,
+        "end": 109.2
+      },
+      {
+        "de": "Lampe",
+        "ar": "الأباجورة",
+        "start": 110.04,
+        "end": 111.2
+      },
+      {
+        "de": "Teppich",
+        "ar": "السجادة",
+        "start": 112.04,
+        "end": 113.12
+      },
+      {
+        "de": "Schrank",
+        "ar": "الدولاب",
+        "start": 114.04,
+        "end": 115.14
+      },
+      {
+        "de": "Sofa",
+        "ar": "الكنبة",
+        "start": 116.04,
+        "end": 117.36
+      },
+      {
+        "de": "Bett",
+        "ar": "السرير",
+        "start": 118.04,
+        "end": 119.16
+      },
+      {
+        "de": "Schrank",
+        "ar": "الدولاب",
+        "start": 120.04,
+        "end": 121.38
+      },
+      {
+        "de": "Tisch",
+        "ar": "الترابيزة",
+        "start": 121.38,
+        "end": 123.16
+      },
+      {
+        "de": "Stuhl",
+        "ar": "الكرسي",
+        "start": 124.38,
+        "end": 125.34
+      },
+      {
+        "de": "Teppich",
+        "ar": "السجادة",
+        "start": 126.38,
+        "end": 127.12
+      },
+      {
+        "de": "Sofa",
+        "ar": "الكنبة",
+        "start": 128.38,
+        "end": 129.48
+      },
+      {
+        "de": "Schrank",
+        "ar": "الدولاب",
+        "start": 130.38,
+        "end": 131.26
+      },
+      {
+        "de": "Tisch",
+        "ar": "الترابيزة",
+        "start": 132.38,
+        "end": 133.14
+      },
+      {
+        "de": "Couch",
+        "ar": "الصوفا",
+        "start": 134.38,
+        "end": 134.96
+      },
+      {
+        "de": "Stuhl",
+        "ar": "الكرسي",
+        "start": 136.38,
+        "end": 137.42
+      },
+      {
+        "de": "Sessel",
+        "ar": "الفوتيه",
+        "start": 138.38,
+        "end": 139.16
+      },
+      {
+        "de": "Lampe",
+        "ar": "الأباجورة",
+        "start": 140.38,
+        "end": 141.14
+      },
+      {
+        "de": "Schrank",
+        "ar": "الدولاب",
+        "start": 142.38,
+        "end": 143.12
+      },
+      {
+        "de": "Teppich",
+        "ar": "السجادة",
+        "start": 144.38,
+        "end": 145.14
+      },
+      {
+        "de": "Lampe",
+        "ar": "الأباجورة",
+        "start": 146.38,
+        "end": 147.34
+      },
+      {
+        "de": "Stuhl",
+        "ar": "الكرسي",
+        "start": 148.38,
+        "end": 149.4
+      },
+      {
+        "de": "Schrank",
+        "ar": "الدولاب",
+        "start": 149.4,
+        "end": 151.28
+      },
+      {
+        "de": "Bett",
+        "ar": "السرير",
+        "start": 152.2,
+        "end": 152.9
+      },
+      {
+        "de": "Teppich",
+        "ar": "السجادة",
+        "start": 154.4,
+        "end": 155.1
+      }
+    ]
+  },
+  "kb-cd1-track37": {
+    "cd": 1,
+    "track": 37,
+    "aufgabe": "2",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Christian Schmidt",
+        "de": "Termine? Neu? Hm? 14 Uhr? Nein … oh Mann!",
+        "ar": "مواعيد؟ جديدة؟ هم؟ الساعة 2 بعد الضهر؟ لأ … يا راجل!",
+        "start": 17.56,
+        "end": 25.92
+      }
+    ]
+  },
+  "kb-cd1-track40": {
+    "cd": 1,
+    "track": 40,
+    "source": "printed",
+    "lines": [
+      {
+        "de": "Hubertus Grille braucht eine Brille.",
+        "ar": "هوبيرتوس جريله محتاج نضارة.",
+        "start": 21.22,
+        "end": 23.9
+      },
+      {
+        "de": "Marina Hartner sucht einen Partner.",
+        "ar": "مارينا هارتنر بتدور على شريك.",
+        "start": 24.96,
+        "end": 28.8
+      },
+      {
+        "de": "Benjamin Rüssel hat keinen Schlüssel.",
+        "ar": "بنيامين روسل معندوش مفتاح.",
+        "start": 29.44,
+        "end": 33.96
+      },
+      {
+        "de": "Janina Rift hat keinen Stift.",
+        "ar": "يانينا ريست معندهاش قلم.",
+        "start": 35.56,
+        "end": 40.18
+      },
+      {
+        "de": "Wir suchen hier. Wir suchen da.",
+        "ar": "بندور هنا. بندور هناك.",
+        "start": 40.18,
+        "end": 48.9
+      },
+      {
+        "de": "Wir finden alles. Das ist ja klar.",
+        "ar": "بنلاقي كل حاجة. ده واضح طبعًا.",
+        "start": 48.9,
+        "end": 54.18
+      },
+      {
+        "de": "Wir lernen sehr schnell. Es ist ja nicht schwer.",
+        "ar": "بنتعلم بسرعة جدًا. ده مش صعب.",
+        "start": 54.86,
+        "end": 59.06
+      },
+      {
+        "de": "Wir brauchen keine Hilfe.",
+        "ar": "إحنا مش محتاجين مساعدة.",
+        "start": 59.86,
+        "end": 62.24
+      },
+      {
+        "de": "Nein, nein, nein – danke sehr!",
+        "ar": "لأ، لأ، لأ – شكرًا جزيلاً!",
+        "start": 62.24,
+        "end": 65.16
+      },
+      {
+        "de": "Alina Hampe braucht eine Lampe.",
+        "ar": "ألينا هامبه محتاجة لمبة.",
+        "start": 70.0,
+        "end": 74.54
+      },
+      {
+        "de": "Liane Rühle hat keine Stühle.",
+        "ar": "ليانه روله معندهاش كراسي.",
+        "start": 76.16,
+        "end": 79.5
+      },
+      {
+        "de": "Johannes Frisch hat keinen Tisch.",
+        "ar": "يوهانس فريش معندوش ترابيزة.",
+        "start": 81.42,
+        "end": 84.42
+      },
+      {
+        "de": "Elena Blücher kauft keine Bücher.",
+        "ar": "إيلينا بلوخر مش بتشتري كتب.",
+        "start": 85.43,
+        "end": 90.94
+      },
+      {
+        "de": "Wir suchen hier. Wir suchen da.",
+        "ar": "بندور هنا. بندور هناك.",
+        "start": 94.58,
+        "end": 99.4
+      },
+      {
+        "de": "Wir finden alles. Das ist ja klar.",
+        "ar": "بنلاقي كل حاجة. ده واضح طبعًا.",
+        "start": 99.4,
+        "end": 104.74
+      },
+      {
+        "de": "Wir lernen sehr schnell. Es ist ja nicht schwer.",
+        "ar": "بنتعلم بسرعة جدًا. ده مش صعب.",
+        "start": 104.74,
+        "end": 109.6
+      },
+      {
+        "de": "Wir brauchen keine Hilfe.",
+        "ar": "إحنا مش محتاجين مساعدة.",
+        "start": 109.6,
+        "end": 112.78
+      },
+      {
+        "de": "Nein, nein, nein – danke sehr!",
+        "ar": "لأ، لأ، لأ – شكرًا جزيلاً!",
+        "start": 112.78,
+        "end": 115.92
+      },
+      {
+        "de": "Hans-Peter Reife hat keine Seife.",
+        "ar": "هانز بيتر رايفه معندوش صابونة.",
+        "start": 120.44,
+        "end": 124.82
+      },
+      {
+        "de": "Mario Klinge hat keine Ringe.",
+        "ar": "ماريو كلينجه معندوش خواتم.",
+        "start": 125.6,
+        "end": 129.92
+      },
+      {
+        "de": "Florian Masche braucht eine Tasche.",
+        "ar": "فلوريان ماشه محتاج شنطة.",
+        "start": 130.6,
+        "end": 135.08
+      },
+      {
+        "de": "Larissa Nuhr hat keine Uhr.",
+        "ar": "لاريسا نور معندهاش ساعة.",
+        "start": 135.6,
+        "end": 140.66
+      },
+      {
+        "de": "Wir suchen hier. Wir suchen da.",
+        "ar": "بندور هنا. بندور هناك.",
+        "start": 145.38,
+        "end": 149.9
+      },
+      {
+        "de": "Wir finden alles. Das ist ja klar.",
+        "ar": "بنلاقي كل حاجة. ده واضح طبعًا.",
+        "start": 150.6,
+        "end": 155.32
+      },
+      {
+        "de": "Wir lernen sehr schnell. Es ist ja nicht schwer.",
+        "ar": "بنتعلم بسرعة جدًا. ده مش صعب.",
+        "start": 155.32,
+        "end": 160.1
+      },
+      {
+        "de": "Wir brauchen keine Hilfe.",
+        "ar": "إحنا مش محتاجين مساعدة.",
+        "start": 160.1,
+        "end": 163.32
+      },
+      {
+        "de": "Nein, nein, nein – danke sehr!",
+        "ar": "لأ، لأ، لأ – شكرًا جزيلاً!",
+        "start": 163.32,
+        "end": 166.18
+      }
+    ]
+  },
+  "kb-cd2-track04": {
+    "cd": 2,
+    "track": 4,
+    "aufgabe": "8",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Justus",
+        "de": "Hi! Ich bin Justus. Ich liebe die Natur. Ich mache sehr gern Ausflüge. Oft gehe ich spazieren oder fahre Rad. Und natürlich mache ich auch gern mal eine Pause … So wie jetzt!",
+        "ar": "أهلاً! أنا يوستوس. أنا بحب الطبيعة. بحب أعمل رحلات جدًا. كتير بمشي أو بركب عجلة. وطبعًا بحب كمان آخد بريك … زي دلوقتي!",
+        "start": 4.16,
+        "end": 24.86
+      }
+    ]
+  },
+  "kb-cd2-track08": {
+    "cd": 2,
+    "track": 8,
+    "source": "printed",
+    "lines": [
+      {
+        "de": "Tina, ich möchte dich was fragen:",
+        "ar": "تينا، عايز أسألك حاجة:",
+        "start": 35.42,
+        "end": 40.02
+      },
+      {
+        "de": "Tina, was machst du heute Abend?",
+        "ar": "تينا، بتعملي إيه النهارده بالليل؟",
+        "start": 40.8,
+        "end": 45.02
+      },
+      {
+        "de": "Hhmm, der Tag heut’ ist so schön!",
+        "ar": "همم، النهارده يوم جميل أوي!",
+        "start": 46.58,
+        "end": 51.02
+      },
+      {
+        "de": "Sag, hast du Zeit?",
+        "ar": "قوليلي، عندك وقت؟",
+        "start": 52.68,
+        "end": 55.56
+      },
+      {
+        "de": "Ich möchte dich heut’ Abend sehen.",
+        "ar": "عايز أشوفك النهارده بالليل.",
+        "start": 55.56,
+        "end": 60.4
+      },
+      {
+        "de": "Wir können essen, können trinken.",
+        "ar": "نقدر ناكل، نقدر نشرب.",
+        "start": 62.28,
+        "end": 65.62
+      },
+      {
+        "de": "Möchtest du noch ein Glas Wein?",
+        "ar": "تحبي كمان كاس نبيت؟",
+        "start": 66.04,
+        "end": 69.26
+      },
+      {
+        "de": "Wir können tanzen, können singen, können einfach glücklich sein.",
+        "ar": "نقدر نرقص، نقدر نغني، ونبقى مبسوطين خلاص.",
+        "start": 71.6,
+        "end": 78.94
+      },
+      {
+        "de": "Tina! Hhmm, Tina!",
+        "ar": "تينا! همم، تينا!",
+        "start": 82.98,
+        "end": 85.78
+      },
+      {
+        "de": "Wie gern ich dich mag!",
+        "ar": "قد إيه أنا بحبك!",
+        "start": 86.6,
+        "end": 90.32
+      },
+      {
+        "de": "Ich weiß es ganz genau:",
+        "ar": "أنا عارف كويس:",
+        "start": 90.86,
+        "end": 94.56
+      },
+      {
+        "de": "Heute, heute ist der Tag!",
+        "ar": "النهارده، النهارده هو اليوم!",
+        "start": 96.22,
+        "end": 102.84
+      },
+      {
+        "de": "Tina, wann kann ich dich heut’ sehen?",
+        "ar": "تينا، أشوفك النهارده إمتى؟",
+        "start": 123.9,
+        "end": 128.94
+      },
+      {
+        "de": "Tina, möchtest du spazieren gehen?",
+        "ar": "تينا، تحبي نتمشى؟",
+        "start": 128.94,
+        "end": 133.86
+      },
+      {
+        "de": "Hhmm, du bist wunderschön!",
+        "ar": "همم، إنتي جميلة جدًا!",
+        "start": 135.54,
+        "end": 139.84
+      },
+      {
+        "de": "Hast du heut’ Zeit?",
+        "ar": "عندك وقت النهارده؟",
+        "start": 140.88,
+        "end": 144.7
+      },
+      {
+        "de": "Ich möchte dich so gerne sehen!",
+        "ar": "عايز أشوفك أوي!",
+        "start": 145.58,
+        "end": 148.8
+      },
+      {
+        "de": "Wir können essen, können trinken.",
+        "ar": "نقدر ناكل، نقدر نشرب.",
+        "start": 151.38,
+        "end": 154.36
+      },
+      {
+        "de": "Möchtest du noch ein Glas Wein?",
+        "ar": "تحبي كمان كاس نبيت؟",
+        "start": 154.36,
+        "end": 158.1
+      },
+      {
+        "de": "Wir können tanzen, können singen, können einfach glücklich sein.",
+        "ar": "نقدر نرقص، نقدر نغني، ونبقى مبسوطين خلاص.",
+        "start": 161.36,
+        "end": 167.74
+      },
+      {
+        "de": "Tina! Oh, Tina!",
+        "ar": "تينا! آه، تينا!",
+        "start": 171.36,
+        "end": 175.5
+      },
+      {
+        "de": "Wie gern ich dich mag!",
+        "ar": "قد إيه أنا بحبك!",
+        "start": 175.7,
+        "end": 178.84
+      },
+      {
+        "de": "Ich weiß es ganz genau:",
+        "ar": "أنا عارف كويس:",
+        "start": 178.84,
+        "end": 183.52
+      },
+      {
+        "de": "Heute, heute ist der Tag!",
+        "ar": "النهارده، النهارده هو اليوم!",
+        "start": 184.58,
+        "end": 191.7
+      }
+    ]
+  },
+  "kb-cd2-track22": {
+    "cd": 2,
+    "track": 22,
+    "source": "printed",
+    "lines": [
+      {
+        "de": "Die Woche ist mal wieder nicht so toll gewesen: Von morgens bis abends nur Arbeit und Stress.",
+        "ar": "الأسبوع ده تاني مش أحسن حاجة: من الصبح للليل شغل وضغط بس.",
+        "start": 22.64,
+        "end": 30.36
+      },
+      {
+        "de": "Doch jetzt ist Freitag und wir wissen: Heut’ Abend haben wir die Woche schon vergessen.",
+        "ar": "بس دلوقتي يوم الجمعة وإحنا عارفين: الليلة هننسى الأسبوع خلاص.",
+        "start": 31.12,
+        "end": 43.54
+      },
+      {
+        "de": "Wir steigen ein, Wir fahren ab und dann feiern wir zusammen die ganze Nacht.",
+        "ar": "بنركب، بنمشي، وبعدين نحتفل مع بعض الليل كله.",
+        "start": 49.02,
+        "end": 56.56
+      },
+      {
+        "de": "Wir steigen ein, Wir fahren ab, wir hören nicht mehr auf bis morgen früh um acht.",
+        "ar": "بنركب، بنمشي، مش بنوقف لحد بكرة الصبح الساعة 8.",
+        "start": 57.38,
+        "end": 64.06
+      },
+      {
+        "de": "Tschüs bis heute Abend wir machen wieder mit.",
+        "ar": "سلام، نتقابل الليلة وهنعملها تاني."
+      },
+      {
+        "de": "Und DJ PartyMax bringt seine Hits mit.",
+        "ar": "والدي جي بارتيمكس جايب أشهر أغانيه."
+      },
+      {
+        "de": "Er nimmt uns alle mit, er lädt uns alle ein und alle sagen: Danke Max! und steigen wieder ein.",
+        "ar": "بياخدنا كلنا معاه، بيعزمنا كلنا، وكلنا بنقول: شكرًا ماكس! ونركب تاني."
+      },
+      {
+        "de": "Wir steigen ein, Wir fliegen ab und dann feiern wir zusammen die ganze Nacht.",
+        "ar": "بنركب، بنطير، وبعدين نحتفل مع بعض الليل كله.",
+        "start": 126.68,
+        "end": 131.56
+      },
+      {
+        "de": "Wir steigen ein, Wir fliegen ab, wir hören nicht mehr auf bis morgen früh um acht.",
+        "ar": "بنركب، بنطير، مش بنوقف لحد بكرة الصبح الساعة 8.",
+        "start": 132.24,
+        "end": 139.08
       }
     ]
   }
