@@ -575,14 +575,14 @@
       {
         "sp": "Schüler an der Rezeption",
         "de": "So, Frau Thalau...Ihr Zimmer ist im ersten Stock. Dann gebe ich Ihnen mal den Zimmerschlüssel.",
-        "ar": "طيب يا مدام تالاو... أوضتك في الدور الأول. يبقى أدي لك مفتاح الأوضة.",
+        "ar": "طيب يا مدام تالاو... أوضة حضرتك في الدور الأول. يبقى أدي لحضرتك مفتاح الأوضة.",
         "start": 12.58,
         "end": 17.66
       },
       {
         "sp": "Schüler/Kunde",
         "de": "Hoffentlich ist Ihr Zimmer wenigstens sauber!",
-        "ar": "يا رب أوضتك تكون نضيفة على الأقل!",
+        "ar": "يا رب أوضة حضرتك تكون نضيفة على الأقل!",
         "start": 20.12,
         "end": 22.36
       },
@@ -737,7 +737,7 @@
       {
         "sp": "Schüler/Rezeption",
         "de": "Ja, da haben Sie recht. Am besten Sie gehen am Frühstücksraum vorbei, durch die Glastür und dann die Treppen nach unten.",
-        "ar": "أيوه، معاك حق. أحسن حاجة تعدي على قاعة الفطار، وتدخل من الباب الزجاجي، وبعدين تنزل السلالم تحت.",
+        "ar": "أيوه، حضرتك معاك حق. أحسن حاجة تعدي على قاعة الفطار، وتدخل من الباب الزجاجي، وبعدين تنزل السلالم تحت.",
         "start": 16.3,
         "end": 23.18
       },
@@ -765,7 +765,7 @@
       {
         "sp": "Schüler/Rezeption",
         "de": "Wenn Sie wollen, bringe ich Sie hin.",
-        "ar": "لو تحب أوصلك.",
+        "ar": "لو تحب حضرتك أوصلك.",
         "start": 35.56,
         "end": 37.02
       },
@@ -808,7 +808,7 @@
       {
         "sp": "Schüler/Rezeption",
         "de": "Ja, da haben Sie recht. Am besten Sie gehen am Frühstücksraum vorbei, durch die Glastür und dann die Treppen nach unten.",
-        "ar": "أيوه، معاك حق. أحسن حاجة تعدي على قاعة الفطار، وتدخل من الباب الزجاجي، وبعدين تنزل السلالم تحت.",
+        "ar": "أيوه، حضرتك معاك حق. أحسن حاجة تعدي على قاعة الفطار، وتدخل من الباب الزجاجي، وبعدين تنزل السلالم تحت.",
         "start": 16.94,
         "end": 23.84
       },
@@ -900,7 +900,7 @@
       {
         "sp": "Nachbarin",
         "de": "Tschüs, ihr beiden! Passt gut auf euch auf.",
-        "ar": "باي باي يا انتو الاتنين! خدوا بالكم من نفسكم.",
+        "ar": "باي باي يا إنتوا الاتنين! خدوا بالكم من نفسكم.",
         "start": 37.02,
         "end": 39.12
       },
@@ -928,7 +928,7 @@
       {
         "sp": "Nachbarin",
         "de": "Gute Fahrt, ihr zwei.",
-        "ar": "رحلة سعيدة يا انتو الاتنين.",
+        "ar": "رحلة سعيدة يا إنتوا الاتنين.",
         "start": 52.66,
         "end": 54.8
       }
@@ -1035,7 +1035,7 @@
       {
         "sp": "Schüler an der Rezeption",
         "de": "Brauchen Sie ein Einzelzimmer oder ein Doppelzimmer?",
-        "ar": "عايزة أوضة فردية ولا مزدوجة؟",
+        "ar": "حضرتك عايزة أوضة فردية ولا مزدوجة؟",
         "start": 40.74,
         "end": 43.32
       },
@@ -1049,7 +1049,7 @@
       {
         "sp": "Schüler an der Rezeption",
         "de": "Mhm... Ja hier! Eines haben wir noch. Möchten Sie das buchen?",
-        "ar": "مم... أيوه، فيه واحدة! لسه عندنا واحدة. تحبي تحجزيها؟",
+        "ar": "مم... أيوه، فيه واحدة! لسه عندنا واحدة. حضرتك تحبي تحجزيها؟",
         "start": 45.7,
         "end": 50.78
       },
@@ -1061,21 +1061,21 @@
       {
         "sp": "Schüler an der Rezeption",
         "de": "So... Frau Thalau. Das Zimmer ist mit Halbpension. Das Restaurant liegt im Erdgeschoss. Gleich gegenüber von der Rezeption. Ihr Zimmer ist im ersten Stock.",
-        "ar": "طيب... يا مدام تالاو. الأوضة بنظام نصف الإقامة. المطعم في الدور الأرضي. على طول قصاد الاستقبال. وأوضتك في الدور الأول.",
+        "ar": "طيب... يا مدام تالاو. الأوضة بنظام نصف الإقامة. المطعم في الدور الأرضي. على طول قصاد الاستقبال. وأوضة حضرتك في الدور الأول.",
         "start": 57.22,
         "end": 67.96
       },
       {
         "sp": "Schüler/Kunde",
         "de": "Hoffentlich ist Ihr Zimmer wenigstens sauber!",
-        "ar": "يا رب أوضتك تكون نضيفة على الأقل!",
+        "ar": "يا رب أوضة حضرتك تكون نضيفة على الأقل!",
         "start": 70.56,
         "end": 72.82
       },
       {
         "sp": "Schüler an der Rezeption",
         "de": "Hier ist Ihr Schlüssel Frau Thalau. Ich wünsche einen angenehmen Aufenthalt.",
-        "ar": "اتفضلي المفتاح يا مدام تالاو. أتمنى لك إقامة سعيدة.",
+        "ar": "اتفضلي مفتاح حضرتك يا مدام تالاو. أتمنى لحضرتك إقامة سعيدة.",
         "start": 75.08,
         "end": 79.3
       },
@@ -1587,7 +1587,7 @@
       {
         "sp": "Herr Abelein",
         "de": "Hey! … Hallo! … Was machen Sie denn da? … Hey, Finger weg! … Das ist mein Auto! …Bleib stehen! … Du sollst stehenbleiben! …Hach, das gibt’s doch nicht, oder? … Das darf doch alles gar nicht wahr sein! … So ein verdammter Mist! … Ja? Hallo? … Ist da die Polizei? … Mein Name ist Gerd Abelein … Es geht um einen Einbruch … In mein Auto. … Gerade jetzt, vor einer Minute …",
-        "ar": "هي! ... هالو! ... بتعمل إيه هناك؟ ... هي! ابعد إيدك! ... دي عربيتي! ... قف مكانك! ... بقولك قف مكانك! ... آه، ده مش معقول! ... ده كله ما ينفعش يكون بجد! ... يا خرابي على الخرا ده! ... أيوه؟ هالو؟ ... انتوا الشرطة؟ ... اسمي جيرد أبيليين... الموضوع سرقة... في عربيتي... دلوقتي حالًا، من دقيقة...",
+        "ar": "هي! ... هالو! ... بتعمل إيه هناك؟ ... هي! ابعد إيدك! ... دي عربيتي! ... قف مكانك! ... بقولك قف مكانك! ... آه، ده مش معقول! ... ده كله ما ينفعش يكون بجد! ... يا خرابي على الخرا ده! ... أيوه؟ هالو؟ ... إنتوا الشرطة؟ ... اسمي جيرد أبيليين... الموضوع سرقة... في عربيتي... دلوقتي حالًا، من دقيقة...",
         "start": 32.86,
         "end": 88.26
       }
@@ -1931,7 +1931,7 @@
       {
         "sp": "Patricia",
         "de": "Hey, ihr seid ja verrückt!",
-        "ar": "هي، انتوا اتجننتوا!",
+        "ar": "هي، إنتوا اتجننتوا!",
         "start": 35.97,
         "end": 38.38
       },

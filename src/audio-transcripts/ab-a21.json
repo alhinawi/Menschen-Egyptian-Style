@@ -152,7 +152,7 @@
       {
         "sp": "Mann",
         "de": "Wie weit seid ihr denn eigentlich gefahren?",
-        "ar": "وانتوا رحتوا مسافة قد إيه بالظبط؟",
+        "ar": "وإنتوا رحتوا مسافة قد إيه بالظبط؟",
         "start": 31.86,
         "end": 33.76
       },
@@ -704,7 +704,7 @@
       {
         "sp": "Kellner",
         "de": "Möchten Sie noch ein Dessert? Vielleicht einen Obstsalat mit Eis?",
-        "ar": "تحبي حاجة حلوة؟ يمكن سلطة فواكه بالأيس كريم؟",
+        "ar": "حضرتك تحبي حاجة حلوة؟ يمكن سلطة فواكه بالأيس كريم؟",
         "start": 39.44,
         "end": 43.9
       },
@@ -766,7 +766,7 @@
       {
         "sp": "Moderator",
         "de": "Und hier unser Fernsehtipp der Woche! Ab nächster Woche gibt es eine neue Koch-Show im Fernsehen. Der bekannte TV-Koch Tom Bälzer kocht bei TV 1. Es soll viele gesunde und vegetarische Gerichte geben. Das Motto der Show: „Gesund, einfach und lecker“ Deshalb fragen wir unsere Hörerinnen und Hörer heute: Was halten Sie von Kochsendungen im Fernsehen?",
-        "ar": "وده نصيحتنا التلفزيونية لهذا الأسبوع! من الأسبوع الجاي هيبدأ برنامج طبخ جديد في التلفزيون. الشيف المعروف توم بيلتسر هيطبخ على قناة تي في 1. المفروض يقدم أكلات صحية ونباتية كتير. شعار البرنامج: «صحي وسهل ولذيذ». عشان كده بنسأل مستمعينا ومستمعاتنا النهارده: رأيكم إيه في برامج الطبخ في التلفزيون؟",
+        "ar": "واقتراحنا التلفزيوني للأسبوع ده! من الأسبوع الجاي هيبدأ برنامج طبخ جديد في التلفزيون. الشيف المعروف توم بيلتسر هيطبخ على قناة تي في 1. المفروض يقدم أكلات صحية ونباتية كتير. شعار البرنامج: «صحي وسهل ولذيذ». عشان كده بنسأل مستمعينا ومستمعاتنا النهارده: رأيكم إيه في برامج الطبخ في التلفزيون؟",
         "start": 11.61,
         "end": 38.62
       }
