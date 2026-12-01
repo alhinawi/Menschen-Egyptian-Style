@@ -48,7 +48,8 @@ transcript block instead of an empty or invented one.
 
 - `assets/ab-cd2-track36.mp3` (AB A1.2, 75.7 s): no entry in
   `src/audio-transcripts/ab-a12.json`. It is listed in
-  `src/audio-cdn-manifest.json` and plays from the audio host. Its absence was
+  `src/audio-cdn-manifest.json`, plays from the audio host, and the file
+  itself is in git at `assets/ab-cd2-track36.mp3`. Its absence was
   stated in #1223 ("Track 36 is absent (blank) and stays absent") without a
   reason, and no reason is recorded anywhere in the repo. Audio observation,
   not a statement of intent: a local Whisper pass (2026-12-01) heard the spoken
