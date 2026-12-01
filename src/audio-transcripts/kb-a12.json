@@ -1763,5 +1763,1024 @@
         "end": 98.5
       }
     ]
+  },
+  "assets/kb-cd3-track14.mp3": {
+    "cd": 3,
+    "track": 14,
+    "aufgabe": "2",
+    "source": "printed",
+    "lines": [
+      {
+        "de": "Ich finde es hier super. Der Ort ist sehr schön.",
+        "ar": "أنا شايف المكان هنا تحفة. الحتة حلوة أوي.",
+        "start": 15.32,
+        "end": 21.06
+      },
+      {
+        "de": "Wir haben ein Zimmer mit Blick aufs Meer.",
+        "ar": "إحنا عندنا أوضة بتطل على البحر.",
+        "start": 21.46,
+        "end": 25.84
+      },
+      {
+        "de": "Das Essen ist gut. Die Leute sind nett.",
+        "ar": "الأكل حلو، والناس طيبين.",
+        "start": 25.84,
+        "end": 30.98
+      },
+      {
+        "de": "Ich liebe diese Landschaft. Hier gefällt es mir sehr.",
+        "ar": "أنا بحب الطبيعة دي. هنا عاجبني أوي.",
+        "start": 31.88,
+        "end": 35.92
+      },
+      {
+        "de": "Und wie findest du es hier? Ist es nicht toll, hm?",
+        "ar": "وإنت شايفها إزاي؟ مش تحفة؟ ها؟",
+        "start": 36.54,
+        "end": 38.8
+      },
+      {
+        "de": "Nein, es gefällt mir nicht.",
+        "ar": "لأ، مش عاجبني.",
+        "start": 39.76,
+        "end": 41.96
+      },
+      {
+        "de": "Komm jetzt, ich möchte gehen.",
+        "ar": "يلا بينا، أنا عايز أمشي.",
+        "start": 42.32,
+        "end": 44.4
+      },
+      {
+        "de": "Was? Es gefällt dir nicht?",
+        "ar": "إيه؟ مش عاجبك؟",
+        "start": 45.1,
+        "end": 46.74
+      },
+      {
+        "de": "Ich kann das nicht verstehen.",
+        "ar": "أنا مش فاهم ده خالص.",
+        "start": 47.42,
+        "end": 49.34
+      },
+      {
+        "de": "Nein, es gefällt mir nicht.",
+        "ar": "لأ، مش عاجبني.",
+        "start": 50.16,
+        "end": 52.02
+      },
+      {
+        "de": "Komm jetzt, ich möchte gehen.",
+        "ar": "يلا بينا، أنا عايز أمشي.",
+        "start": 52.68,
+        "end": 54.54
+      },
+      {
+        "de": "Was? Es gefällt dir nicht?",
+        "ar": "إيه؟ مش عاجبك؟",
+        "start": 54.54,
+        "end": 56.98
+      },
+      {
+        "de": "Ich kann das nicht verstehen.",
+        "ar": "أنا مش فاهم ده خالص.",
+        "start": 57.52,
+        "end": 59.5
+      },
+      {
+        "de": "Ich liebe die Geschäfte in der Friedrichstraße.",
+        "ar": "أنا بحب المحلات اللي في شارع فريدريش شتراسه.",
+        "start": 69.18,
+        "end": 74.3
+      },
+      {
+        "de": "Ruf' uns mal ein Taxi! Da fahren wir jetzt hin.",
+        "ar": "كلم لنا تاكسي! إحنا رايحين هناك دلوقتي.",
+        "start": 74.84,
+        "end": 78.96
+      },
+      {
+        "de": "Ich glaube, ein Friseur ist da auch gleich um die Ecke.",
+        "ar": "أعتقد فيه كوافير على الناصية هناك برضه.",
+        "start": 78.96,
+        "end": 84.28
+      },
+      {
+        "de": "Hach, mein Schatz, ich finde es so super in Berlin.",
+        "ar": "آه يا حبيبي، برلين دي تحفة أوي.",
+        "start": 84.96,
+        "end": 89.16
+      },
+      {
+        "de": "Und du, Schnucki? Findest du es auch so schön hier?",
+        "ar": "وإنت يا حبيبي؟ شايفها حلوة كده برضه؟",
+        "start": 89.76,
+        "end": 92.08
+      },
+      {
+        "de": "Die Stadt gefällt mir nicht.",
+        "ar": "البلد دي مش عاجباني.",
+        "start": 93.16,
+        "end": 94.94
+      },
+      {
+        "de": "Ich möchte sie nicht sehen.",
+        "ar": "مش عايز أشوفها.",
+        "start": 95.42,
+        "end": 97.54
+      },
+      {
+        "de": "Berlin gefällt dir nicht?",
+        "ar": "برلين مش عاجباك؟",
+        "start": 98.16,
+        "end": 99.76
+      },
+      {
+        "de": "Ich kann das nicht verstehen.",
+        "ar": "أنا مش فاهم ده خالص.",
+        "start": 100.36,
+        "end": 102.4
+      },
+      {
+        "de": "Die Stadt gefällt mir nicht.",
+        "ar": "البلد دي مش عاجباني.",
+        "start": 103.0,
+        "end": 105.04
+      },
+      {
+        "de": "Ich möchte sie nicht sehen.",
+        "ar": "مش عايز أشوفها.",
+        "start": 105.8,
+        "end": 107.6
+      },
+      {
+        "de": "Berlin gefällt dir nicht?",
+        "ar": "برلين مش عاجباك؟",
+        "start": 107.6,
+        "end": 109.92
+      },
+      {
+        "de": "Ich kann das nicht verstehen.",
+        "ar": "أنا مش فاهم ده خالص.",
+        "start": 110.38,
+        "end": 112.52
+      },
+      {
+        "de": "Nein, es gefällt mir nicht.",
+        "ar": "لأ، مش عاجبني.",
+        "start": 113.2,
+        "end": 115.2
+      },
+      {
+        "de": "Komm jetzt, ich möchte gehen.",
+        "ar": "يلا بينا، أنا عايز أمشي.",
+        "start": 115.62,
+        "end": 117.64
+      },
+      {
+        "de": "Was? Es gefällt dir nicht?",
+        "ar": "إيه؟ مش عاجبك؟",
+        "start": 118.16,
+        "end": 119.94
+      },
+      {
+        "de": "Ich kann das nicht verstehen.",
+        "ar": "أنا مش فاهم ده خالص.",
+        "start": 120.64,
+        "end": 122.62
+      },
+      {
+        "de": "Nein, es gefällt mir nicht.",
+        "ar": "لأ، مش عاجبني.",
+        "start": 123.46,
+        "end": 125.26
+      },
+      {
+        "de": "Komm jetzt, ich möchte gehen.",
+        "ar": "يلا بينا، أنا عايز أمشي.",
+        "start": 125.76,
+        "end": 127.78
+      },
+      {
+        "de": "Was? Es gefällt dir nicht?",
+        "ar": "إيه؟ مش عاجبك؟",
+        "start": 128.48,
+        "end": 130.12
+      },
+      {
+        "de": "Ich kann das nicht verstehen.",
+        "ar": "أنا مش فاهم ده خالص.",
+        "start": 130.94,
+        "end": 132.7
+      }
+    ]
+  },
+  "assets/kb-a12-cd3-track25.mp3": {
+    "cd": 3,
+    "track": 25,
+    "aufgabe": "6a",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Svenja",
+        "de": "Guck doch mal! Da ist Mark. Dann ist Sylvie doch sicher auch hier, oder?",
+        "ar": "بصي بقى! هناك مارك. يبقى سيلفي أكيد هنا كمان، صح؟",
+        "start": 3.66,
+        "end": 9.02
+      },
+      {
+        "sp": "Alisa",
+        "de": "Was? Sag bloß, du weißt das von Mark und Sylvie noch nicht?",
+        "ar": "إيه؟ متقوليش إنك لسه مش عارفة حكاية مارك وسيلفي؟",
+        "start": 9.64,
+        "end": 13.6
+      },
+      {
+        "sp": "Svenja",
+        "de": "Was denn?",
+        "ar": "إيه الحكاية؟",
+        "start": 14.32,
+        "end": 15.14
+      },
+      {
+        "sp": "Alisa",
+        "de": "Na, die leben doch jetzt getrennt.",
+        "ar": "أصلهما بقوا عايشين منفصلين دلوقتي.",
+        "start": 15.84,
+        "end": 17.54
+      },
+      {
+        "sp": "Svenja",
+        "de": "Wie bitte? Haben sie nicht erst vor einem halben Jahr ein Baby bekommen?",
+        "ar": "إيه ده؟ مش لسه خلفوا بيبي من نص سنة؟",
+        "start": 17.92,
+        "end": 22.56
+      },
+      {
+        "sp": "Alisa",
+        "de": "H-hm … und vor zwei Monaten hat Mark das Kind dann in einem Geschäft an der Kasse vergessen.",
+        "ar": "أه… وشهرين فاتوا مارك نسي الطفل عند الكاشير في محل.",
+        "start": 22.9,
+        "end": 28.4
+      },
+      {
+        "sp": "Svenja",
+        "de": "Ach komm! Das gibt's doch nicht! In einem Geschäft?",
+        "ar": "بلاش! مش معقول! في محل؟",
+        "start": 28.68,
+        "end": 33.66
+      },
+      {
+        "sp": "Alisa",
+        "de": "Ja … Sylvies Bruder hat's mir erzählt. Es war das totale Chaos, mit Polizei und so.",
+        "ar": "أيوه… أخو سيلفي حكالي. الدنيا كانت مقلوبة، بوليس وكل حاجة.",
+        "start": 34.2,
+        "end": 41.22
+      },
+      {
+        "sp": "Svenja",
+        "de": "Ja, und dann?",
+        "ar": "طيب وبعدين؟",
+        "start": 42.04,
+        "end": 43.08
+      },
+      {
+        "sp": "Alisa",
+        "de": "Mark hat sich tausend Mal entschuldigt. Aber Sylvie will nicht mehr mit ihm zusammen sein. Und Mark wohnt jetzt wieder bei seinen Eltern.",
+        "ar": "مارك اعتذر ألف مرة. بس سيلفي مش عايزة تبقى معاه تاني. ومارك رجع يسكن عند أهله دلوقتي.",
+        "start": 43.66,
+        "end": 51.0
+      },
+      {
+        "sp": "Svenja",
+        "de": "Wahnsinn!",
+        "ar": "جنان!",
+        "start": 51.76,
+        "end": 52.44
+      }
+    ]
+  },
+  "assets/kb-a12-cd3-track26.mp3": {
+    "cd": 3,
+    "track": 26,
+    "aufgabe": "6a",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Tom",
+        "de": "Sag mal, wer ist denn der Typ da drüben?",
+        "ar": "قول لي، مين الراجل اللي هناك ده؟",
+        "start": 3.52,
+        "end": 7.28
+      },
+      {
+        "sp": "Bekki",
+        "de": "Kennst du ihn nicht? Das ist Mike Palfinger. Ihm hat das „Flying Horse“ gehört.",
+        "ar": "مش عارفه؟ ده مايك بالفينجر. كان صاحب الـ«فلاينج هورس».",
+        "start": 7.92,
+        "end": 13.64
+      },
+      {
+        "sp": "Tom",
+        "de": "Das ist diese Luxus-Disco in Grünwald, oder?",
+        "ar": "ده الديسكو الفخم اللي في جرونفالد، صح؟",
+        "start": 14.56,
+        "end": 17.36
+      },
+      {
+        "sp": "Bekki",
+        "de": "Das war sie. Es gibt sie nämlich nicht mehr.",
+        "ar": "كان. أصله بقى مش موجود خلاص.",
+        "start": 17.96,
+        "end": 21.3
+      },
+      {
+        "sp": "Tom",
+        "de": "Echt? Warum denn nicht?",
+        "ar": "بجد؟ ليه؟",
+        "start": 21.94,
+        "end": 23.92
+      },
+      {
+        "sp": "Bekki",
+        "de": "Naja, dort war's nachts immer sehr laut. Die Nachbarn haben sich schon seit Jahren beschwert. Tja und jetzt hat Palfinger für sein „Flying Horse“ keine Lizenz mehr bekommen.",
+        "ar": "أصله كان بيبقى دوشة جامدة بالليل. الجيران بيشتكوا من سنين. وخلاص، بالفينجر ماخدش ترخيص للـ«فلاينج هورس» تاني.",
+        "start": 25.64,
+        "end": 36.3
+      },
+      {
+        "sp": "Tom",
+        "de": "Tja, Pech gehabt, was?",
+        "ar": "خسارة بقى، مش كده؟",
+        "start": 36.74,
+        "end": 38.44
+      },
+      {
+        "sp": "Bekki",
+        "de": "H-hm.",
+        "ar": "أه.",
+        "start": 39.28,
+        "end": 39.66
+      }
+    ]
+  },
+  "assets/kb-a12-cd3-track27.mp3": {
+    "cd": 3,
+    "track": 27,
+    "aufgabe": "6a",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Peter",
+        "de": "Hallo Tom!",
+        "ar": "أهلاً يا توم!",
+        "start": 6.04,
+        "end": 7.18
+      },
+      {
+        "sp": "Tom",
+        "de": "Hey, Peter! Hast du schon gesehen, wer hier ist?",
+        "ar": "هاي يا بيتر! شفت مين هنا؟",
+        "start": 7.76,
+        "end": 11.56
+      },
+      {
+        "sp": "Peter",
+        "de": "Wer denn? Na, sag schon!",
+        "ar": "مين بقى؟ قول بسرعة!",
+        "start": 13.14,
+        "end": 15.52
+      },
+      {
+        "sp": "Tom",
+        "de": "Natascha Berkmann!",
+        "ar": "ناتاشا بيركمان!",
+        "start": 16.3,
+        "end": 17.34
+      },
+      {
+        "sp": "Peter",
+        "de": "Die schöne Natascha? Echt? Du, die hab ich seit Jahren nicht gesehen. War die nicht im Ausland?",
+        "ar": "ناتاشا الحلوة؟ بجد؟ أنا مشوفتهاش من سنين. ماكانتش في الخارج؟",
+        "start": 18.32,
+        "end": 28.18
+      },
+      {
+        "sp": "Tom",
+        "de": "H-hm. Ziemlich lange sogar. Ich hab sie nicht sofort erkannt.",
+        "ar": "أه، فترة طويلة كمان. أنا ماعرفتهاش على طول.",
+        "start": 27.8,
+        "end": 33.9
+      },
+      {
+        "sp": "Peter",
+        "de": "Ach komm! Hat sie sich so verändert?",
+        "ar": "بلاش! اتغيرت كده؟",
+        "start": 34.3,
+        "end": 37.82
+      },
+      {
+        "sp": "Tom",
+        "de": "Sieh doch selbst! Da drüben sitzt sie.",
+        "ar": "بص بنفسك! قاعدة هناك.",
+        "start": 38.88,
+        "end": 41.0
+      },
+      {
+        "sp": "Peter",
+        "de": "Wo denn?",
+        "ar": "فين؟",
+        "start": 41.68,
+        "end": 42.6
+      },
+      {
+        "sp": "Tom",
+        "de": "Da, auf dem Sofa.",
+        "ar": "هناك، على الكنبة.",
+        "start": 43.94,
+        "end": 45.16
+      },
+      {
+        "sp": "Peter",
+        "de": "Nein! … Das … das … ist … ?",
+        "ar": "لأ! … ده… ده… ده…؟",
+        "start": 45.84,
+        "end": 49.28
+      },
+      {
+        "sp": "Tom",
+        "de": "Ja, das ist Natascha.",
+        "ar": "أيوه، دي ناتاشا.",
+        "start": 49.28,
+        "end": 50.82
+      },
+      {
+        "sp": "Peter",
+        "de": "Ach du liebe Zeit! Das gibt's doch nicht! Und diese Frau hat mir früher so gut gefallen.",
+        "ar": "يا ساتر! مش معقول! والست دي كانت عاجباني أوي زمان.",
+        "start": 51.3,
+        "end": 59.58
+      }
+    ]
+  },
+  "assets/kb-a12-cd3-track28.mp3": {
+    "cd": 3,
+    "track": 28,
+    "aufgabe": "8a",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Tom",
+        "de": "Das ist diese Luxus-Disco in Grünwald, oder?",
+        "ar": "ده الديسكو الفخم اللي في جرونفالد، صح؟",
+        "start": 0.78,
+        "end": 3.98
+      },
+      {
+        "sp": "Bekki",
+        "de": "Das war sie. Es gibt sie nämlich nicht mehr.",
+        "ar": "كان. أصله بقى مش موجود خلاص.",
+        "start": 4.62,
+        "end": 7.92
+      },
+      {
+        "sp": "Tom",
+        "de": "Echt? Warum denn nicht?",
+        "ar": "بجد؟ ليه؟",
+        "start": 8.58,
+        "end": 10.5
+      }
+    ]
+  },
+  "assets/kb-a12-cd3-track29.mp3": {
+    "cd": 3,
+    "track": 29,
+    "aufgabe": "8a",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Alisa",
+        "de": "Mark hat sich tausend Mal entschuldigt. Aber Sylvie will nicht mehr mit ihm zusammen sein. Und Mark wohnt jetzt wieder bei seinen Eltern.",
+        "ar": "مارك اعتذر ألف مرة. بس سيلفي مش عايزة تبقى معاه تاني. ومارك رجع يسكن عند أهله دلوقتي.",
+        "start": 0.46,
+        "end": 9.2
+      },
+      {
+        "sp": "Svenja",
+        "de": "Wahnsinn!",
+        "ar": "جنان!",
+        "start": 9.2,
+        "end": 10.6
+      }
+    ]
+  },
+  "assets/kb-a12-cd3-track30.mp3": {
+    "cd": 3,
+    "track": 30,
+    "aufgabe": "8a",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Sie",
+        "de": "Doch, das ist Walter.",
+        "ar": "لأ، ده والتر.",
+        "start": 5.65,
+        "end": 10.36
+      },
+      {
+        "sp": "Er",
+        "de": "Ach was! Walter hatte auch keinen Bart.",
+        "ar": "يا سلام! ووالتر ماكانش عنده دقن.",
+        "start": 11.08,
+        "end": 14.78
+      },
+      {
+        "sp": "Sie",
+        "de": "Was sagst du da!? Natürlich hatte er 'nen Bart!",
+        "ar": "إنت بتقول إيه!؟ طبعاً كان عنده دقن!",
+        "start": 15.16,
+        "end": 20.38
+      },
+      {
+        "sp": "Er",
+        "de": "Wann war das denn?",
+        "ar": "إمتى كان ده؟",
+        "start": 30.52,
+        "end": 32.04
+      },
+      {
+        "sp": "Sie",
+        "de": "Vor acht Jahren vielleicht?",
+        "ar": "من تمن سنين تقريباً؟",
+        "start": 32.58,
+        "end": 34.08
+      },
+      {
+        "sp": "Er",
+        "de": "Ach komm! Da hatten wir ja schon gar keinen Kontakt mehr.",
+        "ar": "بلاش! وقتها كنا خلاص مابقناش على تواصل.",
+        "start": 34.08,
+        "end": 38.34
+      },
+      {
+        "sp": "Sie",
+        "de": "Oh! Jetzt hat er uns gesehen! Er kommt!",
+        "ar": "آه! دلوقتي شافنا! جاي!",
+        "start": 38.34,
+        "end": 41.8
+      },
+      {
+        "sp": "Er",
+        "de": "Ach du liebe Zeit! Er ist es wirklich!",
+        "ar": "يا ساتر! ده هو بجد!",
+        "start": 42.32,
+        "end": 46.06
+      }
+    ]
+  },
+  "assets/kb-cd3-track35.mp3": {
+    "cd": 3,
+    "track": 35,
+    "aufgabe": "3",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Fabian",
+        "de": "Hey Elena! Hey Meike!",
+        "ar": "هاي إيلينا! هاي مايكه!",
+        "start": 3.42,
+        "end": 5.26
+      },
+      {
+        "sp": "Elena",
+        "de": "Hallo, Fabi!",
+        "ar": "أهلاً يا فابي!",
+        "start": 6.42,
+        "end": 7.22
+      },
+      {
+        "sp": "Meike",
+        "de": "Super Kostüm, Fabi!",
+        "ar": "كوستيوم تحفة يا فابي!",
+        "start": 8.04,
+        "end": 9.34
+      },
+      {
+        "sp": "Fabian",
+        "de": "Danke! Ihr seht aber auch echt hässlich aus! Bis später!",
+        "ar": "شكراً! إنتوا كمان شكلكم وحش أوي بجد! أشوفكم بعدين!",
+        "start": 9.66,
+        "end": 14.18
+      },
+      {
+        "sp": "Meike",
+        "de": "Ja! Am besten sind seine Schuhe!",
+        "ar": "أيوه! أحلى حاجة الجزمة بتاعته!",
+        "start": 14.66,
+        "end": 19.76
+      },
+      {
+        "sp": "Elena",
+        "de": "Ja, stimmt! Und seine Strümpfe sehen auch wahnsinnig billig aus. Und Janas Hose? Wie gefällt dir die?",
+        "ar": "أيوه صح! والشرابات بتاعته شكلها رخيصة أوي. وبنطلون يانا؟ عاجبك؟",
+        "start": 20.16,
+        "end": 28.36
+      },
+      {
+        "sp": "Meike",
+        "de": "Die gefällt mir genauso gut wie ihr Mantel und ihre Bluse. Das ist alles so richtig schön golden. Uähh!",
+        "ar": "عاجبني قد البالطو والبلوزة بتاعتها. كله دهبي كده على الآخر. يِعع!",
+        "start": 28.36,
+        "end": 36.74
+      },
+      {
+        "sp": "Elena",
+        "de": "H-hm. Hey, guck mal: Veras Strumpfhose ist auch nicht schlecht: Rosa und lila – das gefällt mir. Dir nicht?",
+        "ar": "أه. هاي، بص: الكولون بتاع فيرا مش وحش برضه: روز وموف، ده عاجبني. مش عاجبك؟",
+        "start": 36.74,
+        "end": 48.6
+      },
+      {
+        "sp": "Meike",
+        "de": "Nö, Lila mag ich nicht so gern.",
+        "ar": "لأ، أنا مش بحب الموف أوي.",
+        "start": 50.1,
+        "end": 51.9
+      },
+      {
+        "sp": "Elena",
+        "de": "Ach?",
+        "ar": "إيه؟",
+        "start": 52.78,
+        "end": 52.92
+      },
+      {
+        "sp": "Meike",
+        "de": "Ich mag lieber Beige.",
+        "ar": "أنا بحب البيج أكتر.",
+        "start": 53.58,
+        "end": 54.84
+      },
+      {
+        "sp": "Elena",
+        "de": "Echt? Beige? So wie Harrys Jacke oder sein Hut? Sieh doch mal! Findest du diesen Hut wirklich gut, Meike?",
+        "ar": "بجد؟ بيج؟ زي جاكيت هاري أو القبعة بتاعته؟ بص بقى! إنتي شايفة القبعة دي حلوة بجد يا مايكه؟",
+        "start": 55.86,
+        "end": 66.58
+      },
+      {
+        "sp": "Meike",
+        "de": "Immer noch besser als Jasmins Mütze, oder?",
+        "ar": "لسه أحسن من طاقية ياسمين، صح؟",
+        "start": 67.72,
+        "end": 70.78
+      },
+      {
+        "sp": "Elena",
+        "de": "Naja … JASMIN! Hast du ihr Kleid schon gesehen?",
+        "ar": "طيب… ياسمين! شفتي الفستان بتاعها؟",
+        "start": 72.9,
+        "end": 77.14
+      },
+      {
+        "sp": "Meike",
+        "de": "Dieses Kleid ist ja so langweilig!",
+        "ar": "الفستان ده ممل أوي!",
+        "start": 79.58,
+        "end": 83.22
+      },
+      {
+        "sp": "Elena",
+        "de": "Und ihr Pullover ist auch nicht besser.",
+        "ar": "والبولوفر بتاعها مش أحسن.",
+        "start": 83.22,
+        "end": 85.8
+      },
+      {
+        "sp": "Jasmin",
+        "de": "Hallo Meike! Hallo Elena!",
+        "ar": "أهلاً يا مايكه! أهلاً يا إيلينا!",
+        "start": 86.1,
+        "end": 87.64
+      },
+      {
+        "sp": "Elena und Meike",
+        "de": "Hallo Jasmin!",
+        "ar": "أهلاً يا ياسمين!",
+        "start": 88.3,
+        "end": 89.76
+      },
+      {
+        "sp": "Jasmin",
+        "de": "Na, wie findet ihr mein Outfit?",
+        "ar": "إيه رأيكم في الأوتفيت بتاعي؟",
+        "start": 91.42,
+        "end": 93.6
+      },
+      {
+        "sp": "Elena",
+        "de": "Total lustig!",
+        "ar": "مضحك أوي!",
+        "start": 94.98,
+        "end": 96.3
+      },
+      {
+        "sp": "Meike",
+        "de": "Ja. Das Kleid …",
+        "ar": "أيوه. الفستان…",
+        "start": 96.54,
+        "end": 98.62
+      },
+      {
+        "sp": "Elena",
+        "de": "… und der Pullover …",
+        "ar": "…والبولوفر…",
+        "start": 98.62,
+        "end": 99.98
+      },
+      {
+        "sp": "Meike",
+        "de": "… so viele Farben!",
+        "ar": "…ألوان كتير أوي!",
+        "start": 100.34,
+        "end": 101.96
+      },
+      {
+        "sp": "Elena",
+        "de": "Ja stimmt!",
+        "ar": "أيوه صح!",
+        "start": 102.18,
+        "end": 102.92
+      },
+      {
+        "sp": "Jasmin",
+        "de": "Wirklich? Ihr beide seht aber auch richtig hässlich aus …",
+        "ar": "بجد؟ إنتوا الاتنين كمان شكلكم وحش أوي…",
+        "start": 103.7,
+        "end": 107.78
+      },
+      {
+        "sp": "Elena und Meike",
+        "de": "Oh ... Danke!",
+        "ar": "آه… شكراً!",
+        "start": 108.22,
+        "end": 109.7
+      },
+      {
+        "sp": "Jasmin",
+        "de": "Tja, dann viel Spaß noch!",
+        "ar": "طيب، استمتعوا بقى!",
+        "start": 110.7,
+        "end": 112.42
+      },
+      {
+        "sp": "Elena und Meike",
+        "de": "Dir auch! Tschüs!",
+        "ar": "وإنتي كمان! باي!",
+        "start": 112.98,
+        "end": 115.52
+      },
+      {
+        "sp": "Meike",
+        "de": "Puh …",
+        "ar": "أوف…",
+        "start": 116.04,
+        "end": 116.6
+      },
+      {
+        "sp": "Elena",
+        "de": "Aber echt.",
+        "ar": "بجد بقى.",
+        "start": 116.84,
+        "end": 117.8
+      }
+    ]
+  },
+  "assets/kb-cd3-track36.mp3": {
+    "cd": 3,
+    "track": 36,
+    "aufgabe": "8a",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Elena",
+        "de": "Ja, stimmt! Und seine Strümpfe sehen auch wahnsinnig billig aus.",
+        "ar": "أيوه صح! والشرابات بتاعته شكلها رخيصة أوي.",
+        "start": 4.8,
+        "end": 10.6
+      },
+      {
+        "sp": "Meike",
+        "de": "Das ist alles so richtig schön golden.",
+        "ar": "كله دهبي كده على الآخر.",
+        "start": 15.73,
+        "end": 18.86
+      },
+      {
+        "sp": "Meike",
+        "de": "Uähh!",
+        "ar": "يِعع!",
+        "start": 19.88,
+        "end": 20.66
+      },
+      {
+        "sp": "Elena",
+        "de": "Total lustig!",
+        "ar": "مضحك أوي!",
+        "start": 26.66,
+        "end": 28.86
+      }
+    ]
+  },
+  "assets/kb-cd3-track46.mp3": {
+    "cd": 3,
+    "track": 46,
+    "aufgabe": "1",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Alisa",
+        "de": "Ja? … Hallo? Hier ist Alisa … Hey, Nick! Du, warte mal kurz.",
+        "ar": "أيوه؟ … ألو؟ أنا أليسا… هاي نيك! استنى لحظة.",
+        "start": 18.18,
+        "end": 24.4
+      },
+      {
+        "sp": "Alisa",
+        "de": "So, jetzt. Na? Was läuft so?",
+        "ar": "كده، دلوقتي. إيه؟ إيه الأخبار؟",
+        "start": 27.14,
+        "end": 31.26
+      },
+      {
+        "sp": "Nick",
+        "de": "Was läuft? Hast du meine E-Mail nicht bekommen?",
+        "ar": "إيه الأخبار؟ ماجالكيش الإيميل بتاعي؟",
+        "start": 31.68,
+        "end": 34.32
+      },
+      {
+        "sp": "Alisa",
+        "de": "Nö, ich war noch nicht online. Was ist denn?",
+        "ar": "لأ، أنا مادخلتش على النت لسه. فيه إيه؟",
+        "start": 36.1,
+        "end": 38.9
+      },
+      {
+        "sp": "Nick",
+        "de": "Gestern war doch der 15. Oktober.",
+        "ar": "إمبارح كان يوم 15 أكتوبر.",
+        "start": 39.96,
+        "end": 42.04
+      },
+      {
+        "sp": "Alisa",
+        "de": "Der 15. Oktober? Na, und?",
+        "ar": "15 أكتوبر؟ طيب، وبعدين؟",
+        "start": 42.24,
+        "end": 45.22
+      },
+      {
+        "sp": "Nick",
+        "de": "Weißt du's denn nicht mehr? 15. Oktober, na? Isabellas Abschlussprüfung!",
+        "ar": "إنتي مش فاكرة؟ 15 أكتوبر، ها؟ امتحان إيزابيلا النهائي!",
+        "start": 45.92,
+        "end": 52.84
+      },
+      {
+        "sp": "Alisa",
+        "de": "Oh, mein Gott! Ja, natürlich! Wie war's denn? Hat sie ihr Examen bestanden!?",
+        "ar": "يا إلهي! أيوه، طبعاً! كان إيه؟ نجحت في الامتحان؟",
+        "start": 53.06,
+        "end": 60.7
+      },
+      {
+        "sp": "Nick",
+        "de": "Ja! Mit einer Zwei!",
+        "ar": "أيوه! بتقدير جيد جداً!",
+        "start": 61.24,
+        "end": 63.06
+      },
+      {
+        "sp": "Alisa",
+        "de": "Wow!",
+        "ar": "واو!",
+        "start": 63.38,
+        "end": 63.86
+      },
+      {
+        "sp": "Nick",
+        "de": "Ist das nicht toll?",
+        "ar": "مش دي حاجة تحفة؟",
+        "start": 64.44,
+        "end": 65.3
+      },
+      {
+        "sp": "Alisa",
+        "de": "Ja, super! Du, das müssen wir unbedingt feiern!",
+        "ar": "أيوه، جامد! لازم نحتفل بجد!",
+        "start": 65.7,
+        "end": 69.7
+      },
+      {
+        "sp": "Nick",
+        "de": "Ja, wir machen heute Abend eine Überraschungsparty für Isabella, bei mir zu Hause …",
+        "ar": "أيوه، إحنا عاملين النهاردة بالليل حفلة مفاجأة لإيزابيلا، في بيتي…",
+        "start": 70.36,
+        "end": 75.88
+      },
+      {
+        "sp": "Alisa",
+        "de": "Heute Abend?",
+        "ar": "النهاردة بالليل؟",
+        "start": 76.64,
+        "end": 77.8
+      },
+      {
+        "sp": "Nick",
+        "de": "Du kommst doch, oder?",
+        "ar": "إنتي جاية، صح؟",
+        "start": 79.04,
+        "end": 80.6
+      },
+      {
+        "sp": "Alisa",
+        "de": "Nein, das geht leider nicht.",
+        "ar": "لأ، للأسف مش هينفع.",
+        "start": 81.24,
+        "end": 83.74
+      },
+      {
+        "sp": "Nick",
+        "de": "Was?! Warum denn nicht?",
+        "ar": "إيه؟! ليه؟",
+        "start": 83.74,
+        "end": 87.0
+      },
+      {
+        "sp": "Alisa",
+        "de": "Ich hab schon eine Einladung für heute Abend.",
+        "ar": "أنا عندي عزومة أصلاً النهاردة بالليل.",
+        "start": 87.78,
+        "end": 90.9
+      },
+      {
+        "sp": "Nick",
+        "de": "Och, das ist aber schade!",
+        "ar": "آه، دي حاجة تزعل!",
+        "start": 91.28,
+        "end": 93.66
+      },
+      {
+        "sp": "Alisa",
+        "de": "Ja, find' ich auch. Ich würde so gern mitfeiern!",
+        "ar": "أيوه، وأنا كمان زعلانة. نفسي أحتفل معاكم أوي!",
+        "start": 94.2,
+        "end": 97.98
+      },
+      {
+        "sp": "Nick",
+        "de": "Kannst du nicht danach noch kommen? Wir feiern sicher bis spät in die Nacht.",
+        "ar": "مش ممكن تيجي بعد كده؟ إحنا أكيد هنسهر لآخر الليل.",
+        "start": 98.6,
+        "end": 102.62
+      },
+      {
+        "sp": "Alisa",
+        "de": "Danach?",
+        "ar": "بعد كده؟",
+        "start": 103.16,
+        "end": 103.78
+      },
+      {
+        "sp": "Nick",
+        "de": "Ach, komm doch! Wir würden uns alle so freuen.",
+        "ar": "يلا بقى! كلنا هنفرح أوي.",
+        "start": 104.56,
+        "end": 107.8
+      },
+      {
+        "sp": "Alisa",
+        "de": "Okay. Ich versuch's.",
+        "ar": "طيب. هحاول.",
+        "start": 108.4,
+        "end": 110.5
+      },
+      {
+        "sp": "Nick",
+        "de": "Super! Also dann, bis später!",
+        "ar": "جامد! يبقى باي، أشوفك بعدين!",
+        "start": 110.54,
+        "end": 113.3
+      },
+      {
+        "sp": "Alisa",
+        "de": "Bis später! Tschüs!",
+        "ar": "أشوفك بعدين! باي!",
+        "start": 113.86,
+        "end": 115.74
+      }
+    ]
   }
 }
