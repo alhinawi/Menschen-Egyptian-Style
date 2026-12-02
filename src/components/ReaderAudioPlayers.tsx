@@ -18,14 +18,16 @@ function Player({audio}:{audio:HTMLAudioElement}){
  const src=attrSrc&&!attrSrc.startsWith('blob:')?attrSrc:audio.dataset.originalSrc||attrSrc;
  const track=src.match(/cd(\d+)-track(\d+)/i);
  const bareTrack=track?null:src.match(/track(\d+)\.(?:mp3|wav|ogg)$/i);
- // AB B1.2 names its CD2 files pistaNN (peer-approved naming), so the panel
- // label parses that too; the printed CD for these is "CD 2".
+ // AB B1.2 names its CD2 files pistaNN (peer-approved naming); AB B1.1 uses
+ // the same naming for its CD1 files. The transcript record knows the printed
+ // CD, so prefer it; the book in the file name pins the fallback.
  const pista=track||bareTrack?null:src.match(/pista(\d+)\.(?:mp3|wav|ogg)$/i);
  // The printed CD and track number come from the file name; the exercise
  // number from the page. Both are shown, so the reader can always tell which
  // CD track is playing, not only the exercise.
- const cdLabel=track?`CD${track[1]} · Track ${track[2]}`:bareTrack?`Track ${bareTrack[1]}`:pista?`CD2 · Track ${pista[1]}`:null;
  const [transcript,setTranscript]=useState<AudioTranscript|null|undefined>(()=>transcriptFor(src));
+ const pistaCd=transcript?.cd??(/ab-b11/.test(src)?1:2);
+ const cdLabel=track?`CD${track[1]} · Track ${track[2]}`:bareTrack?`Track ${bareTrack[1]}`:pista?`CD${pistaCd} · Track ${pista[1]}`:null;
  useEffect(()=>{let live=true;const known=transcriptFor(src);setTranscript(known);if(!known)void loadTranscript(src).then(t=>{if(live)setTranscript(t||null)});return()=>{live=false}},[src]);
  // The printed exercise id comes from the page marker; when a player is
  // started from the page's own audio element instead, the track's own spoken
@@ -64,7 +66,7 @@ function Player({audio}:{audio:HTMLAudioElement}){
   </div>}
  </section>;
 }
-const listenSelector='.nkbListen,.mListen,.naAudio,.nkAudio,.nabListen,.npListen,.hybridAudio,.nativeAudioMarker,.p31Audio,.mP33Audio,.listen';
+const listenSelector='.nkbListen,.mListen,.naAudio,.nkAudio,.nabListen,.npListen,.hybridAudio,.nativeAudioMarker,.p31Audio,.mP33Audio,.listen,.abPistaPlay';
 // The printed exercise id next to a listen marker comes only from real page
 // data: a data-task attribute on the marker, or the exercise-number element the
 // native renderers paint (.mNumber, .naTitle>b, .nkTitle>b) plus a same-row

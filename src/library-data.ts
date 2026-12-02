@@ -29,7 +29,7 @@ export const MODULE_ORDER: string[] = [
   'kb-a12-l13-16', 'kb-a12-l17-20', 'l21-24',
   'ab1', 'ab2', 'ab3', 'abm1', 'ab4-6', 'ab-l7-9', 'ab-l10-12',
   'ab-a12-l13-16', 'ab-a12-l17-20', 'ab-a12-l21-24',
-  'kb-a21-m1', 'kb-a21-m2', 'kb-a21-m3', 'kb-a21-m4', 'kb-a21-m5', 'ab-a21-m1', 'ab-a21-m2', 'ab-a21-m3', 'ab-a21-m4', 'ab-a21-m5', 'kb-a22-m1', 'kb-a22-m2', 'kb-a22-m3', 'kb-a22-m4', 'kb-a22-m5', 'kb-b11-m1', 'kb-b11-m2', 'kb-b11-m3', 'kb-b11-m4', 'kb-b11-m5', 'kb-b12-m1', 'kb-b12-m2', 'kb-b12-m3', 'kb-b12-m4', 'kb-b12-m5', 'ab-a22-m1', 'ab-a22-m2', 'ab-a22-m3', 'ab-a22-m4', 'ab-a22-m5', 'ab-b12-m1', 'ab-b12-m2', 'ab-b12-m3', 'ab-b12-m4', 'ab-b12-m5',
+  'kb-a21-m1', 'kb-a21-m2', 'kb-a21-m3', 'kb-a21-m4', 'kb-a21-m5', 'ab-a21-m1', 'ab-a21-m2', 'ab-a21-m3', 'ab-a21-m4', 'ab-a21-m5', 'kb-a22-m1', 'kb-a22-m2', 'kb-a22-m3', 'kb-a22-m4', 'kb-a22-m5', 'kb-b11-m1', 'kb-b11-m2', 'kb-b11-m3', 'kb-b11-m4', 'kb-b11-m5', 'kb-b12-m1', 'kb-b12-m2', 'kb-b12-m3', 'kb-b12-m4', 'kb-b12-m5', 'ab-a22-m1', 'ab-a22-m2', 'ab-a22-m3', 'ab-a22-m4', 'ab-a22-m5', 'ab-b11-m1', 'ab-b11-m2', 'ab-b11-m3', 'ab-b11-m4', 'ab-b11-m5', 'ab-b12-m1', 'ab-b12-m2', 'ab-b12-m3', 'ab-b12-m4', 'ab-b12-m5',
 ];
 
 export const MODULES: Record<string, ModuleInfo> = {
@@ -80,6 +80,14 @@ export const MODULES: Record<string, ModuleInfo> = {
   'kb-b12-m3': {slug: 'kb-b12-m3', book: 'kb', level: 'B1.2', lessons: [lesson(19, range(45, 48)), lesson(20, range(49, 52)), lesson(21, range(53, 58)), lesson('Modul-Plus', range(59, 62))], extras: []},
   'kb-b12-m4': {slug: 'kb-b12-m4', book: 'kb', level: 'B1.2', lessons: [lesson(22, range(63, 66)), lesson(23, range(67, 70)), lesson(24, range(71, 76)), lesson('Modul-Plus', range(77, 80))], extras: []},
   'kb-b12-m5': {slug: 'kb-b12-m5', book: 'kb', level: 'B1.2', lessons: [lesson('Aktionsseiten', range(81, 97)), lesson('Wortliste', range(98, 104)), lesson('Anhang', range(105, 108), 'Anhang')], extras: []},
+  // AB B1.1 is an audio-only companion (no page scans available): the
+  // numeric "pages" are Lektion numbers 1-12, not printed Seite numbers;
+  // m5's token 13 is the all-tracks overview page.
+  'ab-b11-m1': {slug: 'ab-b11-m1', book: 'ab', level: 'B1.1', lessons: [lesson(1, [1]), lesson(2, [2]), lesson(3, [3])], extras: []},
+  'ab-b11-m2': {slug: 'ab-b11-m2', book: 'ab', level: 'B1.1', lessons: [lesson(4, [4]), lesson(5, [5]), lesson(6, [6])], extras: []},
+  'ab-b11-m3': {slug: 'ab-b11-m3', book: 'ab', level: 'B1.1', lessons: [lesson(7, [7]), lesson(8, [8]), lesson(9, [9])], extras: []},
+  'ab-b11-m4': {slug: 'ab-b11-m4', book: 'ab', level: 'B1.1', lessons: [lesson(10, [10]), lesson(11, [11]), lesson(12, [12])], extras: []},
+  'ab-b11-m5': {slug: 'ab-b11-m5', book: 'ab', level: 'B1.1', lessons: [lesson('Alle Titel', [13], 'Alle')], extras: []},
   'ab-b12-m1': {slug: 'ab-b12-m1', book: 'ab', level: 'B1.2', lessons: [lesson('Vorwort und Inhalt', range(3, 5), 'S3'), lesson(13, range(6, 11)), lesson(14, range(12, 17)), lesson(15, range(18, 25)), lesson('Modul-Plus', range(26, 31))], extras: []},
   'ab-b12-m2': {slug: 'ab-b12-m2', book: 'ab', level: 'B1.2', lessons: [lesson(16, range(32, 37)), lesson(17, range(38, 43)), lesson(18, range(44, 51)), lesson('Modul-Plus', range(52, 57))], extras: []},
   'ab-b12-m3': {slug: 'ab-b12-m3', book: 'ab', level: 'B1.2', lessons: [lesson(19, range(58, 63)), lesson(20, range(64, 69)), lesson(21, range(70, 77)), lesson('Modul-Plus', range(78, 83))], extras: []},
@@ -133,7 +141,7 @@ export function modulePages(slug: string): string[] {
   if (slug === 'kb-a12-l13-16') return ['cover', 'howto', ...pages];
   if (slug === 'ab-a12-l13-16') return ['abcover', 'howto', ...pages];
   if (slug === 'kb-a21-m1' || slug === 'kb-a21-m2' || slug === 'kb-a21-m3' || slug === 'kb-a21-m4' || slug === 'kb-a21-m5' || slug.startsWith('kb-a22-') || slug.startsWith('kb-b11-') || slug.startsWith('kb-b12-')) return ['cover', 'howto', ...pages];
-  if (slug.startsWith('ab-a21-') || slug.startsWith('ab-a22-') || slug.startsWith('ab-b12-')) return ['abcover', 'howto', ...pages];
+  if (slug.startsWith('ab-a21-') || slug.startsWith('ab-a22-') || slug.startsWith('ab-b11-') || slug.startsWith('ab-b12-')) return ['abcover', 'howto', ...pages];
   return pages;
 }
 
@@ -160,7 +168,7 @@ export function lessonForPage(mod: ModuleInfo, page: number): LessonInfo | null 
 export function levelCover(book: 'kb' | 'ab', level: 'A1.1' | 'A1.2' | 'A2.1' | 'A2.2' | 'B1.1' | 'B1.2') {
   if (level === 'A2.1') return {slug: `${book}-a21-m1`, token: book === 'kb' ? 'cover' : 'abcover'};
   if (level === 'B1.2') return {slug: `${book}-b12-m1`, token: book === 'kb' ? 'cover' : 'abcover'};
-  if (level === 'B1.1') return {slug: 'kb-b11-m1', token: 'cover'};
+  if (level === 'B1.1') return {slug: book === 'kb' ? 'kb-b11-m1' : 'ab-b11-m1', token: book === 'kb' ? 'cover' : 'abcover'};
   if (level === 'A2.2') return {slug: `${book}-a22-m1`, token: book === 'kb' ? 'cover' : 'abcover'};
   return {slug: level === 'A1.2' ? `${book}-a12-l13-16` : book === 'kb' ? 'index' : 'ab1', token: book === 'kb' ? 'cover' : 'abcover'};
 }
