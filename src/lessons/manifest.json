@@ -1232,6 +1232,86 @@
     "batchcss": true,
     "bookcss": true
   },
+  "ab-b11-m1.html": {
+    "slug": "ab-b11-m1",
+    "title": "Menschen B1.1 · Arbeitsbuch · Lektion 1-3",
+    "reader": true,
+    "themes": true,
+    "styles": [
+      "ab-b11-audio.css"
+    ],
+    "initializers": [
+      "ab-b11-m1"
+    ],
+    "bodyAttrs": {},
+    "reactExercises": false,
+    "batchcss": true,
+    "bookcss": true
+  },
+  "ab-b11-m2.html": {
+    "slug": "ab-b11-m2",
+    "title": "Menschen B1.1 · Arbeitsbuch · Lektion 4-6",
+    "reader": true,
+    "themes": true,
+    "styles": [
+      "ab-b11-audio.css"
+    ],
+    "initializers": [
+      "ab-b11-m2"
+    ],
+    "bodyAttrs": {},
+    "reactExercises": false,
+    "batchcss": true,
+    "bookcss": true
+  },
+  "ab-b11-m3.html": {
+    "slug": "ab-b11-m3",
+    "title": "Menschen B1.1 · Arbeitsbuch · Lektion 7-9",
+    "reader": true,
+    "themes": true,
+    "styles": [
+      "ab-b11-audio.css"
+    ],
+    "initializers": [
+      "ab-b11-m3"
+    ],
+    "bodyAttrs": {},
+    "reactExercises": false,
+    "batchcss": true,
+    "bookcss": true
+  },
+  "ab-b11-m4.html": {
+    "slug": "ab-b11-m4",
+    "title": "Menschen B1.1 · Arbeitsbuch · Lektion 10-12",
+    "reader": true,
+    "themes": true,
+    "styles": [
+      "ab-b11-audio.css"
+    ],
+    "initializers": [
+      "ab-b11-m4"
+    ],
+    "bodyAttrs": {},
+    "reactExercises": false,
+    "batchcss": true,
+    "bookcss": true
+  },
+  "ab-b11-m5.html": {
+    "slug": "ab-b11-m5",
+    "title": "Menschen B1.1 · Arbeitsbuch · Audio: Alle Titel",
+    "reader": true,
+    "themes": true,
+    "styles": [
+      "ab-b11-audio.css"
+    ],
+    "initializers": [
+      "ab-b11-m5"
+    ],
+    "bodyAttrs": {},
+    "reactExercises": false,
+    "batchcss": true,
+    "bookcss": true
+  },
   "ab-b12-m1.html": {
     "slug": "ab-b12-m1",
     "title": "Menschen B1.2 · Arbeitsbuch · Lektion 13-15",
