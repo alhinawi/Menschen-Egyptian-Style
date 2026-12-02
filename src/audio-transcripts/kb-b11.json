@@ -1,0 +1,4256 @@
+{
+ "assets/kb-b11-cd1-track02.mp3": {
+  "cd": 1,
+  "track": 2,
+  "aufgabe": "1b",
+  "source": "printed",
+  "lines": [
+   {
+    "sp": "Amelie",
+    "de": "Bine, schenkst du Franzi Orangensaft ein?",
+    "ar": "بيني، تصبّي لفرانزي عصير برتقال؟",
+    "start": 14.16,
+    "end": 17.44
+   },
+   {
+    "de": "Ich mach' solange den Sekt auf …",
+    "ar": "أنا هافتح الشامبانيا لحد ما تخلصي.",
+    "start": 17.74,
+    "end": 19.54
+   },
+   {
+    "de": "So, hat dann jeder?",
+    "ar": "طيب، كده كله معاه؟",
+    "start": 34.4,
+    "end": 37.82
+   },
+   {
+    "de": "Gut ...",
+    "ar": "تمام...",
+    "start": 39.7,
+    "end": 40.3
+   },
+   {
+    "de": "Also meine Lieben: Ihr wundert euch sicher, warum ich gerade euch eingeladen habe.",
+    "ar": "طب يا حبايبي: أكيد مستغربين ليه عزمتكم انتوا بالذات.",
+    "start": 42.46,
+    "end": 47.52
+   },
+   {
+    "de": "Ihr kennt euch ja noch nicht mal ...",
+    "ar": "انتوا لسه حتى مش عارفين بعض...",
+    "start": 47.52,
+    "end": 49.66
+   },
+   {
+    "de": "Aber ich fahr' ja jetzt für zwei Jahre nach Bulgarien und da wollte ich gern die Menschen einladen, die mir bei der Bulgarien-Entscheidung geholfen haben.",
+    "ar": "بس أنا هسافر بقا سنتين بلغاريا، فحبيت أعزم الناس اللي وقفوا جنبي في قرار بلغاريا.",
+    "start": 51.32,
+    "end": 59.86
+   },
+   {
+    "de": "Da wart ihr alle in den letzten Monaten besonders wichtig für mich ...",
+    "ar": "انتوا كلكم كان ليكم فضل كبير عليا في الشهور اللي فاتت...",
+    "start": 60.48,
+    "end": 63.78
+   }
+  ]
+ },
+ "assets/kb-b11-cd1-track03.mp3": {
+  "cd": 1,
+  "track": 3,
+  "aufgabe": "4b und c",
+  "source": "printed",
+  "lines": [
+   {
+    "sp": "Amelie",
+    "de": "... Aber ich fahr' ja jetzt für zwei Jahre nach Bulgarien und da wollte ich gern die Menschen einladen, die mir bei der Bulgarien-Entscheidung geholfen haben.",
+    "ar": "... بس أنا هسافر بقا سنتين بلغاريا، فحبيت أعزم الناس اللي ساعدوني في قرار بلغاريا.",
+    "start": 4.64,
+    "end": 13.08
+   },
+   {
+    "de": "Da wart ihr alle in den letzten Monaten besonders wichtig für mich ...",
+    "ar": "انتوا كلكم كان ليكم فضل كبير عليا في الشهور اللي فاتت...",
+    "start": 13.68,
+    "end": 17.12
+   },
+   {
+    "de": "Diese Hübsche hier neben mir heißt Franziska.",
+    "ar": "الجميلة اللي واقفة جنبي دي اسمها فرانزيسكا.",
+    "start": 18.12,
+    "end": 21.16
+   },
+   {
+    "de": "Sie ist die Tochter von meinem Nachbarn und ich habe ihr drei Jahre lang Latein-Nachhilfe gegeben.",
+    "ar": "هي بنت جاري، وأنا كنت بدهالها دروس خصوصي لاتيني تلات سنين.",
+    "start": 21.9,
+    "end": 27.32
+   },
+   {
+    "de": "Aber nicht nur du hast von mir gelernt, liebe Franzi, auch ich habe von dir gelernt.",
+    "ar": "بس مش بس انتي اللي اتعلمتي مني يا فرانزي الغالية، أنا كمان اتعلمت منكي.",
+    "start": 27.92,
+    "end": 33.44
+   },
+   {
+    "de": "Als ich dir von der römischen Siedlung erzählt habe, die man in Bulgarien gefunden hat, hast du gleich gerufen: „Cool, da musst du hin!“",
+    "ar": "لما حكيتلك عن المستوطنة الرومانية اللي لقوها في بلغاريا، على طول صرختي: «جامد، لازم تروحي!»",
+    "start": 34.36,
+    "end": 43.06
+   },
+   {
+    "de": "Du hast also auch mir Nachhilfe gegeben – Nachhilfe in Mut und Abenteuerlust.",
+    "ar": "يبقى انتي كمان اديتيني درس، درس في الشجاعة وحب المغامرة.",
+    "start": 43.74,
+    "end": 49.38
+   },
+   {
+    "de": "Wenn ich wiederkomme, bist du schon ziemlich erwachsen.",
+    "ar": "لما هرجع، هتكوني بقيتي كبيرة قوي.",
+    "start": 49.38,
+    "end": 53.08
+   },
+   {
+    "de": "Aber keine Sorge: Du bist so eine Kluge.",
+    "ar": "بس متقلقيش: انتي بنت شاطرة جداً.",
+    "start": 53.78,
+    "end": 56.72
+   },
+   {
+    "de": "Auch ohne meine Nachhilfe wirst du deinen Weg schon machen.",
+    "ar": "حتى من غير دروسي هتعرفي تكمّلي طريقك.",
+    "start": 57.42,
+    "end": 60.62
+   },
+   {
+    "de": "Dann zu dir, liebe Sabine: Wer sie noch nicht kennt: Sabine ist meine Mitbewohnerin und man kann sich keine bessere wünschen.",
+    "ar": "ونيجي بقا ليكي انتي يا سابين الغالية: اللي لسه معرفهاش، سابين هي اللي ساكنة معايا، ومفيش أحسن منها رفيقة سكن.",
+    "start": 61.88,
+    "end": 71.44
+   },
+   {
+    "de": "Denn Sabine ist die Ordentlichste, die ich kenne.",
+    "ar": "لأن سابين أكتر واحدة مرتبة أعرفها.",
+    "start": 72.04,
+    "end": 74.94
+   },
+   {
+    "de": "Sogar unsere Gewürze in der Küche hat sie alphabetisch geordnet.",
+    "ar": "حتى التوابل في المطبخ رتبتهالنا بالأبجدي.",
+    "start": 74.94,
+    "end": 79.76
+   },
+   {
+    "de": "Sabine ist immer vernünftig, also genau das Gegenteil von mir.",
+    "ar": "سابين دايماً عاقلة، يعني عكسي بالظبط.",
+    "start": 82.84,
+    "end": 87.94
+   },
+   {
+    "de": "Wer mich kennt, weiß ja, dass ich nicht so wahnsinnig vernünftig bin.",
+    "ar": "اللي يعرفني يعرف إني مش عاقلة أوي.",
+    "start": 89.06,
+    "end": 93.66
+   },
+   {
+    "sp": "Sabine",
+    "de": "Gar nicht!",
+    "ar": "مش صحيح!",
+    "start": 94.16,
+    "end": 94.96
+   },
+   {
+    "sp": "Amelie",
+    "de": "Sabine hat mir geholfen, die Unterlagen für meine Bewerbung fertig zu machen.",
+    "ar": "سابين ساعدتني أجهّز ورق التقديم بتاعي.",
+    "start": 96.86,
+    "end": 101.68
+   },
+   {
+    "de": "Schließlich war alles so perfekt, dass ich mich leicht gegen meinen Konkurrenten durchsetzen konnte.",
+    "ar": "في الآخر كان كل حاجة مظبوطة جداً، لدرجة إني قدرت أكسب المنافس بتاعي بسهولة.",
+    "start": 101.68,
+    "end": 107.98
+   },
+   {
+    "de": "So mussten sie mir das Stipendium einfach geben.",
+    "ar": "فكان لازم يدوني المنحة.",
+    "start": 108.6,
+    "end": 111.02
+   },
+   {
+    "de": "Danke dafür!",
+    "ar": "شكراً على كده!",
+    "start": 112.52,
+    "end": 113.26
+   },
+   {
+    "sp": "Sabine",
+    "de": "Bitte, bitte!",
+    "ar": "العفو، العفو!",
+    "start": 114.42,
+    "end": 115.48
+   },
+   {
+    "sp": "Amelie",
+    "de": "Nun zu meiner lieben Omi! Sie ist selbst Archäologin und hat den Männern schon früh gezeigt, was Frauen so alles können.",
+    "ar": "ونيجي بقا لتانت حبيبتي! هي نفسها عالمة آثار، وورّت للرجالة من بدري الستات يقدروا يعملوا إيه.",
+    "start": 116.42,
+    "end": 124.66
+   },
+   {
+    "de": "Bereits als junges Mädchen ist sie mit einem Kollegen in den Libanon gereist.",
+    "ar": "وهي لسه بنت صغيرة سافرت لبنان مع زميل ليها.",
+    "start": 125.44,
+    "end": 129.99
+   },
+   {
+    "de": "Dieser Kollege wurde dann später mein Opa.",
+    "ar": "الزميل ده بقى بعد كده جدو.",
+    "start": 129.99,
+    "end": 133.51
+   },
+   {
+    "de": "Die Erinnerungen von meinen Großeltern waren immer so spannend, dass ich mich entschloss, dass ich selbst Archäologin werden wollte.",
+    "ar": "حكايات جدو وتانت كانت دايماً مثيرة، لدرجة إني قررت أبقى أنا كمان عالمة آثار.",
+    "start": 137.77,
+    "end": 144.99
+   },
+   {
+    "de": "Liebe Omi, du bist mein größtes Vorbild.",
+    "ar": "يا تانت الغالية، انتي قدوتي الأولى.",
+    "start": 146.11,
+    "end": 149.07
+   },
+   {
+    "de": "Bleib so, wie du bist.",
+    "ar": "فضلي زي ما انتي.",
+    "start": 149.69,
+    "end": 150.65
+   },
+   {
+    "de": "Voller Lebensfreude und Humor.",
+    "ar": "مليانة حب للحياة وضحك.",
+    "start": 151.47,
+    "end": 153.39
+   },
+   {
+    "de": "Ich hoffe, ich werde einmal wie du.",
+    "ar": "ياريت أطلع زيك يوم ما.",
+    "start": 154.33,
+    "end": 156.57
+   },
+   {
+    "de": "Danke auch, dass du mich immer großzügig unterstützt hast und mir auch jetzt die Reise finanzierst.",
+    "ar": "وشكراً كمان إنك دايماً واقفة جنبي بكرم، وإنك حتى دلوقتي بتدفعي مصاريف السفرية.",
+    "start": 156.57,
+    "end": 163.49
+   },
+   {
+    "de": "Ich hoffe, ich enttäusche dich nicht.",
+    "ar": "يارب ما أكونش بخيّب ظنك.",
+    "start": 164.07,
+    "end": 166.15
+   },
+   {
+    "de": "Und, zu guter Letzt: mein ebenso strenger, wie sympathischer Professor.",
+    "ar": "وفي الآخر خالص: البروفيسور بتاعي، اللي هو بنفس القدر صارم ومحبوب.",
+    "start": 167.35,
+    "end": 171.93
+   },
+   {
+    "de": "Er hat mich für das Stipendium vorgeschlagen.",
+    "ar": "هو اللي رشّحني للمنحة.",
+    "start": 173.07,
+    "end": 175.61
+   },
+   {
+    "de": "So kritisch er auch sein kann, er hat mich immer unterstützt und war immer fair.",
+    "ar": "مهما كان بيانتقد، هو دايماً وقف جنبي وكان عادل.",
+    "start": 176.61,
+    "end": 181.85
+   },
+   {
+    "de": "Ich habe großen Respekt vor seinem Vertrauen zu mir.",
+    "ar": "وأنا بتقدّر جداً ثقته فيا.",
+    "start": 181.85,
+    "end": 186.03
+   },
+   {
+    "sp": "Alle",
+    "de": "Danke für alles!",
+    "ar": "شكراً على كل حاجة!",
+    "start": 187.03,
+    "end": 188.47
+   },
+   {
+    "de": "Ich werd Euch so vermissen.",
+    "ar": "هفتقدكم جداً.",
+    "start": 189.81,
+    "end": 191.69
+   },
+   {
+    "de": "Ihr seid einfach die Besten!",
+    "ar": "انتوا أحسن ناس!",
+    "start": 192.69,
+    "end": 194.13
+   },
+   {
+    "de": "Auf dich, Amelie!",
+    "ar": "في نخبك يا أميلي!",
+    "start": 195.99,
+    "end": 197.59
+   }
+  ]
+ },
+ "assets/kb-b11-cd1-track04.mp3": {
+  "cd": 1,
+  "track": 4,
+  "aufgabe": "7",
+  "source": "printed",
+  "lines": [
+   {
+    "sp": "Studentin 1",
+    "de": "Gestern habe ich den neuen Professor gesehen.",
+    "ar": "إمبارح شفت البروفيسور الجديد.",
+    "start": 3.68,
+    "end": 5.88
+   },
+   {
+    "de": "Der ist noch ziemlich jung.",
+    "ar": "ده لسه صغير قوي.",
+    "start": 6.44,
+    "end": 7.48
+   },
+   {
+    "de": "Habt ihr ihn schon erlebt?",
+    "ar": "حد فيكم شافه قبل كده؟",
+    "start": 8.2,
+    "end": 9.16
+   },
+   {
+    "sp": "Studentin 2",
+    "de": "Seine Vorlesung gestern war nicht so spannend.",
+    "ar": "المحاضرة بتاعته إمبارح ماكانش فيها حاجة مثيرة.",
+    "start": 9.82,
+    "end": 12.18
+   },
+   {
+    "de": "Er spricht wahnsinnig langsam.",
+    "ar": "بيتكلم ببطء جداً.",
+    "start": 12.92,
+    "end": 14.4
+   },
+   {
+    "de": "Ich wäre fast eingeschlafen.",
+    "ar": "كنت هنام.",
+    "start": 15.12,
+    "end": 16.64
+   },
+   {
+    "sp": "Student",
+    "de": "Was? Ich fand es gar nicht langweilig.",
+    "ar": "إيه؟ أنا ماشفتش إنها مملة خالص.",
+    "start": 17.12,
+    "end": 19.78
+   },
+   {
+    "de": "Er hat ziemlich viel Humor.",
+    "ar": "عنده خفة دم كبيرة.",
+    "start": 20.34,
+    "end": 21.7
+   },
+   {
+    "de": "Das hat mir gut gefallen.",
+    "ar": "ده عجبني جداً.",
+    "start": 22.24,
+    "end": 23.18
+   }
+  ]
+ },
+ "assets/kb-b11-cd1-track05.mp3": {
+  "cd": 1,
+  "track": 5,
+  "aufgabe": "1",
+  "source": "printed",
+  "lines": [
+   {
+    "sp": "Praktikant",
+    "de": "Seid ihr bereit?",
+    "ar": "انتوا جاهزين؟",
+    "start": 16.79,
+    "end": 17.76
+   },
+   {
+    "sp": "Kinder",
+    "de": "Jaaa!",
+    "ar": "أيوهههه!",
+    "start": 18.3,
+    "end": 18.6
+   },
+   {
+    "sp": "Praktikant",
+    "de": "Okay. Dann los ... Uuuund ...",
+    "ar": "أوكي. يلا بينا ... وووو ...",
+    "start": 19.5,
+    "end": 22.5
+   },
+   {
+    "sp": "Alle",
+    "de": "Auf einem Baum ein Kuckuck - Sim sa la bim bam ba sa la du sa la dim - auf einem Baum ein Kuckuck saß.",
+    "ar": "على شجرة فيه وقواق - سيم سا لا بيم بام با سا لا دو سا لا ديم - على شجرة فيه وقواق قاعد.",
+    "start": 22.5,
+    "end": 29.5
+   },
+   {
+    "de": "Da kam ein junger Jäger - Sim sa la bim bam ba sa la du sa la dim - Da kam ein junger Jägersmann.",
+    "ar": "جي صياد صغير - سيم سا لا بيم بام با سا لا دو سا لا ديم - جي صياد صغير.",
+    "start": 29.8,
+    "end": 43.8
+   }
+  ]
+ },
+ "assets/kb-b11-cd1-track06.mp3": {
+  "cd": 1,
+  "track": 6,
+  "aufgabe": "2",
+  "source": "printed",
+  "lines": [
+   {
+    "sp": "Herr Hauser",
+    "de": "Ach, guten Tag. Ich habe Sie schon erwartet!",
+    "ar": "آه، أهلاً بحضرتك. كنت مستنيك!",
+    "start": 30.62,
+    "end": 33.64
+   },
+   {
+    "sp": "Journalistin",
+    "de": "Guten Tag, Herr Hauser!",
+    "ar": "أهلاً يا مستر هاوزر!",
+    "start": 34.14,
+    "end": 35.4
+   },
+   {
+    "sp": "Herr Hauser",
+    "de": "Kommen Sie doch herein! Darf ich Ihnen den Schirm abnehmen?",
+    "ar": "اتفضلي ادخلي! آخد منكي الشمسية؟",
+    "start": 36.18,
+    "end": 40.4
+   },
+   {
+    "sp": "Journalistin",
+    "de": "Sehr gern! Danke! Das ist heute aber auch ein furchtbares Wetter!",
+    "ar": "بكل سرور! شكراً! الجو النهارده وحش جداً بصراحة!",
+    "start": 41.0,
+    "end": 47.54
+   },
+   {
+    "sp": "Herr Hauser",
+    "de": "Ja, da freut man sich, wenn man ein Dach über dem Kopf hat, nicht wahr!",
+    "ar": "أيوه، الواحد يتبسط لما يكون ليه سقف فوق راسه، مش كده؟",
+    "start": 47.98,
+    "end": 51.76
+   },
+   {
+    "de": "Gehen wir doch gleich weiter in mein Büro ... So bitteschön! Nach Ihnen!",
+    "ar": "يلا نعدي على طول على مكتبي... اتفضلي! انتي الأول!",
+    "start": 52.46,
+    "end": 62.96
+   },
+   {
+    "sp": "Journalistin",
+    "de": "Oh ja, hier sieht man gleich: Sie lieben Ihren Beruf und auch die Menschen.",
+    "ar": "أيوه فعلاً، من هنا باين على طول: حضرتك بتحب شغلك وكمان بتحب الناس.",
+    "start": 66.48,
+    "end": 72.08
+   },
+   {
+    "de": "Haben Sie die Fotos alle selbst gemacht?",
+    "ar": "الصور دي كلها حضرتك اللي مصورها؟",
+    "start": 73.02,
+    "end": 75.16
+   },
+   {
+    "sp": "Herr Hauser",
+    "de": "Ja, Fotografieren ist eines meiner Hobbys.",
+    "ar": "أيوه، التصوير من هواياتي.",
+    "start": 75.7,
+    "end": 78.6
+   },
+   {
+    "de": "Diese Fotos erinnern mich immer an die schönen Momente in meinem Berufsleben.",
+    "ar": "الصور دي دايماً بتفتكرني باللحظات الحلوة في شغلي.",
+    "start": 79.42,
+    "end": 83.92
+   },
+   {
+    "de": "Hier sind die Kunden versammelt, die mir wirklich ans Herz gewachsen sind.",
+    "ar": "هنا متجمعين العملاء اللي بقوا فعلاً غاليين عليا.",
+    "start": 84.72,
+    "end": 89.06
+   },
+   {
+    "sp": "Journalistin",
+    "de": "Ich will ja nicht neugierig sein, aber diese elegante Dame hier, ist das auch eine Kundin von Ihnen?",
+    "ar": "مش عايزة أكون فضولية، بس الست الأنيقة دي، هي كمان من عملائك؟",
+    "start": 89.06,
+    "end": 96.02
+   },
+   {
+    "sp": "Herr Hauser",
+    "de": "Ja, also das ist eine ganz besondere Geschichte! Die erzähle ich Ihnen gleich!",
+    "ar": "أيوه، دي بقا حكاية مميزة جداً! هحكيهالك حالاً!",
+    "start": 96.8,
+    "end": 103.02
+   }
+  ]
+ },
+ "assets/kb-b11-cd1-track07.mp3": {
+  "cd": 1,
+  "track": 7,
+  "aufgabe": "3c",
+  "source": "printed",
+  "lines": [
+   {
+    "sp": "Sprecher",
+    "de": "Ich möchte die Menschen glücklich machen. - Ein Besuch bei Herbert Hauser, Makler aus Leidenschaft.",
+    "ar": "عايز أخلي الناس سعداء. - زيارة لهيربرت هاوزر، سمسار عقارات بشغف.",
+    "start": 4.1,
+    "end": 10.62
+   },
+   {
+    "de": "Er lebt in Oberursel, einem kleinen Ort im Taunus in der Nähe von Frankfurt.",
+    "ar": "هو عايش في أوبرورسل، قرية صغيرة في جبال تاونوس جنب فرانكفورت.",
+    "start": 11.4,
+    "end": 16.46
+   },
+   {
+    "de": "Sein großes Arbeitszimmer hat viele Fenster, durch die man ins Grüne blickt.",
+    "ar": "مكتبه الكبير فيه شبابيك كتير بتطل على الخضرة.",
+    "start": 17.34,
+    "end": 21.98
+   },
+   {
+    "de": "An den Wänden hängen Fotos in allen Größen, die unterschiedliche Häuser und ihre Bewohner zeigen.",
+    "ar": "على الحيطان متعلقة صور بكل المقاسات بتوري بيوت مختلفة وسكانها.",
+    "start": 22.86,
+    "end": 28.78
+   },
+   {
+    "de": "Herbert Hauser kennt sie alle.",
+    "ar": "هيربرت هاوزر عارفهم كلهم.",
+    "start": 29.52,
+    "end": 31.56
+   },
+   {
+    "de": "Er ist der Mann, der den Traum vom passenden Heim wahr werden lässt – und das schon seit über 40 Jahren.",
+    "ar": "هو الراجل اللي بيحقق حلم البيت المناسب – وده من أكتر من 40 سنة.",
+    "start": 32.32,
+    "end": 39.16
+   },
+   {
+    "de": "„Ich wollte schon immer andere Menschen glücklich machen“, erzählt er uns, als wir ihn besuchen.",
+    "ar": "“أنا كان نفسي دايماً أسعد الناس تانية“، حكى لنا لما زرناه.",
+    "start": 40.1,
+    "end": 45.42
+   },
+   {
+    "de": "„Ihnen das richtige Haus oder die passende Wohnung vermitteln, das ist für mich mehr als ein Beruf. Es ist meine Leidenschaft!“",
+    "ar": "“إني أوسّط لهم البيت الصح أو الشقة المناسبة، ده بالنسبالي أكتر من مجرد شغل. دي شغفي!“",
+    "start": 46.8,
+    "end": 54.88
+   },
+   {
+    "de": "Wer kann das heute noch sagen?",
+    "ar": "مين لسه يقدر يقول كده النهاردة؟",
+    "start": 55.76,
+    "end": 57.62
+   },
+   {
+    "de": "Zusammen mit Herbert Hauser werfen wir einen Blick auf die Fotos in seinem Arbeitszimmer. Er stellt uns vier Kunden vor, denen er bei der schwierigen Wohnungssuche half.",
+    "ar": "مع هربرت هاوزر هنبص على الصور في مكتبه. وهيعرّفنا على أربع عملاء ساعدهم في البحث الصعب عن سكن.",
+    "start": 58.66,
+    "end": 68.86
+   }
+  ]
+ },
+ "assets/kb-b11-cd1-track08.mp3": {
+  "cd": 1,
+  "track": 8,
+  "aufgabe": "3c, A",
+  "source": "printed",
+  "lines": [
+   {
+    "sp": "Herr Hauser",
+    "de": "Schauen Sie sich dieses Foto an, das hier war mein allererster Kunde in den 70er-Jahren: ein Frankfurter Student.",
+    "ar": "بصوا على الصورة دي، ده كان أول عميل ليا خالص في السبعينات: طالب من فرانكفورت.",
+    "start": 8.72,
+    "end": 17.36
+   },
+   {
+    "de": "Er suchte ein 1-Zimmer-Apartment mit kleinem Balkon.",
+    "ar": "كان بيدور على شقة أوضة واحدة ببلكونة صغيرة.",
+    "start": 18.74,
+    "end": 22.04
+   },
+   {
+    "de": "Zu dieser Zeit herrschte extremer Wohnungsmangel für Studenten.",
+    "ar": "في الوقت ده كانت فيه أزمة سكن كبيرة جداً للطلبة.",
+    "start": 23.5,
+    "end": 27.46
+   },
+   {
+    "de": "Wir fanden nur Wohnungen, die zu weit entfernt waren von der Universität. Oder Wohngemeinschaften.",
+    "ar": "مكنا بنلاقي غير شقق بعيدة أوي عن الجامعة. أو سكن مشترك.",
+    "start": 27.46,
+    "end": 35.28
+   },
+   {
+    "de": "Doch Joachim wollte unbedingt seine eigenen vier Wände haben.",
+    "ar": "بس يواخيم كان عايز بأي شكل شقته الخاصة.",
+    "start": 35.94,
+    "end": 40.12
+   },
+   {
+    "de": "Nach langer Suche fanden wir einen leeren Zirkuswagen auf dem Grundstück einer alten Dame.",
+    "ar": "بعد دوشة طويلة لقينا عربية سيرك فاضية في قطعة أرض بتاعة مدام كبيرة.",
+    "start": 41.52,
+    "end": 47.16
+   },
+   {
+    "de": "Sie machte damals einen klugen Tausch: Joachim zog in den Zirkuswagen und erledigte dafür Hausmeistertätigkeiten für die Besitzerin.",
+    "ar": "هي عملت ساعتها مقايضة ذكية: يواخيم سكن في عربية السيرك وفي المقابل بقى بيعمل شغل البواب لصاحبة الأرض.",
+    "start": 48.18,
+    "end": 59.14
+   },
+   {
+    "de": "Nach dem Tod der alten Dame erbte er das Haus und das Grundstück und lebt heute noch dort.",
+    "ar": "بعد ما المدام الكبيرة ماتت، هو ورث البيت والأرض ولسه عايش هناك لحد النهارده.",
+    "start": 60.48,
+    "end": 67.46
+   },
+   {
+    "de": "Ab und zu fahre ich ihn besuchen und dann trinken wir eine Tasse Tee in seinem Wagen.",
+    "ar": "من وقت للتاني بروح أزوره وبنشرب كباية شاي في عربيته.",
+    "start": 68.4,
+    "end": 74.3
+   }
+  ]
+ },
+ "assets/kb-b11-cd1-track09.mp3": {
+  "cd": 1,
+  "track": 9,
+  "aufgabe": "3c, B",
+  "source": "printed",
+  "lines": [
+   {
+    "sp": "Herr Hauser",
+    "de": "Das hier, das ist die Familie Souza Fontes aus Brasilien.",
+    "ar": "ودي بقى عيلة سوزا فونتس من البرازيل.",
+    "start": 2.66,
+    "end": 7.48
+   },
+   {
+    "de": "Als sie aus ihrem Heimatland hier ankamen, fanden sie nur eine enge Wohnung in der Innenstadt.",
+    "ar": "لما وصلوا هنا من بلدهم، ملقوش غير شقة ضيقة في وسط البلد.",
+    "start": 8.38,
+    "end": 14.54
+   },
+   {
+    "de": "Aber den Souza Fontes fehlte schnell vor allem eines: ein Ort, an den sie Freunde und Verwandte zu jeder Jahreszeit zum Grillen einladen können.",
+    "ar": "بس بسرعة ناقصهم حاجة واحدة قبل أي حاجة: مكان يعزموا فيه الصحاب والقرايب على الشواء في أي وقت في السنة.",
+    "start": 15.98,
+    "end": 26.88
+   },
+   {
+    "de": "Sie suchten also ein Zuhause mit Garten oder Hof. Die Kosten durften nicht zu hoch sein.",
+    "ar": "فكانوا بيدوروا على بيت بجنينة أو حوش. والتكلفة ميفضلش تبقى عالية أوي.",
+    "start": 27.68,
+    "end": 35.08
+   },
+   {
+    "de": "In einem Vorort fand ich eine schöne Wohnung, die direkten Zugang zu einem großen Garten hatte.",
+    "ar": "في إحدى الضواحي لقيتلهم شقة حلوة ليها مدخل مباشر على جنينة كبيرة.",
+    "start": 35.96,
+    "end": 42.12
+   },
+   {
+    "de": "Die Wohnungseinweihung war ein spektakuläres Garten- und Grillfest, bei dem es fantastisches Essen gab und ich mich sehr amüsiert habe.",
+    "ar": "وعلى شرف الشقة الجديدة عملوا حفلة شواء في الجنينة كانت روعة، كان فيها أكل تحفة واتبسطت جداً فيها.",
+    "start": 43.18,
+    "end": 52.94
+   }
+  ]
+ },
+ "assets/kb-b11-cd1-track10.mp3": {
+  "cd": 1,
+  "track": 10,
+  "aufgabe": "3c, C",
+  "source": "printed",
+  "lines": [
+   {
+    "sp": "Herr Hauser",
+    "de": "Und hier, auf diesem Foto: Das sind die Ettenhubers, die unbedingt auf einen alten Bauernhof ziehen wollten.",
+    "ar": "وهنا، في الصورة دي: دول عيلة إتنهوبر، اللي كانوا عايزين بأي شكل ينتقلوا لمزرعة قديمة.",
+    "start": 2.54,
+    "end": 11.0
+   },
+   {
+    "de": "Ich fand schließlich einen mit über 200 m² Wohnfläche und einem großen Grundstück für sie.",
+    "ar": "وفي الآخر لقيتلهم واحدة مساحتها أكتر من 200 متر مربع ومعاها قطعة أرض كبيرة.",
+    "start": 12.26,
+    "end": 19.74
+   },
+   {
+    "de": "Die früheren Besitzer zogen zu ihren Kindern und so übernahmen die Ettenhubers auch gleich die ganze Einrichtung: Vom alten Auto über den Mülleimer bis zur Klobürste war alles inklusive.",
+    "ar": "أصحابها القدام سابوها وراحوا عند ولادهم، فعيلة إتنهوبر استلموا كل الفرش كمان على طول: من العربية القديمة لسلة المهملات لفرشة الحمام، كل حاجة شاملة.",
+    "start": 19.74,
+    "end": 34.2
+   },
+   {
+    "de": "Das Schmuckstück des Hauses war und ist der schöne Ofen, an dem ich erst kürzlich wieder bei einem Stück Kuchen mit der Familie saß.",
+    "ar": "أحلى حاجة في البيت المدفأة الحلوة، اللي قعدت جنبها من فترة قريبة مع قطعة جاتوه مع العيلة.",
+    "start": 35.36,
+    "end": 44.94
+   }
+  ]
+ },
+ "assets/kb-b11-cd1-track11.mp3": {
+  "cd": 1,
+  "track": 11,
+  "aufgabe": "3c, D",
+  "source": "printed",
+  "lines": [
+   {
+    "sp": "Herr Hauser",
+    "de": "Am schönsten war die Begegnung mit dieser Dame, die Sie vorhin ansprachen: Sie war eine sehr anspruchsvolle Kundin, die nur in der besten Lage suchte.",
+    "ar": "أحلى حكاية كانت مع الست اللي حضرتك سألت عنها من شوية: كانت عميلة صعبة الإرضاء جداً، مش بتدور غير على أحسن مكان.",
+    "start": 2.44,
+    "end": 13.74
+   },
+   {
+    "de": "Ein Apartment mit Dachterrasse und Lift in der Innenstadt von Frankfurt, das war ihr Wunsch.",
+    "ar": "شقة بتراس على السطح وأسانسير في وسط فرانكفورت، ده كان حلمها.",
+    "start": 14.94,
+    "end": 20.68
+   },
+   {
+    "de": "Ich habe der Dame viele Objekte gezeigt, aber mit allen war sie unzufrieden - nur mit mir nicht: Seit 36 Jahren bin ich glücklich mit Erika verheiratet.",
+    "ar": "وريتها عقارات كتير، بس مكانش فيه واحد يعجبها - إلا أنا: من 36 سنة وأنا متجوز إيريكا ومبسوط.",
+    "start": 21.92,
+    "end": 36.18
+   },
+   {
+    "de": "Hier sehen Sie sie in unserem Ferienquartier am Bodensee!",
+    "ar": "هنا شايفينها في شاليه الأجازات بتاعنا على بحيرة بودنزي!",
+    "start": 37.28,
+    "end": 41.28
+   },
+   {
+    "de": "So, nun kennen Sie die schönsten Geschichten meines Berufslebens!",
+    "ar": "كده بقى عرفتوا أحلى حكايات حياتي المهنية!",
+    "start": 41.9,
+    "end": 46.52
+   }
+  ]
+ },
+ "assets/kb-b11-cd1-track12.mp3": {
+  "cd": 1,
+  "track": 12,
+  "aufgabe": "Ausklang",
+  "source": "printed",
+  "lines": [
+   {
+    "de": "Am Montag war ich bei dem Reichen mit dem Haus am Hang",
+    "ar": "يوم الاثنين كنت عند الغني اللي بيته على المنحدر",
+    "start": 13.8,
+    "end": 17.46
+   },
+   {
+    "de": "und dem Armen mit dem Namen, der so komisch klang.",
+    "ar": "والفقير اللي اسمه غريب جداً.",
+    "start": 17.46,
+    "end": 20.78
+   },
+   {
+    "de": "Am Dienstag ging ich zu dem Alten, der kaum Haare hatte,",
+    "ar": "يوم الثلاثاء رحت للعجوز اللي مفيش عنده شعر تقريباً،",
+    "start": 20.96,
+    "end": 24.34
+   },
+   {
+    "de": "und dem Jungen, der statt kurzen Haaren eine Matte hatte.",
+    "ar": "والشاب اللي بدل الشعر القصير عنده دُبَّة.",
+    "start": 24.34,
+    "end": 27.86
+   },
+   {
+    "de": "Am Mittwoch war ich bei der Dünnen, die so gerne las,",
+    "ar": "يوم الأربعاء كنت عند الرفيعة اللي بتحب القراية،",
+    "start": 42.54,
+    "end": 44.6
+   },
+   {
+    "de": "und dem Dicken, der am liebsten Pizza Margherita aß.",
+    "ar": "والتخين اللي أكتر حاجة بيحبها بيتزا مارجريتا.",
+    "start": 45.82,
+    "end": 48.8
+   },
+   {
+    "de": "Am Donnerstag besuchte ich die Große, die so lustig war,",
+    "ar": "يوم الخميس زرت الطويلة اللي كانت بتضحك جداً،",
+    "start": 49.6,
+    "end": 53.1
+   },
+   {
+    "de": "und den Kleinen mit dem feuerroten Strubbel-Haar.",
+    "ar": "والقصير اللي شعره منكوش وأحمر زي النار.",
+    "start": 53.1,
+    "end": 54.46
+   },
+   {
+    "de": "Am Freitag machte ich Frau Meier eine Dauerwelle,",
+    "ar": "يوم الجمعة عملت لمدام ماير بيرماننت،",
+    "start": 84.14,
+    "end": 87.92
+   },
+   {
+    "de": "kaschierte dann dem Gatten eine ziemlich kahle Stelle.",
+    "ar": "وبعدين غطيت لجوزها مكان فاضي شوية.",
+    "start": 88.08,
+    "end": 91.24
+   },
+   {
+    "de": "Am Samstag machte ich der Braut ’ne Hochzeitsfrisur,",
+    "ar": "يوم السبت عملت للعروسة شعر فرح،",
+    "start": 91.6,
+    "end": 94.6
+   },
+   {
+    "de": "dem Bräutigam, dem reichte eine gründliche Rasur.",
+    "ar": "والعريس كفتاه حلاقة نضيفة.",
+    "start": 94.94,
+    "end": 98.2
+   },
+   {
+    "de": "Am Sonntag hatte ich dann endlich einmal frei,",
+    "ar": "ويوم الحد أخيراً كان عندي أجازة،",
+    "start": 126.58,
+    "end": 129.64
+   },
+   {
+    "de": "ich stand spät auf und machte mir ein Spiegelei!",
+    "ar": "قمت متأخر وعملتلي بيضة عيون!",
+    "start": 129.64,
+    "end": 133.22
+   },
+   {
+    "de": "Schnipp-di-Schnapp, waschen, schneiden, föhnen, Haare ab!",
+    "ar": "شنيب-دي-شناب، غسيل وقص وسيشوار، الشعر اتقص!"
+   },
+   {
+    "de": "Färben oder tönen? Ich bringe alles mit für ’nen guten Schnitt.",
+    "ar": "صبغة ولا تفتيح؟ أنا بجيب كل حاجة معايا عشان قصة حلوة."
+   },
+   {
+    "de": "Denn es ist nicht schwer, ich bin der rasende Friseur!",
+    "ar": "لأن الموضوع مش صعب، أنا الكوافير الطاير!"
+   }
+  ]
+ },
+ "assets/kb-b11-cd1-track13.mp3": {
+  "cd": 1,
+  "track": 13,
+  "aufgabe": "1b",
+  "source": "printed",
+  "lines": [
+   {
+    "sp": "Frau Appeldorn",
+    "de": "Na, Pfiffi, jetzt gehen wir mal zum Briefkasten.",
+    "ar": "يلا يا فيفي، هنروح دلوقتي لصندوق البريد.",
+    "start": 13.78,
+    "end": 17.1
+   },
+   {
+    "de": "Heute ist sicher mein neues Rätselheft in der Post.",
+    "ar": "النهارده أكيد كتيب الفوازير الجديد بتاعي جي في البريد.",
+    "start": 18.14,
+    "end": 20.9
+   },
+   {
+    "de": "Na, dann wollen wir mal.",
+    "ar": "يلا بينا نشوف.",
+    "start": 60.08,
+    "end": 61.44
+   },
+   {
+    "de": "Ach, immer diese Werbung und Rechnungen ...",
+    "ar": "آه، دايماً الإعلانات والفواتير دي ...",
+    "start": 69.22,
+    "end": 73.1
+   },
+   {
+    "de": "Da haben wir es ja!",
+    "ar": "ها هو!",
+    "start": 77.6,
+    "end": 79.0
+   },
+   {
+    "de": "Na, das ist doch wohl ... jetzt haben die mir doch schon wieder dieses Auto & Lkw geschickt!",
+    "ar": "إيه ده بقى ... بعتوالي تاني المجلة دي أوتو آند لكو!",
+    "start": 81.68,
+    "end": 88.46
+   },
+   {
+    "de": "Was soll ich denn damit?",
+    "ar": "أعمل إيه بقى بمجلة زي دي؟",
+    "start": 88.46,
+    "end": 90.8
+   },
+   {
+    "de": "Pfiffi, da rufen wir jetzt sofort an!",
+    "ar": "يا فيفي، هنتصل بيهم حالاً دلوقتي!",
+    "start": 92.78,
+    "end": 94.46
+   }
+  ]
+ },
+ "assets/kb-b11-cd1-track14.mp3": {
+  "cd": 1,
+  "track": 14,
+  "aufgabe": "3",
+  "source": "printed",
+  "lines": [
+   {
+    "sp": "Frau Appeldorn",
+    "de": "Das hier muss es sein: Abocenter - 040 5844",
+    "ar": "أكيد ده هو: مركز الاشتراكات - صفر أربعين خمسة تمانية أربعة أربعة",
+    "start": 4.74,
+    "end": 13.92
+   },
+   {
+    "sp": "Bandansage",
+    "de": "Guten Tag, Sie sind verbunden mit der Mediengruppe Nord.",
+    "ar": "أهلاً بحضرتك، انت متصل بمجموعة نورد للإعلام.",
+    "start": 18.66,
+    "end": 22.92
+   },
+   {
+    "de": "Womit können wir Ihnen helfen?",
+    "ar": "نقدر نساعدك في إيه؟",
+    "start": 23.78,
+    "end": 25.52
+   },
+   {
+    "de": "Drücken Sie bitte die 1 für Bestellung, die 2 für Produktinformation oder die 3 für persönliche Beratung.",
+    "ar": "اضغط من فضلك 1 للطلب، و2 لمعلومات المنتجات، و3 للاستشارة الشخصية.",
+    "start": 25.52,
+    "end": 36.16
+   },
+   {
+    "sp": "Frau Appeldorn",
+    "de": "Ich nehme die 3!",
+    "ar": "هختار 3!",
+    "start": 36.8,
+    "end": 38.5
+   },
+   {
+    "sp": "Bandansage",
+    "de": "Danke, ich verbinde Sie mit einem persönlichen Berater. Bitte halten Sie Ihre Kundennummer bereit.",
+    "ar": "شكراً، هحولك لموظف خدمة شخصي. من فضلك جهز رقم العميل بتاعك.",
+    "start": 40.64,
+    "end": 47.58
+   },
+   {
+    "sp": "Warteschleifen-Ansage",
+    "de": "Einen Augenblick bitte, wir sind gleich für Sie da! ... Einen Augenblick bitte ...",
+    "ar": "لحظة واحدة من فضلك، هنكون معاك حالاً! ... لحظة واحدة من فضلك ..."
+   },
+   {
+    "sp": "Frau Bohn",
+    "de": "Guten Tag, Mediengruppe Nord. Mein Name ist Bohn, was kann ich für Sie tun?",
+    "ar": "أهلاً بحضرتك، مجموعة نورد للإعلام. اسمي بون، أقدر أعمل إيه لحضرتك؟",
+    "start": 60.88,
+    "end": 66.16
+   },
+   {
+    "sp": "Frau Appeldorn",
+    "de": "Ja, guten Tag, Appeldorn mein Name, wissen Sie, ich habe schon wieder diese Zeitschrift bekommen, die ich gar nicht lesen will und die ich auch nicht bestellt habe ...",
+    "ar": "أيوه، أهلاً، اسمي أبلدورن، هو حضرتك عارف، جاتلي تاني المجلة دي اللي أنا مش عايزة أقراها أصلاً واللي أنا مش طالباها كمان ...",
+    "start": 66.8,
+    "end": 77.82
+   },
+   {
+    "sp": "Frau Bohn",
+    "de": "Entschuldigen Sie, können Sie mir bitte Ihre Kundennummer sagen?",
+    "ar": "لو سمحتي، ممكن تقوليلي رقم العميل بتاعك؟",
+    "start": 78.02,
+    "end": 81.66
+   },
+   {
+    "sp": "Frau Appeldorn",
+    "de": "Moment, also das ist K 38 49 50.",
+    "ar": "استني شوية، كا تلاتة تمانية أربعة تسعة خمسة صفر.",
+    "start": 82.3,
+    "end": 89.4
+   },
+   {
+    "sp": "Frau Bohn",
+    "de": "Für Reklamationen muss ich Sie mit der Abteilung Kundenservice verbinden, einen Moment bitte!",
+    "ar": "بالنسبة للشكاوى لازم أحولك لقسم خدمة العملاء، لحظة واحدة من فضلك!",
+    "start": 92.26,
+    "end": 97.54
+   },
+   {
+    "sp": "Warteschleifen-Ansage",
+    "de": "Einen Augenblick bitte, wir sind gleich für Sie da! ... Einen Augenblick bitte ...",
+    "ar": "لحظة واحدة من فضلك، هنكون معاك حالاً! ... لحظة واحدة من فضلك ...",
+    "start": 101.78,
+    "end": 108.26
+   },
+   {
+    "sp": "Herr Wiegand",
+    "de": "Mediengruppe Nord, Kundenservice. Mein Name ist Wiegand, wie kann ich Ihnen helfen?",
+    "ar": "مجموعة نورد للإعلام، خدمة العملاء. اسمي فيجاند، أقدر أساعد حضرتك إزاي؟",
+    "start": 112.82,
+    "end": 116.16
+   },
+   {
+    "sp": "Frau Appeldorn",
+    "de": "Also, es ist so: Ich bekomme schon zum dritten Mal eine Zeitschrift, die ich gar nicht bestellt habe.",
+    "ar": "بص يا أستاذ، الموضوع كده: جاتلي مجلة تالت مرة وأنا مش طالباها خالص.",
+    "start": 116.56,
+    "end": 123.12
+   },
+   {
+    "de": "Und das, obwohl ich Ihnen schon einen Brief geschrieben habe. Das ist sehr ärgerlich!",
+    "ar": "مع إني بعتلهم خطاب قبل كده. ده موضوع مزعج جداً!",
+    "start": 123.5,
+    "end": 127.36
+   },
+   {
+    "sp": "Herr Wiegand",
+    "de": "Wie heißt denn die Zeitschrift, bitte?",
+    "ar": "اسم المجلة إيه لو سمحت؟",
+    "start": 127.7,
+    "end": 129.54
+   },
+   {
+    "sp": "Frau Appeldorn",
+    "de": "Auto & Lkw heißt sie.",
+    "ar": "اسمها أوتو آند لكو.",
+    "start": 129.54,
+    "end": 132.28
+   },
+   {
+    "sp": "Herr Wiegand",
+    "de": "Oh, das tut mir leid, da sind Sie hier leider falsch!",
+    "ar": "آه، متأسف جداً، حضرتك جيت للمكان الغلط للأسف!",
+    "start": 132.48,
+    "end": 135.5
+   },
+   {
+    "de": "Wir sind der Kundenservice für die Kinderzeitschriften.",
+    "ar": "إحنا خدمة العملاء بتاعة مجلات الأطفال.",
+    "start": 136.04,
+    "end": 138.98
+   },
+   {
+    "de": "Aber das ist kein Problem, bleiben Sie bitte am Apparat, ich stelle Sie zu meinem Kollegen durch.",
+    "ar": "بس مفيش مشكلة، استني على التليفون من فضلك، هحولك لزميلي.",
+    "start": 139.34,
+    "end": 144.58
+   },
+   {
+    "sp": "Warteschleifen-Ansage",
+    "de": "Einen Augenblick bitte, wir sind gleich für Sie da! ... Einen Augenblick bitte ...",
+    "ar": "لحظة واحدة من فضلك، هنكون معاك حالاً! ... لحظة واحدة من فضلك ..."
+   },
+   {
+    "sp": "Frau Appeldorn",
+    "de": "Ganz ruhig bleiben, Pfiffi, ganz ruhig!",
+    "ar": "اهدي خالص يا فيفي، اهدي خالص!",
+    "start": 149.98,
+    "end": 154.52
+   },
+   {
+    "sp": "Herr Wiegand",
+    "de": "Hören Sie, Frau Appeldorn, es tut mir sehr leid, aber der Kollege aus der Abteilung Motor und Technik ist gerade zu Tisch!",
+    "ar": "اسمعيني يا مدام أبلدورن، أنا متأسف جداً، بس الزميل بتاع قسم الموتور والتقنية بياكل دلوقتي!",
+    "start": 155.16,
+    "end": 163.24
+   },
+   {
+    "de": "Können Sie bitte später noch einmal anrufen?",
+    "ar": "ممكن حضرتك تتصلي تاني بعدين؟",
+    "start": 163.94,
+    "end": 166.26
+   },
+   {
+    "de": "Ich gebe Ihnen die Durchwahl: Das ist die 040 ...",
+    "ar": "هقولك الرقم الداخلي: ده صفر أربعين ...",
+    "start": 166.94,
+    "end": 172.2
+   }
+  ]
+ },
+ "assets/kb-b11-cd1-track15.mp3": {
+  "cd": 1,
+  "track": 15,
+  "aufgabe": "5a",
+  "source": "printed",
+  "lines": [
+   {
+    "sp": "Frau Appeldorn",
+    "de": "Fluss mit drei Buchstaben ... Ja, hallo?",
+    "ar": "نهر من تلات حروف ... أيوه؟",
+    "start": 5.02,
+    "end": 21.26
+   },
+   {
+    "sp": "Herr Fischer",
+    "de": "Guten Tag, hier Mediengruppe Nord, Fischer am Apparat, spreche ich mit Frau Appeldorn?",
+    "ar": "أهلاً بحضرتك، معاك مجموعة نورد للإعلام، فيشر بيتكلم، أنا بتكلم مع مدام أبلدورن؟",
+    "start": 22.02,
+    "end": 27.94
+   },
+   {
+    "sp": "Frau Appeldorn",
+    "de": "Um was geht es denn?",
+    "ar": "في إيه بالظبط؟",
+    "start": 28.46,
+    "end": 29.26
+   },
+   {
+    "sp": "Herr Fischer",
+    "de": "Wir machen eine Umfrage zur Kundenzufriedenheit!",
+    "ar": "إحنا بنعمل استطلاع عن رضا العملاء!",
+    "start": 29.26,
+    "end": 32.68
+   },
+   {
+    "de": "Ich möchte Ihnen einige Fragen zu unserem Service stellen.",
+    "ar": "عايز أسأل حضرتك كام سؤال عن الخدمة بتاعتنا.",
+    "start": 33.26,
+    "end": 36.18
+   },
+   {
+    "de": "Haben Sie kurz Zeit? Es dauert sicher nicht lange!",
+    "ar": "عندك وقت بسيط؟ أكيد مش هياخد وقت طويل!",
+    "start": 36.74,
+    "end": 39.34
+   },
+   {
+    "sp": "Frau Appeldorn",
+    "de": "Einen Augenblick bitte, wir sind gleich für Sie da. Einen Augenblick bitte.",
+    "ar": "لحظة واحدة من فضلك، هنكون معاك حالاً. لحظة واحدة من فضلك.",
+    "start": 43.7,
+    "end": 48.64
+   }
+  ]
+ },
+ "assets/kb-b11-cd1-track16.mp3": {
+  "cd": 1,
+  "track": 16,
+  "aufgabe": "1b",
+  "source": "printed",
+  "lines": [
+   {
+    "sp": "Gisela",
+    "de": "Schön, dass du jetzt auch bei uns bist, Carola!",
+    "ar": "حلو إنك بقيتي معانا دلوقتي يا كارولا!",
+    "start": 15.98,
+    "end": 18.2
+   },
+   {
+    "sp": "Carola",
+    "de": "Danke, Gisela, mir gefällt es auch sehr gut bei euch!",
+    "ar": "شكراً يا جيزيلا، أنا كمان مبسوطة جداً عندكم!",
+    "start": 19.74,
+    "end": 23.48
+   },
+   {
+    "de": "Ich kann es immer noch nicht glauben, dass wir jetzt alle einen Arbeitsplatz mit Computer haben.",
+    "ar": "لسه مش مصدقة إننا كلنا بقى لينا مكتب عليه كمبيوتر.",
+    "start": 23.48,
+    "end": 29.48
+   },
+   {
+    "de": "Die Lieferscheine schreiben sich ja fast von selbst.",
+    "ar": "أذون التسليم بقيت شبه بتكتب نفسها بنفسها.",
+    "start": 30.22,
+    "end": 32.82
+   },
+   {
+    "sp": "Gisela",
+    "de": "Ja, das ist wirklich eine große Hilfe!",
+    "ar": "أيوه، ده فعلاً مساعدة كبيرة!",
+    "start": 33.52,
+    "end": 36.96
+   },
+   {
+    "de": "Wir tippen einfach drei Zahlen ein und schon ist alles fertig!",
+    "ar": "بنكتب تلات أرقام بس وخلاص كل حاجة جاهزة!",
+    "start": 37.74,
+    "end": 41.8
+   },
+   {
+    "de": "Fast ein bisschen wie Zauberei, findest du nicht?",
+    "ar": "شبه السحر كده شوية، أليس كده؟",
+    "start": 42.64,
+    "end": 45.4
+   },
+   {
+    "sp": "Carola",
+    "de": "Das stimmt!",
+    "ar": "صح والله!",
+    "start": 46.08,
+    "end": 46.7
+   },
+   {
+    "de": "Aber weißt du, was der Chef gesagt hat: Ende des Jahres bekommen alle Abteilungsleiter einen eigenen Computer mit einem Speicher von 256 Kilobytes!",
+    "ar": "بس عارفة المدير قال إيه: آخر السنة كل رؤساء الأقسام هياخدوا كمبيوتر خاص بيهم ذاكرته 256 كيلوبايت!",
+    "start": 50.38,
+    "end": 61.86
+   },
+   {
+    "de": "Damit sollen sie in Zukunft sogar ihre Briefe selbst schreiben!",
+    "ar": "وبيه هيكتبوا كمان خطاباتهم بنفسهم في المستقبل!",
+    "start": 62.6,
+    "end": 66.14
+   },
+   {
+    "sp": "Gisela",
+    "de": "Das kann ich mir kaum vorstellen!",
+    "ar": "مش قادرة أتخيل الكلام ده!",
+    "start": 67.32,
+    "end": 70.22
+   }
+  ]
+ },
+ "assets/kb-b11-cd1-track17.mp3": {
+  "cd": 1,
+  "track": 17,
+  "aufgabe": "7",
+  "source": "printed",
+  "lines": [
+   {
+    "sp": "Lukas",
+    "de": "In meinem Studium benutze ich jetzt schon ein virtuelles Klassenzimmer oder Chats und Blogs zur Zusammenarbeit mit anderen.",
+    "ar": "أنا في دراستي باستخدم من دلوقتي فصل افتراضي أو شاتات ومدونات عشان أتعاون مع زمايلي.",
+    "start": 4.66,
+    "end": 13.02
+   },
+   {
+    "de": "In den nächsten Jahrzehnten werden Zeit und Raum für die Kommunikation noch unwichtiger werden.",
+    "ar": "في العقود الجاية الوقت والمكان هيبقوا أقل أهمية في التواصل.",
+    "start": 13.8,
+    "end": 19.22
+   },
+   {
+    "de": "In 20 Jahren werden Studenten sich in eine virtuelle Universität einloggen und überall und jederzeit mit dem ganzen System arbeiten können.",
+    "ar": "بعد 20 سنة الطلبة هيدخلوا بحسابهم على جامعة افتراضية وهيقدروا يشتغلوا بالنظام كله من أي حتة وفي أي وقت.",
+    "start": 19.9,
+    "end": 28.76
+   },
+   {
+    "de": "Und das geht vermutlich alles ohne Maus und Tastatur.",
+    "ar": "وعلى الأرجح ده كله هيحصل من غير ماوس ولا كيبورد.",
+    "start": 29.36,
+    "end": 32.48
+   }
+  ]
+ },
+ "assets/kb-b11-cd1-track18.mp3": {
+  "cd": 1,
+  "track": 18,
+  "aufgabe": "7",
+  "source": "printed",
+  "lines": [
+   {
+    "sp": "Verena",
+    "de": "Unser Unternehmen möchte, dass die Abteilungen besser zusammenarbeiten.",
+    "ar": "شركتنا عايزة الأقسام تشتغل مع بعض أحسن.",
+    "start": 2.66,
+    "end": 7.5
+   },
+   {
+    "de": "So werden wir schon in den nächsten fünf bis zehn Jahren immer weniger feste Arbeitsplätze haben.",
+    "ar": "عشان كده في الخمس لعشر سنين الجايين هيبقى عندنا مكاتب ثابتة أقل وأقل.",
+    "start": 8.54,
+    "end": 14.26
+   },
+   {
+    "de": "Die Firma wird Kommunikationsinseln einrichten, wo sich Kollegen und Kunden als Teams treffen.",
+    "ar": "الشركة هتعمل جزر تواصل يتقابل فيها الزمايلة والعملاء كفرق.",
+    "start": 15.32,
+    "end": 21.34
+   },
+   {
+    "de": "Wie wird es dort aussehen?",
+    "ar": "شكلها هيبقى إزاي هناك؟",
+    "start": 22.5,
+    "end": 23.92
+   },
+   {
+    "de": "Es wird Wandflächen für Skizzen und Ideen geben und Service-Roboter werden technische Hilfe bereitstellen und Getränke servieren.",
+    "ar": "هيبقى فيه حوائط للرسومات والأفكار، وروبوتات خدمة هتوفر مساعدة تقنية وتقدم مشروبات.",
+    "start": 23.92,
+    "end": 33.52
+   },
+   {
+    "de": "Und in 20 Jahren? Vermutlich wird jeder Mitarbeiter bei der Einstellung eine Datenbrille mit allen Informationen bekommen.",
+    "ar": "وبعد 20 سنة؟ على الأرجح كل موظف هياخد نظارة بيانات فيها كل المعلومات أول ما يتعين.",
+    "start": 34.46,
+    "end": 43.06
+   }
+  ]
+ },
+ "assets/kb-b11-cd1-track19.mp3": {
+  "cd": 1,
+  "track": 19,
+  "aufgabe": "7",
+  "source": "printed",
+  "lines": [
+   {
+    "sp": "Paulo",
+    "de": "Also, ich weiß auch nicht. Noch mehr Technologie in unserem Leben halte ich für unmöglich.",
+    "ar": "بصراحة أنا كمان مش عارف. أنا شايف إن التكنولوجيا الزيادة في حياتنا حاجة مش مقبولة.",
+    "start": 3.06,
+    "end": 9.66
+   },
+   {
+    "de": "Und ich will das auch gar nicht!",
+    "ar": "وأنا مش عايز ده أصلاً!",
+    "start": 10.58,
+    "end": 12.26
+   },
+   {
+    "de": "Die Menschen sind doch jetzt schon mit vielen elektronischen Entwicklungen überfordert.",
+    "ar": "الناس من دلوقتي مش قادرة تستحمل التطورات الإلكترونية الكتير دي.",
+    "start": 13.24,
+    "end": 17.94
+   },
+   {
+    "de": "Wenn es so weitergeht, werden wir schon bald eine Rückbewegung erleben.",
+    "ar": "لو الدنيا فضلت كده، هنشوف قريب حركة رجوع للورا.",
+    "start": 18.66,
+    "end": 23.12
+   },
+   {
+    "de": "Ich glaube, wir werden die 24-Stunden-Erreichbarkeit zurücknehmen und Medienpausen einplanen.",
+    "ar": "أنا شايف إننا هنلغي فكرة إنك متاح 24 ساعة وهنحط مواعيد راحة من الميديا.",
+    "start": 23.96,
+    "end": 31.3
+   },
+   {
+    "de": "Der Mensch ist schließlich kein Computer!",
+    "ar": "الإنسان في الآخر مش كمبيوتر!",
+    "start": 32.0,
+    "end": 34.18
+   },
+   {
+    "de": "Was ich mir allerdings für mich gut vorstellen kann: Mein Büro wird papierlos sein.",
+    "ar": "بس اللي أقدر أتخيله كويس لنفسي: مكتبي هيبقى من غير ورق.",
+    "start": 35.4,
+    "end": 40.88
+   },
+   {
+    "de": "Allein schon aus ökologischen Gründen!",
+    "ar": "لأسباب بيئية بس من غير غيرها!",
+    "start": 41.34,
+    "end": 43.3
+   }
+  ]
+ },
+ "assets/kb-b11-cd1-track20.mp3": {
+  "cd": 1,
+  "track": 20,
+  "aufgabe": "2",
+  "source": "printed",
+  "lines": [
+   {
+    "sp": "Herr Geiger",
+    "de": "Also, dann: Auf Wiedersehen, Frau Müller, Herr Müller ...",
+    "ar": "طيب يبقى: مع السلامة يا مدام مولر، يا مستر مولر ...",
+    "start": 10.28,
+    "end": 13.78
+   },
+   {
+    "sp": "Herr Müller",
+    "de": "Was? Sie wollen schon gehen?",
+    "ar": "إيه؟ حضرتك هتمشي بدري كده؟",
+    "start": 14.18,
+    "end": 16.08
+   },
+   {
+    "de": "Kommen Sie doch noch zum Essen zu uns mit, Herr Geiger!",
+    "ar": "تعالى عشان تتعشى معانا يا مستر جايجر!",
+    "start": 16.82,
+    "end": 19.32
+   },
+   {
+    "sp": "Herr Geiger",
+    "de": "Zum Essen? Ich weiß nicht. Ich bin mir nicht sicher, ob Ihre Frau ...",
+    "ar": "أتعشى؟ مش عارف. مش متأكد إن مدام ...",
+    "start": 19.76,
+    "end": 25.22
+   },
+   {
+    "sp": "Herr Müller",
+    "de": "Aber ja. Kommen Sie! Wir würden uns freuen.",
+    "ar": "أيوه طبعاً. تعالى! هنبقى مبسوطين.",
+    "start": 25.22,
+    "end": 27.88
+   },
+   {
+    "sp": "Frau Müller",
+    "de": "Schatz! Lass doch. Wenn er nicht will.",
+    "ar": "يا حبيبي! سيبه بقى. لو هو مش عايز.",
+    "start": 28.46,
+    "end": 30.98
+   },
+   {
+    "de": "Er war ja erst neulich bei uns ... Wir wollen Sie wirklich nicht drängen.",
+    "ar": "هو كان عندنا لسه الفترة اللي فاتت ... إحنا مش عايزين نلح عليك خالص.",
+    "start": 31.62,
+    "end": 36.84
+   },
+   {
+    "sp": "Herr Müller",
+    "de": "Wir drängen Sie doch nicht?",
+    "ar": "إحنا مش بنلح عليك صح؟",
+    "start": 37.4,
+    "end": 38.62
+   },
+   {
+    "sp": "Herr Geiger",
+    "de": "Nein! Na gut, ich komme! Vielen Dank für die Einladung.",
+    "ar": "لأ! طيب ماشي، جاي! شكراً أوي على الدعوة.",
+    "start": 39.02,
+    "end": 44.16
+   }
+  ]
+ },
+ "assets/kb-b11-cd1-track21.mp3": {
+  "cd": 1,
+  "track": 21,
+  "aufgabe": "4",
+  "source": "printed",
+  "lines": [
+   {
+    "sp": "Herr Müller",
+    "de": "Hallo, Herr Geiger! Kommen Sie rein. Schön, dass es geklappt hat.",
+    "ar": "أهلاً يا مستر جايجر! اتفضل ادخل. حلو إن الموضوع تمام.",
+    "start": 21.12,
+    "end": 25.5
+   },
+   {
+    "sp": "Herr Geiger",
+    "de": "Vielen Dank für Ihre Gastfreundschaft, Herr Müller.",
+    "ar": "شكراً جزيلاً على كرم ضيافتك يا مستر مولر.",
+    "start": 26.98,
+    "end": 29.54
+   },
+   {
+    "de": "Und entschuldigen Sie die Verspätung. Ich wollte eigentlich noch Blumen kaufen, aber ...",
+    "ar": "ومتأسف على التأخير. كنت ناوي أشتري ورد، بس ...",
+    "start": 30.04,
+    "end": 35.4
+   },
+   {
+    "sp": "Herr Müller",
+    "de": "Ach, ist doch nur eine halbe Stunde.",
+    "ar": "آه، دي بس نص ساعة.",
+    "start": 35.4,
+    "end": 37.62
+   },
+   {
+    "de": "Darf ich Ihnen was anbieten? Meine Frau hat einen kleinen Cocktail vorbereitet.",
+    "ar": "أقدملك حاجة تشربها؟ مراتي عاملة كوكتيل صغير.",
+    "start": 38.9,
+    "end": 43.58
+   },
+   {
+    "sp": "Herr Geiger",
+    "de": "Oh, nein danke! Ich trinke keinen Alkohol.",
+    "ar": "أوه، لأ شكراً! أنا مش بشرب كحول.",
+    "start": 44.42,
+    "end": 47.92
+   },
+   {
+    "sp": "Herr Müller",
+    "de": "Ah? Na dann ... Anke! Komm doch mal. Herr Geiger ist da ... Darf ich Ihnen meine Frau vorstellen?",
+    "ar": "آه؟ طيب ... أنكه! تعالي بقى. مستر جايجر وصل ... أعرفك على مراتي؟",
+    "start": 49.58,
+    "end": 56.84
+   },
+   {
+    "sp": "Frau Müller",
+    "de": "Hallo. Herzlich willkommen bei uns. Sehr erfreut.",
+    "ar": "أهلاً. أهلاً بيك في بيتنا. متشرفة.",
+    "start": 58.06,
+    "end": 62.4
+   },
+   {
+    "sp": "Herr Geiger",
+    "de": "Ganz meinerseits.",
+    "ar": "وأنا كمان.",
+    "start": 63.04,
+    "end": 64.14
+   },
+   {
+    "sp": "Frau Müller",
+    "de": "Setzen Sie sich doch. Fühlen Sie sich wie zu Hause.",
+    "ar": "اتفضل اقعد. حس إنك في بيتك.",
+    "start": 65.94,
+    "end": 69.5
+   },
+   {
+    "sp": "Herr Geiger",
+    "de": "Danke. Aber, falls es Sie nicht stört, ich würde mich lieber hierhin setzen.",
+    "ar": "شكراً. بس، لو مفيش مانع عند حضرتك، كنت عايز أقعد هنا أحسن.",
+    "start": 70.46,
+    "end": 76.28
+   },
+   {
+    "sp": "Frau Müller",
+    "de": "Natürlich.",
+    "ar": "طبعاً.",
+    "start": 77.76,
+    "end": 78.34
+   },
+   {
+    "sp": "Herr Geiger",
+    "de": "Sagen Sie, haben Sie eine Katze?",
+    "ar": "قولي بقى، عندكم قطة؟",
+    "start": 86.1,
+    "end": 89.8
+   },
+   {
+    "sp": "Frau Müller",
+    "de": "Ja, drei Stück: Minka, Polly und Vanilla. Wir lieben Katzen. Sie auch?",
+    "ar": "أيوه، تلاتة: مينكا وبولي وفانيلا. إحنا بنحب القطط. وحضرتك؟",
+    "start": 90.24,
+    "end": 96.78
+   },
+   {
+    "sp": "Herr Geiger",
+    "de": "Hm, naja. Weniger.",
+    "ar": "همم، يعني. مش أوي.",
+    "start": 97.86,
+    "end": 100.38
+   },
+   {
+    "de": "Sagen Sie, würde es Ihnen was ausmachen, also, könnte man die Katzen vielleicht wegsperren? Ich habe nämlich eine Katzenhaar-Allergie.",
+    "ar": "قولي، ممكن يضايقك، يعني، ممكن نقفل على القطط في حتة؟ أنا عندي حساسية من شعر القطط.",
+    "start": 101.74,
+    "end": 114.84
+   },
+   {
+    "sp": "Frau Müller",
+    "de": "Ach? Sicher. Machst du das, Schatz?",
+    "ar": "أووه؟ طبعاً. تعملها يا حبيبي؟",
+    "start": 115.46,
+    "end": 119.94
+   },
+   {
+    "sp": "Herr Müller",
+    "de": "Klar!",
+    "ar": "أكيد!",
+    "start": 120.84,
+    "end": 121.32
+   },
+   {
+    "sp": "Frau Müller",
+    "de": "Entschuldigen Sie mich bitte. Ich muss nach dem Braten sehen.",
+    "ar": "اسمح لي. لازم أروح أبص على الفراخ المشوية.",
+    "start": 122.36,
+    "end": 125.72
+   },
+   {
+    "sp": "Herr Geiger",
+    "de": "Braten?",
+    "ar": "مشوية؟",
+    "start": 127.18,
+    "end": 128.44
+   },
+   {
+    "sp": "Herr Müller",
+    "de": "Ja, meine Frau macht einen fantastischen Rinder-Braten! Sie sind doch nicht ...?",
+    "ar": "أيوه، مراتي بتعمل روستو لحمة بقري خطير! حضرتك مش ...؟",
+    "start": 129.04,
+    "end": 134.06
+   },
+   {
+    "sp": "Herr Geiger",
+    "de": "Doch. Ich bin Vegetarier. Also, falls Sie auch was ohne Fleisch hätten?",
+    "ar": "للأسف أيوه. أنا نباتي. يعني، لو فيه حاجة من غير لحمة؟",
+    "start": 134.06,
+    "end": 141.66
+   },
+   {
+    "sp": "Frau Müller",
+    "de": "Gibt es noch andere Nahrungsmittel, gegen die Sie vielleicht allergisch sind?",
+    "ar": "فيه أكلات تانية ممكن يكون عند حضرتك حساسية منها؟",
+    "start": 141.66,
+    "end": 145.94
+   },
+   {
+    "sp": "Herr Geiger",
+    "de": "Nur Weizen. Was gibt es denn?",
+    "ar": "بس القمح. إيه الموجود؟",
+    "start": 146.54,
+    "end": 149.44
+   },
+   {
+    "sp": "Frau Müller",
+    "de": "Nudeln. Aber falls Sie lieber möchten ... ich kann Ihnen auch eine Kartoffel kochen.",
+    "ar": "مكرونة. بس لو حضرتك تحب ... أقدر أسلقلك بطاطس كمان.",
+    "start": 150.04,
+    "end": 156.02
+   },
+   {
+    "sp": "Herr Geiger",
+    "de": "Das kann ich auf gar keinen Fall annehmen.",
+    "ar": "ده مش ممكن أقبله خالص.",
+    "start": 156.52,
+    "end": 158.84
+   },
+   {
+    "sp": "Frau Müller",
+    "de": "Ach, das macht jetzt auch keine Umstände mehr. ...",
+    "ar": "آه، ده مش هيكلفني تعب دلوقتي ...",
+    "start": 159.32,
+    "end": 162.22
+   },
+   {
+    "sp": "Herr Geiger",
+    "de": "Das war wirklich die beste Kartoffel, die ich seit Langem gegessen habe.",
+    "ar": "دي فعلاً أحسن بطاطس كلتها من زمان.",
+    "start": 176.3,
+    "end": 181.34
+   },
+   {
+    "sp": "Frau Müller",
+    "de": "Nachtisch?",
+    "ar": "حلو؟",
+    "start": 182.42,
+    "end": 183.12
+   },
+   {
+    "sp": "Herr Geiger",
+    "de": "Nein, danke. Ich mache gerade eine Diät. Sie kennen das ja, die Pfunde!",
+    "ar": "لأ، شكراً. أنا عامل دايت دلوقتي. حضرتك عارفة بقى، الكيلوهات!",
+    "start": 184.0,
+    "end": 190.72
+   },
+   {
+    "sp": "Frau Müller",
+    "de": "Nein, das kenne ich eigentlich nicht. Mit dem Gewicht habe ich keine Probleme.",
+    "ar": "لأ، أنا مش عارفة المشكلة دي. معنديش مشاكل مع الوزن.",
+    "start": 191.3,
+    "end": 196.06
+   },
+   {
+    "sp": "Herr Geiger",
+    "de": "Aber zu einem Kaffee würde ich nicht nein sagen. Aber bitte ohne ...",
+    "ar": "بس قهوة مش هقول لأ. بس من فضلك من غير ...",
+    "start": 196.44,
+    "end": 202.86
+   },
+   {
+    "sp": "Frau Müller",
+    "de": "... Milch! Sie haben sicher eine Laktose-Intoleranz?",
+    "ar": "... لبن! أكيد عند حضرتك حساسية من اللاكتوز؟",
+    "start": 202.86,
+    "end": 205.06
+   },
+   {
+    "sp": "Herr Geiger",
+    "de": "Ja!? Woher wussten Sie das?",
+    "ar": "أيوه!؟ عرفتي منين؟",
+    "start": 207.02,
+    "end": 210.02
+   }
+  ]
+ },
+ "assets/kb-b11-cd1-track22.mp3": {
+  "cd": 1,
+  "track": 22,
+  "aufgabe": "Ausklang",
+  "source": "printed",
+  "lines": [
+   {
+    "de": "Obwohl ich heute früher aufgestanden bin,",
+    "ar": "مع إني صحيت بدري النهاردة،",
+    "start": 23.2,
+    "end": 25.8
+   },
+   {
+    "de": "obwohl ich schneller als sonst zum Bus gelaufen bin,",
+    "ar": "ومع إني جريت للأتوبيس أسرع من كل يوم،",
+    "start": 26.5,
+    "end": 30.0
+   },
+   {
+    "de": "fährt der mir wieder vor der Nase weg –",
+    "ar": "بيفوتني من قدام وشي تاني –",
+    "start": 30.0,
+    "end": 34.36
+   },
+   {
+    "de": "und ich höre schon den Chef in meinem Ohr:",
+    "ar": "وبكون سامع صوت المدير في ودني:",
+    "start": 34.36,
+    "end": 38.5
+   },
+   {
+    "de": "„Falls das noch mal passiert, dann stellen Sie sich drauf ein:",
+    "ar": "“لو ده حصل تاني، يبقى استعد:",
+    "start": 38.5,
+    "end": 42.42
+   },
+   {
+    "de": "dann bitte ich Sie nicht mehr nur in mein Büro hinein,",
+    "ar": "ساعتها مش هطلبك في مكتبي وبس،",
+    "start": 42.42,
+    "end": 46.14
+   },
+   {
+    "de": "dann werden Sie in Zukunft abends länger bleiben",
+    "ar": "ساعتها هتفضل بالليل لوقت متأخر،",
+    "start": 46.84,
+    "end": 50.4
+   },
+   {
+    "de": "und Akten ordnen, Listen abhaken und schreiben.“",
+    "ar": "وهترتب ملفات وتشطب على قوايم وتكتب.“",
+    "start": 50.4,
+    "end": 54.4
+   },
+   {
+    "de": "Soll das schon alles sein in meinem Leben?",
+    "ar": "ممكن يكون ده كل حاجة في حياتي؟",
+    "start": 55.3,
+    "end": 59.2
+   },
+   {
+    "de": "Ich will ab heute endlich wieder was erleben!",
+    "ar": "أنا عايز من النهاردة أعيش حاجة بجد أخيراً!",
+    "start": 59.2,
+    "end": 63.4
+   },
+   {
+    "de": "Immer nur rackern, das hat doch keinen Zweck!",
+    "ar": "شغل وكد على طول، كده مفيش فايدة!",
+    "start": 63.4,
+    "end": 67.3
+   },
+   {
+    "de": "Ich setz' mich in den nächsten Zug und bin mal weg.",
+    "ar": "هاركب أول قطر جاي وهامشي وخلاص.",
+    "start": 67.8,
+    "end": 72.3
+   },
+   {
+    "de": "Und bin mal weg.",
+    "ar": "وهامشي وخلاص.",
+    "start": 73.2,
+    "end": 76.5
+   },
+   {
+    "de": "Obwohl ich mir doch alle Mühe gebe,",
+    "ar": "مع إني بعمل كل اللي أقدر عليه،",
+    "start": 78.9,
+    "end": 82.4
+   },
+   {
+    "de": "obwohl ich doch nach schwarzen Zahlen strebe,",
+    "ar": "ومع إني بحاول أطلع أرقام كويسة،",
+    "start": 82.4,
+    "end": 86.4
+   },
+   {
+    "de": "bleibt unterm Strich der Rechnung wieder mal 'ne Null –",
+    "ar": "في الآخر الحساب يطلع صفر تاني –",
+    "start": 86.4,
+    "end": 90.3
+   },
+   {
+    "de": "und das findet der Konzernchef ganz und gar nicht toll!",
+    "ar": "ومدير الشركة مش عاجبه ده خالص!",
+    "start": 90.3,
+    "end": 94.3
+   },
+   {
+    "de": "„Falls das noch mal passiert, dann auf Nimmerwiedersehen,",
+    "ar": "“لو ده حصل تاني، يبقى مع السلامة خالص،",
+    "start": 94.3,
+    "end": 98.4
+   },
+   {
+    "de": "dann können Sie sich 'nen neuen Job suchen und gehen.",
+    "ar": "ممكن تدور على شغلانة تانية وتمشي.",
+    "start": 98.4,
+    "end": 102.4
+   },
+   {
+    "de": "Dann werde ich mich nach einem neuen Leiter umschauen –",
+    "ar": "ساعتها هادور على مدير جديد –",
+    "start": 102.4,
+    "end": 106.4
+   },
+   {
+    "de": "Es gibt ja hier noch andere gute Männer und Frauen!“",
+    "ar": "في هنا ناس كويسة تانية رجالة وستات!“",
+    "start": 106.4,
+    "end": 110.4
+   },
+   {
+    "de": "Soll das schon alles sein in meinem Leben?",
+    "ar": "ممكن يكون ده كل حاجة في حياتي؟",
+    "start": 111.3,
+    "end": 115.6
+   },
+   {
+    "de": "Ich will ab heute endlich wieder was erleben!",
+    "ar": "أنا عايز من النهاردة أعيش حاجة بجد أخيراً!",
+    "start": 115.6,
+    "end": 119.5
+   },
+   {
+    "de": "Immer nur rackern, das hat doch keinen Zweck!",
+    "ar": "شغل وكد على طول، كده مفيش فايدة!",
+    "start": 119.5,
+    "end": 123.5
+   },
+   {
+    "de": "Ich setz' mich in den nächsten Zug und bin mal weg.",
+    "ar": "هاركب أول قطر جاي وهامشي وخلاص.",
+    "start": 123.5,
+    "end": 127.8
+   },
+   {
+    "de": "Und bin mal weg.",
+    "ar": "وهامشي وخلاص.",
+    "start": 129.1,
+    "end": 132.2
+   },
+   {
+    "de": "Obwohl ich fast nur noch in Konferenzen sitze,",
+    "ar": "مع إني بقيت قاعد في اجتماعات على طول،",
+    "start": 142.66,
+    "end": 146.5
+   },
+   {
+    "de": "obwohl ich über Listen und Ausdrucken schwitze,",
+    "ar": "ومع إني بعرق على القوايم والأوراق المطبوعة،",
+    "start": 146.5,
+    "end": 150.58
+   },
+   {
+    "de": "komm' ich dem Zeitplan wieder mal kaum hinterher –",
+    "ar": "مش قادر ألحق الجدول الزمني تاني –",
+    "start": 150.58,
+    "end": 154.32
+   },
+   {
+    "de": "ich glaub', ich geb' es auf, ich kann wirklich fast nicht mehr.",
+    "ar": "أنا حاسس إني هستسلم، خلاص مش قادر بجد.",
+    "start": 154.32,
+    "end": 158.4
+   },
+   {
+    "de": "„Falls das nicht fertig wird“, höre ich den Kunden schreien:",
+    "ar": "“لو الشغل مش خلص“، بسمع العميل بيصرخ:",
+    "start": 158.4,
+    "end": 162.44
+   },
+   {
+    "de": "„Dann gibt es Ärger, dann möcht' ich in Ihrer Haut nicht sein!",
+    "ar": "“يبقى في مصيبة، ومكنتش أحب أكون مكانك!",
+    "start": 162.62,
+    "end": 166.52
+   },
+   {
+    "de": "Dann treten wir vom Auftrag heute noch zurück",
+    "ar": "ساعتها هانسحب من الطلبية من النهاردة",
+    "start": 166.66,
+    "end": 170.28
+   },
+   {
+    "de": "und bestellen nicht mal mehr ein einziges Stück!“",
+    "ar": "ومش هنطلب ولا قطعة واحدة تاني!“",
+    "start": 170.28,
+    "end": 174.42
+   },
+   {
+    "de": "Soll das schon alles sein in unserm Leben?",
+    "ar": "ممكن يكون ده كل حاجة في حياتنا؟",
+    "start": 175.38,
+    "end": 179.6
+   },
+   {
+    "de": "Wir wollen ab heute endlich wieder was erleben!",
+    "ar": "إحنا عايزين من النهاردة نعيش حاجة بجد أخيراً!",
+    "start": 179.82,
+    "end": 183.34
+   },
+   {
+    "de": "Immer nur rackern, das hat doch keinen Zweck!",
+    "ar": "شغل وكد على طول، كده مفيش فايدة!",
+    "start": 183.34,
+    "end": 187.7
+   },
+   {
+    "de": "Wir sitzen jetzt im Zug, ab heute sind wir weg.",
+    "ar": "إحنا قاعدين في القطر دلوقتي، من النهاردة مشينا.",
+    "start": 187.7,
+    "end": 191.66
+   },
+   {
+    "de": "Sind wir weg.",
+    "ar": "ومشينا.",
+    "start": 193.4,
+    "end": 195.8
+   }
+  ]
+ },
+ "assets/kb-b11-cd1-track23.mp3": {
+  "cd": 1,
+  "track": 23,
+  "aufgabe": "1",
+  "source": "printed",
+  "lines": [
+   {
+    "sp": "Mädchen",
+    "de": "Oh, guck mal, das ist ja süß!",
+    "ar": "أوووه، بصي بقى، ده جميل أوي!",
+    "start": 12.22,
+    "end": 18.06
+   },
+   {
+    "sp": "Junge",
+    "de": "Au ja, das hier auch.",
+    "ar": "أيوه والله، وده كمان.",
+    "start": 19.06,
+    "end": 20.28
+   },
+   {
+    "de": "Und schau mal, wie schnell es die Möhre frisst! Das hat echt Hunger!",
+    "ar": "وبصي بياكل الجزرة بسرعة إزاي! ده جعان بجد!",
+    "start": 20.7,
+    "end": 24.56
+   },
+   {
+    "sp": "Mädchen",
+    "de": "Na, komm mal her, du!",
+    "ar": "تعالى هنا بقى يا حلو!",
+    "start": 25.82,
+    "end": 27.18
+   }
+  ]
+ },
+ "assets/kb-b11-cd1-track24.mp3": {
+  "cd": 1,
+  "track": 24,
+  "aufgabe": "4",
+  "source": "printed",
+  "lines": [
+   {
+    "sp": "Mitarbeiterin",
+    "de": "Hallo, guten Tag, kann ich Ihnen helfen?",
+    "ar": "أهلاً، أهلاً بحضرتك، أقدر أساعدك في حاجة؟",
+    "start": 11.14,
+    "end": 14.26
+   },
+   {
+    "sp": "Vater",
+    "de": "Guten Tag, wir wollen uns mal bei Ihnen umschauen und informieren.",
+    "ar": "أهلاً بحضرتك، إحنا عايزين نشوف الدنيا عندكم ونسأل شوية.",
+    "start": 15.0,
+    "end": 19.42
+   },
+   {
+    "de": "Meine Kinder wünschen sich ein Haustier!",
+    "ar": "أولادي نفسهم في حيوان أليف!",
+    "start": 20.18,
+    "end": 22.0
+   },
+   {
+    "sp": "Mitarbeiterin",
+    "de": "Ah, das ist schön, dass Sie zu uns ins Tierheim kommen.",
+    "ar": "آه، جميل إنكم جيتوا لملجأ الحيوانات بتاعنا.",
+    "start": 22.54,
+    "end": 25.62
+   },
+   {
+    "de": "Haben Sie sich denn schon Gedanken gemacht, welches Tier es sein soll?",
+    "ar": "فكرتوا بقى عايزين أنهي حيوان؟",
+    "start": 26.2,
+    "end": 29.58
+   },
+   {
+    "sp": "Mädchen",
+    "de": "Ja, am liebsten hätten wir einen Hund.",
+    "ar": "أيوه، أكتر حاجة نفسنا فيها كلب.",
+    "start": 30.16,
+    "end": 32.26
+   },
+   {
+    "sp": "Junge",
+    "de": "Aber das erlauben Mama und Papa nicht!",
+    "ar": "بس ماما وبابا مش موافقين!",
+    "start": 32.48,
+    "end": 34.26
+   },
+   {
+    "sp": "Vater",
+    "de": "Das stimmt, für uns kommt eigentlich nur ein Kaninchen oder ein Meerschweinchen infrage.",
+    "ar": "صح، بالنسبة لينا مش وارد غير أرنب أو خنزير غينيا.",
+    "start": 34.78,
+    "end": 39.6
+   },
+   {
+    "de": "Und da brauchen wir jetzt Ihre Beratung!",
+    "ar": "وعشان كده محتاجين رأي حضرتك!",
+    "start": 40.6,
+    "end": 42.72
+   },
+   {
+    "sp": "Junge",
+    "de": "Oh, Papa, schau mal, die sind so süß!",
+    "ar": "أووه يا بابا، بص بقى، دول حلوين أوي!",
+    "start": 43.12,
+    "end": 45.42
+   },
+   {
+    "sp": "Mädchen",
+    "de": "Wie niedlich! So eins wollen wir auch haben!",
+    "ar": "جدعنة بجد! عايزين واحد زي ده!",
+    "start": 45.42,
+    "end": 47.7
+   },
+   {
+    "sp": "Vater",
+    "de": "Ja, süß sind sie.",
+    "ar": "أيوه، حلوين فعلاً.",
+    "start": 48.2,
+    "end": 49.9
+   },
+   {
+    "de": "Aber was braucht denn so ein Kaninchen?",
+    "ar": "بس الأرنب ده محتاج إيه بقى؟",
+    "start": 50.56,
+    "end": 52.88
+   },
+   {
+    "de": "Kinder, kommt doch mal her, ihr könnt ruhig auch zuhören!",
+    "ar": "يا ولاد، تعالوا هنا، اسمعوا انتوا كمان!",
+    "start": 53.34,
+    "end": 56.72
+   },
+   {
+    "sp": "Mitarbeiterin",
+    "de": "Nun, zunächst möchte ich Ihnen sagen, dass wir die Kaninchen nur paarweise abgeben.",
+    "ar": "بص، أول حاجة عايزة أقولها لحضرتك إن إحنا منديش الأرانب إلا اتنين مع بعض.",
+    "start": 57.76,
+    "end": 63.5
+   },
+   {
+    "de": "Denn Kaninchen fühlen sich nur in Gesellschaft richtig wohl.",
+    "ar": "لأن الأرانب مش بتحس إنها مرتاحة غير وهي وسط صحبة.",
+    "start": 64.12,
+    "end": 67.2
+   },
+   {
+    "sp": "Mädchen",
+    "de": "Au ja, dann bekommen wir beide eins!",
+    "ar": "يا سلام، يبقى كل واحد فينا هياخد واحد!",
+    "start": 68.12,
+    "end": 69.9
+   },
+   {
+    "sp": "Mitarbeiterin",
+    "de": "Außerdem sollten Sie bedenken, dass Kaninchen bis zu zehn Jahre alt werden können, das heißt, so lange müssen sie sich auch drum kümmern!",
+    "ar": "وكمان لازم تحط في حسابك إن الأرانب ممكن تعيش لحد عشر سنين، يعني لازم تهتم بيها طول المدة دي!",
+    "start": 70.58,
+    "end": 79.02
+   },
+   {
+    "de": "Sie brauchen Platz, Zeit und Geld.",
+    "ar": "هي محتاجة مكان ووقت وفلوس.",
+    "start": 79.62,
+    "end": 81.94
+   },
+   {
+    "sp": "Vater",
+    "de": "Gut, fangen wir doch mit dem Platz an.",
+    "ar": "تمام، نبتدي بالمكان.",
+    "start": 81.94,
+    "end": 85.34
+   },
+   {
+    "de": "Wie sieht eine ideale Kaninchenwohnung aus? Ich muss dazu sagen, wir leben in einer 4-Zimmer-Wohnung.",
+    "ar": "بيت الأرانب المثالي شكله إيه؟ لازم أقول إن إحنا ساكنين في شقة أربع أوض.",
+    "start": 86.1,
+    "end": 92.44
+   },
+   {
+    "sp": "Mitarbeiterin",
+    "de": "Wenn Sie es richtig machen wollen, dann benötigen Sie ein Gehege von circa drei bis vier Quadratmetern mit Unterschlupf, Futter- und Wassernäpfen und mit Beschäftigungsmöglichkeiten.",
+    "ar": "لو عايز تعملها صح، يبقى محتاج حظيرة حوالي تلاتة لأربعة متر مربع، فيها مكان يتخبوا فيه ومعالف أكل ومية وحاجات يلعبوا بيها.",
+    "start": 94.04,
+    "end": 104.94
+   },
+   {
+    "sp": "Vater",
+    "de": "Drei bis vier Quadratmeter! Das ist aber viel!",
+    "ar": "تلاتة لأربعة متر مربع! ده كتير أوي!",
+    "start": 106.2,
+    "end": 109.44
+   },
+   {
+    "sp": "Mitarbeiterin",
+    "de": "Ja, das stimmt.",
+    "ar": "أيوه، صح.",
+    "start": 109.44,
+    "end": 111.56
+   },
+   {
+    "de": "Und Sie müssen auch noch berücksichtigen, dass kein Kaninchen immer nur im Gehege sitzen möchte, egal, wie groß es ist.",
+    "ar": "وكمان لازم تحسب إن مفيش أرنب بيحب يفضل قاعد في الحظيرة طول الوقت مهما كانت كبيرة.",
+    "start": 112.32,
+    "end": 119.34
+   },
+   {
+    "de": "Ich würde Ihnen also empfehlen, die Kaninchen mehrere Stunden am Tag frei in der Wohnung laufen zu lassen.",
+    "ar": "فأنا أنصحك تسيب الأرانب تجري حرة في الشقة كام ساعة في اليوم.",
+    "start": 120.08,
+    "end": 126.22
+   },
+   {
+    "sp": "Vater",
+    "de": "Ach, du meine Güte: Ich sehe schon, da kommt eine Menge Arbeit auf uns zu!",
+    "ar": "يا لهوي: شايف إن ده هيرمي علينا شغل كتير!",
+    "start": 126.86,
+    "end": 131.38
+   },
+   {
+    "de": "Ich selbst habe überhaupt keine Zeit, das alles zu übernehmen!",
+    "ar": "أنا شخصياً معنديش وقت خالص أعمل ده كله!",
+    "start": 132.18,
+    "end": 135.12
+   },
+   {
+    "sp": "Mitarbeiterin",
+    "de": "Ja, das ist ein guter Punkt ... Könnt ihr zwei euch denn vorstellen, mindestens einmal pro Woche das Kaninchengehege sauber zu machen?",
+    "ar": "أيوه، دي نقطة كويسة ... انتوا الاتنين تقدروا تتخيلوا إنكم هتنضفوا حظيرة الأرانب مرة في الأسبوع على الأقل؟",
+    "start": 135.7,
+    "end": 145.32
+   },
+   {
+    "sp": "Junge",
+    "de": "Klar!",
+    "ar": "أكيد!",
+    "start": 145.66,
+    "end": 146.0
+   },
+   {
+    "sp": "Mädchen",
+    "de": "Ja, klar!",
+    "ar": "أيوه، أكيد!",
+    "start": 146.3,
+    "end": 146.6
+   },
+   {
+    "sp": "Mitarbeiterin",
+    "de": "Und habt ihr ernsthaft Lust, jeden Tag mehrmals die Kaninchen zu füttern?",
+    "ar": "وعندكم نية بجد تاكلوا الأرانب كام مرة كل يوم؟",
+    "start": 147.56,
+    "end": 152.06
+   },
+   {
+    "de": "Denkt daran, es kann sein, dass ihr manchmal lieber den ganzen Tag mit Freunden draußen sein wollt ...",
+    "ar": "فاكرين إن ممكن ساعات تبقوا عايزين تقضوا اليوم كله بره مع صحابكم ...",
+    "start": 152.56,
+    "end": 158.04
+   },
+   {
+    "de": "Vergessen Sie nicht: Auch bei hohen Gemüsepreisen im Winter benötigen die Tiere täglich frisches Futter und natürlich Heu.",
+    "ar": "ومتنساش: حتى لو أسعار الخضار غالية في الشتا، الحيوانات محتاجة أكل طازة كل يوم وطبعاً دريس.",
+    "start": 158.82,
+    "end": 166.5
+   },
+   {
+    "de": "Dazu kommen noch Kosten für den Tierarzt und so weiter.",
+    "ar": "وكمان فيه مصاريف دكتور بيطري وغيره.",
+    "start": 167.28,
+    "end": 170.8
+   },
+   {
+    "de": "Verstehen Sie: Ich möchte Ihnen und den Kindern den Wunsch nach einem Haustier nicht ausreden.",
+    "ar": "افهمني صح: أنا مش عايزة أصرفكم انتوا والولاد عن فكرة الحيوان الأليف.",
+    "start": 171.98,
+    "end": 177.36
+   },
+   {
+    "de": "Es ist unsere Pflicht, Sie vollständig aufzuklären.",
+    "ar": "ده واجبنا إننا نوضحلك كل حاجة بالكامل.",
+    "start": 178.1,
+    "end": 180.98
+   },
+   {
+    "de": "Schließlich wollen wir alle nicht, dass die Tiere dann doch wieder zu uns zurückkommen.",
+    "ar": "في الآخر كلنا مش عايزين الحيوانات ترجع لنا تاني.",
+    "start": 181.96,
+    "end": 186.62
+   },
+   {
+    "de": "Ich rate Ihnen, noch einmal über alles nachzudenken.",
+    "ar": "أنا أنصحك تفكر في كل حاجة مرة كمان.",
+    "start": 187.86,
+    "end": 190.84
+   },
+   {
+    "sp": "Vater",
+    "de": "Tja, da haben Sie recht. Es ist wirklich nicht leicht, so schnell eine Entscheidung zu treffen.",
+    "ar": "أهو، مع حضرتك حق. فعلاً مش سهل تاخد قرار بسرعة كده.",
+    "start": 191.7,
+    "end": 197.02
+   },
+   {
+    "de": "Kinder, das müssen wir uns zu Hause noch gut überlegen.",
+    "ar": "يا ولاد، لازم نفكر في الموضوع ده كويس في البيت.",
+    "start": 198.04,
+    "end": 201.52
+   },
+   {
+    "de": "Da gibt es wirklich einiges zu beachten ... Sagen Sie, haben Sie auch etwas ... Einfaches?",
+    "ar": "فيه حاجات كتير فعلاً لازم تتحسب ... قولي بقى، عندكم حاجة ... بسيطة؟",
+    "start": 201.94,
+    "end": 209.42
+   },
+   {
+    "de": "Wie wär's zum Beispiel mit, ähm, Fischen?",
+    "ar": "إيه رأيك مثلاً في، إيه، سمك؟",
+    "start": 210.04,
+    "end": 213.04
+   },
+   {
+    "sp": "Mädchen",
+    "de": "Wie langweilig, Papa.",
+    "ar": "يخربيت الملل يا بابا.",
+    "start": 214.54,
+    "end": 215.96
+   },
+   {
+    "sp": "Junge",
+    "de": "Oh! Fische, voll öde!",
+    "ar": "أووه! سمك، كآبة قد كده!",
+    "start": 217.2,
+    "end": 218.7
+   },
+   {
+    "sp": "Mitarbeiterin",
+    "de": "Nein, zurzeit haben wir keine Fische in Pflege. Tut mir leid!",
+    "ar": "لأ، دلوقتي معندناش سمك تحت الرعاية. متأسفة!",
+    "start": 218.7,
+    "end": 224.18
+   },
+   {
+    "sp": "Junge",
+    "de": "Puh, Glück gehabt!",
+    "ar": "فيّو، الحظ حالفنا!"
+   },
+   {
+    "sp": "Mädchen",
+    "de": "Uff, zum Glück.",
+    "ar": "أوف، الحمد لله.",
+    "start": 224.4,
+    "end": 225.8
+   },
+   {
+    "sp": "Vater",
+    "de": "Schade. Also ich finde, Fische haben so etwas Beruhigendes!",
+    "ar": "يحزنون. أنا بصراحة شايف إن السمك فيه حاجة بتهدي الأعصاب!",
+    "start": 229.34,
+    "end": 233.98
+   },
+   {
+    "de": "Vielleicht wäre so ein Aquarium ja was für mein Büro!",
+    "ar": "يمكن حوض سمك يبقى حاجة حلوة لمكتبي!",
+    "start": 234.74,
+    "end": 237.72
+   }
+  ]
+ },
+ "assets/kb-b11-cd1-track25.mp3": {
+  "cd": 1,
+  "track": 25,
+  "aufgabe": "5a",
+  "source": "printed",
+  "lines": [
+   {
+    "sp": "Mitarbeiterin",
+    "de": "Wenn Sie es richtig machen wollen, dann benötigen Sie ein Gehege von circa drei bis vier Quadratmetern mit Unterschlupf, Futter- und Wassernäpfen und mit Beschäftigungsmöglichkeiten.",
+    "ar": "لو عايز تعملها صح، يبقى محتاج حظيرة حوالي تلاتة لأربعة متر مربع، فيها مكان يتخبوا فيه ومعالف أكل ومية وحاجات يلعبوا بيها.",
+    "start": 3.88,
+    "end": 15.26
+   },
+   {
+    "sp": "Vater",
+    "de": "Drei bis vier Quadratmeter! Das ist aber viel!",
+    "ar": "تلاتة لأربعة متر مربع! ده كتير أوي!",
+    "start": 15.92,
+    "end": 19.14
+   },
+   {
+    "sp": "Mitarbeiterin",
+    "de": "Ja, das stimmt.",
+    "ar": "أيوه، صح.",
+    "start": 19.88,
+    "end": 21.26
+   },
+   {
+    "de": "Und Sie müssen auch noch berücksichtigen, dass kein Kaninchen immer nur im Gehege sitzen möchte, egal, wie groß es ist.",
+    "ar": "وكمان لازم تحسب إن مفيش أرنب بيحب يفضل قاعد في الحظيرة طول الوقت مهما كانت كبيرة.",
+    "start": 22.06,
+    "end": 29.02
+   },
+   {
+    "de": "Ich würde Ihnen also empfehlen, die Kaninchen mehrere Stunden am Tag frei in der Wohnung laufen zu lassen.",
+    "ar": "فأنا أنصحك تسيب الأرانب تجري حرة في الشقة كام ساعة في اليوم.",
+    "start": 29.02,
+    "end": 35.94
+   },
+   {
+    "sp": "Vater",
+    "de": "Ach, du meine Güte: Ich sehe schon, da kommt eine Menge Arbeit auf uns zu!",
+    "ar": "يا لهوي: شايف إن ده هيرمي علينا شغل كتير!",
+    "start": 36.56,
+    "end": 41.1
+   },
+   {
+    "de": "Ich selbst habe überhaupt keine Zeit, das alles zu übernehmen!",
+    "ar": "أنا شخصياً معنديش وقت خالص أعمل ده كله!",
+    "start": 41.9,
+    "end": 44.84
+   },
+   {
+    "sp": "Mitarbeiterin",
+    "de": "Ja, das ist ein guter Punkt ... Könnt ihr zwei euch denn vorstellen, mindestens einmal pro Woche das Kaninchengehege sauber zu machen?",
+    "ar": "أيوه، دي نقطة كويسة ... انتوا الاتنين تقدروا تتخيلوا إنكم هتنضفوا حظيرة الأرانب مرة في الأسبوع على الأقل؟",
+    "start": 45.44,
+    "end": 55.04
+   },
+   {
+    "sp": "Junge",
+    "de": "Klar!",
+    "ar": "أكيد!",
+    "start": 55.4,
+    "end": 55.74
+   },
+   {
+    "sp": "Mädchen",
+    "de": "Ja, klar!",
+    "ar": "أيوه، أكيد!",
+    "start": 55.8,
+    "end": 56.2
+   },
+   {
+    "sp": "Mitarbeiterin",
+    "de": "Und habt ihr ernsthaft Lust, jeden Tag mehrmals die Kaninchen zu füttern?",
+    "ar": "وعندكم نية بجد تاكلوا الأرانب كام مرة كل يوم؟",
+    "start": 56.24,
+    "end": 61.78
+   },
+   {
+    "de": "Denkt daran, es kann sein, dass ihr manchmal lieber den ganzen Tag mit Freunden draußen sein wollt ...",
+    "ar": "فاكرين إن ممكن ساعات تبقوا عايزين تقضوا اليوم كله بره مع صحابكم ...",
+    "start": 62.3,
+    "end": 67.74
+   },
+   {
+    "de": "Vergessen Sie nicht: Auch bei hohen Gemüsepreisen im Winter benötigen die Tiere täglich frisches Futter und natürlich Heu.",
+    "ar": "ومتنساش: حتى لو أسعار الخضار غالية في الشتا، الحيوانات محتاجة أكل طازة كل يوم وطبعاً دريس.",
+    "start": 68.56,
+    "end": 76.26
+   },
+   {
+    "de": "Dazu kommen noch Kosten für den Tierarzt und so weiter.",
+    "ar": "وكمان فيه مصاريف دكتور بيطري وغيره.",
+    "start": 77.3,
+    "end": 80.48
+   },
+   {
+    "de": "Verstehen Sie: Ich möchte Ihnen und den Kindern den Wunsch nach einem Haustier nicht ausreden.",
+    "ar": "افهمني صح: أنا مش عايزة أصرفكم انتوا والولاد عن فكرة الحيوان الأليف.",
+    "start": 81.66,
+    "end": 87.08
+   },
+   {
+    "de": "Es ist unsere Pflicht, Sie vollständig aufzuklären.",
+    "ar": "ده واجبنا إننا نوضحلك كل حاجة بالكامل.",
+    "start": 87.8,
+    "end": 90.7
+   },
+   {
+    "de": "Schließlich wollen wir alle nicht, dass die Tiere dann doch wieder zu uns zurückkommen.",
+    "ar": "في الآخر كلنا مش عايزين الحيوانات ترجع لنا تاني.",
+    "start": 91.62,
+    "end": 96.34
+   },
+   {
+    "de": "Ich rate Ihnen, noch einmal über alles nachzudenken.",
+    "ar": "أنا أنصحك تفكر في كل حاجة مرة كمان.",
+    "start": 97.48,
+    "end": 100.56
+   },
+   {
+    "sp": "Vater",
+    "de": "Tja, da haben Sie recht. Es ist wirklich nicht leicht, so schnell eine Entscheidung zu treffen.",
+    "ar": "أهو، مع حضرتك حق. فعلاً مش سهل تاخد قرار بسرعة كده.",
+    "start": 101.44,
+    "end": 106.74
+   },
+   {
+    "de": "Kinder, das müssen wir uns zu Hause noch gut überlegen.",
+    "ar": "يا ولاد، لازم نفكر في الموضوع ده كويس في البيت.",
+    "start": 107.76,
+    "end": 111.24
+   },
+   {
+    "de": "Da gibt es wirklich einiges zu beachten ... Sagen Sie, haben Sie auch etwas ... Einfaches?",
+    "ar": "فيه حاجات كتير فعلاً لازم تتحسب ... قولي بقى، عندكم حاجة ... بسيطة؟",
+    "start": 111.86,
+    "end": 119.12
+   },
+   {
+    "de": "Wie wär's zum Beispiel mit, ähm, Fischen?",
+    "ar": "إيه رأيك مثلاً في، إيه، سمك؟",
+    "start": 119.76,
+    "end": 122.74
+   },
+   {
+    "sp": "Mädchen",
+    "de": "Wie langweilig, Papa.",
+    "ar": "يخربيت الملل يا بابا.",
+    "start": 124.24,
+    "end": 125.66
+   },
+   {
+    "sp": "Junge",
+    "de": "Oh! Fische, voll öde!",
+    "ar": "أووه! سمك، كآبة قد كده!",
+    "start": 126.96,
+    "end": 128.4
+   },
+   {
+    "sp": "Mitarbeiterin",
+    "de": "Nein, zurzeit haben wir keine Fische in Pflege. Tut mir leid!",
+    "ar": "لأ، دلوقتي معندناش سمك تحت الرعاية. متأسفة!",
+    "start": 129.1,
+    "end": 133.9
+   },
+   {
+    "sp": "Junge",
+    "de": "Puh, Glück gehabt!",
+    "ar": "فيّو، الحظ حالفنا!",
+    "start": 134.54,
+    "end": 134.92
+   },
+   {
+    "sp": "Mädchen",
+    "de": "Uff, zum Glück.",
+    "ar": "أوف، الحمد لله.",
+    "start": 135.0,
+    "end": 135.54
+   },
+   {
+    "sp": "Vater",
+    "de": "Schade. Also ich finde, Fische haben so etwas Beruhigendes!",
+    "ar": "يحزنون. أنا بصراحة شايف إن السمك فيه حاجة بتهدي الأعصاب!",
+    "start": 139.12,
+    "end": 143.7
+   },
+   {
+    "de": "Vielleicht wäre so ein Aquarium ja was für mein Büro!",
+    "ar": "يمكن حوض سمك يبقى حاجة حلوة لمكتبي!",
+    "start": 144.46,
+    "end": 147.42
+   }
+  ]
+ },
+ "assets/kb-b11-cd1-track26.mp3": {
+  "cd": 1,
+  "track": 26,
+  "aufgabe": "7b",
+  "source": "printed",
+  "lines": [
+   {
+    "sp": "Verkäufer",
+    "de": "Kann ich etwas für Sie tun?",
+    "ar": "أقدر أعمل إيه لحضرتك؟",
+    "start": 5.86,
+    "end": 7.34
+   },
+   {
+    "sp": "Kundin",
+    "de": "Ich suche eine Regenjacke. Können Sie mir eine empfehlen?",
+    "ar": "أنا بدور على جاكيت مطر. ممكن حضرتك ترشحلي واحد؟",
+    "start": 8.12,
+    "end": 11.88
+   },
+   {
+    "sp": "Verkäufer",
+    "de": "Hier haben wir eine Regenjacke im Angebot.",
+    "ar": "هنا عندنا جاكيت مطر في العرض.",
+    "start": 12.56,
+    "end": 15.66
+   },
+   {
+    "de": "Ich muss Ihnen aber sagen, dass es bei Regenjacken große Unterschiede gibt.",
+    "ar": "بس لازم أقول لحضرتك إن جواكت المطر فيها فروق كبيرة.",
+    "start": 16.6,
+    "end": 21.88
+   },
+   {
+    "de": "Bei starkem Regen ist diese nicht ganz wasserdicht.",
+    "ar": "في المطر التقيل ده مش عازل للمية تماماً.",
+    "start": 22.64,
+    "end": 26.1
+   },
+   {
+    "de": "Außerdem müssen Sie bedenken, dass Sie in dieser Jacke leicht schwitzen.",
+    "ar": "وكمان لازم تحطي في حسابك إنك هتعرقي بسهولة في الجاكيت ده.",
+    "start": 26.8,
+    "end": 31.7
+   },
+   {
+    "sp": "Kundin",
+    "de": "Dann kommt das Angebot für mich nicht infrage.",
+    "ar": "يبقى العرض ده مش يناسبني.",
+    "start": 32.12,
+    "end": 34.22
+   },
+   {
+    "sp": "Verkäufer",
+    "de": "Sie sollten auch noch berücksichtigen, dass die Jacke nicht zu schwer ist.",
+    "ar": "وكمان المفروض تحسبي إن الجاكيت ميبقاش تقيل أوي.",
+    "start": 35.6,
+    "end": 40.12
+   },
+   {
+    "sp": "Kundin",
+    "de": "Ja, Sie haben recht. Das wäre gut.",
+    "ar": "أيوه، مع حضرتك حق. ده يبقى كويس.",
+    "start": 40.6,
+    "end": 43.14
+   },
+   {
+    "sp": "Verkäufer",
+    "de": "Dann würde ich Ihnen eine von diesen Jacken empfehlen.",
+    "ar": "يبقى هنصحك بواحد من الجواكت دي.",
+    "start": 43.76,
+    "end": 46.98
+   },
+   {
+    "de": "Die sind wasserdicht, atmungsaktiv und leicht.",
+    "ar": "دول عازلين للمية وبيسيبوا الجسم يتنفس وخفاف.",
+    "start": 47.72,
+    "end": 51.36
+   },
+   {
+    "de": "Welche Farbe wünschen Sie?",
+    "ar": "عايزة أنهي لون؟",
+    "start": 52.12,
+    "end": 53.68
+   },
+   {
+    "sp": "Kundin",
+    "de": "Ich würde die rote Jacke gern einmal anprobieren.",
+    "ar": "كنت عايزة أقيس الجاكيت الأحمر ده.",
+    "start": 53.68,
+    "end": 57.14
+   }
+  ]
+ },
+ "assets/kb-b11-cd1-track27.mp3": {
+  "cd": 1,
+  "track": 27,
+  "aufgabe": "1",
+  "source": "printed",
+  "lines": [
+   {
+    "sp": "Frau",
+    "de": "Welches Bild spricht Sie am meisten an?",
+    "ar": "أنهي صورة أكتر واحدة بتعجبك؟",
+    "start": 9.52,
+    "end": 13.04
+   },
+   {
+    "de": "Hmm ... Ein Hundebaby, ein Wasserhahn, ein Uhrwerk oder Murmeln?",
+    "ar": "همم ... كلب صغير، ولا حنفية، ولا ميكانيزم ساعة، ولا تلي؟",
+    "start": 15.46,
+    "end": 23.92
+   },
+   {
+    "de": "Hmm ... Ich würde sagen ... der Wasserhahn!",
+    "ar": "همم ... أنا شايفة ... الحنفية!",
+    "start": 26.34,
+    "end": 31.94
+   }
+  ]
+ },
+ "assets/kb-b11-cd1-track28.mp3": {
+  "cd": 1,
+  "track": 28,
+  "aufgabe": "1b",
+  "source": "printed",
+  "lines": [
+   {
+    "sp": "Trainerin",
+    "de": "Herzlich willkommen zur Büro-Tiefenentspannung.",
+    "ar": "أهلاً بيكم في الاسترخاء العميق في المكتب.",
+    "start": 17.8,
+    "end": 22.2
+   },
+   {
+    "de": "Sorg dafür, dass du die nächsten zehn Minuten völlig ungestört sein kannst.",
+    "ar": "اتأكد إنك هتبقى العشر دقايق الجايين من غير أي إزعاج خالص.",
+    "start": 24.14,
+    "end": 30.16
+   },
+   {
+    "de": "Ist dein Telefon wirklich ausgeschaltet? Ist die Tür geschlossen?",
+    "ar": "تليفونك متقفل بجد؟ الباب مقفول؟",
+    "start": 32.38,
+    "end": 38.76
+   },
+   {
+    "de": "Leg oder setz dich bequem hin und schließ deine Augen!",
+    "ar": "نام أو اقعد مرتاح واقفل عينيك!",
+    "start": 41.42,
+    "end": 45.82
+   },
+   {
+    "de": "Versuch nun, dich für ein paar Minuten ganz zu entspannen.",
+    "ar": "دلوقتي حاول تسترخي تماماً لكام دقيقة.",
+    "start": 50.48,
+    "end": 55.56
+   },
+   {
+    "de": "Atme einige Male tief ein und aus, ein und aus.",
+    "ar": "خد نفس عميق وطلعه كام مرة، شهيق وزفير.",
+    "start": 58.06,
+    "end": 76.22
+   },
+   {
+    "de": "Und während du ausatmest, spür, wie du alle Gedanken loslässt und deinen Körper ganz schwer machst.",
+    "ar": "وانت بتطلع النفس، حس إنك بتسيب كل الأفكار وبتخلي جسمك تقيل خالص.",
+    "start": 77.12,
+    "end": 90.14
+   },
+   {
+    "de": "Und dein Körper dann ganz leicht wird.",
+    "ar": "وبعدين جسمك يبقى خفيف خالص.",
+    "start": 93.46,
+    "end": 100.14
+   },
+   {
+    "de": "Entspann deinen Körper, lass los.",
+    "ar": "ارتخي جسمك كله، سيب.",
+    "start": 103.34,
+    "end": 108.68
+   },
+   {
+    "de": "Entspann! Entspann dein Gesicht, lass los!",
+    "ar": "ارتخي! ارتخي وشك، سيب!",
+    "start": 111.52,
+    "end": 120.46
+   }
+  ]
+ },
+ "assets/kb-b11-cd1-track29.mp3": {
+  "cd": 1,
+  "track": 29,
+  "aufgabe": "7",
+  "source": "printed",
+  "lines": [
+   {
+    "sp": "Herr Hartmann",
+    "de": "Guten Tag, meine Damen und Herren.",
+    "ar": "أهلاً بحضراتكم.",
+    "start": 9.3,
+    "end": 12.26
+   },
+   {
+    "de": "Zunächst möchte ich mich herzlich beim Gesundheitsministerium für diesen Preis bedanken, über den ich mich besonders freue, weil mir das Thema Gesundheitsmanagement im Betrieb so sehr am Herzen liegt.",
+    "ar": "في الأول حابب أشكر وزارة الصحة من قلبي على الجايزة دي، وأنا مبسوط بيها جداً لأن موضوع إدارة الصحة في الشركة قريب من قلبي أوي.",
+    "start": 13.68,
+    "end": 28.6
+   },
+   {
+    "de": "Ich möchte Ihnen das Konzept unseres Unternehmens Fürstenrieder Confiserie in einer kleinen Präsentation vorstellen.",
+    "ar": "حابب أعرض لحضراتكم مفهوم شركتنا فورستنريدر كونفيزري في عرض صغير.",
+    "start": 30.0,
+    "end": 37.84
+   },
+   {
+    "de": "Zuerst möchte ich Ihnen erläutern, warum uns dieses Thema so wichtig ist.",
+    "ar": "أول حاجة هشرح لحضراتكم ليه الموضوع ده مهم جداً لينا.",
+    "start": 38.8,
+    "end": 44.1
+   },
+   {
+    "de": "Danach zeige ich Ihnen, wie und seit wann wir uns mit dem betrieblichen Gesundheitsmanagement beschäftigen.",
+    "ar": "وبعدها هوريكم إزاي ومن امتى إحنا شغالين على إدارة الصحة في الشركة.",
+    "start": 44.86,
+    "end": 52.28
+   },
+   {
+    "de": "Dazu stelle ich Ihnen die Arbeit unseres Expertenteams vor.",
+    "ar": "وعشان كده هعرض لحضراتكم شغل فريق الخبراء بتاعنا.",
+    "start": 53.32,
+    "end": 57.26
+   },
+   {
+    "de": "Abschließend können Sie mir gern Fragen stellen.",
+    "ar": "وفي الآخر ممكن تسألوني أي أسئلة براحتكم.",
+    "start": 57.26,
+    "end": 60.98
+   },
+   {
+    "de": "Kommen wir zur wichtigsten Leitlinie unseres Unternehmens.",
+    "ar": "نجي بقى لأهم مبدأ عندنا في الشركة.",
+    "start": 62.82,
+    "end": 66.58
+   },
+   {
+    "de": "Sie lautet: „Die Gesundheit und Zufriedenheit von unseren Mitarbeitern stehen an erster Stelle.“",
+    "ar": "وهو: \"صحة موظفينا ورضاهم في المقام الأول.\"",
+    "start": 67.14,
+    "end": 74.78
+   },
+   {
+    "de": "Wir fragen uns: Was kann die Unternehmensleitung für die Mitarbeiter tun?",
+    "ar": "بنسأل نفسنا: إدارة الشركة تقدر تعمل إيه للموظفين؟",
+    "start": 75.46,
+    "end": 80.56
+   },
+   {
+    "de": "Denn heutzutage ist die Gesundheit der Mitarbeiter einer der wichtigsten Faktoren für wirtschaftlichen Erfolg.",
+    "ar": "لأن صحة الموظفين النهارده من أهم عوامل النجاح الاقتصادي.",
+    "start": 80.56,
+    "end": 89.12
+   },
+   {
+    "de": "Schauen Sie einmal hier: Diese Tabelle zeigt, welche Folgen der demografische Wandel in den nächsten zehn Jahren für den Arbeitsmarkt haben wird.",
+    "ar": "بصوا هنا: الجدول ده بيوضح التغير الديموجرافي هيعمل إيه في سوق الشغل في العشر سنين الجايين.",
+    "start": 90.94,
+    "end": 102.18
+   },
+   {
+    "de": "In unserem Unternehmen liegt das Durchschnittsalter heute zwischen 40 und 43 Jahren.",
+    "ar": "في شركتنا متوسط السن دلوقتي بين 40 و43 سنة.",
+    "start": 102.18,
+    "end": 110.02
+   },
+   {
+    "de": "In wenigen Jahren wird es auf 50 Jahre gestiegen sein.",
+    "ar": "في كام سنة هيوصل لخمسين سنة.",
+    "start": 110.78,
+    "end": 114.8
+   },
+   {
+    "de": "Wir haben uns gefragt: Was können wir tun, dass wir auch mit älteren Arbeitnehmern in Zukunft als Betrieb funktionieren?",
+    "ar": "سألنا نفسنا: نعمل إيه عشان الشركة تفضل شغالة في المستقبل حتى مع موظفين أكبر في السن؟",
+    "start": 118.44,
+    "end": 127.56
+   },
+   {
+    "de": "Eine zentrale Antwort auf diese Frage war: Wir müssen dafür sorgen, dass unsere Mitarbeiter gesund bleiben.",
+    "ar": "الإجابة الأساسية على السؤال ده كانت: لازم نخلي موظفينا يفضلوا بصحة كويسة.",
+    "start": 127.56,
+    "end": 137.58
+   },
+   {
+    "de": "Also haben wir schon vor sechs Jahren ein Expertenteam zusammengestellt.",
+    "ar": "عشان كده كونا فريق خبراء من ست سنين.",
+    "start": 138.8,
+    "end": 144.2
+   },
+   {
+    "de": "Dieses Team hat ein Konzept zum Gesundheitsmanagement entwickelt, das wir schrittweise eingeführt haben.",
+    "ar": "الفريق ده طور مفهوم لإدارة الصحة وإحنا بدأنا نطبقه بالتدريج.",
+    "start": 144.82,
+    "end": 152.38
+   },
+   {
+    "de": "Das wichtigste an diesem Konzept sind unsere zehn goldenen Regeln.",
+    "ar": "أهم حاجة في المفهوم ده قواعدنا العشر الدهبية.",
+    "start": 153.54,
+    "end": 159.7
+   },
+   {
+    "de": "Sie hängen bei uns nicht nur in jedem Raum an der Wand, sie werden von unseren Mitarbeitern auch angenommen und in die Praxis umgesetzt.",
+    "ar": "هي مش بس متعلقة على الحيطة في كل أوضة عندنا، موظفينا كمان مقتنعين بيها وبيطبقوها فعلاً.",
+    "start": 160.66,
+    "end": 170.16
+   },
+   {
+    "de": "Einen Moment, bitte. Hier sind sie: Schauen Sie!",
+    "ar": "لحظة واحدة من فضلكم. هما هنا: بصوا!",
+    "start": 172.12,
+    "end": 178.12
+   },
+   {
+    "de": "Mit Fitness- und Entspannungsmöglichkeiten, gesundem Essen und vielem mehr konnten wir schon jetzt erreichen, dass unsere Mitarbeiter seltener krank sind.",
+    "ar": "بأماكن الرياضة والاسترخاء والأكل الصحي وحاجات تانية كتير قدرنا من دلوقتي نوصل إن موظفينا بيمرضوا أقل.",
+    "start": 179.06,
+    "end": 189.94
+   },
+   {
+    "de": "Sie werden sich jetzt wahrscheinlich fragen: Wie finanzieren wir das?",
+    "ar": "أكيد بتسألوا نفسكم دلوقتي: بنمول ده إزاي؟",
+    "start": 190.98,
+    "end": 195.0
+   },
+   {
+    "de": "Natürlich ist das ein schwieriger Punkt, aber unsere Erfahrung zeigt: Kranke und unmotivierte Mitarbeiter sind am Ende teurer als ein gutes Gesundheitsmanagement.",
+    "ar": "طبعاً دي نقطة صعبة، بس خبرتنا بتقول: الموظفين المرضى والمش عندهم حماس بيكلفوا في الآخر أكتر من إدارة صحة كويسة.",
+    "start": 197.46,
+    "end": 211.9
+   },
+   {
+    "de": "Und damit, meine Damen und Herren, komme ich zum letzten Punkt.",
+    "ar": "وكده يا حضرات وصلت لآخر نقطة.",
+    "start": 213.36,
+    "end": 218.04
+   },
+   {
+    "de": "Falls Sie mehr zum Thema Gesundheitsmanagement im Betrieb wissen möchten, dann lade ich Sie zu einem meiner Seminare ein.",
+    "ar": "لو عايزين تعرفوا أكتر عن موضوع إدارة الصحة في الشركة، أنا بدعوكم لندوة من ندواتي.",
+    "start": 218.78,
+    "end": 228.32
+   },
+   {
+    "de": "Die Termine finden Sie im Internet auf unserer Homepage.",
+    "ar": "المواعيد هتلاقوها على النت على موقعنا.",
+    "start": 229.22,
+    "end": 232.8
+   },
+   {
+    "de": "Ich bin nun mit meinem Vortrag am Ende.",
+    "ar": "كده أنا خلصت محاضرتي.",
+    "start": 233.96,
+    "end": 236.38
+   },
+   {
+    "de": "Ein herzliches Dankeschön an Sie fürs Zuhören!",
+    "ar": "شكراً جداً لحضراتكم على حسن الاستماع!",
+    "start": 237.28,
+    "end": 240.66
+   },
+   {
+    "de": "Haben Sie noch Fragen?",
+    "ar": "عندكم أي أسئلة؟",
+    "start": 241.5,
+    "end": 242.92
+   }
+  ]
+ },
+ "assets/kb-b11-cd1-track30.mp3": {
+  "cd": 1,
+  "track": 30,
+  "aufgabe": "9a",
+  "source": "printed",
+  "lines": [
+   {
+    "sp": "Trainerin",
+    "de": "Herzlich willkommen zur Büro-Tiefenentspannung.",
+    "ar": "أهلاً بيكم في الاسترخاء العميق في المكتب.",
+    "start": 10.92,
+    "end": 13.14
+   },
+   {
+    "de": "Sorg dafür, dass du die nächsten zehn Minuten völlig ungestört sein kannst.",
+    "ar": "اتأكد إنك هتبقى العشر دقايق الجايين من غير أي إزعاج خالص.",
+    "start": 17.88,
+    "end": 23.06
+   },
+   {
+    "de": "Ist dein Telefon wirklich ausgeschaltet? Ist die Tür geschlossen?",
+    "ar": "تليفونك متقفل بجد؟ الباب مقفول؟",
+    "start": 24.8,
+    "end": 31.64
+   },
+   {
+    "de": "Leg oder setz dich bequem hin und schließ deine Augen!",
+    "ar": "نام أو اقعد مرتاح واقفل عينيك!",
+    "start": 33.74,
+    "end": 38.7
+   },
+   {
+    "de": "Versuch nun, dich für ein paar Minuten ganz zu entspannen.",
+    "ar": "دلوقتي حاول تسترخي تماماً لكام دقيقة.",
+    "start": 43.68,
+    "end": 48.42
+   },
+   {
+    "de": "Atme einige Male tief ein und aus, ein und aus.",
+    "ar": "خد نفس عميق وطلعه كام مرة، شهيق وزفير.",
+    "start": 51.28,
+    "end": 69.1
+   },
+   {
+    "de": "Und während du ausatmest, spür, wie du alle Gedanken loslässt und deinen Körper ganz schwer machst.",
+    "ar": "وانت بتطلع النفس، حس إنك بتسيب كل الأفكار وبتخلي جسمك تقيل خالص.",
+    "start": 70.76,
+    "end": 83.0
+   },
+   {
+    "de": "Und dein Körper dann ganz leicht wird.",
+    "ar": "وبعدين جسمك يبقى خفيف خالص.",
+    "start": 86.54,
+    "end": 93.02
+   },
+   {
+    "de": "Entspann deinen Körper, lass los.",
+    "ar": "ارتخي جسمك كله، سيب.",
+    "start": 95.98,
+    "end": 101.56
+   },
+   {
+    "de": "Entspann! Entspann dein Gesicht, lass los!",
+    "ar": "ارتخي! ارتخي وشك، سيب!",
+    "start": 108.06,
+    "end": 113.32
+   }
+  ]
+ },
+ "assets/kb-b11-cd1-track31.mp3": {
+  "cd": 1,
+  "track": 31,
+  "aufgabe": "Ausklang",
+  "source": "printed",
+  "lines": [
+   {
+    "de": "Ich kenn' da ein Hotel,",
+    "ar": "أنا عارف فندق،",
+    "start": 3.26,
+    "end": 9.14
+   },
+   {
+    "de": "dort kriegen Sie ganz gewiss den allerbesten Service,",
+    "ar": "هناك هتلاقي أكيد أحسن خدمة على الإطلاق،",
+    "start": 10.56,
+    "end": 15.86
+   },
+   {
+    "de": "dazu täglich Vollpension.",
+    "ar": "وكمان إقامة كاملة كل يوم.",
+    "start": 15.86,
+    "end": 18.7
+   },
+   {
+    "de": "Ich weiß das, denn ich wohn' da schon!",
+    "ar": "أنا عارف ده، عشان أنا ساكن هناك أصلاً!",
+    "start": 18.7,
+    "end": 23.9
+   },
+   {
+    "de": "Es gibt nur einen Haken, nein, keine Kakerlaken!",
+    "ar": "في بس مشكلة واحدة، لأ مش صراصير!",
+    "start": 25.38,
+    "end": 30.18
+   },
+   {
+    "de": "Oft kommt die Chefin auf mein Zimmer und die Gute nörgelt immer:",
+    "ar": "كتير المديرة بتيجي أوضتي وطيبة القلب بتنّ على طول:",
+    "start": 32.7,
+    "end": 38.44
+   },
+   {
+    "de": "„Hör auf, dein Radio laut zu drehen!",
+    "ar": "“بطّل تعلي صوت الراديو!",
+    "start": 39.94,
+    "end": 42.42
+   },
+   {
+    "de": "Versuch doch, früher aufzustehen!",
+    "ar": "حاول تصحى بدري!",
+    "start": 43.5,
+    "end": 46.02
+   },
+   {
+    "de": "Ich bitte dich, jetzt aufzuräumen,",
+    "ar": "أرجوك رتب دلوقتي،",
+    "start": 47.52,
+    "end": 49.74
+   },
+   {
+    "de": "und das nicht ständig zu versäumen.",
+    "ar": "ومتنساش تعمل كده كل مرة.",
+    "start": 50.72,
+    "end": 53.52
+   },
+   {
+    "de": "Ich hasse es, dich zu ermahnen,",
+    "ar": "أنا بكره إني أعاتبك،",
+    "start": 54.4,
+    "end": 57.38
+   },
+   {
+    "de": "doch musst du deine Zukunft planen!",
+    "ar": "بس لازم تخطط لمستقبلك!",
+    "start": 58.04,
+    "end": 61.22
+   },
+   {
+    "de": "Auf Folgendes muss ich bestehen:",
+    "ar": "في حاجة لازم أصر عليها:",
+    "start": 61.76,
+    "end": 64.7
+   },
+   {
+    "de": "Die Socken vor dem Waschen umzudrehen!“",
+    "ar": "تقلب الشربات قبل الغسيل!“",
+    "start": 65.7,
+    "end": 67.6
+   },
+   {
+    "de": "Ich kenn' da ein Hotel,",
+    "ar": "أنا عارف فندق،",
+    "start": 70.2,
+    "end": 71.2
+   },
+   {
+    "de": "dort kriegen Sie ganz gewiss den allerbesten Service,",
+    "ar": "هناك هتلاقي أكيد أحسن خدمة على الإطلاق،",
+    "start": 73.9,
+    "end": 77.8
+   },
+   {
+    "de": "dazu täglich Vollpension.",
+    "ar": "وكمان إقامة كاملة كل يوم.",
+    "start": 79.2,
+    "end": 80.1
+   },
+   {
+    "de": "Ich weiß das, denn ich wohn' da schon!",
+    "ar": "أنا عارف ده، عشان أنا ساكن هناك أصلاً!",
+    "start": 81.5,
+    "end": 85.6
+   },
+   {
+    "de": "Es wäre ratsam, öfter mal zu lüften!",
+    "ar": "الأحسن تهوي الأوضة أكتر!",
+    "start": 87.68,
+    "end": 90.96
+   },
+   {
+    "de": "Trag deine Hose nicht auf deinen Hüften!",
+    "ar": "متلبسش البنطلون نازل على وسطك!",
+    "start": 92.16,
+    "end": 94.7
+   },
+   {
+    "de": "Es ist nicht gut, nur Chips zu essen,",
+    "ar": "مش كويس تاكل شيبسي بس،",
+    "start": 95.62,
+    "end": 98.02
+   },
+   {
+    "de": "und doof, das Zähneputzen zu vergessen!",
+    "ar": "وغلط تنسى تغسل سنانك!",
+    "start": 98.7,
+    "end": 101.36
+   },
+   {
+    "de": "Ich verbiete dir noch auszugehen,",
+    "ar": "ممنوع تخرج تاني،",
+    "start": 103.08,
+    "end": 105.92
+   },
+   {
+    "de": "bis spät nachts noch fernzusehen!",
+    "ar": "وتتفرج على التلفزيون لحد متأخر بالليل!",
+    "start": 105.92,
+    "end": 108.14
+   },
+   {
+    "de": "Das klingt schrecklich, ich geb's zu! –",
+    "ar": "ده صوته وحش، أنا معترف! –",
+    "start": 111.5,
+    "end": 115.0
+   },
+   {
+    "de": "Die Gute lässt mich nie in Ruh'.",
+    "ar": "طيبة القلب مش بتوفرني أبداً.",
+    "start": 115.44,
+    "end": 117.86
+   },
+   {
+    "de": "Ich kenn' da ein Hotel,",
+    "ar": "أنا عارف فندق،",
+    "start": 120.1,
+    "end": 121.0
+   },
+   {
+    "de": "dort kriegen Sie ganz gewiss den allerbesten Service,",
+    "ar": "هناك هتلاقي أكيد أحسن خدمة على الإطلاق،",
+    "start": 123.8,
+    "end": 127.6
+   },
+   {
+    "de": "dazu täglich Vollpension.",
+    "ar": "وكمان إقامة كاملة كل يوم.",
+    "start": 129.1,
+    "end": 130.0
+   },
+   {
+    "de": "Ich weiß das, denn ich wohn' da schon!",
+    "ar": "أنا عارف ده، عشان أنا ساكن هناك أصلاً!",
+    "start": 131.9,
+    "end": 135.1
+   },
+   {
+    "de": "Doch der Rest ist ganz famos und mein Zimmer kostenlos!",
+    "ar": "بس الباقي تمام جداً وأوضتي ببلاش!",
+    "start": 137.48,
+    "end": 145.3
+   },
+   {
+    "de": "Außerdem das Positive: Wäschewaschen inklusive!",
+    "ar": "وكمان الحاجة الحلوة: غسيل الهدوم شامل!",
+    "start": 145.64,
+    "end": 150.96
+   },
+   {
+    "de": "Klingt das nicht alles wunderbar?",
+    "ar": "مش كده الدنيا حلوة؟",
+    "start": 152.64,
+    "end": 155.6
+   },
+   {
+    "de": "Wie das Hotel heißt? Ist doch klar: Es heißt „Hotel Mama“!",
+    "ar": "الفندق اسمه إيه؟ واضح طبعاً: اسمه “فندق ماما“!",
+    "start": 156.28,
+    "end": 163.46
+   }
+  ]
+ },
+ "assets/kb-b11-cd1-track32.mp3": {
+  "cd": 1,
+  "track": 32,
+  "aufgabe": "1b",
+  "source": "printed",
+  "lines": [
+   {
+    "sp": "Mona",
+    "de": "... und das hat mich dann wirklich geärgert!",
+    "ar": "... وده زعلني بجد!",
+    "start": 0.98,
+    "end": 12.36
+   },
+   {
+    "sp": "Roman",
+    "de": "Verständlich. Danke, Mona, dass Du angerufen hast.",
+    "ar": "مفهوم. شكراً يا مونا إنك اتصلتي.",
+    "start": 13.2,
+    "end": 17.72
+   },
+   {
+    "de": "Ja, liebe Zuhörer ... jetzt seid Ihr dran.",
+    "ar": "أيوه يا مستمعينا الأعزاء ... دلوقتي دوركم انتوا.",
+    "start": 18.9,
+    "end": 21.84
+   },
+   {
+    "de": "Ruft an, bei Radio 3, dem Sorgen-Telefon.",
+    "ar": "اتصلوا بينا، على راديو 3، تليفون الهموم.",
+    "start": 22.92,
+    "end": 26.58
+   },
+   {
+    "de": "Am Apparat ist heute Nacht für euch der Roman.",
+    "ar": "معاكم الليلة رومان على التليفون.",
+    "start": 26.58,
+    "end": 30.32
+   },
+   {
+    "de": "Unser Thema heute heißt: Dumm gelaufen.",
+    "ar": "موضوعنا النهارده اسمه: ضاعت سدى.",
+    "start": 31.58,
+    "end": 34.96
+   },
+   {
+    "de": "Ich will heute mit Menschen sprechen, die sagen: „Hätte ich das bloß anders gemacht“ oder „Wäre das doch nie passiert!“",
+    "ar": "عايز النهارده أكلم ناس بتقول: \"يا ريتني عملتها بطريقة تانية\" أو \"يا ريتها مكانتش حصلت أصلاً!\"",
+    "start": 36.04,
+    "end": 45.24
+   },
+   {
+    "de": "Ruft an und erzählt mir von Eurer ganz persönlichen Situation, die dumm gelaufen ist.",
+    "ar": "اتصلوا واحكولي عن موقفكم الشخصي اللي ضاع سدى.",
+    "start": 46.02,
+    "end": 53.6
+   },
+   {
+    "de": "Doch vor dem nächsten Anrufer erst noch ein bisschen Musik.",
+    "ar": "بس قبل المتصل الجاي هنسمع شوية مزيكا الأول.",
+    "start": 54.36,
+    "end": 58.62
+   }
+  ]
+ },
+ "assets/kb-b11-cd1-track33.mp3": {
+  "cd": 1,
+  "track": 33,
+  "aufgabe": "3, Teil 1",
+  "source": "printed",
+  "lines": [
+   {
+    "sp": "Roman",
+    "de": "Und hier sind wir wieder mit unserem Thema Dumm gelaufen - Mein nächster Anrufer heißt Daniel und kommt aus Wien. Hallo, Daniel!",
+    "ar": "وهنا رجعنا تاني لموضوعنا ضاعت سدى - المتصل الجاي اسمه دانيال ومن فيينا. أهلاً يا دانيال!",
+    "start": 13.58,
+    "end": 25.9
+   },
+   {
+    "sp": "Daniel",
+    "de": "Hallo Roman. Also, ich wollte erzählen, wie ich neulich mit meiner Freundin eine neue Wohnung gesucht habe.",
+    "ar": "أهلاً يا رومان. بصراحة، كنت عايز أحكي إزاي أنا ومراتي... لا، أنا وخطيبتي كنا بنضور على شقة جديدة الفترة اللي فاتت.",
+    "start": 26.52,
+    "end": 32.9
+   },
+   {
+    "de": "Gleich die erste habe ich perfekt gefunden.",
+    "ar": "أول شقة شفتها عجبتني جداً.",
+    "start": 33.48,
+    "end": 35.48
+   },
+   {
+    "de": "Aber dann hat meine Freundin gesagt: „Die erste ist es nie. Lass uns noch ein paar anschauen.“",
+    "ar": "بس بعدين خطيبتي قالتلي: \"أول واحدة مش بتبقى هي. يلا نشوف كام واحدة كمان.\"",
+    "start": 36.18,
+    "end": 41.06
+   },
+   {
+    "de": "Also haben wir noch fünf weitere Wohnungen besichtigt. Aber keine war besser.",
+    "ar": "فشوفنا خمس شقق كمان. بس ولا واحدة كانت أحسن.",
+    "start": 41.66,
+    "end": 45.38
+   },
+   {
+    "de": "Und als wir dann die erste nehmen wollten, war die schon weg.",
+    "ar": "ولما قررنا ناخد الأولى، كانت خلاص اتاخدت.",
+    "start": 46.02,
+    "end": 48.42
+   },
+   {
+    "de": "Das war vielleicht blöd! Ich hab mich so geärgert.",
+    "ar": "كانت غباوة بجد! زعلت أوي.",
+    "start": 48.98,
+    "end": 51.02
+   },
+   {
+    "sp": "Roman",
+    "de": "Das versteh ich!",
+    "ar": "أنا فاهمك!",
+    "start": 51.54,
+    "end": 52.96
+   },
+   {
+    "sp": "Daniel",
+    "de": "Also das nächste Mal würde ich auf keinen Fall mehr auf meine Freundin hören.",
+    "ar": "بصراحة المرة الجاية مش هسمع كلام خطيبتي خالص.",
+    "start": 53.1,
+    "end": 56.46
+   },
+   {
+    "de": "Hätten wir doch bloß gleich die erste Wohnung genommen!",
+    "ar": "يا ريتنا كنا خدنا أول شقة على طول!",
+    "start": 56.88,
+    "end": 59.38
+   },
+   {
+    "sp": "Roman",
+    "de": "Ja, sieht ganz so aus! Aber da kann man wohl nichts mehr machen.",
+    "ar": "أيوه، شكلها كده! بس على الأغلب مفيش حاجة تتعمل دلوقتي.",
+    "start": 60.0,
+    "end": 64.08
+   },
+   {
+    "de": "Ich kann Dir nur mit auf den Weg geben: Alles im Leben hat einen Sinn.",
+    "ar": "اللي أقدر أقولهولك بس: كل حاجة في الدنيا ليها سبب.",
+    "start": 65.1,
+    "end": 69.86
+   },
+   {
+    "de": "Wer weiß, was die Wohnung für Nachteile hat? Vielleicht einen schrecklichen Nachbarn?",
+    "ar": "مين يعرف يمكن الشقة دي كان فيها عيوب إيه؟ يمكن جار وحش جداً؟",
+    "start": 70.9,
+    "end": 76.02
+   },
+   {
+    "de": "Ich danke Dir jedenfalls für deinen Anruf.",
+    "ar": "على كل حال شكراً على اتصالك.",
+    "start": 76.76,
+    "end": 79.32
+   }
+  ]
+ },
+ "assets/kb-b11-cd1-track34.mp3": {
+  "cd": 1,
+  "track": 34,
+  "aufgabe": "3, Teil 2",
+  "source": "printed",
+  "lines": [
+   {
+    "sp": "Roman",
+    "de": "So, und wen haben wir denn jetzt in der Leitung?",
+    "ar": "طيب، مين معانا على الخط دلوقتي؟",
+    "start": 2.42,
+    "end": 5.54
+   },
+   {
+    "sp": "Lisa",
+    "de": "Hallo, hier ist Lisa.",
+    "ar": "أهلاً، معاك ليزا.",
+    "start": 6.42,
+    "end": 7.52
+   },
+   {
+    "sp": "Roman",
+    "de": "Hallo, Lisa. Was willst Du uns erzählen?",
+    "ar": "أهلاً يا ليزا. عايزة تحكيلنا إيه؟",
+    "start": 8.28,
+    "end": 11.44
+   },
+   {
+    "sp": "Lisa",
+    "de": "Also, mein Vater hat seinen fünfzigsten Geburtstag gefeiert und ich hab' eine Rede vorbereitet.",
+    "ar": "بصراحة، بابا احتفل بعيد ميلاده الخمسين وأنا كنت محضرة كلمة.",
+    "start": 11.64,
+    "end": 17.9
+   },
+   {
+    "de": "Drei Tage lang hab' ich dran geschrieben und als es dann soweit war, war ich so nervös und hab' mich nicht getraut.",
+    "ar": "قعدت تلات أيام بكتب فيها ولما جه وقتها كنت متوترة جداً ومقدرتش أتكلم.",
+    "start": 18.48,
+    "end": 25.52
+   },
+   {
+    "de": "Hätte ich es doch wenigstens probiert! Mein Vater hätte sich sicher gefreut.",
+    "ar": "يا ريتني جربت على الأقل! بابا كان أكيد هيبقى مبسوط.",
+    "start": 26.3,
+    "end": 30.66
+   },
+   {
+    "de": "Aber mich hat einfach der Mut verlassen.",
+    "ar": "بس ببساطة شجاعتي سابتني.",
+    "start": 30.96,
+    "end": 33.46
+   },
+   {
+    "sp": "Roman",
+    "de": "Oh, das ist wirklich schade! Das war bestimmt sehr ärgerlich, aber vielleicht klappt es ja ein andermal?",
+    "ar": "أوه، ده فعلاً يحزن! أكيد كان موقف مزعج جداً، بس يمكن تنجح مرة تانية؟",
+    "start": 34.0,
+    "end": 41.56
+   },
+   {
+    "de": "Dein Vater feiert ja sicher noch öfter Geburtstag. Und dann bist Du gut vorbereitet!",
+    "ar": "باباكي أكيد هيعيد ميلاده كتير كمان. وساعتها هتبقي مستعدة كويس!",
+    "start": 42.2,
+    "end": 48.4
+   },
+   {
+    "sp": "Lisa",
+    "de": "Ja, das stimmt. Danke.",
+    "ar": "أيوه، صح. شكراً.",
+    "start": 49.34,
+    "end": 51.98
+   },
+   {
+    "sp": "Roman",
+    "de": "Danke Dir für Deinen Anruf.",
+    "ar": "شكراً ليكي على اتصالك.",
+    "start": 52.4,
+    "end": 54.2
+   }
+  ]
+ },
+ "assets/kb-b11-cd1-track35.mp3": {
+  "cd": 1,
+  "track": 35,
+  "aufgabe": "3, Teil 3",
+  "source": "printed",
+  "lines": [
+   {
+    "sp": "Roman",
+    "de": "Und nun spreche ich mit Annette. Annette kommt aus Eilsbrunn bei Regensburg. Hallo, Annette.",
+    "ar": "ودلوقتي هكلم أنيت. أنيت من آيلسبرون جنب ريجنسبورج. أهلاً يا أنيت.",
+    "start": 2.06,
+    "end": 9.82
+   },
+   {
+    "de": "Du hast Deinen Bus verpasst? Klingt ja erst mal nicht besonders schlimm.",
+    "ar": "انتي فاتك الأوتوبيس؟ الصراحة مش يبان موقف وحش قوي.",
+    "start": 10.7,
+    "end": 14.96
+   },
+   {
+    "sp": "Annette",
+    "de": "Ja, erst mal nicht. Aber ich musste über 40 Minuten auf den nächsten Bus warten.",
+    "ar": "أيوه، في الأول لأ. بس اضطريت أستنى أكتر من 40 دقيقة للأوتوبيس اللي بعده.",
+    "start": 16.26,
+    "end": 22.74
+   },
+   {
+    "de": "Und es gab weit und breit kein Häuschen zum Unterstellen.",
+    "ar": "ومكانش فيه أي سقف أتحتمي تحته في المنطقة كلها.",
+    "start": 23.52,
+    "end": 26.76
+   },
+   {
+    "sp": "Roman",
+    "de": "Lass mich raten: Es schien nicht gerade die Sonne, oder?",
+    "ar": "خليني أخمن: الشمس مكانش طالعة يعني، صح؟",
+    "start": 26.76,
+    "end": 31.34
+   },
+   {
+    "sp": "Annette",
+    "de": "Richtig! Es regnete fürchterlich. Nach zehn Minuten war ich nass bis auf die Unterwäsche.",
+    "ar": "بالظبط! المطر كان نازل بشكل فظيع. بعد عشر دقايق كنت مبلولة لحد الهدوم الداخلية.",
+    "start": 31.94,
+    "end": 39.26
+   },
+   {
+    "sp": "Roman",
+    "de": "Konntest Du kein Taxi rufen?",
+    "ar": "مقدرتيش تطلبي تاكسي؟",
+    "start": 39.68,
+    "end": 41.44
+   },
+   {
+    "sp": "Annette",
+    "de": "Nein, das ging nicht. Die Bushaltestelle war mitten auf dem Land. Bis da ein Taxi kommt ...",
+    "ar": "لأ، مكانش ممكن. موقف الأوتوبيس كان في نص الريف. لحد ما تاكسي يوصل هناك ...",
+    "start": 41.92,
+    "end": 48.32
+   },
+   {
+    "sp": "Roman",
+    "de": "Wo wolltest Du denn hin?",
+    "ar": "انتي كنتي رايحة فين أصلاً؟",
+    "start": 48.88,
+    "end": 50.04
+   },
+   {
+    "sp": "Annette",
+    "de": "Das ist ja das Schlimme: Ich war auf dem Weg zu einer Hochzeit.",
+    "ar": "وده بقى أسوأ جزء: كنت رايحة فرح.",
+    "start": 50.74,
+    "end": 54.96
+   },
+   {
+    "sp": "Roman",
+    "de": "Hoffentlich nicht zu Deiner?",
+    "ar": "ياريت مش فرحك؟",
+    "start": 54.96,
+    "end": 56.66
+   },
+   {
+    "sp": "Annette",
+    "de": "Nein, zum Glück nicht. Aber zur Hochzeit meiner besten Freundin. Ich war die Trauzeugin!",
+    "ar": "لأ، الحمد لله. بس فرح أقرب صاحبتي. أنا كنت إشبينة العروسة!",
+    "start": 57.8,
+    "end": 65.2
+   },
+   {
+    "sp": "Roman",
+    "de": "Bist Du noch pünktlich gekommen?",
+    "ar": "وصلتي في المعاد؟",
+    "start": 65.58,
+    "end": 67.04
+   },
+   {
+    "sp": "Annette",
+    "de": "Ja, in letzter Minute. Aber ich sah aus!",
+    "ar": "أيوه، في آخر دقيقة. بس شكلي كان عامل إزاي!",
+    "start": 67.76,
+    "end": 71.72
+   },
+   {
+    "de": "Pitschnass und meine Frisur war völlig ruiniert.",
+    "ar": "مبلولة نقطة وشعري اتبهدل خالص.",
+    "start": 73.36,
+    "end": 75.98
+   },
+   {
+    "de": "Hätte ich nur den einen Bus noch erwischt, dann wäre das alles nicht passiert.",
+    "ar": "يا ريتني كنت لحقت الأوتوبيس ده بس، كان زماني وفيت نفسي كل ده.",
+    "start": 76.68,
+    "end": 81.3
+   },
+   {
+    "sp": "Roman",
+    "de": "Oh je. Das ist ja wirklich mehr als dumm gelaufen! Danke, Annette, für Deinen Anruf.",
+    "ar": "يا لهوي. ده فعلاً أكتر من ضاعت سدى! شكراً يا أنيت على اتصالك.",
+    "start": 81.3,
+    "end": 88.54
+   }
+  ]
+ },
+ "assets/kb-b11-cd1-track36.mp3": {
+  "cd": 1,
+  "track": 36,
+  "aufgabe": "3, Teil 4",
+  "source": "printed",
+  "lines": [
+   {
+    "sp": "Roman",
+    "de": "Es gibt aber auch Situationen, über die wir uns erst ärgern und später ganz froh sind, wie sie gelaufen sind.",
+    "ar": "بس فيه كمان مواقف بنتنرفز منها في الأول وبعدين نبقى مبسوطين إنها حصلت كده.",
+    "start": 1.8,
+    "end": 9.44
+   },
+   {
+    "de": "Meine nächste Anruferin heißt Iris und kommt aus Berlin.",
+    "ar": "المتصلة الجاية اسمها آيريس ومن برلين.",
+    "start": 10.16,
+    "end": 13.88
+   },
+   {
+    "sp": "Iris",
+    "de": "Hallo? Bin ich schon dran?",
+    "ar": "ألو؟ أنا على الهوا؟",
+    "start": 14.74,
+    "end": 16.5
+   },
+   {
+    "sp": "Roman",
+    "de": "Ja. Hallo, Iris. Erzähl uns doch Deine Geschichte.",
+    "ar": "أيوه. أهلاً يا آيريس. احكيلنا قصتك.",
+    "start": 16.98,
+    "end": 20.68
+   },
+   {
+    "sp": "Iris",
+    "de": "Ja, also, wo soll ich anfangen? Letztes Jahr im Juli war ich mit meiner Freundin in einem Café.",
+    "ar": "أيوه، بصراحة، أبدأ منين؟ السنة اللي فاتت في يوليو كنت قاعدة مع صاحبتي في قهوة.",
+    "start": 21.72,
+    "end": 29.54
+   },
+   {
+    "de": "Plötzlich kam ein Mann rein und setzte sich an die Bar.",
+    "ar": "فجأة دخل واحد وقعد على البار.",
+    "start": 30.3,
+    "end": 33.22
+   },
+   {
+    "de": "Ich konnte gar nicht mehr wegsehen, so gut hat er mir gefallen. Mein absoluter Traummann!",
+    "ar": "مقدرتش أشيل عيني من عليه، عجبني قد كده. ده راجل أحلامي بجد!",
+    "start": 34.16,
+    "end": 40.0
+   },
+   {
+    "de": "Ich hab überlegt, ihn anzusprechen. Aber als ich so weit war, ist er aufgestanden und gegangen.",
+    "ar": "فكرت أروح أكمله. بس لما عزمت، قام ومشي.",
+    "start": 40.98,
+    "end": 46.94
+   },
+   {
+    "sp": "Roman",
+    "de": "Oh je! Wirklich dumm gelaufen.",
+    "ar": "يا لهوي! فعلاً ضاعت سدى.",
+    "start": 46.94,
+    "end": 50.1
+   },
+   {
+    "sp": "Iris",
+    "de": "Ja, ich habe mich so über mich selbst geärgert. Hätte ich ihn doch angesprochen!",
+    "ar": "أيوه، زعلت من نفسي أوي. يا ريتني كنت كلمته!",
+    "start": 51.12,
+    "end": 55.7
+   },
+   {
+    "de": "Ich dachte: Das war jetzt der Mann meines Lebens und ich hab ihn verpasst! Nur weil ich zu schüchtern war.",
+    "ar": "قلت: ده كان راجل عمري وأنا ضيعته! بس عشان كنت خجولة أوي.",
+    "start": 56.48,
+    "end": 63.08
+   },
+   {
+    "sp": "Roman",
+    "de": "Aber Deine Geschichte ist noch nicht zu Ende.",
+    "ar": "بس قصتك لسه مخلصتش.",
+    "start": 63.56,
+    "end": 66.22
+   },
+   {
+    "sp": "Iris",
+    "de": "Genau. Über ein Jahr ist seitdem vergangen. Und ich habe oft an ihn gedacht.",
+    "ar": "بالظبط. عدى أكتر من سنة من ساعتها. وكنت بفتكره كتير.",
+    "start": 66.78,
+    "end": 72.48
+   },
+   {
+    "de": "Und dann, letzte Woche, habe ich ihn plötzlich auf der Straße wiedergesehen. Arm in Arm mit einer Bekannten!",
+    "ar": "وبعدين، الأسبوع اللي فات، شفته فجأة في الشارع. متعلقة في دراعه واحدة أعرفها!",
+    "start": 72.48,
+    "end": 81.18
+   },
+   {
+    "sp": "Roman",
+    "de": "Nicht zu glauben!",
+    "ar": "مش معقول!",
+    "start": 81.58,
+    "end": 82.56
+   },
+   {
+    "sp": "Iris",
+    "de": "Doch! Sie hat ihn zufällig im Winter auf einer Party getroffen. Sie haben sich verliebt und jetzt sind sie ein Paar.",
+    "ar": "معقول! هي قابلته بالصدفة في الشتا في حفلة. بقوا بيحبوا بعض ودلوقتي هما مرتبطين.",
+    "start": 83.12,
+    "end": 90.54
+   },
+   {
+    "sp": "Roman",
+    "de": "Und? Wie hast Du reagiert?",
+    "ar": "وإيه؟ رد فعلك كان إيه؟",
+    "start": 91.5,
+    "end": 93.66
+   },
+   {
+    "sp": "Iris",
+    "de": "Erst bin ich total erschrocken.",
+    "ar": "في الأول اتفزعت جداً.",
+    "start": 94.34,
+    "end": 96.06
+   },
+   {
+    "de": "Aber im Gespräch mit den beiden hab' ich schnell bemerkt, dass der Mann richtig doof ist. Er hat nur dummes Zeug geredet.",
+    "ar": "بس وأنا بكلم معاهم لاحظت بسرعة إن الراجل ده غبي بجد. مكانش بيقول غير كلام فاضي.",
+    "start": 96.62,
+    "end": 103.9
+   },
+   {
+    "de": "Und an den habe ich ein Jahr lang gedacht! Das hätte ich mir echt sparen können!",
+    "ar": "وأنا فضلت أفكر في ده سنة كاملة! كان قسمتي أريح دماغي من زمان!",
+    "start": 104.16,
+    "end": 108.86
+   },
+   {
+    "sp": "Roman",
+    "de": "Tja, wie das Leben so spielt. Danke, Iris, für Deinen Anruf!",
+    "ar": "أهو، كده هي الدنيا. شكراً يا آيريس على اتصالك!",
+    "start": 112.0,
+    "end": 116.1
+   },
+   {
+    "de": "Und das will ich auch euch, liebe Zuhörer, mit auf den Weg geben: Ärgert Euch nicht zu lange über eine Situation, die dumm gelaufen ist oder eine verpasste Gelegenheit.",
+    "ar": "وعايز أقول نفس الكلام ليكم انتوا كمان يا مستمعينا الأعزاء: متتنرفزوش كتير على موقف ضاع سدى أو فرصة فاتتكم.",
+    "start": 117.14,
+    "end": 129.14
+   },
+   {
+    "de": "Man weiß schließlich nie, ob es nicht sogar besser ist, wie es ist. Und nun wieder etwas Musik.",
+    "ar": "في الآخر الواحد مش بيعرف أبداً يمكن الأحسن إنها حصلت كده. ودلوقتي نرجع لشوية مزيكا.",
+    "start": 129.94,
+    "end": 137.72
+   }
+  ]
+ },
+ "assets/kb-b11-cd1-track37.mp3": {
+  "cd": 1,
+  "track": 37,
+  "aufgabe": "6a und b",
+  "source": "printed",
+  "lines": [
+   {
+    "sp": "Roman",
+    "de": "Und nun kommen wir zu Simon aus Bremen. Welche Geschichte möchtest Du erzählen?",
+    "ar": "ودلوقتي نروح لسيمون من بريمن. عايز تحكي أنهي قصة؟",
+    "start": 4.7,
+    "end": 10.92
+   },
+   {
+    "sp": "Simon",
+    "de": "Ich spiele seit Jahren mit einem Freund zusammen Lotto.",
+    "ar": "أنا من سنين بلعب لوتو مع صاحبي.",
+    "start": 11.36,
+    "end": 14.46
+   },
+   {
+    "de": "Wir kreuzen immer die gleichen Zahlen an.",
+    "ar": "دايماً بنعلم على نفس الأرقام.",
+    "start": 15.18,
+    "end": 17.68
+   },
+   {
+    "de": "Und vor zwei Monaten hatten wir fünf Richtige.",
+    "ar": "ومن شهرين جالنا خمس أرقام صح.",
+    "start": 18.26,
+    "end": 21.54
+   },
+   {
+    "sp": "Roman",
+    "de": "Wow! Das passt aber nicht zum Thema Dumm gelaufen, oder?",
+    "ar": "واو! بس ده مش على موضوع ضاعت سدى، صح؟",
+    "start": 21.96,
+    "end": 26.34
+   },
+   {
+    "sp": "Simon",
+    "de": "Doch leider, denn jetzt kommt's: Ich habe vergessen, den Lottoschein abzugeben.",
+    "ar": "للأسف أيوه، لأن بقى المفاجأة: أنا نسيت أسلم ورقة اللوتو.",
+    "start": 26.34,
+    "end": 33.24
+   },
+   {
+    "sp": "Roman",
+    "de": "Oh nein! Nicht zu glauben! Das ist ja wirklich sehr ärgerlich.",
+    "ar": "لأ مش معقول! مش متخيل! ده فعلاً موقف مزعج جداً.",
+    "start": 33.56,
+    "end": 38.34
+   },
+   {
+    "sp": "Simon",
+    "de": "Ja, das war total blöd! Ich habe mich so über mich geärgert.",
+    "ar": "أيوه، كانت غباوة مني! زعلت من نفسي أوي.",
+    "start": 38.92,
+    "end": 43.62
+   },
+   {
+    "de": "Hätte ich bloß an den Lottoschein gedacht! Ich hatte an dem Tag einfach zu viel zu tun.",
+    "ar": "يا ريتني فكرت في ورقة اللوتو! كنت اليوم ده مشغول أوي بس.",
+    "start": 44.1,
+    "end": 49.64
+   },
+   {
+    "sp": "Roman",
+    "de": "Das verstehe ich.",
+    "ar": "أنا فاهمك.",
+    "start": 50.18,
+    "end": 51.46
+   },
+   {
+    "sp": "Simon",
+    "de": "Hätte ich den Lottoschein doch nur gleich am Morgen abgegeben!",
+    "ar": "يا ريتني سلمت ورقة اللوتو الصبح على طول!",
+    "start": 52.1,
+    "end": 55.5
+   },
+   {
+    "sp": "Roman",
+    "de": "Ja, wirklich dumm gelaufen!",
+    "ar": "أيوه، فعلاً ضاعت سدى!",
+    "start": 55.5,
+    "end": 58.16
+   },
+   {
+    "de": "Aber da kann man wohl nichts mehr machen.",
+    "ar": "بس على الأغلب مفيش حاجة تتعمل دلوقتي.",
+    "start": 59.0,
+    "end": 61.42
+   },
+   {
+    "de": "Vielleicht kommen die Zahlen ja noch ein anderes Mal.",
+    "ar": "يمكن الأرقام تيجي مرة تانية.",
+    "start": 62.3,
+    "end": 65.44
+   }
+  ]
+ },
+ "assets/kb-b11-cd1-track38.mp3": {
+  "cd": 1,
+  "track": 38,
+  "aufgabe": "1",
+  "source": "printed",
+  "lines": [
+   {
+    "sp": "Frau",
+    "de": "Juhuuuuu!",
+    "ar": "ياهووووو!",
+    "start": 35.9,
+    "end": 37.3
+   }
+  ]
+ },
+ "assets/kb-b11-cd1-track39.mp3": {
+  "cd": 1,
+  "track": 39,
+  "aufgabe": "6",
+  "source": "printed",
+  "lines": [
+   {
+    "de": "Der Wecker klingelt dreimal.",
+    "ar": "المنبه بيرن تلات مرات."
+   },
+   {
+    "de": "Urs räkelt sich und steht auf.",
+    "ar": "أورس بيتمطع وبيقوم."
+   },
+   {
+    "de": "Urs duscht.",
+    "ar": "أورس بياخد دش."
+   },
+   {
+    "de": "Er kocht Kaffee und deckt den Tisch.",
+    "ar": "بيعمل قهوة وبيحط السفرة."
+   },
+   {
+    "de": "Er hört Radio und frühstückt.",
+    "ar": "بيسمع الراديو وبيفطر."
+   },
+   {
+    "de": "Urs fährt mit der U-Bahn.",
+    "ar": "أورس بيركب المترو."
+   },
+   {
+    "de": "Er arbeitet im Büro.",
+    "ar": "بيشتغل في المكتب."
+   }
+  ]
+ },
+ "assets/kb-b11-cd1-track40.mp3": {
+  "cd": 1,
+  "track": 40,
+  "aufgabe": "8a",
+  "source": "printed",
+  "lines": [
+   {
+    "sp": "Satz 1",
+    "de": "Brr, ist das kalt!",
+    "ar": "بُررر، الدنيا سقعة قد إيه!",
+    "start": 4.6,
+    "end": 19.0
+   },
+   {
+    "sp": "Satz 2",
+    "de": "Igitt! Was ist das denn?",
+    "ar": "عِف! إيه ده بقى؟",
+    "start": 19.0,
+    "end": 29.7
+   },
+   {
+    "sp": "Satz 3",
+    "de": "Aua! Das tut weh.",
+    "ar": "آي! ده بيوجع.",
+    "start": 32.4,
+    "end": 44.7
+   },
+   {
+    "sp": "Satz 4",
+    "de": "Juhu, endlich Ferien!",
+    "ar": "ياهو، أخيراً أجازة!",
+    "start": 47.5,
+    "end": 54.8
+   },
+   {
+    "sp": "Satz 5",
+    "de": "Hurra, wir haben gewonnen!",
+    "ar": "ياه، إحنا كسبنا!",
+    "start": 58.1,
+    "end": 68.6
+   },
+   {
+    "sp": "Satz 6",
+    "de": "Iih, schmeckt das scheußlich!",
+    "ar": "إيه، طعمه وحش قد كده!",
+    "start": 71.6,
+    "end": 78.4
+   },
+   {
+    "sp": "Satz 7",
+    "de": "Sieh mal, mein neues Kleid. - Ui, das sieht ja toll aus.",
+    "ar": "بصي بقى، فستاني الجديد. - ووي، شكله روعة بجد.",
+    "start": 79.4,
+    "end": 92.4
+   },
+   {
+    "sp": "Satz 8",
+    "de": "Das macht dann 32,83 € - Oh, mist, jetzt habe ich mein Geld vergessen.",
+    "ar": "الحساب يبقى 32.83 يورو - أوه، خرابي، نسيت فلوسي.",
+    "start": 100.4,
+    "end": 113.0
+   }
+  ]
+ },
+ "assets/kb-b11-cd1-track41.mp3": {
+  "cd": 1,
+  "track": 41,
+  "aufgabe": "1",
+  "source": "printed",
+  "lines": [
+   {
+    "sp": "Leiter",
+    "de": "So, Leute. Kann's losgehen?",
+    "ar": "يلا يا جماعة. نبدأ؟",
+    "start": 11.52,
+    "end": 14.08
+   },
+   {
+    "sp": "Alle",
+    "de": "Jaaa!",
+    "ar": "أيوهههه!",
+    "start": 14.4,
+    "end": 15.1
+   },
+   {
+    "sp": "Leiter",
+    "de": "Achtung, Leute, jetzt geht's los! Alle Mann sind auf dem Floß!",
+    "ar": "انتباه يا جماعة، دلوقتي نبدأ! الكل طلع على الطوف!",
+    "start": 16.58,
+    "end": 21.08
+   },
+   {
+    "de": "Wer geht immer froh ans Werk? Unsere Firma!",
+    "ar": "مين بيشتغل دايماً بنشاط؟ شركتنا!",
+    "start": 22.38,
+    "end": 25.86
+   },
+   {
+    "sp": "Alle",
+    "de": "Klippenberg!",
+    "ar": "كليبنبرج!",
+    "start": 26.6,
+    "end": 27.5
+   }
+  ]
+ },
+ "assets/kb-b11-cd1-track42.mp3": {
+  "cd": 1,
+  "track": 42,
+  "aufgabe": "7b",
+  "source": "printed",
+  "lines": [
+   {
+    "sp": "Moderator",
+    "de": "In unserer Reihe Beruf und Karriere geht es heute um das Thema Small Talk.",
+    "ar": "في سلسلتنا مهنة وكارير، موضوعنا النهارده هو الأحاديث الخفيفة.",
+    "start": 3.5,
+    "end": 7.76
+   },
+   {
+    "de": "Nicht jedem liegt die Plauderei ohne Inhalt, aber zum Berufsalltag gehört sie einfach dazu.",
+    "ar": "مش كل الناس بتعرف تدردش من غير موضوع، بس ده جزء أساسي من يوم الشغل.",
+    "start": 9.22,
+    "end": 14.76
+   },
+   {
+    "de": "Egal, ob im Gespräch mit Kollegen, Vorgesetzten oder Kunden: Small Talk kann und soll eine angenehme Atmosphäre schaffen.",
+    "ar": "سواء في كلام مع الزمايلة أو المديرين أو العملاء: الدردشة الخفيفة تقدر والمفروض إنها تعمل جو لطيف.",
+    "start": 15.58,
+    "end": 23.86
+   },
+   {
+    "de": "Doch was sind nun eigentlich gute Small-Talk-Themen? Wir haben die Business-Trainerin Julia Perlstein gefragt.",
+    "ar": "بس إيه بقى المواضيع الكويسة للدردشة الخفيفة؟ إحنا سألنا مدربة البيزنس جوليا بيرلشتاين.",
+    "start": 24.48,
+    "end": 31.96
+   },
+   {
+    "sp": "Expertin",
+    "de": "Wenn es um Small Talk geht, werden viele Menschen unsicher. Dabei ist es ganz einfach.",
+    "ar": "لما بييجي الموضوع للدردشة الخفيفة، ناس كتير بتحس إنها مش واخدة بالها. مع إن الموضوع بسيط جداً.",
+    "start": 32.6,
+    "end": 38.32
+   },
+   {
+    "de": "Es gibt zwei Grundregeln, die man beachten muss. Erstens: Das Thema darf nicht zu privat werden. Und zweitens: Es darf nicht zu negativ sein.",
+    "ar": "فيه قاعدتين أساسيتين لازم تتباعوا. أولاً: الموضوع ميفضلش يبقى شخصي أوي. وثانياً: ميفضلش يبقى سلبي أوي.",
+    "start": 39.22,
+    "end": 49.26
+   },
+   {
+    "sp": "Moderator",
+    "de": "Eigene Krankheiten und Todesfälle in der Familie sollte man also vermeiden?",
+    "ar": "يبقى الواحد يتجنب الأمراض الشخصية وحالات الوفاة في العيلة؟",
+    "start": 50.58,
+    "end": 54.8
+   },
+   {
+    "sp": "Expertin",
+    "de": "Auf jeden Fall, das wäre zu privat und zu negativ.",
+    "ar": "أكيد، ده هيبقى شخصي أوي وسلبي أوي.",
+    "start": 54.8,
+    "end": 59.54
+   },
+   {
+    "sp": "Moderator",
+    "de": "Und was ist mit Themen wie Politik, Religion oder zum Beispiel Geld? Sind das geeignete Themen?",
+    "ar": "وإيه رأيك في مواضيع زي السياسة والدين أو مثلاً الفلوس؟ دي مواضيع مناسبة؟",
+    "start": 60.46,
+    "end": 67.18
+   },
+   {
+    "sp": "Expertin",
+    "de": "Nein, diese Themen sind Tabu, denn Small Talk ist eine Plauderei ohne Inhalt.",
+    "ar": "لأ، المواضيع دي تابو، لأن الدردشة الخفيفة كلام من غير مضمون.",
+    "start": 68.02,
+    "end": 73.6
+   },
+   {
+    "de": "Die Gespräche sollen in erster Linie unverfänglich sein.",
+    "ar": "الأحاديث المفروض تبقى في المقام الأول غير مؤذية.",
+    "start": 74.32,
+    "end": 77.6
+   },
+   {
+    "de": "Gute Themen sind daher Filme und Bücher oder kulturelle Veranstaltungen, die einem gefallen haben.",
+    "ar": "عشان كده المواضيع الكويسة هي أفلام وكتب أو فعاليات ثقافية عجبتك.",
+    "start": 78.22,
+    "end": 85.04
+   },
+   {
+    "sp": "Moderator",
+    "de": "Und wie ist es mit dem oft zitierten Wetter?",
+    "ar": "وإيه رأيك في الجو، الموضوع اللي دايماً بيتقال؟",
+    "start": 86.06,
+    "end": 88.8
+   },
+   {
+    "sp": "Expertin",
+    "de": "Klar, das Wetter ist auch immer ein gutes Thema oder auch der Stau im Berufsverkehr.",
+    "ar": "طبعاً، الجو دايماً موضوع كويس وكمان زحمة المرور وقت الشغل.",
+    "start": 90.06,
+    "end": 95.62
+   },
+   {
+    "de": "Vielen ist das zu banal, aber das sind Themen, die Gemeinsamkeit schaffen.",
+    "ar": "ناس كتير شايفة ده تافه أوي، بس دي مواضيع بتخلق تجانس.",
+    "start": 96.44,
+    "end": 101.14
+   },
+   {
+    "de": "Wer nicht über so alltägliche Dinge sprechen möchte, kann auch auf Themen wie Sport, Urlaub oder Essen zurückgreifen.",
+    "ar": "اللي مش عايز يتكلم في الحاجات اليومية دي، ممكن يلجأ لمواضيع زي الرياضة والأجازة والأكل.",
+    "start": 102.12,
+    "end": 109.66
+   },
+   {
+    "de": "Auch über die Familie darf gesprochen werden, wenn es nicht zu privat oder negativ wird.",
+    "ar": "وكمان ممكن الكلام عن العيلة، طالما مش شخصي أوي أو سلبي أوي.",
+    "start": 110.44,
+    "end": 116.24
+   },
+   {
+    "sp": "Moderator",
+    "de": "Kann man mit einem Gespräch über Kollegen, Kunden und Vorgesetzte nicht auch Gemeinsamkeit schaffen?",
+    "ar": "أليس ممكن كمان نخلق تجانس بكلام عن الزمايلة والعملاء والمديرين؟",
+    "start": 117.22,
+    "end": 123.44
+   },
+   {
+    "sp": "Expertin",
+    "de": "Ja, aber damit wäre ich sehr vorsichtig. Denn Klatsch und Tratsch sind natürlich nicht erlaubt.",
+    "ar": "أيوه، بس هنا أنا حذرة جداً. لأن النميمة طبعاً مش مسموحة.",
+    "start": 123.96,
+    "end": 130.56
+   },
+   {
+    "sp": "Moderator",
+    "de": "Liebe Hörerinnen und Hörer, haben Sie Fragen an unsere Business-Trainerin Frau Perlstein? Dann rufen Sie uns an. Doch zunächst einmal Musik.",
+    "ar": "يا مستمعينا الأعزاء، عندكم أسئلة لمدربة البيزنس مدام بيرلشتاين؟ اتصلوا بينا. بس الأول شوية مزيكا.",
+    "start": 130.56,
+    "end": 140.36
+   }
+  ]
+ },
+ "assets/kb-b11-cd1-track43.mp3": {
+  "cd": 1,
+  "track": 43,
+  "aufgabe": "Ausklang",
+  "source": "printed",
+  "lines": [
+   {
+    "de": "Heut' Nacht, da kam 'ne Fee vorbei,",
+    "ar": "الليلة فاتت، عدّت من عندي جنّية،",
+    "start": 6.77,
+    "end": 10.56
+   },
+   {
+    "de": "sie sagte: „Du hast Glück, du hast drei Wünsche frei!“",
+    "ar": "وقالتلي: “انت محظوظ، ليك تلات أمنيات!“",
+    "start": 10.56,
+    "end": 15.48
+   },
+   {
+    "de": "Ich war total erstaunt, mir fiel vor Schreck nichts ein –",
+    "ar": "أنا اتفاجئت جداً، من الخضة ماعرفتش أقول حاجة –",
+    "start": 15.95,
+    "end": 20.02
+   },
+   {
+    "de": "und drei Sekunden später weckte mich der Sonnenschein.",
+    "ar": "وبعد تلات ثواني صحّاني شعاع الشمس.",
+    "start": 20.02,
+    "end": 25.14
+   },
+   {
+    "de": "Ach, wär' die Fee nicht nur im Traum zu mir gekommen!",
+    "ar": "يا ريت الجنّية مجاتليش في المنام بس!",
+    "start": 25.14,
+    "end": 29.24
+   },
+   {
+    "de": "Ich hätte gerne ihr Angebot angenommen.",
+    "ar": "كنت هقبل عرضها فعلاً.",
+    "start": 29.24,
+    "end": 33.72
+   },
+   {
+    "de": "Dann wär' ich der Supermann.",
+    "ar": "ساعتها كنت هبقى سوبرمان.",
+    "start": 34.88,
+    "end": 36.76
+   },
+   {
+    "de": "Ich wünsche mir, dass ich fliegen kann,",
+    "ar": "بتمنى أقدر أطير،",
+    "start": 39.18,
+    "end": 43.2
+   },
+   {
+    "de": "als Wachhund einen Leguan",
+    "ar": "وكلب حراسة من نوع إجوانة،",
+    "start": 43.6,
+    "end": 46.14
+   },
+   {
+    "de": "und meinen eigenen Untertan!",
+    "ar": "ورعية خاصة بيا!",
+    "start": 48.16,
+    "end": 50.66
+   },
+   {
+    "de": "Morgens bei der Arbeit klingelt das Telefon:",
+    "ar": "الصبح في الشغل التليفون رن:",
+    "start": 53.06,
+    "end": 56.48
+   },
+   {
+    "de": "Die Nette aus der Abteilung drei fragt mich zum dritten Mal schon,",
+    "ar": "الست اللطيفة من قسم تلاتة بتسألني للمرة التالتة،",
+    "start": 56.48,
+    "end": 61.54
+   },
+   {
+    "de": "ob ich heute mit den anderen noch zum Baden geh'.",
+    "ar": "لو هاروح البحر مع الباقيين النهاردة.",
+    "start": 61.54,
+    "end": 66.02
+   },
+   {
+    "de": "Aber ich, ich kann nicht schwimmen, ojemine!",
+    "ar": "بس أنا، أنا مش بعرف أعوم، يا لهوي!",
+    "start": 66.02,
+    "end": 68.76
+   },
+   {
+    "de": "Ach, wär' die Fee nicht nur im Traum zu mir gekommen!",
+    "ar": "يا ريت الجنّية مجاتليش في المنام بس!",
+    "start": 71.39,
+    "end": 75.4
+   },
+   {
+    "de": "Ich hätte gerne ihr Angebot angenommen.",
+    "ar": "كنت هقبل عرضها فعلاً.",
+    "start": 75.4,
+    "end": 79.9
+   },
+   {
+    "de": "Dann wär' ich der Supermann.",
+    "ar": "ساعتها كنت هبقى سوبرمان.",
+    "start": 79.9,
+    "end": 82.98
+   },
+   {
+    "de": "Ich wünsche mir, dass ich schwimmen kann,",
+    "ar": "بتمنى أقدر أعوم،",
+    "start": 85.36,
+    "end": 89.24
+   },
+   {
+    "de": "ein Segelboot auf dem Ozean",
+    "ar": "ومركب شراعي في المحيط",
+    "start": 89.88,
+    "end": 94.08
+   },
+   {
+    "de": "und jemand, der es steuern kann.",
+    "ar": "وحد يعرف يسوقه.",
+    "start": 94.08,
+    "end": 98.38
+   },
+   {
+    "de": "Dann wär' ich der Supermann.",
+    "ar": "ساعتها كنت هبقى سوبرمان.",
+    "start": 117.2,
+    "end": 119.9
+   },
+   {
+    "de": "Ich wünsche mir, dass ich schwimmen kann,",
+    "ar": "بتمنى أقدر أعوم،",
+    "start": 122.4,
+    "end": 125.3
+   },
+   {
+    "de": "ein Segelboot auf dem Ozean",
+    "ar": "ومركب شراعي في المحيط",
+    "start": 126.8,
+    "end": 129.5
+   },
+   {
+    "de": "und jemand, der es steuern kann.",
+    "ar": "وحد يعرف يسوقه.",
+    "start": 131.7,
+    "end": 134.8
+   },
+   {
+    "de": "Dann wär' ich der Supermann.",
+    "ar": "ساعتها كنت هبقى سوبرمان.",
+    "start": 135.4,
+    "end": 138.3
+   },
+   {
+    "de": "Ich wünsche mir, dass ich fliegen kann,",
+    "ar": "بتمنى أقدر أطير،",
+    "start": 140.4,
+    "end": 144.7
+   },
+   {
+    "de": "als Wachhund einen Leguan",
+    "ar": "وكلب حراسة من نوع إجوانة،",
+    "start": 144.7,
+    "end": 149.4
+   },
+   {
+    "de": "und meinen eigenen Untertan!",
+    "ar": "ورعية خاصة بيا!",
+    "start": 150.0,
+    "end": 153.8
+   },
+   {
+    "de": "Heut' Nacht, da kam 'ne Fee vorbei,",
+    "ar": "الليلة فاتت، عدّت من عندي جنّية،",
+    "start": 154.86,
+    "end": 158.28
+   },
+   {
+    "de": "sie sagte: „Du hast Glück, du hast drei Wünsche frei!“",
+    "ar": "وقالتلي: “انت محظوظ، ليك تلات أمنيات!“",
+    "start": 158.28,
+    "end": 163.66
+   }
+  ]
+ }
+}
