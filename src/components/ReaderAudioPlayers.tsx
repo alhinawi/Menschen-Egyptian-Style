@@ -28,7 +28,10 @@ function Player({audio}:{audio:HTMLAudioElement}){
  const [transcript,setTranscript]=useState<AudioTranscript|null|undefined>(()=>transcriptFor(src));
  const pistaCd=transcript?.cd??(/ab-b11/.test(src)?1:2);
  const cdLabel=track?`CD${track[1]} · Track ${track[2]}`:bareTrack?`Track ${bareTrack[1]}`:pista?`CD${pistaCd} · Track ${pista[1]}`:null;
- useEffect(()=>{let live=true;const known=transcriptFor(src);setTranscript(known);if(!known)void loadTranscript(src).then(t=>{if(live)setTranscript(t||null)});return()=>{live=false}},[src]);
+ // The panel stays closed until the red Transkript button opens it; it closes
+ // again when the track changes (Netzwerky pattern).
+ const [showTranscript,setShowTranscript]=useState(false);
+ useEffect(()=>{let live=true;const known=transcriptFor(src);setTranscript(known);setShowTranscript(false);if(!known)void loadTranscript(src).then(t=>{if(live)setTranscript(t||null)});return()=>{live=false}},[src]);
  // The printed exercise id comes from the page marker; when a player is
  // started from the page's own audio element instead, the track's own spoken
  // exercise number (recorded with the transcript) still names it.
@@ -52,17 +55,20 @@ function Player({audio}:{audio:HTMLAudioElement}){
   const el=list.children[activeLine] as HTMLElement|undefined;if(!el)return;
   const top=el.offsetTop-(list.clientHeight-el.offsetHeight)/2;
   list.scrollTo({top:Math.max(0,top),behavior:'smooth'});
- },[activeLine]);
+ },[activeLine,showTranscript]);
+ const hasTranscript=!!(transcript&&transcript.lines.length>0);
  return <section className="readerAudioPlayer" aria-label={label}>
-  <div className="readerAudioHeading"><strong>{label}</strong><output aria-label="Playback time">{time(state.time)} / {time(duration)}</output></div>
+  <div className="readerAudioHeading"><strong>{label}</strong>{hasTranscript&&<button type="button" className="readerAudioTranscriptToggle" aria-pressed={showTranscript} aria-label="Transkript anzeigen" onClick={()=>setShowTranscript(v=>!v)}>Transkript</button>}<output aria-label="Playback time">{time(state.time)} / {time(duration)}</output></div>
   <div className="readerAudioTransport"><button type="button" disabled={!src} aria-label={state.paused?'Play '+label:'Pause '+label} onClick={()=>{if(audio.paused){document.querySelectorAll('audio').forEach(a=>{if(a!==audio)a.pause()});void audio.play()}else audio.pause()}}>{state.paused?'▶':'Ⅱ'}</button><input type="range" aria-label={'Seek '+label} min={0} max={duration||1} step={0.1} value={Math.min(state.time,duration||1)} disabled={!duration} onChange={e=>{audio.currentTime=Number(e.target.value);setState(s=>({...s,time:Number(e.target.value)}))}}/></div>
-  {transcript&&transcript.lines.length>0&&<div className="readerAudioTranscript">
-   <p className="readerAudioTranscriptHead">Transkription</p>
-   <ol className="readerAudioTranscriptLines" ref={listRef}>{transcript.lines.map((line,i)=><li key={i} className={i===activeLine?'isSpoken':undefined} aria-current={i===activeLine?'true':undefined}>
-    {line.sp&&<b className="readerAudioSpeaker">{line.sp}</b>}
+  {hasTranscript&&showTranscript&&<div className="readerAudioTranscript">
+   <p className="readerAudioTranscriptHead">Transkript <span className="readerAudioTranscriptHeadAr" lang="ar" dir="rtl">النص</span><button type="button" className="readerAudioTranscriptClose" aria-label="Transkript schließen" onClick={()=>setShowTranscript(false)}>×</button></p>
+   <ol className="readerAudioTranscriptLines" ref={listRef}>{transcript.lines.map((line,i)=>{
+    const timed=typeof line.start==='number'&&typeof line.end==='number';
+    return <li key={i} className={i===activeLine?'isSpoken':undefined} aria-current={i===activeLine?'true':undefined}>
+    {(line.sp||timed)&&<span className="readerAudioLineMeta">{line.sp&&<b className="readerAudioSpeaker">{line.sp}</b>}{timed&&<span className="readerAudioLineTime">{time(line.start as number)} - {time(line.end as number)}</span>}</span>}
     <span className="readerAudioGerman" lang="de">{line.de}</span>
     <span className="readerAudioArabic" lang="ar" dir="rtl">{line.ar}</span>
-   </li>)}</ol>
+   </li>})}</ol>
   </div>}
  </section>;
 }
