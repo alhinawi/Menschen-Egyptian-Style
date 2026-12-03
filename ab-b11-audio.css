@@ -43,3 +43,10 @@
 :where(html[data-bookcss]) .abPistaMeta{display:block;font:400 15px/1.5 Arial,sans-serif;color:#8a7a68;margin-top:2px}
 :where(html[data-bookcss]) .abPistaTag{flex:0 0 auto;font:600 14px/1 Arial,sans-serif;color:#713c46;background:#f6e9dc;border:1px solid #e0c9a8;border-radius:20px;padding:8px 14px}
 :where(html[data-bookcss]) .abPistaTagPlain{color:#8a7a68;background:#f4efe6;border-color:#ddd2bd}
+
+/* Cover overflow: the cover frame fills the page, so the open button and the
+   track list (Intro CD 1 t01) sit below the page box. Pages clip overflow
+   (.page{overflow:hidden; height:1515px}), which left them invisible and
+   untappable — at phone widths their layout box lands under the help banner.
+   Let the cover scroll inside its own page box instead. */
+:where(html[data-bookcss]) .page.abAudioCover{overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;scrollbar-width:thin}
