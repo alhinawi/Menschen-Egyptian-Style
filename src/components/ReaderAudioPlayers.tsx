@@ -65,7 +65,7 @@ function Player({audio}:{audio:HTMLAudioElement}){
    <ol className="readerAudioTranscriptLines" ref={listRef}>{transcript.lines.map((line,i)=>{
     const timed=typeof line.start==='number'&&typeof line.end==='number';
     return <li key={i} className={i===activeLine?'isSpoken':undefined} aria-current={i===activeLine?'true':undefined}>
-    {(line.sp||timed)&&<span className="readerAudioLineMeta">{line.sp&&<b className="readerAudioSpeaker">{line.sp}</b>}{timed&&<span className="readerAudioLineTime">{time(line.start as number)} - {time(line.end as number)}</span>}</span>}
+    {(line.sp||timed)&&<span className="readerAudioLineMeta">{line.sp&&<b className="readerAudioSpeaker">{line.sp}</b>}{timed&&<button type="button" dir="ltr" className="readerAudioLineTime" aria-label={'Ab '+time(line.start as number)+' hören'} onClick={()=>{audio.currentTime=line.start as number;void audio.play().catch(()=>{})}}>{time(line.start as number)} – {time(line.end as number)}</button>}</span>}
     <span className="readerAudioGerman" lang="de">{line.de}</span>
     <span className="readerAudioArabic" lang="ar" dir="rtl">{line.ar}</span>
    </li>})}</ol>

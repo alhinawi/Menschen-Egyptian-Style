@@ -83,5 +83,7 @@ html[data-theme=dark] .readerAudioTranscriptToggle[aria-pressed=true]{background
 html[data-theme=dark] .readerAudioTranscriptClose{color:var(--night-detail,#a8d4f1)}
 html[data-theme=dark] .readerAudioTranscriptClose:hover{background:var(--night-control,#29372f);color:var(--night-ink,#f9fbff)}
 .readerAudioLineMeta{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
-.readerAudioLineTime{font-size:11px;color:#8aa091;font-variant-numeric:tabular-nums;letter-spacing:.02em;white-space:nowrap}
+.readerAudioLineTime{font:inherit;font-size:11px;color:#8aa091;font-variant-numeric:tabular-nums;letter-spacing:.02em;white-space:nowrap;border:0;background:none;padding:0;cursor:pointer}
+.readerAudioLineTime:hover{color:#b4232d}
 html[data-theme=dark] .readerAudioLineTime{color:var(--night-detail,#a8d4f1)}
+html[data-theme=dark] .readerAudioLineTime:hover{color:#ffb5bd}
