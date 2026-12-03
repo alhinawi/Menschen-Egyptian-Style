@@ -54,6 +54,7 @@ body.hasActiveAudio{padding-bottom:calc(var(--reader-controls-height,56px) + var
 .readerAudioTranscriptLines{list-style:none;margin:0;padding:0;max-height:30vh;overflow:auto;overscroll-behavior:contain;display:grid;gap:7px;min-width:0}
 .readerAudioTranscriptLines{position:relative}
 .readerAudioTranscriptLines li{display:grid;gap:1px;min-width:0;line-height:1.45;border-radius:6px;padding:2px 6px;margin:0 -6px;transition:background-color .2s}
+.readerAudioTranscriptLines li.canSeek{cursor:pointer}
 .readerAudioTranscriptLines li.isSpoken{background:#e3f2e6;box-shadow:inset 3px 0 0 #2f8f5b}
 html[data-theme=dark] .readerAudioTranscriptLines li.isSpoken{background:rgba(168,212,241,.18);box-shadow:inset 3px 0 0 var(--night-detail,#a8d4f1)}
 .readerAudioSpeaker{font-size:12px;color:#5d7a6b;font-weight:700}

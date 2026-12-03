@@ -56,6 +56,7 @@ function Player({audio}:{audio:HTMLAudioElement}){
   const top=el.offsetTop-(list.clientHeight-el.offsetHeight)/2;
   list.scrollTo({top:Math.max(0,top),behavior:'smooth'});
  },[activeLine,showTranscript]);
+ const seekTo=(t:number)=>{audio.currentTime=t;void audio.play().catch(()=>{})};
  const hasTranscript=!!(transcript&&transcript.lines.length>0);
  return <section className="readerAudioPlayer" aria-label={label}>
   <div className="readerAudioHeading"><strong>{label}</strong>{hasTranscript&&<button type="button" className="readerAudioTranscriptToggle" aria-pressed={showTranscript} aria-label="Transkript anzeigen" onClick={()=>setShowTranscript(v=>!v)}>Transkript</button>}<output aria-label="Playback time">{time(state.time)} / {time(duration)}</output></div>
@@ -64,8 +65,8 @@ function Player({audio}:{audio:HTMLAudioElement}){
    <p className="readerAudioTranscriptHead">Transkript <span className="readerAudioTranscriptHeadAr" lang="ar" dir="rtl">النص</span><button type="button" className="readerAudioTranscriptClose" aria-label="Transkript schließen" onClick={()=>setShowTranscript(false)}>×</button></p>
    <ol className="readerAudioTranscriptLines" ref={listRef}>{transcript.lines.map((line,i)=>{
     const timed=typeof line.start==='number'&&typeof line.end==='number';
-    return <li key={i} className={i===activeLine?'isSpoken':undefined} aria-current={i===activeLine?'true':undefined}>
-    {(line.sp||timed)&&<span className="readerAudioLineMeta">{line.sp&&<b className="readerAudioSpeaker">{line.sp}</b>}{timed&&<button type="button" dir="ltr" className="readerAudioLineTime" aria-label={'Ab '+time(line.start as number)+' hören'} onClick={()=>{audio.currentTime=line.start as number;void audio.play().catch(()=>{})}}>{time(line.start as number)} – {time(line.end as number)}</button>}</span>}
+    return <li key={i} className={(i===activeLine?'isSpoken':'')+(timed?' canSeek':'')||undefined} aria-current={i===activeLine?'true':undefined} onClick={timed?()=>seekTo(line.start as number):undefined}>
+    {(line.sp||timed)&&<span className="readerAudioLineMeta">{line.sp&&<b className="readerAudioSpeaker">{line.sp}</b>}{timed&&<button type="button" dir="ltr" className="readerAudioLineTime" aria-label={'Ab '+time(line.start as number)+' hören'} onClick={()=>seekTo(line.start as number)}>{time(line.start as number)} – {time(line.end as number)}</button>}</span>}
     <span className="readerAudioGerman" lang="de">{line.de}</span>
     <span className="readerAudioArabic" lang="ar" dir="rtl">{line.ar}</span>
    </li>})}</ol>
