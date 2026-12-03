@@ -31,7 +31,14 @@ function Player({audio}:{audio:HTMLAudioElement}){
  // The panel stays closed until the red Transkript button opens it; it closes
  // again when the track changes (Netzwerky pattern).
  const [showTranscript,setShowTranscript]=useState(false);
- useEffect(()=>{let live=true;const known=transcriptFor(src);setTranscript(known);setShowTranscript(false);if(!known)void loadTranscript(src).then(t=>{if(live)setTranscript(t||null)});return()=>{live=false}},[src]);
+ useEffect(()=>{let live=true;const known=transcriptFor(src);setTranscript(known);if(!known)void loadTranscript(src).then(t=>{if(live)setTranscript(t||null)});return()=>{live=false}},[src]);
+ // Close the panel the moment a DIFFERENT track starts loading. Doing this in
+ // the [src] effect waited for a media event to re-render the player, which on
+ // a cold fetch swallowed Transkript clicks for 1-4s after a track switch. The
+ // key matches the src derivation above, so the loader's blob swap of the SAME
+ // track does not close the panel.
+ const trackKeyRef=useRef(src);
+ useEffect(()=>{const onLoad=()=>{const a=audio.getAttribute('src');const k=a&&!a.startsWith('blob:')?a:audio.dataset.originalSrc||a;if(k&&k!==trackKeyRef.current){trackKeyRef.current=k;setShowTranscript(false)}};audio.addEventListener('loadstart',onLoad);return()=>audio.removeEventListener('loadstart',onLoad)},[audio]);
  // The printed exercise id comes from the page marker; when a player is
  // started from the page's own audio element instead, the track's own spoken
  // exercise number (recorded with the transcript) still names it.
@@ -66,7 +73,7 @@ function Player({audio}:{audio:HTMLAudioElement}){
    <ol className="readerAudioTranscriptLines" ref={listRef}>{transcript.lines.map((line,i)=>{
     const timed=typeof line.start==='number'&&typeof line.end==='number';
     return <li key={i} className={(i===activeLine?'isSpoken':'')+(timed?' canSeek':'')||undefined} aria-current={i===activeLine?'true':undefined} onClick={timed?()=>seekTo(line.start as number):undefined}>
-    {(line.sp||timed)&&<span className="readerAudioLineMeta">{line.sp&&<b className="readerAudioSpeaker">{line.sp}</b>}{timed&&<button type="button" dir="ltr" className="readerAudioLineTime" aria-label={'Ab '+time(line.start as number)+' hören'} onClick={()=>seekTo(line.start as number)}>{time(line.start as number)} – {time(line.end as number)}</button>}</span>}
+    {(line.sp||timed)&&<span className="readerAudioLineMeta">{line.sp&&<b className="readerAudioSpeaker">{line.sp}</b>}{timed&&<button type="button" dir="ltr" className="readerAudioLineTime" aria-label={'Ab '+time(line.start as number)+' hören'} onClick={e=>{e.stopPropagation();seekTo(line.start as number)}}>{time(line.start as number)} – {time(line.end as number)}</button>}</span>}
     <span className="readerAudioGerman" lang="de">{line.de}</span>
     <span className="readerAudioArabic" lang="ar" dir="rtl">{line.ar}</span>
    </li>})}</ol>
