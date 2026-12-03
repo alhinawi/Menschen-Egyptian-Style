@@ -413,6 +413,10 @@ body[data-text-selection="true"] .artText{cursor:text;user-select:text!important
 .burgundySwatch{background:#713c46}
 .forestSwatch{background:#315a4a}
 body[data-palette="2"] .themesMenu button[aria-pressed=true]{background:#315a4a;border-color:#315a4a}
+/* The page is authored light-only: opt out of Chromium/Samsung/Opera forced
+   darkening (black boxes over text, washed-out headings on phones). The opt-in
+   night theme below paints its own colors explicitly, so it is unaffected. */
+html{color-scheme:only light}
 /* Native artwork stays unchanged. The surrounding page and typed exercises use night colours. */
 html[data-theme="dark"]{color-scheme:dark}
 html[data-theme="dark"] body{--accent:var(--night-accent,#efb7c3);--ground:var(--night-ground,#111916);background:var(--night-ground,#111916);color:var(--night-ink,#e9eee8)}
