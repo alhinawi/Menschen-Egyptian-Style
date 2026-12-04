@@ -7,10 +7,13 @@ const listeners = new Set<() => void>();
 function saved(): UiLanguage {try {const value=localStorage.getItem(KEY);return value==='ar'||value==='de'||value==='en'?value:'en';} catch {return 'en';}}
 let language: UiLanguage = saved();
 export const getUiLanguage = () => language;
-export function setUiLanguage(next: UiLanguage) {
+export function hasSavedUiLanguage() {try {return ['ar','en','de'].includes(localStorage.getItem(KEY) || '');} catch {return false;}}
+/** Apply a language without saving it as the visitor's own choice (geo default). */
+export function applyDefaultUiLanguage(next: UiLanguage) {setUiLanguage(next, false);}
+export function setUiLanguage(next: UiLanguage, persist = true) {
   if (!['ar','en','de'].includes(next)) return;
   language = next;
-  try {localStorage.setItem(KEY, next);} catch { /* usable even in private mode */ }
+  if (persist) try {localStorage.setItem(KEY, next);} catch { /* usable even in private mode */ }
   document.documentElement.lang = next === 'ar' ? 'ar-EG' : next;
   document.documentElement.dir = next === 'ar' ? 'rtl' : 'ltr';
   document.documentElement.dataset.uiLanguage = next;
@@ -109,7 +112,7 @@ export function uiText(text: string, lang: UiLanguage = language): string {
 /** Legacy adapters rebuild the shell between lessons and update labels on
  * flips. Localize only named UI islands, never the printed .page subtree. */
 export function installUiLanguage() {
-  setUiLanguage(language);
+  setUiLanguage(language, false);
   const roots = 'header:not(.page header),.controls,.helpBanner,.lnv-overlay,.fullscreenCover,.meaningHeader,.pronounceButton,.machineRetry,.selectionMeaningAction,.readerAudioPlayer,.pageResetDialog,.howtoPage';
   const originals = new WeakMap<Node, {source: string; output: string}>();
   const attributes = new WeakMap<Element, Map<string, {source: string; output: string}>>();

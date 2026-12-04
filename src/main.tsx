@@ -6,10 +6,12 @@ import App from './App';
 import './adapters/page-flip';
 import {installSeekableAudio} from './audio-bootstrap';
 import {installTtsMode} from './tts-audio';
+import {applyGeoDefaults} from './geo-language';
 
 installUiLanguage();
 installSeekableAudio();
 installTtsMode();
+void applyGeoDefaults();
 import {configs, loadLesson, applyRouteMeta} from './navigate';
 import './tailwind.gen.css';
 import './reader-fonts.css';
