@@ -7,9 +7,10 @@ import { asBody, email, str, ValidationError } from './validate'
 import { finishGoogleLogin, googleConfigured, startGoogleLogin } from './google'
 import { debugOutboxOn, sendVerificationEmail } from './email'
 import { PagePresence } from './presence'
+import { nwCallback } from './nwrelay'
 
 type Env = {
-  Bindings: Cloudflare.Env & { RESEND_API_KEY?: string; EMAIL_FROM?: string; EMAIL_DEBUG_OUTBOX?: string }
+  Bindings: Cloudflare.Env & { NW_RELAY_SECRET?: string; RESEND_API_KEY?: string; EMAIL_FROM?: string; EMAIL_DEBUG_OUTBOX?: string }
   Variables: { userId: number }
 }
 
@@ -85,6 +86,7 @@ app.get('/api/auth/config', (c) =>
 // Google OAuth: start (302 to Google) and callback (302 back to the site).
 app.get('/api/auth/google/start', (c) => startGoogleLogin(c.req.raw, c.env))
 app.get('/api/auth/google/callback', (c) => finishGoogleLogin(c.req.raw, c.env, openSession))
+app.get('/api/auth/google/nw-callback', (c) => nwCallback(c.req.raw, c.env))
 
 // ---------- email verification ----------
 const VERIFY_TOKEN_HOURS = 24
