@@ -88,3 +88,12 @@ html[data-theme=dark] .readerAudioTranscriptClose:hover{background:var(--night-c
 .readerAudioLineTime:hover{color:#b4232d}
 html[data-theme=dark] .readerAudioLineTime{color:var(--night-detail,#a8d4f1)}
 html[data-theme=dark] .readerAudioLineTime:hover{color:#ffb5bd}
+
+/* Docked player: fixed above the bottom toolbar, directly under the page, always visible (like Netzwerky).
+   The page gets bottom padding equal to the dock height so no content hides behind it. */
+.readerAudioPanel{position:fixed!important;left:0;right:0;bottom:var(--reader-controls-height,56px);z-index:36;width:auto;max-width:none;margin:0!important;padding:6px 10px;background:#fffefa;border-top:1px solid #c7d4c7;box-shadow:0 -3px 12px #0001;box-sizing:border-box;max-height:calc(100dvh - var(--reader-controls-height,56px) - 70px);overflow:hidden}
+.readerAudioPanel>.readerAudioPlayer{width:100%;max-width:620px;margin:0 auto}
+html[data-theme=dark] .readerAudioPanel{background:var(--night-paper,#202a25);border-color:var(--night-detail,#a8d4f1)}
+/* No track on this page: the dock leaves no strip and no spacer. */
+.readerAudioPanel:empty{display:none!important}
+html body.readerSplitControls{padding-bottom:calc(var(--reader-controls-height,56px) + var(--reader-audio-dock,0px) + 32px)}

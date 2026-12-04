@@ -146,14 +146,14 @@ export function ReaderAudioPlayers(){
  },[]);
  const [slot,setSlot]=useState<HTMLElement|null>(null),[audios,setAudios]=useState<HTMLAudioElement[]>([]);
  useEffect(()=>{
-  let host:HTMLElement|null=null;const marked=new Set<HTMLAudioElement>();
+  let host:HTMLElement|null=null;let dockObserver:ResizeObserver|null=null;const marked=new Set<HTMLAudioElement>();
   const ensure=()=>{
    const viewport=document.querySelector('#viewport');
    // The book can replace #viewport (hydration, lesson data, SPA hops). A host
    // left behind in the removed subtree makes the player vanish while audio
    // keeps playing, so re-anchor whenever the host is detached or misplaced.
    if(viewport&&(!host||!host.isConnected||host.previousElementSibling!==viewport)){
-    host?.remove();host=document.createElement('div');host.className='readerAudioPanel';viewport.insertAdjacentElement('afterend',host);setSlot(host);
+    host?.remove();host=document.createElement('div');host.className='readerAudioPanel';viewport.insertAdjacentElement('afterend',host);setSlot(host);dockObserver?.disconnect();const dockHost=host;const setDock=()=>document.documentElement.style.setProperty('--reader-audio-dock',(dockHost.isConnected&&getComputedStyle(dockHost).display!=='none'?Math.ceil(dockHost.getBoundingClientRect().height):0)+'px');dockObserver=new ResizeObserver(setDock);dockObserver.observe(dockHost);setDock();
    }
   };
   hostApi.current.ensure=ensure;
@@ -167,7 +167,7 @@ export function ReaderAudioPlayers(){
    const next=page?[...page.querySelectorAll<HTMLAudioElement>('audio')].filter(a=>a.getAttribute('src')||a.querySelector('source[src]')):[];
    next.forEach(a=>{a.dataset.readerAudioSource='true';marked.add(a)});
    setAudios(old=>old.length===next.length&&old.every((a,i)=>a===next[i])?old:next);
-  };update();const timer=setInterval(update,250);return()=>{clearInterval(timer);hostApi.current.ensure=undefined;(host as HTMLElement|null)?.remove();marked.forEach(a=>delete a.dataset.readerAudioSource)};
+  };update();const timer=setInterval(update,250);return()=>{clearInterval(timer);dockObserver?.disconnect();document.documentElement.style.removeProperty('--reader-audio-dock');hostApi.current.ensure=undefined;(host as HTMLElement|null)?.remove();marked.forEach(a=>delete a.dataset.readerAudioSource)};
  },[]);
  // Pages without any audio source get no player at all; the idle element only
  // keeps the hook order stable and is never rendered.
