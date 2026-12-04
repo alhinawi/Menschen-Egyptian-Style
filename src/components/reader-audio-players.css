@@ -51,7 +51,7 @@ body.hasActiveAudio{padding-bottom:calc(var(--reader-controls-height,56px) + var
    page layout never shifts at 360-390px. */
 .readerAudioTranscript{margin-top:8px;border-top:1px solid #d8e2d8;padding-top:8px;min-width:0}
 .readerAudioTranscriptHead{margin:0 0 6px;font-size:12px;letter-spacing:.02em;text-transform:uppercase;color:#5d7a6b}
-.readerAudioTranscriptLines{list-style:none;margin:0;padding:0 4px;max-height:30vh;overflow-x:hidden;overflow-y:auto;scrollbar-gutter:stable;overscroll-behavior:contain;display:grid;grid-template-columns:minmax(0,1fr);gap:7px;min-width:0;box-sizing:border-box}
+.readerAudioTranscriptLines{list-style:none;margin:0;padding:0 4px;max-height:min(30vh,22dvh);overflow-x:hidden;overflow-y:auto;scrollbar-gutter:stable;overscroll-behavior:contain;display:grid;grid-template-columns:minmax(0,1fr);gap:7px;min-width:0;box-sizing:border-box}
 .readerAudioTranscriptLines{position:relative}
 .readerAudioTranscriptLines li{display:grid;gap:1px;min-width:0;line-height:1.45;border-radius:6px;padding:2px 6px;margin:0;transition:background-color .2s}
 .readerAudioTranscriptLines li.canSeek{cursor:pointer}
@@ -64,7 +64,7 @@ html[data-theme=dark] .readerAudioTranscript{border-top-color:var(--night-detail
 html[data-theme=dark] .readerAudioTranscriptHead,html[data-theme=dark] .readerAudioSpeaker{color:var(--night-detail,#a8d4f1)}
 html[data-theme=dark] .readerAudioGerman{color:var(--night-ink,#f9fbff)}
 html[data-theme=dark] .readerAudioArabic{color:#d7e6dd}
-@media (max-width:390px){.readerAudioTranscriptLines{max-height:34vh}.readerAudioGerman,.readerAudioArabic{font-size:13.5px}}
+@media (max-width:390px){.readerAudioGerman,.readerAudioArabic{font-size:13.5px}}
 
 /* Transkript toggle: small pill next to the track label, red while the panel
    is open (Netzwerky pattern, Menschen red). The panel stays hidden until it
@@ -91,7 +91,7 @@ html[data-theme=dark] .readerAudioLineTime:hover{color:#ffb5bd}
 
 /* Docked player: fixed above the bottom toolbar, directly under the page, always visible (like Netzwerky).
    The page gets bottom padding equal to the dock height so no content hides behind it. */
-.readerAudioPanel{position:fixed!important;left:0;right:0;bottom:var(--reader-controls-height,56px);z-index:36;width:auto;max-width:none;margin:0!important;padding:6px 10px;background:#fffefa;border-top:1px solid #c7d4c7;box-shadow:0 -3px 12px #0001;box-sizing:border-box;max-height:calc(100dvh - var(--reader-controls-height,56px) - 70px);overflow:hidden}
+.readerAudioPanel{position:fixed!important;left:0;right:0;bottom:var(--reader-controls-height,56px);z-index:36;width:auto;max-width:none;margin:0!important;padding:6px 10px;background:#fffefa;border-top:1px solid #c7d4c7;box-shadow:0 -3px 12px #0001;box-sizing:border-box;max-height:min(46dvh,calc(100dvh - var(--reader-controls-height,56px) - 70px));overflow:hidden}
 .readerAudioPanel>.readerAudioPlayer{width:100%;max-width:620px;margin:0 auto}
 html[data-theme=dark] .readerAudioPanel{background:var(--night-paper,#202a25);border-color:var(--night-detail,#a8d4f1)}
 /* No track on this page: the dock leaves no strip and no spacer. */
