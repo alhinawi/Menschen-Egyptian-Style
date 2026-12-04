@@ -61,7 +61,7 @@ function Player({audio}:{audio:HTMLAudioElement}){
   const list=listRef.current;if(!list||activeLine<0)return;
   const el=list.children[activeLine] as HTMLElement|undefined;if(!el)return;
   const top=el.offsetTop-(list.clientHeight-el.offsetHeight)/2;
-  list.scrollTo({top:Math.max(0,top),behavior:'smooth'});
+  list.scrollTo({top:Math.max(0,top),left:0,behavior:'smooth'});
  },[activeLine,showTranscript]);
  const seekTo=(t:number)=>{audio.currentTime=t;void audio.play().catch(()=>{})};
  const hasTranscript=!!(transcript&&transcript.lines.length>0);
