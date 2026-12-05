@@ -31,7 +31,7 @@ export const UI_COPY: [string, string][] = [
  ['German','الألمانية'], ['German explanation is not available for this text.','الشرح الألماني مش متاح للنص ده.'],
  ['Follow UI','لغة الواجهة'],
  ['Translation language','لغة الترجمة'], ['Follow interface language','نفس لغة الواجهة'], ['Arabic','العربية'], ['English','الإنجليزية'],
- ['English translation is not available for this text.','الترجمة الإنجليزية مش متاحة للنص ده.'],
+ ['English translation is not available for this text.','مفيش ترجمة إنجليزية للنص ده.'],
  ['Account & settings','الحساب والإعدادات'], ['Settings','الإعدادات'], ['Account','الحساب'],
  ['Sound','الصوت'], ['On','شغال'], ['Off','مقفول'], ['Feedback voices','أصوات الناس'],
  ['Voice comments on your answers','تعليقات صوتية مع نتيجة الحل'], ['Language','اللغة'],
