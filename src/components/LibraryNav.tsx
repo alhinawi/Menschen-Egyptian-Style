@@ -106,6 +106,12 @@ export function LibraryNav({slug}: {slug: string}) {
     if (box && cur) {
       const b = box.getBoundingClientRect(), r = cur.getBoundingClientRect();
       box.scrollTop += r.top - b.top - box.clientHeight / 2 + r.height / 2;
+    } else if (box) {
+      // A cover, the guide, or any page no lesson claims leaves no row to scroll to, and the list
+      // then opened at the top of the book - A1.1 - while the reader stood in B1.1. Land on the
+      // level he is actually in instead.
+      const lvl = box.querySelector<HTMLElement>(`[data-lvl="${mod?.level}"]`);
+      if (lvl) box.scrollTop += lvl.getBoundingClientRect().top - box.getBoundingClientRect().top - 4;
     }
     const overlay = document.querySelector<HTMLElement>('.lnv-overlay');
     const stop = (e: TouchEvent) => {
@@ -203,7 +209,7 @@ export function LibraryNav({slug}: {slug: string}) {
           <div className="lnv-scroll flex-1 overflow-y-auto overscroll-contain touch-pan-y pb-6">
             <a className="lnv-home flex items-baseline gap-2.5 mx-5 mt-0.5 mb-1.5 py-[9px] font-bold text-[13.5px] font-[Arial,sans-serif] text-[#3a332b] no-underline border-b border-[#eee3c8] dark:text-[#ddd6c6] dark:border-[#3a443e]" href={spaLessonUrl(cover.slug, cover.token)} onClick={e => { e.preventDefault(); close(); void navigateLesson(cover.slug, cover.token); }}>Cover</a>
             {levels.map(level => (
-              <div key={level}>
+              <div key={level} data-lvl={level}>
                 <div className="lnv-lvl font-extrabold text-[11px] font-[Arial,sans-serif] tracking-[.14em] text-[var(--accent,#713c46)] px-5 pt-3 pb-1.5">{bookInfo.title.toUpperCase()} · {level}</div>
                 {levelLessons(mod.book, level).map(entry => {
                   const isCurrent = entry.slug === slug && currentPage != null && entry.pages.includes(currentPage);
