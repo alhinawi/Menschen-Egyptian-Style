@@ -29,6 +29,20 @@ self.addEventListener('message', event => {
   const data = event.data || {};
   if (data.type === 'SKIP_WAITING') self.skipWaiting();
   if (data.type === 'VERSION' && event.source) event.source.postMessage({type: 'VERSION', version: VERSION});
+  if (data.type === 'CACHE_URLS' && Array.isArray(data.urls)) event.waitUntil((async () => {
+    const assets = await caches.open(ASSETS);
+    const media = await caches.open(MEDIA);
+    for (const url of data.urls.slice(0, 400)) {
+      try {
+        const target = /\.mp3$/i.test(new URL(url).pathname) ? media : assets;
+        if (await target.match(url)) continue;
+        const response = await fetch(url);
+        if (response && response.ok) await target.put(url, response);
+      } catch (error) { /* a missing side file must not fail the rest */ }
+    }
+    await trim(MEDIA, MEDIA_MAX);
+  })());
+  if (data.type === 'CACHE_URL' && data.url) event.waitUntil(caches.open(PAGES).then(cache => cache.add(new Request(data.url, {cache: 'reload'}))).catch(() => {}));
 });
 
 async function trim(name, max) {
