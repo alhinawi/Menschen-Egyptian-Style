@@ -7,7 +7,7 @@
    - the recorded tracks are not files on this host. /assets/*.mp3 here is the SPA fallback, and
      the real recording lives on the audio host under the same path, so media always resolves
      through the audio host before anything is stored. */
-const VERSION = '2026-12-05.13';
+const VERSION = '2026-12-05.14';
 // Cache names are pinned to the previous build on purpose. A new name would make activate() delete
 // every other menschen- cache, which is where a reader's saved lessons live, so every device would
 // lose them on upgrade. This build changes only the navigation handler; the stored pages, their
@@ -243,8 +243,9 @@ const FALLBACK_COPY = {
   },
 };
 const copies = Object.create(null);
-let copyLang = 'de';        // the reader's app language, read from the cached shell
-let lastCopyLang = '';      // the language of the last copy the page sent
+// The reader's own language, as the page last told us through the LANG message. The shell's static
+// html lang is a build artifact and never decides what a reader sees.
+let lastCopyLang = '';
 
 function langKey(lang) {
   const value = String(lang || '').toLowerCase();
@@ -255,7 +256,7 @@ function langKey(lang) {
 }
 
 function noticeCopy() {
-  return copies[copyLang] || copies[lastCopyLang] || copies.de || copies.en || copies.ar || FALLBACK_COPY.de;
+  return copies[lastCopyLang] || copies.de || copies.en || copies.ar || FALLBACK_COPY.de;
 }
 
 function offlinePage(text) {
@@ -282,16 +283,8 @@ async function offlineText() {
     if (hit) {
       const stored = await hit.json();
       const key = langKey(stored && stored.lang);
+      // The stored copy is the last one the page sent, so its language is the reader's own.
       if (key) { copies[key] = stored; lastCopyLang = key; }
-    }
-    for (const key of ['/index.html', '/']) {
-      const page = await cache.match(key, {ignoreVary: true});
-      if (!page) continue;
-      const text = await page.clone().text();
-      const found = text.match(/<html[^>]*\slang=["']([^"']+)/i);
-      const lang = found && langKey(found[1]);
-      if (lang) copyLang = lang;
-      break;
     }
   } catch (error) { /* fall back to German */ }
   return noticeCopy();
