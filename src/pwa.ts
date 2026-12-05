@@ -88,7 +88,7 @@ export function registerPwa() {
       void reconcileDownloads();
       savePageResources();
     }).catch(() => {});
-    navigator.serviceWorker.register('/sw.js', {scope: '/'}).then(registration => {
+    navigator.serviceWorker.register('/sw.js', {scope: '/', updateViaCache: 'none'}).then(registration => {
       const offer = (worker: ServiceWorker) => {
         if (document.querySelector('.pwaUpdate')) return;
         const bar = document.createElement('div');
@@ -109,14 +109,33 @@ export function registerPwa() {
         bar.append(label, button);
         document.body.appendChild(bar);
       };
-      if (registration.waiting) offer(registration.waiting);
+      /* A build that finished installing while the app was closed waits here. Opening the app is
+         the reader's signal that they want the newest version, so take it without a tap: the
+         worker activates, controllerchange reloads the page once, and the waiting bar stays only
+         for an update that lands while someone is reading. */
+      if (registration.waiting) registration.waiting.postMessage({type: 'SKIP_WAITING'});
+      /* A build found during this very load is the same case: the reader has only just opened the
+         app, so take it now rather than after a tap. Once they have touched the page (a tap, a
+         key, a scroll) the bar takes over, so a reader is never reloaded out of their work. */
+      let interacted = false;
+      const markInteracted = () => { interacted = true; };
+      for (const type of ['pointerdown', 'keydown', 'wheel', 'touchstart']) {
+        window.addEventListener(type, markInteracted, {once: true, passive: true});
+      }
+      /* The browser checks for a new worker on its own schedule; opening the app, or coming back
+         to it, checks now instead. */
+      const checkForUpdate = () => { registration.update().catch(() => {}); };
+      checkForUpdate();
+      document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') checkForUpdate(); });
       window.setTimeout(savePageResources, 4000);
       document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') savePageResources(); });
       registration.addEventListener('updatefound', () => {
         const installing = registration.installing;
         if (!installing) return;
         installing.addEventListener('statechange', () => {
-          if (installing.state === 'installed' && navigator.serviceWorker.controller) offer(installing);
+          if (installing.state !== 'installed' || !navigator.serviceWorker.controller) return;
+          if (interacted) offer(installing);
+          else installing.postMessage({type: 'SKIP_WAITING'});
         });
       });
     }).catch(() => {});
