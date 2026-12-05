@@ -7,6 +7,7 @@ import {ReaderContext} from './ReaderControls';
 import {useAuth, signIn, signUp, signOut, applyUser} from '../auth/useAuth';
 import {AvatarPicker} from './AvatarPicker';
 import {LeaderboardPanel} from './LeaderboardPanel';
+import {getLeaderboard} from '../auth/api';
 import {getAuthConfig, googleLoginUrl, lastGoogleAccount, resendVerification} from '../auth/api';
 import type {ApiUser} from '../auth/api';
 import {getSyncStatus, subscribeSyncStatus} from '../auth/progress-sync';
@@ -169,6 +170,13 @@ function SignedInBlock({user, avatar, onSignOut, onAvatarError}: {user: ApiUser;
   const {t} = useUiLanguage();
   const sync = useSyncExternalStore(subscribeSyncStatus, getSyncStatus, getSyncStatus);
   const [picking, setPicking] = useState(false);
+  // His own points and rank, visible in the panel without opening the board.
+  const [standing, setStanding] = useState<{rank: number; points: number} | null>(null);
+  useEffect(() => {
+    let live = true;
+    getLeaderboard().then(data => { if (live) setStanding(data.me); }).catch(() => {});
+    return () => { live = false; };
+  }, []);
   const {name, email} = user;
   if (picking) {
     return <AvatarPicker user={user} onSaved={(u) => {applyUser(u); setPicking(false);}} onClose={() => setPicking(false)} />;
@@ -193,6 +201,11 @@ function SignedInBlock({user, avatar, onSignOut, onAvatarError}: {user: ApiUser;
         <span className="profileSyncDot" aria-hidden="true" />
         <span>{sync === 'syncing' ? t('Syncing your progress…') : sync === 'error' ? t('Sync failed - will retry') : t('Progress saved & synced')}</span>
       </div>
+      {standing && (
+        <div className="profileRankRow" role="status">
+          <b>{standing.points}</b> {t('points')} · {t('Your rank')} <b>{standing.rank}</b>
+        </div>
+      )}
       <button type="button" className="authBtn authBtnGhost" onClick={onSignOut}>
         {t('Sign out')}
       </button>

@@ -106,6 +106,15 @@ function send(message: unknown): Promise<void> {
 
 
 
+const transcriptLoaders = import.meta.glob('./audio-transcripts/*.json');
+
+/** Load the book's transcript data through the worker so an offline lesson keeps its German lines and Arabic meanings. */
+async function warmTranscripts(lessonPath: string) {
+  const book = lessonPath.replace(/^\//, '').split('.')[0].split('-').slice(0, 2).join('-');
+  const load = transcriptLoaders[`./audio-transcripts/${book}.json`];
+  if (load) await load().catch(() => {});
+}
+
 const downloadListeners = new Set<() => void>();
 
 function notifyDownloads() {
@@ -165,6 +174,7 @@ export async function saveLesson(url: string) {
   const urls = collect(frame, key);
   frame.remove();
   await send({type: 'CACHE_URLS', urls});
+  await warmTranscripts(key);
   const all = readDownloads();
   all[key] = {urls, at: Date.now()};
   writeDownloads(all);
