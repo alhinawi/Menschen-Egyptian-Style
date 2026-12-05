@@ -7,7 +7,9 @@ import previews from './cover-previews.json';
 import './premium-covers.css';
 import {openBookCover} from '../readerTransitions';
 
-/** A single cover treatment for all four books. Original publisher artwork stays intact. */
+/** One cover treatment for every book. The artwork is whatever that book's own cover image holds:
+ *  a scan of the publisher's cover for most of them, and our own typographic cover for AB B1.1,
+ *  which has no scan. */
 export function PremiumCover({src, alt, note}: {src: string; alt: string; note?: string}) {
   const {language, t} = useUiLanguage();
   const reader = useContext(ReaderContext)!;
