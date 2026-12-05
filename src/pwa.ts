@@ -48,7 +48,6 @@ export function registerPwa() {
       };
       if (registration.waiting) offer(registration.waiting);
       window.setTimeout(savePageResources, 4000);
-      window.setTimeout(startLessonDownload, 4500);
       document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') savePageResources(); });
       registration.addEventListener('updatefound', () => {
         const installing = registration.installing;
@@ -105,43 +104,77 @@ function send(message: unknown): Promise<void> {
   });
 }
 
-function mountDownloadButton() {
-  const key = location.pathname;
-  if (!document.querySelector('#viewport') || document.querySelector('.pwaDownload')) return;
-  const button = document.createElement('button');
-  button.type = 'button';
-  button.className = 'pwaDownload';
-  button.style.cssText = 'position:fixed;right:10px;top:calc(var(--reader-header-height,60px) + 6px);z-index:70;padding:8px 12px;border:1px solid #b6c8ba;border-radius:999px;background:#fffefa;color:#315a4a;font:700 13px system-ui,sans-serif;box-shadow:0 2px 8px #0002;cursor:pointer';
-  const paint = () => {
-    const record = readDownloads()[key];
-    button.textContent = record ? '✓ Offline gespeichert · freigeben' : 'Offline speichern';
-    button.title = record ? 'Gespeicherte Seiten und Audios freigeben' : 'Diese Lektion mit Seiten, Audio und Transkript offline speichern';
-  };
-  button.addEventListener('click', async () => {
-    const record = readDownloads()[key];
-    button.disabled = true;
-    if (record) {
-      await send({type: 'DELETE_URLS', urls: record.urls});
-      const all = readDownloads();
-      delete all[key];
-      writeDownloads(all);
-    } else {
-      const urls = lessonResources();
-      button.textContent = 'Speichert …';
-      await send({type: 'CACHE_URLS', urls});
-      const all = readDownloads();
-      all[key] = {urls, at: Date.now()};
-      writeDownloads(all);
-    }
-    button.disabled = false;
-    paint();
-  });
-  paint();
-  document.body.appendChild(button);
+
+
+const downloadListeners = new Set<() => void>();
+
+function notifyDownloads() {
+  for (const listener of downloadListeners) listener();
 }
 
-export function startLessonDownload() {
-  if (!('serviceWorker' in navigator) || !navigator.serviceWorker.controller) return;
-  mountDownloadButton();
-  document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') mountDownloadButton(); });
+export function onDownloadsChange(listener: () => void) {
+  downloadListeners.add(listener);
+  return () => { downloadListeners.delete(listener); };
+}
+
+function lessonKeyOf(url: string) {
+  return new URL(url, location.origin).pathname;
+}
+
+export function lessonSaved(url: string) {
+  return !!readDownloads()[lessonKeyOf(url)];
+}
+
+function collect(frame: HTMLIFrameElement, key: string) {
+  const urls = new Set<string>([location.origin + key]);
+  try {
+    const doc = frame.contentDocument;
+    if (!doc) return [...urls];
+    doc.querySelectorAll<HTMLImageElement>('img[src]').forEach(img => {
+      if (img.src.startsWith(location.origin)) urls.add(img.src);
+    });
+    doc.querySelectorAll<HTMLAudioElement>('audio').forEach(audio => {
+      const src = audio.getAttribute('src') || audio.querySelector('source')?.getAttribute('src') || '';
+      if (src) urls.add(new URL(src, location.href).href);
+    });
+    frame.contentWindow?.performance.getEntriesByType('resource').forEach(entry => {
+      if (entry.name.startsWith(location.origin) && !entry.name.includes('/api/')) urls.add(entry.name);
+    });
+  } catch {}
+  return [...urls];
+}
+
+/** Save one lesson for offline use: its page, every scan and audio file, transcripts and the assets it loads. */
+export async function saveLesson(url: string) {
+  const key = lessonKeyOf(url);
+  const frame = document.createElement('iframe');
+  frame.setAttribute('aria-hidden', 'true');
+  frame.style.cssText = 'position:fixed;left:-9999px;top:0;width:412px;height:915px;border:0;visibility:hidden';
+  frame.src = url;
+  document.body.appendChild(frame);
+  const started = Date.now();
+  while (Date.now() - started < 45000) {
+    if (frame.contentDocument?.documentElement?.dataset?.bookReady === 'true') break;
+    await new Promise(resolve => setTimeout(resolve, 300));
+  }
+  await new Promise(resolve => setTimeout(resolve, 2500));
+  const urls = collect(frame, key);
+  frame.remove();
+  await send({type: 'CACHE_URLS', urls});
+  const all = readDownloads();
+  all[key] = {urls, at: Date.now()};
+  writeDownloads(all);
+  notifyDownloads();
+}
+
+/** Free the space a saved lesson takes. */
+export async function freeLesson(url: string) {
+  const key = lessonKeyOf(url);
+  const all = readDownloads();
+  const record = all[key];
+  if (!record) return;
+  await send({type: 'DELETE_URLS', urls: record.urls});
+  delete all[key];
+  writeDownloads(all);
+  notifyDownloads();
 }
