@@ -7,7 +7,7 @@
    - the recorded tracks are not files on this host. /assets/*.mp3 here is the SPA fallback, and
      the real recording lives on the audio host under the same path, so media always resolves
      through the audio host before anything is stored. */
-const VERSION = '2026-12-05.6';
+const VERSION = '2026-12-05.7';
 const SHELL = 'menschen-shell-' + VERSION;
 const PAGES = 'menschen-pages-' + VERSION;
 const ASSETS = 'menschen-assets-' + VERSION;
@@ -35,6 +35,7 @@ self.addEventListener('activate', event => {
     for (const key of await caches.keys()) {
       if (key.startsWith('menschen-') && !keep.has(key)) await caches.delete(key);
     }
+    await offlineText();
     await self.clients.claim();
   })());
 });
@@ -98,7 +99,16 @@ async function storeOne(href) {
     if (!storeable(response, expected)) continue;
     await cache.put(target.href, response.clone()).catch(() => {});
     const stored = await cache.match(target.href, {ignoreVary: true});
-    if (stored && typeOk(stored, expected)) return true;
+    if (stored && typeOk(stored, expected)) {
+      // A page answers at /lesson and /lesson.html; keep both keys so a reload finds it either way.
+      if (expected === HTML) {
+        for (const key of pageCandidates(target.href)) {
+          if (key === target.href) continue;
+          await cache.put(key, response.clone()).catch(() => {});
+        }
+      }
+      return true;
+    }
   }
   return false;
 }
@@ -188,11 +198,11 @@ async function mediaFirst(request, url) {
    The wording comes from the page (ui-language.ts) through the LANG message, so an Arabic
    reader gets Arabic here too. */
 const FALLBACK_COPY = {
-  lang: 'de',
-  dir: 'ltr',
-  title: 'Diese Seite ist offline nicht gespeichert',
-  body: 'Für offline musst du die Lektion vorher herunterladen.',
-  link: 'Zur Bibliothek',
+  lang: 'ar-EG',
+  dir: 'rtl',
+  title: 'الصفحة دي مش محفوظة أوفلاين',
+  body: 'عشان تستخدمها أوفلاين، نزّل الدرس الأول. · Für offline musst du die Lektion vorher herunterladen.',
+  link: 'ارجع للمكتبة',
 };
 let copy = null;
 
@@ -229,7 +239,35 @@ async function offlineShell() {
       if (hit) return hit;
     }
   } catch (error) { /* fall through to the notice page */ }
-  return new Response(offlinePage(await offlineText()), {status: 200, headers: {'content-type': 'text/html; charset=utf-8'}});
+  return noticeResponse();
+}
+
+/** The notice page, built synchronously from the wording already in hand. Never fails, so an
+    offline navigation always ends on a page the reader can read. */
+function noticeResponse() {
+  return new Response(offlinePage(copy || FALLBACK_COPY), {status: 200, headers: {'content-type': 'text/html; charset=utf-8'}});
+}
+
+/* The same document answers at /l4-6 and /l4-6.html, and a stored key keeps whatever fragment the
+   page had, so every spelling of a navigation URL is tried. */
+function pageCandidates(href) {
+  let url;
+  try { url = new URL(href, self.location.href); } catch { return []; }
+  const list = [];
+  const add = pathname => list.push(url.origin + pathname + url.search);
+  add(url.pathname);
+  if (/\.html$/.test(url.pathname)) add(url.pathname.replace(/\.html$/, ''));
+  else if (/\/$/.test(url.pathname)) add(url.pathname + 'index.html');
+  else add(url.pathname + '.html');
+  return [...new Set(list)];
+}
+
+async function cachedPage(request) {
+  for (const key of pageCandidates(request.url)) {
+    const hit = await caches.match(key, {ignoreVary: true}).catch(() => null);
+    if (hit && hit.ok && typeOk(hit, HTML)) return hit;
+  }
+  return null;
 }
 
 async function navigation(request) {
@@ -240,15 +278,11 @@ async function navigation(request) {
     return response;
   } catch (error) { /* offline or unreachable: answer from the device */ }
   // The page may have been saved by the download flow rather than by a visit, so look in every cache.
-  const hit = await caches.match(request, {ignoreVary: true}).catch(() => null);
-  if (hit && hit.ok && typeOk(hit, HTML)) return hit;
-  return offlineShell();
-}
-
-function guard(job, isNavigation) {
-  return job.catch(() => isNavigation
-    ? offlineShell().catch(() => new Response('<!doctype html><meta charset="utf-8"><title>Offline</title><p>Offline</p>', {status: 200, headers: {'content-type': 'text/html; charset=utf-8'}}))
-    : Response.error());
+  const hit = await cachedPage(request);
+  if (hit) return hit;
+  const pathname = new URL(request.url).pathname;
+  // The library is the app shell; any other page is a lesson that was not saved on this device.
+  return pathname === '/' || pathname === '/index.html' ? offlineShell() : noticeResponse();
 }
 
 self.addEventListener('fetch', event => {
@@ -256,16 +290,17 @@ self.addEventListener('fetch', event => {
   if (request.method !== 'GET') return;
   const url = new URL(request.url);
   if (request.mode === 'navigate') {
-    event.respondWith(guard(navigation(request), true));
+    // Whatever happens inside, the browser gets a page: a failure here is never an error screen.
+    event.respondWith(navigation(request).catch(() => noticeResponse()));
     return;
   }
   const expected = expectedType(url.pathname);
   if (!expected) return;
   if (expected === AUDIO && (url.origin === self.location.origin || url.href.startsWith(AUDIO_ORIGIN))) {
-    event.respondWith(guard(mediaFirst(request, url), false));
+    event.respondWith(mediaFirst(request, url).catch(() => Response.error()));
     return;
   }
   if (url.origin === self.location.origin && expected !== HTML) {
-    event.respondWith(guard(cacheFirst(request, ASSETS, ASSETS_MAX, expected), false));
+    event.respondWith(cacheFirst(request, ASSETS, ASSETS_MAX, expected).catch(() => Response.error()));
   }
 });
