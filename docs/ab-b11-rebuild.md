@@ -69,3 +69,18 @@ Rebuilding B1.1 from the scans can go two ways:
     which needs the lesson page -> printed page mapping but replaces nothing.
 Recommend (a) if the goal is the real book; (b) if the interactive pages are the value and the
 scans are only the reference.
+
+## Decision (23:38, from the owner via the parent)
+Option (a): full rebuild. B1.1 gets the real printed pages, every page and every Übung in order,
+tracks mapped, in B1.2's shape. The old audio-only B1.1 (`src/adapters/ab-b11-shared.ts` and the
+placeholder `ab-b11-m1..m5` entries) is **not deleted** - it stays recoverable in git history
+(commit `b4bf4b7f` is the last state before this work) and this note records where it lived.
+Previews at 390 before anything deploys; QA review before it reaches him.
+
+## Shape to copy from B1.2
+`src/adapters/ab-b12-m1.ts`: St.PageFlip over the `.page` elements, `data-page="<printed>"`
+drives the Original link to `assets/ab-b12-p<page>.webp`; pages come from the lesson JSON as
+native page components (`src/native-ab12/*`); `.feedback` + `menschen-hybrid-check` handle the
+exercise checking; play buttons carry `data-src` for the recording.
+For B1.1 the same mount, pointing at `assets/ab-b11-p<printed>.webp` (built), with the page
+components carrying the Übungen in printed order and the track mapping per Übung.
