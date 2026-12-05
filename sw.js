@@ -1,6 +1,6 @@
 /* Menschen service worker: app shell plus on-demand caching of reader pages, transcripts and audio,
    so the books he teaches from open without internet. Audio is capped so the cache stays sensible. */
-const VERSION = '2026-12-05.3';
+const VERSION = '2026-12-05.2';
 const SHELL = 'menschen-shell-' + VERSION;
 const PAGES = 'menschen-pages-' + VERSION;
 const ASSETS = 'menschen-assets-' + VERSION;
@@ -96,22 +96,15 @@ async function offlineShell() {
   return new Response(OFFLINE_HTML, {status: 200, headers: {'content-type': 'text/html; charset=utf-8'}});
 }
 
-/* Navigations: a cached page answers at once and is refreshed in the background. When nothing is
-   cached we only go to the network if the device says it is online, because a navigation whose
-   fetch() fails while offline is failed by the browser before a cached fallback can answer. */
-async function navigation(request) {
-  const cache = await caches.open(PAGES);
-  const hit = await cache.match(request, {ignoreVary: true});
-  if (hit) {
-    fetch(request).then(response => { if (response && response.ok) cache.put(request, response.clone()).catch(() => {}); }).catch(() => {});
-    return hit;
-  }
-  if (self.navigator && self.navigator.onLine === false) return offlineShell();
+async function networkFirst(request, name) {
+  const cache = await caches.open(name);
   try {
     const response = await fetch(request);
     if (response && response.ok) cache.put(request, response.clone()).catch(() => {});
     return response;
   } catch (error) {
+    const hit = await cache.match(request, {ignoreVary: true});
+    if (hit) return hit;
     return offlineShell();
   }
 }
@@ -121,7 +114,7 @@ self.addEventListener('fetch', event => {
   if (request.method !== 'GET') return;
   const url = new URL(request.url);
   if (request.mode === 'navigate') {
-    event.respondWith(navigation(request));
+    event.respondWith(networkFirst(request, PAGES));
     return;
   }
   if (url.origin === self.location.origin && /\.(?:js|css|woff2?|svg|png|jpe?g|webp|json|webmanifest)$/.test(url.pathname)) {
