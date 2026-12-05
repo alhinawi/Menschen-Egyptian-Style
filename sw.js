@@ -18,7 +18,7 @@ const PAGES = 'menschen-pages-' + CACHE_TAG;
 const ASSETS = 'menschen-assets-' + CACHE_TAG;
 const MEDIA = 'menschen-media-' + CACHE_TAG;
 const MEDIA_MAX = 400;
-const ASSETS_MAX = 400;
+const ASSETS_MAX = 3000;
 const AUDIO_ORIGIN = 'https://menscheny-audio.pages.dev';
 const OFFLINE_COPY = '/__menschen-offline-copy';
 
