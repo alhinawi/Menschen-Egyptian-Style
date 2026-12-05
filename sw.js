@@ -324,7 +324,10 @@ async function cachedShell() {
 
 /** The notice page, built synchronously from the wording already in hand. Never fails, so an
     offline navigation always ends on a page the reader can read. */
-function noticeResponse() {
+async function noticeResponse() {
+  // A worker that has just started has no copy in memory yet: read the one the page stored, so the
+  // notice is in the reader's own language even before any page has loaded in this session.
+  if (!lastCopyLang) await offlineText();
   return new Response(offlinePage(noticeCopy()), {status: 200, headers: {'content-type': 'text/html; charset=utf-8'}});
 }
 
