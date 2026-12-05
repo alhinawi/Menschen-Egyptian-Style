@@ -84,3 +84,35 @@ native page components (`src/native-ab12/*`); `.feedback` + `menschen-hybrid-che
 exercise checking; play buttons carry `data-src` for the recording.
 For B1.1 the same mount, pointing at `assets/ab-b11-p<printed>.webp` (built), with the page
 components carrying the Übungen in printed order and the track mapping per Übung.
+
+## Exact B1.2 shape, measured (00:05)
+A B1.2 scan page is one node, nothing else:
+
+    ["section", {"class":"page batch p3 fidelityScan","data-page":"3","id":"p3","data-native-book":"ab-b12"},
+      [["HybridScan", {"book":"ab-b12","page":"3"}, []]]]
+
+The front matter is two hand-written nodes: `section.page.bookCover[data-page=abcover]` (coverFrame with
+`assets/ab-b12-cover.webp`) and `section.page.howtoPage[data-page=howto]` (the Arabic how-to page).
+`library-data.ts` prepends `abcover, howto` for every `ab-*` module (`pagesFor`, line ~144), so the lesson
+JSONs only carry the printed pages.
+
+`HybridScan` does not read images itself: it takes `data: ScanData` from `src/scan-data/registry.ts`
+(`scanData`), which is keyed by book and page and has folders `src/scan-data/ab-b12`, `kb-b11`, ... and
+no `ab-b11` folder yet. So the rebuild needs, per printed page, a scan-data entry for `ab-b11` that points
+at `assets/ab-b11-p<printed>.webp`, before the generated page nodes render anything.
+
+## Plan for the rebuild (agreed order, not started)
+1. `src/scan-data/ab-b11/`: one entry per printed page 1-111, page image + no boxes at first (an empty box
+   set is what a plain scan page needs), and the `ab-b11` row in `registry.ts`.
+2. Generate `src/lessons/ab-b11-m1..m5.json`: `header` as today, `abcover` pointing at
+   `assets/ab-b11-cover.webp`, the same `howtoPage`, then one node per printed page in range.
+3. `src/library-data.ts` ranges, to land in the same commit as (2) so the drawer and the pages agree:
+   m1 Inhalt 3-7 + L1 8-13 + L2 14-19 + L3 20-27 + Modul-Plus 28-33
+   m2 L4 34-41 + L5 42-47 + L6 48-53 + Modul-Plus 54-59
+   m3 L7 60-65 + L8 66-71 + L9 72-79 + Modul-Plus 80-85
+   m4 L10 86-93 + L11 94-99 + L12 100-105 + Modul-Plus 106-111
+   m5 keeps the all-tracks page (audio only, no printed page range).
+4. Adapter: replace the audio-only `makeMount` with the `ab-b12-m*` mount shape, Original link to
+   `assets/ab-b11-p<page>.webp` and `assets/ab-b11-cover.webp` for `abcover`; keep the transcript-keyed
+   `pistaNN.mp3` buttons as the per-Übung audio on top of the pages.
+5. Übung and track mapping per printed page, then 390 AR/DE previews and QA. No deploy.
