@@ -153,15 +153,19 @@ self.addEventListener('message', event => {
    to either address finds the page. */
 async function withoutRedirect(response) {
   if (!response || !response.redirected) return response;
+  // The status is carried over unchanged: the gates run before this, and a redirected failure must
+  // never come back as a fresh 200 that could be stored or served.
+  if (!response.ok) return response;
   try {
     const body = await response.clone().blob();
-    return new Response(body, {status: 200, statusText: response.statusText, headers: response.headers});
+    return new Response(body, {status: response.status, statusText: response.statusText, headers: response.headers});
   } catch (error) {
     return response;
   }
 }
 
 async function storePage(cache, key, response) {
+  if (!storeable(response, HTML)) return response;
   const final = response.url || key;
   const clean = await withoutRedirect(response);
   await cache.put(key, clean.clone()).catch(() => {});
@@ -253,7 +257,7 @@ async function offlineShell() {
     const shell = await caches.open(SHELL);
     for (const key of ['/index.html', '/']) {
       const hit = await shell.match(key, {ignoreVary: true});
-      if (hit) return withoutRedirect(hit);
+      if (hit && hit.ok && typeOk(hit, HTML)) return withoutRedirect(hit);
     }
   } catch (error) { /* fall through to the notice page */ }
   return new Response(offlinePage(await offlineText()), {status: 200, headers: {'content-type': 'text/html; charset=utf-8'}});
