@@ -1,6 +1,6 @@
 /* Menschen service worker: app shell plus on-demand caching of reader pages, transcripts and audio,
    so the books he teaches from open without internet. Audio is capped so the cache stays sensible. */
-const VERSION = '2026-12-05.1';
+const VERSION = '2026-12-05.2';
 const SHELL = 'menschen-shell-' + VERSION;
 const PAGES = 'menschen-pages-' + VERSION;
 const ASSETS = 'menschen-assets-' + VERSION;
@@ -72,6 +72,30 @@ async function cacheFirst(request, name, max) {
   return response;
 }
 
+/* Last-resort page so a lesson that was never saved offline never lands on the browser's
+   own error screen: it says the page is not saved yet and links back to the library. */
+const OFFLINE_HTML = '<!doctype html><html lang="de"><head><meta charset="utf-8">'
+  + '<meta name="viewport" content="width=device-width,initial-scale=1"><title>Offline</title>'
+  + '<style>body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;'
+  + 'background:#fdfaf2;color:#2b2620;font-family:Georgia,serif;padding:28px;text-align:center}'
+  + 'h1{font-size:19px;margin:0 0 10px}p{font-size:14px;line-height:1.5;margin:0 0 6px}'
+  + 'p.ar{direction:rtl;font-size:14px;margin-top:10px}'
+  + 'a{display:inline-block;margin-top:20px;padding:11px 20px;border-radius:999px;background:#713c46;'
+  + 'color:#fff;text-decoration:none;font-size:14px}</style></head><body><div>'
+  + '<h1>Diese Seite ist offline nicht gespeichert</h1>'
+  + '<p>Für offline musst du die Lektion vorher herunterladen.</p>'
+  + '<p class="ar">الصفحة دي مش محفوظة أوفلاين. نزّل الدرس الأول عشان تفتحه من غير نت.</p>'
+  + '<a href="/">Zur Bibliothek</a></div></body></html>';
+
+async function offlineShell() {
+  const shell = await caches.open(SHELL);
+  for (const key of ['/index.html', '/']) {
+    const hit = await shell.match(key, {ignoreVary: true});
+    if (hit) return hit;
+  }
+  return new Response(OFFLINE_HTML, {status: 200, headers: {'content-type': 'text/html; charset=utf-8'}});
+}
+
 async function networkFirst(request, name) {
   const cache = await caches.open(name);
   try {
@@ -81,10 +105,7 @@ async function networkFirst(request, name) {
   } catch (error) {
     const hit = await cache.match(request, {ignoreVary: true});
     if (hit) return hit;
-    const shell = await caches.open(SHELL);
-    const index = await shell.match('/index.html');
-    if (index) return index;
-    throw error;
+    return offlineShell();
   }
 }
 
