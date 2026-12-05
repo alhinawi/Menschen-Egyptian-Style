@@ -6,11 +6,13 @@ import App from './App';
 import './adapters/page-flip';
 import {installSeekableAudio} from './audio-bootstrap';
 import {installTtsMode} from './tts-audio';
+import {installInstallPrompt} from './install-prompt';
 import {applyGeoDefaults} from './geo-language';
 
 installUiLanguage();
 installSeekableAudio();
 installTtsMode();
+installInstallPrompt();
 void applyGeoDefaults();
 import {configs, loadLesson, applyRouteMeta} from './navigate';
 import {offlineNow, showOfflineNotice} from './pwa';
