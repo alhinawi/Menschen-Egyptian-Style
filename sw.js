@@ -96,7 +96,8 @@ async function storeOne(href) {
       response = await fetch(candidate, {cache: 'reload', credentials: 'omit', mode: 'cors'});
     } catch (error) { continue; }
     if (!storeable(response, expected)) continue;
-    await cache.put(target.href, response.clone()).catch(() => {});
+    if (expected === HTML) await storePage(cache, target.href, response);
+    else await cache.put(target.href, response.clone()).catch(() => {});
     const stored = await cache.match(target.href, {ignoreVary: true});
     if (stored && typeOk(stored, expected)) return true;
   }
@@ -140,9 +141,35 @@ self.addEventListener('message', event => {
   if (data.type === 'CACHE_URL' && data.url) event.waitUntil((async () => {
     const cache = await caches.open(PAGES);
     const response = await fetch(new Request(data.url, {cache: 'reload'})).catch(() => null);
-    if (storeable(response, HTML)) await cache.put(new Request(data.url), response.clone()).catch(() => {});
+    if (storeable(response, HTML)) await storePage(cache, new Request(data.url).url, response);
   })());
 });
+
+
+/* A page on this host answers /x.html with a 308 to /x, so the response that comes back from the
+   network carries a redirect history. The browser refuses such a response for a navigation and
+   fails the request instead, which is what put a saved lesson on the error page offline. Rewrap it
+   into a response with no redirect history, and keep the final URL as a second key so a navigation
+   to either address finds the page. */
+async function withoutRedirect(response) {
+  if (!response || !response.redirected) return response;
+  try {
+    const body = await response.clone().blob();
+    return new Response(body, {status: 200, statusText: response.statusText, headers: response.headers});
+  } catch (error) {
+    return response;
+  }
+}
+
+async function storePage(cache, key, response) {
+  const final = response.url || key;
+  const clean = await withoutRedirect(response);
+  await cache.put(key, clean.clone()).catch(() => {});
+  if (final && final !== key) {
+    await cache.put(final, clean.clone()).catch(() => {});
+  }
+  return clean;
+}
 
 async function cacheFirst(request, name, max, expected) {
   const cache = await caches.open(name);
@@ -226,7 +253,7 @@ async function offlineShell() {
     const shell = await caches.open(SHELL);
     for (const key of ['/index.html', '/']) {
       const hit = await shell.match(key, {ignoreVary: true});
-      if (hit) return hit;
+      if (hit) return withoutRedirect(hit);
     }
   } catch (error) { /* fall through to the notice page */ }
   return new Response(offlinePage(await offlineText()), {status: 200, headers: {'content-type': 'text/html; charset=utf-8'}});
@@ -236,12 +263,12 @@ async function navigation(request) {
   const cache = await caches.open(PAGES);
   try {
     const response = await fetch(request);
-    if (storeable(response, HTML)) cache.put(request, response.clone()).catch(() => {});
+    if (storeable(response, HTML)) storePage(cache, request.url, response).catch(() => {});
     return response;
   } catch (error) { /* offline or unreachable: answer from the device */ }
   // The page may have been saved by the download flow rather than by a visit, so look in every cache.
   const hit = await caches.match(request, {ignoreVary: true}).catch(() => null);
-  if (hit && hit.ok && typeOk(hit, HTML)) return hit;
+  if (hit && hit.ok && typeOk(hit, HTML)) return withoutRedirect(hit);
   return offlineShell();
 }
 
