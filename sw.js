@@ -7,7 +7,7 @@
    - the recorded tracks are not files on this host. /assets/*.mp3 here is the SPA fallback, and
      the real recording lives on the audio host under the same path, so media always resolves
      through the audio host before anything is stored. */
-const VERSION = '2026-12-05.14';
+const VERSION = '2026-12-05.15';
 // Cache names carry no build id. A build id in the name meant every upgrade deleted the caches,
 // and a reader's saved lessons live in them, so each release silently threw them away. Names are
 // now stable and activate() carries an older build's entries across instead of deleting them.
@@ -230,6 +230,11 @@ async function mediaFirst(request, url) {
     }
     if (hit) await cache.delete(key, {ignoreVary: true}).catch(() => {});
   }
+  // A recording saved under another build's cache name is still a recording this device holds.
+  for (const key of keys) {
+    const kept = await caches.match(key, {ignoreVary: true}).catch(() => null);
+    if (kept && typeOk(kept, AUDIO)) return kept;
+  }
   for (const key of keys) {
     let response;
     try { response = await fetch(key); } catch (error) { continue; }
@@ -334,7 +339,12 @@ async function cachedShell() {
       const hit = await shell.match(key, {ignoreVary: true});
       if (hit) return withoutRedirect(hit);
     }
-  } catch (error) { /* no shell on the device */ }
+  } catch (error) { /* fall through to any other cache we own */ }
+  // A device can carry a shell stored under another build's cache name; the app must still boot.
+  for (const key of ['/index.html', '/']) {
+    const hit = await caches.match(key, {ignoreVary: true}).catch(() => null);
+    if (hit) return withoutRedirect(hit);
+  }
   return null;
 }
 

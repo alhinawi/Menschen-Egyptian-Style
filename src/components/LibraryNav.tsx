@@ -9,7 +9,7 @@ import {
   levelExtras, levelLessons, modulePages, levelCover,
 } from '../library-data';
 import {navigateLesson, prefetchLesson, resolveHref, lessonUrl as spaLessonUrl} from '../navigate';
-import {freeLesson, lessonSaved, onDownloadsChange, saveLesson} from '../pwa';
+import {freeLesson, lessonSaved, onDownloadsChange, reconcileDownloads, saveLesson} from '../pwa';
 // Styles: Tailwind utilities (see classNames) + authored shell rules in ../tailwind.css
 
 type Panel = 'nav' | 'pages' | null;
@@ -172,7 +172,7 @@ export function LibraryNav({slug}: {slug: string}) {
 
   return <>
     {headerSlot && createPortal(
-      <button type="button" className="lnv-pill flex-auto min-w-0 flex items-center gap-[7px] h-[38px] px-3 py-0 leading-[normal] border border-[#ddd6c8] rounded-[10px] bg-[#f6efdd] text-[#344137] font-semibold text-[12.5px] font-[Arial,sans-serif] cursor-pointer whitespace-nowrap max-[480px]:px-2 max-[480px]:gap-[5px] max-[480px]:text-[11px]" aria-haspopup="dialog" onClick={() => setPanel('nav')}>
+      <button type="button" className="lnv-pill flex-auto min-w-0 flex items-center gap-[7px] h-[38px] px-3 py-0 leading-[normal] border border-[#ddd6c8] rounded-[10px] bg-[#f6efdd] text-[#344137] font-semibold text-[12.5px] font-[Arial,sans-serif] cursor-pointer whitespace-nowrap max-[480px]:px-2 max-[480px]:gap-[5px] max-[480px]:text-[11px]" aria-haspopup="dialog" onClick={() => { setPanel('nav'); void reconcileDownloads(); }}>
         <span className="lnv-dot size-[7px] rounded-full bg-[var(--accent,#713c46)] flex-none max-[480px]:hidden"/><span className="lnv-pillText overflow-hidden text-ellipsis">{pillText}</span><span className="lnv-chev ml-auto text-[#75623a] dark:text-[#c9b489] text-[10px]">▾</span>
       </button>, headerSlot)}
     {pageSlot && createPortal(
