@@ -133,6 +133,10 @@ function collect(frame: HTMLIFrameElement, key: string) {
     doc.querySelectorAll<HTMLImageElement>('img[src]').forEach(img => {
       if (img.src.startsWith(location.origin)) urls.add(img.src);
     });
+    doc.querySelectorAll('[data-audio-src]').forEach(marker => {
+      const src = marker.getAttribute('data-audio-src');
+      if (src) urls.add(new URL(src, location.href).href);
+    });
     doc.querySelectorAll<HTMLAudioElement>('audio').forEach(audio => {
       const src = audio.getAttribute('src') || audio.querySelector('source')?.getAttribute('src') || '';
       if (src) urls.add(new URL(src, location.href).href);
