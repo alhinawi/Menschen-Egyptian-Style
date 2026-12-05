@@ -5,6 +5,8 @@ export interface MeaningSnapshot {
   wordDisabled: boolean;
   sentenceDisabled: boolean;
   audioDisabled: boolean;
+  /** Which voice the Listen button will use: a stored recording, the device's own voice, or nothing. */
+  voice: 'recording' | 'device' | 'none';
   pendingHidden: boolean;
   pending: string;
   machine: boolean;
@@ -13,7 +15,7 @@ export interface MeaningSnapshot {
 
 type ActionMap = Record<string, (() => void) | undefined>;
 
-const initial: MeaningSnapshot = {german: '', arabic: '', mode: 'word', wordDisabled: true, sentenceDisabled: true, audioDisabled: true, pendingHidden: true, pending: '', machine:false, machineState:'idle'};
+const initial: MeaningSnapshot = {german: '', arabic: '', mode: 'word', wordDisabled: true, sentenceDisabled: true, audioDisabled: true, voice: 'none', pendingHidden: true, pending: '', machine:false, machineState:'idle'};
 let snapshot = initial, actions: ActionMap = {}, listeners = new Set<() => void>();
 
 export const meaningStore = {
