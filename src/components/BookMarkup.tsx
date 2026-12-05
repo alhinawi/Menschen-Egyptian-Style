@@ -48,7 +48,13 @@ function render(node: MarkupNode, key: string | number, formKey: string | null =
   if(tag==='p' && children.length===1 && children[0]==='بعد ما تحل، دوس على ✓ والتمرين هيصححلك على طول') return <GuideCheckInstruction key={key}/>;
   if (attrs.class?.split(' ').includes('coverFrame')) {
     const artwork = children.find((n): n is [string, MarkupAttrs, MarkupNode[]] => Array.isArray(n) && n[0] === 'img' && n[1].class === 'coverArtwork');
-    if (artwork) return <PremiumCover key={key} src={artwork[1].src} alt={artwork[1].alt}/>;
+    if (artwork) {
+      // A book whose cover carries one plain line about its contents (the AB B1.1
+      // audio edition) hands it over as text so the cover renders it, not the page.
+      const noteNode = children.find((n): n is [string, MarkupAttrs, MarkupNode[]] => Array.isArray(n) && n[0] === 'p' && String(n[1].class ?? '').split(' ').includes('abAudioCoverAr'));
+      const note = noteNode ? noteNode[2].filter((part): part is string => typeof part === 'string').join(' ').trim() : undefined;
+      return <PremiumCover key={key} src={artwork[1].src} alt={artwork[1].alt} note={note || undefined}/>;
+    }
   }
   if(attrs.class?.split(' ').includes('helpBanner'))return <div key={key} className="helpBanner" dir="rtl" lang="ar-EG">{READER_HELP}</div>;
   if(attrs.class?.split(' ').includes('howtoEyebrow')) return <div key={key} className="howtoEyebrow" dir="ltr">MENSCHEN</div>;
