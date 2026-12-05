@@ -7,7 +7,7 @@
    - the recorded tracks are not files on this host. /assets/*.mp3 here is the SPA fallback, and
      the real recording lives on the audio host under the same path, so media always resolves
      through the audio host before anything is stored. */
-const VERSION = '2026-12-05.10';
+const VERSION = '2026-12-05.11';
 const SHELL = 'menschen-shell-' + VERSION;
 const PAGES = 'menschen-pages-' + VERSION;
 const ASSETS = 'menschen-assets-' + VERSION;
@@ -130,8 +130,13 @@ async function storeOne(href) {
 
 async function saveOfflineCopy(copy) {
   try {
+    const key = langKey(copy && copy.lang);
+    if (!key) return;
+    const settled = {lang: key, dir: copy.dir || (key === 'ar' ? 'rtl' : 'ltr'), title: copy.title, body: copy.body, link: copy.link};
+    copies[key] = settled;
+    lastCopyLang = key;
     const cache = await caches.open(SHELL);
-    await cache.put(OFFLINE_COPY, new Response(JSON.stringify(copy), {headers: {'content-type': 'application/json'}}));
+    await cache.put(OFFLINE_COPY, new Response(JSON.stringify(settled), {headers: {'content-type': 'application/json'}}));
   } catch (error) { /* the page will send it again */ }
 }
 
@@ -212,14 +217,33 @@ async function mediaFirst(request, url) {
    own error screen: it says the page is not saved yet and links back to the library.
    The wording comes from the page (ui-language.ts) through the LANG message, so an Arabic
    reader gets Arabic here too. */
+/* One language per notice. Mixing Arabic and German on one line breaks the sentence in
+   both directions, so the copy is kept per language and only one is ever rendered. The
+   German string is the fallback, since this is a German-learning site. */
 const FALLBACK_COPY = {
-  lang: 'ar-EG',
-  dir: 'rtl',
-  title: 'الصفحة دي مش محفوظة أوفلاين',
-  body: 'عشان تستخدمها أوفلاين، نزّل الدرس الأول. · Für offline musst du die Lektion vorher herunterladen.',
-  link: 'ارجع للمكتبة',
+  de: {
+    lang: 'de',
+    dir: 'ltr',
+    title: 'Diese Seite ist offline nicht gespeichert',
+    body: 'Für offline musst du die Lektion vorher herunterladen.',
+    link: 'Zur Bibliothek',
+  },
 };
-let copy = null;
+const copies = Object.create(null);
+let copyLang = 'de';        // the reader's app language, read from the cached shell
+let lastCopyLang = '';      // the language of the last copy the page sent
+
+function langKey(lang) {
+  const value = String(lang || '').toLowerCase();
+  if (value.startsWith('ar')) return 'ar';
+  if (value.startsWith('en')) return 'en';
+  if (value.startsWith('de')) return 'de';
+  return '';
+}
+
+function noticeCopy() {
+  return copies[copyLang] || copies[lastCopyLang] || copies.de || copies.en || copies.ar || FALLBACK_COPY.de;
+}
 
 function offlinePage(text) {
   const lang = text.lang || 'de';
@@ -236,14 +260,28 @@ function offlinePage(text) {
     + '<a href="/">' + text.link + '</a></div></body></html>';
 }
 
+/* Pick up the stored wording, and read the reader's language off the cached shell so the
+   notice is written in the language the app itself is in. */
 async function offlineText() {
-  if (copy) return copy;
   try {
     const cache = await caches.open(SHELL);
     const hit = await cache.match(OFFLINE_COPY);
-    if (hit) { copy = await hit.json(); return copy; }
+    if (hit) {
+      const stored = await hit.json();
+      const key = langKey(stored && stored.lang);
+      if (key) { copies[key] = stored; lastCopyLang = key; }
+    }
+    for (const key of ['/index.html', '/']) {
+      const page = await cache.match(key, {ignoreVary: true});
+      if (!page) continue;
+      const text = await page.clone().text();
+      const found = text.match(/<html[^>]*\slang=["']([^"']+)/i);
+      const lang = found && langKey(found[1]);
+      if (lang) copyLang = lang;
+      break;
+    }
   } catch (error) { /* fall back to German */ }
-  return FALLBACK_COPY;
+  return noticeCopy();
 }
 
 async function offlineShell() {
@@ -260,7 +298,7 @@ async function offlineShell() {
 /** The notice page, built synchronously from the wording already in hand. Never fails, so an
     offline navigation always ends on a page the reader can read. */
 function noticeResponse() {
-  return new Response(offlinePage(copy || FALLBACK_COPY), {status: 200, headers: {'content-type': 'text/html; charset=utf-8'}});
+  return new Response(offlinePage(noticeCopy()), {status: 200, headers: {'content-type': 'text/html; charset=utf-8'}});
 }
 
 /* The same document answers at /l4-6 and /l4-6.html, and a stored key keeps whatever fragment the
@@ -285,6 +323,18 @@ async function cachedPage(request) {
   return null;
 }
 
+async function reachable() {
+  try {
+    await Promise.race([
+      fetch('/__sw-probe__?t=' + Date.now(), {method: 'HEAD', cache: 'no-store'}),
+      new Promise((resolve, reject) => setTimeout(() => reject(new Error('probe timeout')), 3000)),
+    ]);
+    return true;
+  } catch (error) {
+    return false;
+  }
+}
+
 async function navigation(request) {
   const cache = await caches.open(PAGES);
   const pathname = new URL(request.url).pathname;
@@ -292,7 +342,8 @@ async function navigation(request) {
   const isShell = pathname === '/' || pathname === '/index.html';
   // Offline, never ask the network: Chrome's own HTTP cache can answer a navigation with a stale
   // copy of the shell, which would hide the saved page and keep the notice from ever appearing.
-  if (self.navigator.onLine === false) {
+  // The probe URL is unique per navigation, so a cache hit cannot fake reachability.
+  if (!(await reachable())) {
     const saved = await cachedPage(request);
     if (saved) return withoutRedirect(saved);
     return isShell ? offlineShell() : noticeResponse();
