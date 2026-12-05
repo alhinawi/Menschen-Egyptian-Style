@@ -7,8 +7,10 @@ import previews from './cover-previews.json';
 import './premium-covers.css';
 import {openBookCover} from '../readerTransitions';
 
-/** A single cover treatment for all four books. Original publisher artwork stays intact. */
-export function PremiumCover({src, alt}: {src: string; alt: string}) {
+/** One cover treatment for every book. The artwork is whatever that book's own cover image holds:
+ *  a scan of the publisher's cover for most of them, and our own typographic cover for AB B1.1,
+ *  which has no scan. */
+export function PremiumCover({src, alt, note}: {src: string; alt: string; note?: string}) {
   const {language, t} = useUiLanguage();
   const reader = useContext(ReaderContext)!;
   const snapshot = useSyncExternalStore(reader.subscribe, reader.getSnapshot, reader.getSnapshot);
@@ -32,6 +34,7 @@ export function PremiumCover({src, alt}: {src: string; alt: string}) {
       <div className="coverSocials" aria-label={t('Contact and social links')}><CoverSocials/></div>
     </div>
     <button type="button" className="coverOpen" onClick={e => openBookCover(e.currentTarget.closest('.fullscreenCover') as HTMLElement, () => {document.dispatchEvent(new Event('menschen:paper')); window.menschenBook?.turnToPage?.(1);})}>{t('Open book ←')}</button>
+    {note && <p className="premiumCoverAudio" dir="rtl" lang="ar">{note}</p>}
     <div className="coverCopy" lang={language} dir={language === 'ar' ? 'rtl' : 'ltr'}>{t('Interactive edition of the original book © Hueber Verlag')}<br/>{t('All rights belong to the original owners.')}</div>
   </div></section>;
   return <><div className="coverFrame coverPlaceholder" aria-hidden="true"><button className="coverOpen" hidden/></div>{active && createPortal(cover, document.body)}</>;

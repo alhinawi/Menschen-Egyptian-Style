@@ -184,7 +184,7 @@ export function LibraryNav({slug}: {slug: string}) {
         <div className={`lnv-scrim absolute inset-0 bg-[rgba(24,16,10,.55)] touch-none${noAnim ? '' : ' animate-lnv-fade'}`} onClick={close}/>
         <aside className={`lnv-panelBox absolute top-0 bottom-0 left-0 h-auto w-[min(322px,86vw)] bg-[#fdfaf2] text-[#2b2620] shadow-[8px_0_32px_rgba(20,12,6,.35)] flex flex-col dark:bg-[#232a26] dark:text-[#e8e2d4]${noAnim ? '' : ' animate-lnv-slide'}`}>
           <div className="lnv-head flex items-center gap-2.5 px-4 pt-4 pb-3">
-            <span className="lnv-brand font-bold text-[22px] font-[Georgia,serif]">Menschen<b className="text-[var(--accent,#713c46)]">.</b></span>
+            <span className="lnv-brand font-bold text-[22px] font-[Georgia,serif]" dir="ltr" lang="de">Menschen<b className="text-[var(--accent,#713c46)]">.</b></span>
             <button type="button" className="lnv-close ml-auto size-8 min-h-8 rounded-full border border-[#ddd2b8] bg-white text-[#6b6152] text-[15px] p-0" aria-label="Close menu" onClick={close}>×</button>
           </div>
           <div className="lnv-label font-bold text-[10.5px] font-[Arial,sans-serif] tracking-[.16em] text-[#a08c5f] px-4 pt-0.5 pb-2.5">CHOOSE YOUR BOOK</div>
@@ -214,7 +214,7 @@ export function LibraryNav({slug}: {slug: string}) {
                       onClick={e => { e.preventDefault(); close(); void navigateLesson(entry.slug, String(entry.pages[0])); }}>
                       <span className={'lnv-no size-[26px] rounded-full border flex items-center justify-center font-bold text-[12px] font-[Georgia,serif] flex-none' + (isCurrent ? ' bg-[var(--accent,#713c46)] border-[var(--accent,#713c46)] text-white' : ' border-[#d8cba4] text-[#6b6152]')}>{entry.short === 'MP' ? '✦' : entry.short.replace('L', '')}</span>
                       <span className={'lnv-nm' + (isCurrent ? ' font-bold' : '') + (entry.short === 'MP' ? ' text-[#8a7d63] italic' : (isCurrent ? ' text-[var(--accent,#713c46)]' : ''))}>{entry.label}</span>
-                      <span className="lnv-pp ml-auto text-[10.5px] text-[#a2946f] dark:text-[#9aa396]">pp. {entry.pages[0]}–{entry.pages[entry.pages.length - 1]}</span>
+                      <span className="lnv-pp ml-auto text-[10.5px] text-[#a2946f] dark:text-[#9aa396]">{t('pp.')} <span className="lnv-ppRange" dir="ltr">{entry.pages[0] === entry.pages[entry.pages.length - 1] ? entry.pages[0] : entry.pages[0] + '–' + entry.pages[entry.pages.length - 1]}</span></span>
                     </a>
                     <LessonDownload target={lessonUrl(entry)}/>
                     </div>
@@ -280,10 +280,20 @@ function LessonDownload({target}: {target: string}) {
   useEffect(() => onDownloadsChange(() => setTick(tick => tick + 1)), []);
   const saved = lessonSaved(target);
   const label = saving ? t('Saving…') : saved ? t('Saved offline - free up space') : failed ? t('Could not save the lesson. Please try again.') : t('Save for offline');
-  const glyph = saving ? '…' : saved ? '✓' : failed ? '!' : '⤓';
-  const tone = saved ? 'border-[#2f7d4f] bg-[#e1f2e4] text-[#1f5a38]' : failed ? 'border-[#a8422f] bg-[#fbe6e1] text-[#8a2f20]' : 'border-[#d8cba4] bg-white text-[#6b6152]';
+  const tone = saved ? 'border-[var(--accent,#713c46)] bg-[var(--accent,#713c46)] text-white' : failed ? 'border-[#a8422f] bg-[#fbe6e1] text-[#8a2f20]' : 'border-[#d8cba4] bg-white text-[#6b6152]';
+  /* The mark is drawn, not typed: a text arrow (⤓) leans with the font and never sits straight in the
+     circle. Same shape as the one the other book uses - arrow into a tray, a check when the lesson is
+     really in the cache, a spinning ring while it saves (the save reports no percentage, so the ring
+     stays honest instead of inventing a number). */
+  const glyph = saving
+    ? <span className="lnv-dlSpin block size-4 animate-spin rounded-full border-2 border-[#e6dcc0] border-t-[var(--accent,#713c46)]"/>
+    : saved
+      ? <svg viewBox="0 0 24 24" className="size-4" fill="none" stroke="currentColor" strokeWidth="2.4" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7" strokeLinecap="round" strokeLinejoin="round"/></svg>
+      : failed
+        ? <svg viewBox="0 0 24 24" className="size-4" fill="none" stroke="currentColor" strokeWidth="2.2" aria-hidden="true"><path d="M12 7v6M12 16.5v.5" strokeLinecap="round"/></svg>
+        : <svg viewBox="0 0 24 24" className="size-4" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true"><path d="M12 4v10m0 0l-3.5-3.5M12 14l3.5-3.5" strokeLinecap="round" strokeLinejoin="round"/><path d="M5 17.5v1A1.5 1.5 0 006.5 20h11a1.5 1.5 0 001.5-1.5v-1" strokeLinecap="round"/></svg>;
   return <button type="button" disabled={saving} aria-busy={saving || undefined} aria-label={label} title={saved ? label : t('Save this lesson for offline use')}
-    className={'lnv-dl mr-3 size-8 min-h-8 flex-none rounded-full border text-[13px] p-0 ' + tone + (saving ? ' animate-pulse' : '')}
+    className={'lnv-dl mr-3 size-7 min-h-7 flex-none grid place-items-center rounded-full border p-0 ' + tone}
     onClick={async e => {
       e.preventDefault();
       e.stopPropagation();
