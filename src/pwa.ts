@@ -12,7 +12,7 @@ const DOWNLOADS = 'menschen-offline-lessons';
 const HTML = /^text\/html/i;
 const AUDIO = /^audio\//i;
 
-type DownloadRecord = {urls: string[]; at: number};
+type DownloadRecord = {urls: string[]; at: number; incomplete?: boolean};
 
 function readDownloads(): Record<string, DownloadRecord> {
   try { return JSON.parse(localStorage.getItem(DOWNLOADS) || '{}'); } catch { return {}; }
@@ -161,18 +161,34 @@ export async function reconcileDownloads(): Promise<string[]> {
     } catch { return false; }
   };
   const dropped: string[] = [];
+  let changed = false;
   for (const key of keys) {
     const record = all[key];
     const urls = Array.isArray(record?.urls) ? record.urls : [];
     const pageUrl = urls.find(url => { try { return new URL(url).pathname === key; } catch { return false; } }) || location.origin + key;
     const bare = key.replace(/\.html$/, '');
-    let intact = has(pageUrl) || has(location.origin + bare) || has(location.origin + bare + '.html');
-    if (intact) {
-      for (const url of urls) { if (!has(url)) { intact = false; break; } }
+    const pagePresent = has(pageUrl) || has(location.origin + bare) || has(location.origin + bare + '.html');
+    // Only a lesson whose page is gone is really gone. Missing files inside it mark it for a
+    // repair; they never erase what the reader saved.
+    if (!pagePresent) { delete all[key]; dropped.push(key); changed = true; continue; }
+    const complete = urls.every(url => has(url));
+    if (!complete && !record.incomplete) {
+      all[key] = {...record, incomplete: true};
+      changed = true;
+      // A lesson that cannot run must not be served as if it could: with its page out of the
+      // cache an offline open falls to the shell and the notice instead of hanging on a chunk
+      // that is gone. Re-saving puts the page back.
+      for (const name of await caches.keys()) {
+        const cache = await caches.open(name);
+        for (const candidate of new Set([key, bare, bare + '.html'])) {
+          await cache.delete(candidate).catch(() => {});
+          await cache.delete(location.origin + candidate).catch(() => {});
+        }
+      }
     }
-    if (!intact) { delete all[key]; dropped.push(key); }
+    else if (complete && record.incomplete) { const {incomplete, ...rest} = record; all[key] = rest; changed = true; }
   }
-  if (dropped.length) {
+  if (dropped.length || changed) {
     writeDownloads(all);
     notifyDownloads();
   }
@@ -200,7 +216,10 @@ export function onDownloadsChange(listener: () => void) {
 }
 
 export function lessonSaved(url: string) {
-  return !!readDownloads()[lessonKeyOf(url)];
+  const record = readDownloads()[lessonKeyOf(url)];
+  // A lesson that lost some of its files is offered for saving again, but its record is kept:
+  // erasing it would tell a reader he never downloaded something he did.
+  return !!record && !record.incomplete;
 }
 
 /* Saved from the download flow, in either spelling of the URL: /l4-6 and /l4-6.html. */
@@ -273,6 +292,22 @@ async function controlled(timeout = 8000): Promise<boolean> {
   return !!navigator.serviceWorker.controller;
 }
 
+/* A lesson's own chunk imports its siblings by relative hashed name, and those names are only
+   knowable by reading the chunk. One level is enough: the lesson chunk names what it needs. */
+async function expandChunks(urls: string[]): Promise<string[]> {
+  const seen = new Set(urls);
+  const chunks = urls.filter(url => /\/assets\/[^/]+\.js(\?|$)/i.test(url)).slice(0, 60);
+  for (const chunk of chunks) {
+    try {
+      const text = await (await fetch(chunk, {cache: 'force-cache'})).text();
+      for (const match of text.matchAll(/["']((?:\.{0,2}\/)?[\w./-]+\.js)["']/g)) {
+        try { seen.add(new URL(match[1], chunk).href); } catch {}
+      }
+    } catch { /* an unreadable chunk is simply not expanded */ }
+  }
+  return [...seen];
+}
+
 function collect(frame: HTMLIFrameElement, key: string) {
   const urls = new Set<string>([location.origin + key]);
   const audio = (src: string) => {
@@ -326,13 +361,18 @@ export async function saveLesson(url: string) {
     await new Promise(resolve => setTimeout(resolve, 300));
   }
   await new Promise(resolve => setTimeout(resolve, 2500));
+  // A lesson can pull more chunks while it paints, so read the timeline again a few seconds
+  // later: a chunk that is not named here is a chunk reconcile can never check for.
   const urls = collect(frame, key);
+  const later = await new Promise<string[]>(resolve => setTimeout(() => resolve(collect(frame, key)), 8000));
+  for (const url of later) if (!urls.includes(url)) urls.push(url);
+  const withChunks = await expandChunks(urls);
   frame.remove();
-  const answer = await send({type: 'CACHE_URLS', urls});
+  const answer = await send({type: 'CACHE_URLS', urls: withChunks});
   if (!answer || !Array.isArray(answer.stored)) throw new SaveFailed(['service worker']);
   const stored = new Set(answer.stored);
   const pageUrl = location.origin + key;
-  const required = [pageUrl, ...urls.filter(u => /\.mp3(\?|$)/i.test(u))];
+  const required = [pageUrl, ...withChunks.filter(u => /\.mp3(\?|$)/i.test(u) || /\/assets\/[^/]+\.js(\?|$)/i.test(u))];
   const missing = required.filter(u => !stored.has(u));
   if (missing.length) throw new SaveFailed(missing);
   await warmTranscripts(key);

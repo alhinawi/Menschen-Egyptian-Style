@@ -7,7 +7,7 @@
    - the recorded tracks are not files on this host. /assets/*.mp3 here is the SPA fallback, and
      the real recording lives on the audio host under the same path, so media always resolves
      through the audio host before anything is stored. */
-const VERSION = '2026-12-05.15';
+const VERSION = '2026-12-05.16';
 // Cache names carry no build id. A build id in the name meant every upgrade deleted the caches,
 // and a reader's saved lessons live in them, so each release silently threw them away. Names are
 // now stable and activate() carries an older build's entries across instead of deleting them.
@@ -45,15 +45,20 @@ self.addEventListener('activate', event => {
       : SHELL;
     for (const key of await caches.keys()) {
       if (!key.startsWith('menschen-') || keep.has(key)) continue;
+      let lost = 0;
       try {
         const from = await caches.open(key);
         const to = await caches.open(target(key));
         for (const request of await from.keys()) {
           if (await to.match(request, {ignoreVary: true})) continue;
           const response = await from.match(request, {ignoreVary: true});
-          if (response) await to.put(request, response.clone()).catch(() => {});
+          if (!response) continue;
+          // A redirected response cannot be stored again, so every entry is rewrapped first, the
+          // same way stored pages already are. A failure is counted, never silently dropped.
+          try { await to.put(request, withoutRedirect(response)); } catch (error) { lost += 1; }
         }
       } catch (error) { /* a cache we cannot read is dropped below */ }
+      if (lost) console.warn('menschen: could not carry ' + lost + ' entries out of ' + key);
       await caches.delete(key);
     }
     await offlineText();
