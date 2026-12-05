@@ -214,7 +214,7 @@ export function LibraryNav({slug}: {slug: string}) {
                       onClick={e => { e.preventDefault(); close(); void navigateLesson(entry.slug, String(entry.pages[0])); }}>
                       <span className={'lnv-no size-[26px] rounded-full border flex items-center justify-center font-bold text-[12px] font-[Georgia,serif] flex-none' + (isCurrent ? ' bg-[var(--accent,#713c46)] border-[var(--accent,#713c46)] text-white' : ' border-[#d8cba4] text-[#6b6152]')}>{entry.short === 'MP' ? '✦' : entry.short.replace('L', '')}</span>
                       <span className={'lnv-nm' + (isCurrent ? ' font-bold' : '') + (entry.short === 'MP' ? ' text-[#8a7d63] italic' : (isCurrent ? ' text-[var(--accent,#713c46)]' : ''))}>{entry.label}</span>
-                      <span className="lnv-pp ml-auto text-[10.5px] text-[#a2946f] dark:text-[#9aa396]">pp. {entry.pages[0]}–{entry.pages[entry.pages.length - 1]}</span>
+                      <span className="lnv-pp ml-auto text-[10.5px] text-[#a2946f] dark:text-[#9aa396]">{t('pp.')} <span className="lnv-ppRange" dir="ltr">{entry.pages[0]}–{entry.pages[entry.pages.length - 1]}</span></span>
                     </a>
                     <LessonDownload target={lessonUrl(entry)}/>
                     </div>
