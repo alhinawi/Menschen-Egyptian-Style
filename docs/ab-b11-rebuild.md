@@ -116,3 +116,16 @@ at `assets/ab-b11-p<printed>.webp`, before the generated page nodes render anyth
    `assets/ab-b11-p<page>.webp` and `assets/ab-b11-cover.webp` for `abcover`; keep the transcript-keyed
    `pistaNN.mp3` buttons as the per-Übung audio on top of the pages.
 5. Übung and track mapping per printed page, then 390 AR/DE previews and QA. No deploy.
+
+## Container shape, measured 01:00
+Both B1.1 and B1.2 lesson JSONs are a flat top-level list (`header`, a container `div`, `footer`,
+another `div`, `audio`, strings); the page nodes are not top level. In `ab-b12-m1.json` the 31 page
+sections sit at depth 7 inside the container div, and `ab-b11-m1.json` today has no page sections at
+all (it is the old audio-only layout). So the generator must rebuild the pages inside the container,
+or, simpler and truer to "B1.2's shape", start from the matching `ab-b12-mN.json` and replace its page
+nodes with the B1.1 printed pages (rewriting `data-native-book`, `id`, `class`, and the `HybridScan`
+book/page), keeping header, footer and audio untouched. The cover node needs
+`assets/ab-b11-cover.webp` and the eyebrow "ARBEITSBUCH · B1.1".
+
+`scripts/build-ab-b11-lessons.py` is a first attempt that assumed top-level page nodes; it refuses to
+write rather than guess, and needs the container-aware rewrite above.
