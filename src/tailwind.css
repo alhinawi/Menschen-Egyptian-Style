@@ -873,3 +873,11 @@ button.profileVoiceChoice,button.profileVoiceChoice:is(:hover,:active,:focus,:fo
 :where(html[data-bookcss]) #pageGrid{display:flex;flex-wrap:wrap;justify-content:center;align-content:flex-start;gap:16px;padding:12px;box-sizing:border-box;width:100%}
 :where(html[data-bookcss]) #pageGrid .pageGridCell{position:relative;overflow:hidden;background:#fffefa;box-shadow:0 6px 22px #0001}
 :where(html[data-bookcss]) #pageGrid .pageGridCell .page{margin:0!important}
+
+/* An open settings panel lives inside the fixed bottom toolbar, so its own
+   z-index is trapped in the toolbar's stacking context and the audio dock
+   (z-index 35) painted over the panel's lower half. While the panel is open the
+   toolbar rises above the dock, and the panel scrolls inside the viewport
+   instead of running under the reader chrome. */
+body[data-profile-open="true"] .controls{z-index:70}
+.profilePanel{max-height:calc(100dvh - 120px);overflow-y:auto;overscroll-behavior:contain}

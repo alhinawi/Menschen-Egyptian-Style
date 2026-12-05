@@ -29,6 +29,16 @@ export function ReaderProfile() {
   const [board, setBoard] = useState(false);
   const anchor = useRef<HTMLSpanElement>(null);
 
+  // The panel is rendered inside the fixed bottom toolbar, so its own z-index is
+  // trapped in the toolbar's stacking context: the audio dock (z-index 35) would
+  // paint over its lower half. Mark the body while the panel is open so the CSS
+  // can lift the toolbar above the dock.
+  useEffect(() => {
+    if (open) document.body.dataset.profileOpen = 'true';
+    else delete document.body.dataset.profileOpen;
+    return () => { delete document.body.dataset.profileOpen; };
+  }, [open]);
+
   useEffect(() => {
     if (!open) return;
     let live = true;
