@@ -7,7 +7,7 @@
    - the recorded tracks are not files on this host. /assets/*.mp3 here is the SPA fallback, and
      the real recording lives on the audio host under the same path, so media always resolves
      through the audio host before anything is stored. */
-const VERSION = '2026-12-05.17';
+const VERSION = '2026-12-05.18';
 // Cache names carry no build id. A build id in the name meant every upgrade deleted the caches,
 // and a reader's saved lessons live in them, so each release silently threw them away. Names are
 // now stable and activate() carries an older build's entries across instead of deleting them.
