@@ -7,7 +7,7 @@
    - the recorded tracks are not files on this host. /assets/*.mp3 here is the SPA fallback, and
      the real recording lives on the audio host under the same path, so media always resolves
      through the audio host before anything is stored. */
-const VERSION = '2026-12-05.8';
+const VERSION = '2026-12-05.9';
 const SHELL = 'menschen-shell-' + VERSION;
 const PAGES = 'menschen-pages-' + VERSION;
 const ASSETS = 'menschen-assets-' + VERSION;
@@ -60,6 +60,15 @@ function storeable(response, expected) {
   return !!response && response.status === 200 && typeOk(response, expected);
 }
 
+/* A navigation may not be answered with a redirected Response (the fetch spec forbids it, and the
+   browser turns it into net::ERR_FAILED), and Pages answers /lesson.html with a 308 to /lesson, so
+   every page fetched through a redirect is stored and served as a clean copy. Only ok responses are
+   wrapped: a redirected 404 stays a 404 and is never stored as if it were a lesson. */
+function withoutRedirect(response) {
+  if (!response || !response.redirected || !response.ok) return response;
+  return new Response(response.body, {status: response.status, statusText: response.statusText, headers: response.headers});
+}
+
 /* The same recording answers at /assets/x.mp3 on the audio host and, as the SPA fallback, on this
    host. Both keys are checked so a lesson saved before the split still plays. */
 function twinUrls(href) {
@@ -97,14 +106,20 @@ async function storeOne(href) {
       response = await fetch(candidate, {cache: 'reload', credentials: 'omit', mode: 'cors'});
     } catch (error) { continue; }
     if (!storeable(response, expected)) continue;
-    await cache.put(target.href, response.clone()).catch(() => {});
+    const clean = expected === HTML ? withoutRedirect(response) : response;
+    await cache.put(target.href, clean.clone()).catch(() => {});
     const stored = await cache.match(target.href, {ignoreVary: true});
     if (stored && typeOk(stored, expected)) {
+      // A page must never be stored as a redirected response: the browser cannot be handed one.
+      if (expected === HTML && stored.redirected) {
+        await cache.delete(target.href, {ignoreVary: true}).catch(() => {});
+        return false;
+      }
       // A page answers at /lesson and /lesson.html; keep both keys so a reload finds it either way.
       if (expected === HTML) {
         for (const key of pageCandidates(target.href)) {
           if (key === target.href) continue;
-          await cache.put(key, response.clone()).catch(() => {});
+          await cache.put(key, clean.clone()).catch(() => {});
         }
       }
       return true;
@@ -236,7 +251,7 @@ async function offlineShell() {
     const shell = await caches.open(SHELL);
     for (const key of ['/index.html', '/']) {
       const hit = await shell.match(key, {ignoreVary: true});
-      if (hit) return hit;
+      if (hit) return withoutRedirect(hit);
     }
   } catch (error) { /* fall through to the notice page */ }
   return noticeResponse();
@@ -279,12 +294,16 @@ async function navigation(request) {
       fetch(request, {cache: 'no-store'}),
       new Promise((resolve, reject) => setTimeout(() => reject(new Error('navigation timeout')), 6000)),
     ]);
-    if (storeable(response, HTML)) cache.put(request, response.clone()).catch(() => {});
+    if (storeable(response, HTML)) {
+      const clean = withoutRedirect(response);
+      cache.put(request, clean.clone()).catch(() => {});
+      return clean;
+    }
     return response;
   } catch (error) { /* offline or unreachable: answer from the device */ }
   // The page may have been saved by the download flow rather than by a visit, so look in every cache.
   const hit = await cachedPage(request);
-  if (hit) return hit;
+  if (hit) return withoutRedirect(hit);
   const pathname = new URL(request.url).pathname;
   // The library is the app shell; any other page is a lesson that was not saved on this device.
   return pathname === '/' || pathname === '/index.html' ? offlineShell() : noticeResponse();
