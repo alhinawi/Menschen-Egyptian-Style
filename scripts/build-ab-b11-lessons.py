@@ -68,7 +68,8 @@ def build(slug, template_slug, first, last):
         raise SystemExit(f'{slug}: expected a cover and a how-to page in {template_slug}, found {len(front)}')
     rewrite_cover(front[0][2])
     pages = [page_node(p) for p in range(first, last + 1)]
-    container[start:end + 1] = front + pages
+    keepers = [json.loads(json.dumps(c)) for c in container[start:end + 1] if not is_page(c) and isinstance(c, (list, str))]
+    container[start:end + 1] = keepers + front + pages
     with open(os.path.join(LESSONS, slug + '.json'), 'w') as handle:
         json.dump(data, handle, ensure_ascii=False, separators=(',', ':'))
     return len(pages)
