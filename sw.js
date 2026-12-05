@@ -41,6 +41,14 @@ self.addEventListener('message', event => {
       } catch (error) { /* a missing side file must not fail the rest */ }
     }
     await trim(MEDIA, MEDIA_MAX);
+    if (event.source) event.source.postMessage({type: 'CACHED'});
+  })());
+  if (data.type === 'DELETE_URLS' && Array.isArray(data.urls)) event.waitUntil((async () => {
+    for (const name of [PAGES, ASSETS, MEDIA]) {
+      const cache = await caches.open(name);
+      for (const url of data.urls) await cache.delete(url, {ignoreVary: true}).catch(() => {});
+    }
+    if (event.source) event.source.postMessage({type: 'FREED'});
   })());
   if (data.type === 'CACHE_URL' && data.url) event.waitUntil(caches.open(PAGES).then(cache => cache.add(new Request(data.url, {cache: 'reload'}))).catch(() => {}));
 });

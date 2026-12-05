@@ -48,6 +48,7 @@ export function registerPwa() {
       };
       if (registration.waiting) offer(registration.waiting);
       window.setTimeout(savePageResources, 4000);
+      window.setTimeout(startLessonDownload, 4500);
       document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') savePageResources(); });
       registration.addEventListener('updatefound', () => {
         const installing = registration.installing;
@@ -58,4 +59,89 @@ export function registerPwa() {
       });
     }).catch(() => {});
   });
+}
+
+
+type DownloadRecord = {urls: string[]; at: number};
+const DOWNLOADS = 'menschen-offline-lessons';
+
+function readDownloads(): Record<string, DownloadRecord> {
+  try { return JSON.parse(localStorage.getItem(DOWNLOADS) || '{}'); } catch { return {}; }
+}
+
+function writeDownloads(value: Record<string, DownloadRecord>) {
+  try { localStorage.setItem(DOWNLOADS, JSON.stringify(value)); } catch {}
+}
+
+function lessonResources(): string[] {
+  const urls = new Set<string>();
+  urls.add(location.origin + location.pathname);
+  document.querySelectorAll<HTMLImageElement>('img[src]').forEach(img => {
+    if (img.src.startsWith(location.origin)) urls.add(img.src);
+  });
+  document.querySelectorAll<HTMLAudioElement>('audio').forEach(audio => {
+    const src = audio.getAttribute('src') || audio.querySelector('source')?.getAttribute('src') || '';
+    if (src) urls.add(new URL(src, location.href).href);
+  });
+  performance.getEntriesByType('resource').forEach(entry => {
+    if (entry.name.startsWith(location.origin) && !entry.name.includes('/api/')) urls.add(entry.name);
+  });
+  return [...urls];
+}
+
+function send(message: unknown): Promise<void> {
+  return new Promise(resolve => {
+    const worker = navigator.serviceWorker.controller;
+    if (!worker) { resolve(); return; }
+    const done = (event: MessageEvent) => {
+      if (event.data && (event.data.type === 'CACHED' || event.data.type === 'FREED')) {
+        navigator.serviceWorker.removeEventListener('message', done);
+        resolve();
+      }
+    };
+    navigator.serviceWorker.addEventListener('message', done);
+    worker.postMessage(message);
+    window.setTimeout(() => { navigator.serviceWorker.removeEventListener('message', done); resolve(); }, 60000);
+  });
+}
+
+function mountDownloadButton() {
+  const key = location.pathname;
+  if (!document.querySelector('#viewport') || document.querySelector('.pwaDownload')) return;
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.className = 'pwaDownload';
+  button.style.cssText = 'position:fixed;right:10px;top:calc(var(--reader-header-height,60px) + 6px);z-index:70;padding:8px 12px;border:1px solid #b6c8ba;border-radius:999px;background:#fffefa;color:#315a4a;font:700 13px system-ui,sans-serif;box-shadow:0 2px 8px #0002;cursor:pointer';
+  const paint = () => {
+    const record = readDownloads()[key];
+    button.textContent = record ? '✓ Offline gespeichert · freigeben' : 'Offline speichern';
+    button.title = record ? 'Gespeicherte Seiten und Audios freigeben' : 'Diese Lektion mit Seiten, Audio und Transkript offline speichern';
+  };
+  button.addEventListener('click', async () => {
+    const record = readDownloads()[key];
+    button.disabled = true;
+    if (record) {
+      await send({type: 'DELETE_URLS', urls: record.urls});
+      const all = readDownloads();
+      delete all[key];
+      writeDownloads(all);
+    } else {
+      const urls = lessonResources();
+      button.textContent = 'Speichert …';
+      await send({type: 'CACHE_URLS', urls});
+      const all = readDownloads();
+      all[key] = {urls, at: Date.now()};
+      writeDownloads(all);
+    }
+    button.disabled = false;
+    paint();
+  });
+  paint();
+  document.body.appendChild(button);
+}
+
+export function startLessonDownload() {
+  if (!('serviceWorker' in navigator) || !navigator.serviceWorker.controller) return;
+  mountDownloadButton();
+  document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') mountDownloadButton(); });
 }
