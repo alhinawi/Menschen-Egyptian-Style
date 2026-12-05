@@ -13,7 +13,7 @@ installSeekableAudio();
 installTtsMode();
 void applyGeoDefaults();
 import {configs, loadLesson, applyRouteMeta} from './navigate';
-import {lessonSavedAnySpelling, offlineNow, showOfflineNotice} from './pwa';
+import {offlineNow, showOfflineNotice} from './pwa';
 import './tailwind.gen.css';
 import './reader-fonts.css';
 
@@ -28,14 +28,6 @@ async function start() {
     return;
   }
   const normalizedFile = configs[file] ? file : configs[file + '.html'] ? file + '.html' : 'index.html';
-  // A lesson that was opened before but never saved has no data to draw once the network is
-  // gone: the stored copy of it is the library shell, which would silently show the cover.
-  const bareFile = file.replace(/\.html$/, '');
-  const lessonRequest = !!bareFile && bareFile !== 'index' && !(file === '' || file === 'index.html');
-  if (lessonRequest && !lessonSavedAnySpelling(location.pathname) && (await offlineNow())) {
-    showOfflineNotice();
-    return;
-  }
   // Unknown book routes must not silently open the first book.
   if (!configs[file] && !configs[file + '.html'] && /^(ab|kb)-/.test(file.replace(/\.html$/, ''))) {
     applyRouteMeta('index.html');

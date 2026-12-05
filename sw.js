@@ -7,7 +7,7 @@
    - the recorded tracks are not files on this host. /assets/*.mp3 here is the SPA fallback, and
      the real recording lives on the audio host under the same path, so media always resolves
      through the audio host before anything is stored. */
-const VERSION = '2026-12-05.12';
+const VERSION = '2026-12-05.13';
 const SHELL = 'menschen-shell-' + VERSION;
 const PAGES = 'menschen-pages-' + VERSION;
 const ASSETS = 'menschen-assets-' + VERSION;
@@ -284,15 +284,16 @@ async function offlineText() {
   return noticeCopy();
 }
 
-async function offlineShell() {
+/* The app shell, rewritten as a plain response: a redirected entry may not answer a navigation. */
+async function cachedShell() {
   try {
     const shell = await caches.open(SHELL);
     for (const key of ['/index.html', '/']) {
       const hit = await shell.match(key, {ignoreVary: true});
       if (hit) return withoutRedirect(hit);
     }
-  } catch (error) { /* fall through to the notice page */ }
-  return noticeResponse();
+  } catch (error) { /* no shell on the device */ }
+  return null;
 }
 
 /** The notice page, built synchronously from the wording already in hand. Never fails, so an
@@ -345,16 +346,18 @@ async function reachable() {
 
 async function navigation(request) {
   const cache = await caches.open(PAGES);
-  const pathname = new URL(request.url).pathname;
-  // The library is the app shell; any other page is a lesson that was not saved on this device.
-  const isShell = pathname === '/' || pathname === '/index.html';
   // Offline, never ask the network: Chrome's own HTTP cache can answer a navigation with a stale
   // copy of the shell, which would hide the saved page and keep the notice from ever appearing.
   // The probe URL is unique per navigation, so a cache hit cannot fake reachability.
   if (!(await reachable())) {
     const saved = await cachedPage(request);
     if (saved) return withoutRedirect(saved);
-    return isShell ? offlineShell() : noticeResponse();
+    // No saved page: hand the reader the shell and let the app say whether this page is on the
+    // device. A connection that is merely slow must not be reported as a page that was never
+    // saved, and only the app can tell the two apart, because only it tries to load the lesson.
+    const shell = await cachedShell();
+    if (shell) return shell;
+    return noticeResponse();
   }
   try {
     // Bypass the browser's own HTTP cache: offline it can still answer a navigation with a stale
@@ -373,7 +376,9 @@ async function navigation(request) {
   // The page may have been saved by the download flow rather than by a visit, so look in every cache.
   const hit = await cachedPage(request);
   if (hit) return withoutRedirect(hit);
-  return isShell ? offlineShell() : noticeResponse();
+  const shell = await cachedShell();
+  if (shell) return shell;
+  return noticeResponse();
 }
 
 self.addEventListener('fetch', event => {
