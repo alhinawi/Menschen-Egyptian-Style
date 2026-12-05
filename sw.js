@@ -1,6 +1,6 @@
 /* Menschen service worker: app shell plus on-demand caching of reader pages, transcripts and audio,
    so the books he teaches from open without internet. Audio is capped so the cache stays sensible. */
-const VERSION = '2026-12-05.2';
+const VERSION = '2026-12-05.4';
 const SHELL = 'menschen-shell-' + VERSION;
 const PAGES = 'menschen-pages-' + VERSION;
 const ASSETS = 'menschen-assets-' + VERSION;
@@ -98,15 +98,20 @@ async function offlineShell() {
 
 async function networkFirst(request, name) {
   const cache = await caches.open(name);
-  try {
-    const response = await fetch(request);
-    if (response && response.ok) cache.put(request, response.clone()).catch(() => {});
-    return response;
-  } catch (error) {
-    const hit = await cache.match(request, {ignoreVary: true});
-    if (hit) return hit;
-    return offlineShell();
+  // With no connection a fetch cannot answer, and a browser that gives up on that fetch
+  // shows its own error page before the fallback below is used. Answer from the device.
+  if (!(self.navigator && self.navigator.onLine === false)) {
+    try {
+      const response = await fetch(request);
+      if (response && response.ok) cache.put(request, response.clone()).catch(() => {});
+      return response;
+    } catch (error) {
+      /* fall through to the device */
+    }
   }
+  const hit = await cache.match(request, {ignoreVary: true});
+  if (hit) return hit;
+  return offlineShell();
 }
 
 self.addEventListener('fetch', event => {
