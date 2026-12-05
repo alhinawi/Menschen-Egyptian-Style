@@ -8,15 +8,13 @@
      the real recording lives on the audio host under the same path, so media always resolves
      through the audio host before anything is stored. */
 const VERSION = '2026-12-05.14';
-// Cache names are pinned to the previous build on purpose. A new name would make activate() delete
-// every other menschen- cache, which is where a reader's saved lessons live, so every device would
-// lose them on upgrade. This build changes only the navigation handler; the stored pages, their
-// assets and the recordings stay valid, and the shell refreshes itself on the next online visit.
-const CACHE_TAG = '2026-12-05.12';
-const SHELL = 'menschen-shell-' + CACHE_TAG;
-const PAGES = 'menschen-pages-' + CACHE_TAG;
-const ASSETS = 'menschen-assets-' + CACHE_TAG;
-const MEDIA = 'menschen-media-' + CACHE_TAG;
+// Cache names carry no build id. A build id in the name meant every upgrade deleted the caches,
+// and a reader's saved lessons live in them, so each release silently threw them away. Names are
+// now stable and activate() carries an older build's entries across instead of deleting them.
+const SHELL = 'menschen-shell';
+const PAGES = 'menschen-pages';
+const ASSETS = 'menschen-assets';
+const MEDIA = 'menschen-media';
 const MEDIA_MAX = 400;
 const ASSETS_MAX = 3000;
 const AUDIO_ORIGIN = 'https://menscheny-audio.pages.dev';
@@ -36,9 +34,27 @@ self.addEventListener('install', event => {
 
 self.addEventListener('activate', event => {
   event.waitUntil((async () => {
+    // A cache from an older build (menschen-pages-2026-12-05.12 and friends) is moved into the
+    // stable cache of its kind, entry by entry, before it is dropped. Nothing a reader saved is
+    // lost on upgrade, and no future build can lose it by renaming a cache.
     const keep = new Set([SHELL, PAGES, ASSETS, MEDIA]);
+    const target = key =>
+      key.startsWith('menschen-media') ? MEDIA
+      : key.startsWith('menschen-pages') ? PAGES
+      : key.startsWith('menschen-assets') ? ASSETS
+      : SHELL;
     for (const key of await caches.keys()) {
-      if (key.startsWith('menschen-') && !keep.has(key)) await caches.delete(key);
+      if (!key.startsWith('menschen-') || keep.has(key)) continue;
+      try {
+        const from = await caches.open(key);
+        const to = await caches.open(target(key));
+        for (const request of await from.keys()) {
+          if (await to.match(request, {ignoreVary: true})) continue;
+          const response = await from.match(request, {ignoreVary: true});
+          if (response) await to.put(request, response.clone()).catch(() => {});
+        }
+      } catch (error) { /* a cache we cannot read is dropped below */ }
+      await caches.delete(key);
     }
     await offlineText();
     const shell = await cachedShell();

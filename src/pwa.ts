@@ -69,6 +69,9 @@ export function registerPwa() {
   navigator.serviceWorker.addEventListener('controllerchange', () => {
     if (navigator.serviceWorker.controller) tellLanguage(navigator.serviceWorker.controller);
     void reconcileDownloads();
+    // First control: everything this page loaded before the worker existed is still in the
+    // performance timeline, and those chunks are exactly what an offline boot needs.
+    savePageResources();
     if (!hadController || reloading) return;
     reloading = true;
     location.reload();
@@ -83,6 +86,7 @@ export function registerPwa() {
       if (page) page.postMessage({type: 'CACHE_URL', url: location.href});
       tellLanguage(ready.active);
       void reconcileDownloads();
+      savePageResources();
     }).catch(() => {});
     navigator.serviceWorker.register('/sw.js', {scope: '/'}).then(registration => {
       const offer = (worker: ServiceWorker) => {
@@ -119,38 +123,52 @@ export function registerPwa() {
   });
 }
 
-/** True when the URL is in a cache and the stored response really is of the wanted type. */
-async function cachedAs(url: string, type: RegExp): Promise<boolean> {
-  if (typeof caches === 'undefined') return false;
-  try {
-    const response = await caches.match(url, {ignoreVary: true});
-    if (!response || !response.ok) return false;
-    return type.test(response.headers.get('content-type') || '');
-  } catch {
-    return false;
-  }
-}
-
 /**
  * A new worker version deletes the previous version's caches, so the download records can point
  * at files that no longer exist. Check every record against the caches that survived and drop the
  * ones whose page or recordings are gone: the lesson shows as not saved instead of a check mark
  * over nothing.
  */
+/* Every URL the device holds, in one pass. Checking a saved lesson file by file cost a cache
+   lookup each; the asset cache trims oldest-first, so a lesson can lose its crops or its audio
+   while its record still says saved, and a reader must never be told "saved" for something the
+   device can no longer play. */
+async function cachedUrlSet(): Promise<Set<string>> {
+  const present = new Set<string>();
+  if (typeof caches === 'undefined') return present;
+  try {
+    for (const name of await caches.keys()) {
+      const cache = await caches.open(name);
+      for (const request of await cache.keys()) {
+        present.add(request.url);
+        try { const url = new URL(request.url); present.add(url.origin + url.pathname); } catch {}
+      }
+    }
+  } catch { /* treat an unreadable cache as empty */ }
+  return present;
+}
+
 export async function reconcileDownloads(): Promise<string[]> {
   if (typeof caches === 'undefined') return [];
   const all = readDownloads();
   const keys = Object.keys(all);
+  if (!keys.length) return [];
+  const present = await cachedUrlSet();
+  const has = (url: string) => {
+    try {
+      const target = new URL(url, location.origin);
+      return present.has(target.href) || present.has(target.origin + target.pathname);
+    } catch { return false; }
+  };
   const dropped: string[] = [];
   for (const key of keys) {
     const record = all[key];
     const urls = Array.isArray(record?.urls) ? record.urls : [];
     const pageUrl = urls.find(url => { try { return new URL(url).pathname === key; } catch { return false; } }) || location.origin + key;
-    let intact = await cachedAs(pageUrl, HTML);
+    const bare = key.replace(/\.html$/, '');
+    let intact = has(pageUrl) || has(location.origin + bare) || has(location.origin + bare + '.html');
     if (intact) {
-      for (const url of urls.filter(u => /\.mp3(\?|$)/i.test(u))) {
-        if (!(await cachedAs(url, AUDIO))) { intact = false; break; }
-      }
+      for (const url of urls) { if (!has(url)) { intact = false; break; } }
     }
     if (!intact) { delete all[key]; dropped.push(key); }
   }
