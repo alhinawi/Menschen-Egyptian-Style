@@ -8,10 +8,15 @@
      the real recording lives on the audio host under the same path, so media always resolves
      through the audio host before anything is stored. */
 const VERSION = '2026-12-05.13';
-const SHELL = 'menschen-shell-' + VERSION;
-const PAGES = 'menschen-pages-' + VERSION;
-const ASSETS = 'menschen-assets-' + VERSION;
-const MEDIA = 'menschen-media-' + VERSION;
+// Cache names are pinned to the previous build on purpose. A new name would make activate() delete
+// every other menschen- cache, which is where a reader's saved lessons live, so every device would
+// lose them on upgrade. This build changes only the navigation handler; the stored pages, their
+// assets and the recordings stay valid, and the shell refreshes itself on the next online visit.
+const CACHE_TAG = '2026-12-05.12';
+const SHELL = 'menschen-shell-' + CACHE_TAG;
+const PAGES = 'menschen-pages-' + CACHE_TAG;
+const ASSETS = 'menschen-assets-' + CACHE_TAG;
+const MEDIA = 'menschen-media-' + CACHE_TAG;
 const MEDIA_MAX = 400;
 const ASSETS_MAX = 400;
 const AUDIO_ORIGIN = 'https://menscheny-audio.pages.dev';
