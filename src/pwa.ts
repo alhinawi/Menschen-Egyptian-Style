@@ -328,13 +328,23 @@ async function controlled(timeout = 8000): Promise<boolean> {
 async function expandChunks(urls: string[]): Promise<string[]> {
   const seen = new Set(urls);
   const chunks = urls.filter(url => /\/assets\/[^/]+\.js(\?|$)/i.test(url)).slice(0, 60);
+  const candidates = new Set<string>();
   for (const chunk of chunks) {
     try {
       const text = await (await fetch(chunk, {cache: 'force-cache'})).text();
       for (const match of text.matchAll(/["']((?:\.{0,2}\/)?[\w./-]+\.js)["']/g)) {
-        try { seen.add(new URL(match[1], chunk).href); } catch {}
+        try { candidates.add(new URL(match[1], chunk).href); } catch {}
       }
     } catch { /* an unreadable chunk is simply not expanded */ }
+  }
+  // Only files that really exist are added: a string that merely looks like a module path must
+  // not make a save fail or make reconcile believe a lesson is incomplete.
+  for (const candidate of [...candidates].slice(0, 40)) {
+    if (seen.has(candidate)) continue;
+    try {
+      const head = await fetch(candidate, {method: 'HEAD', cache: 'no-store'});
+      if (head.ok) seen.add(candidate);
+    } catch { /* not a file on this host */ }
   }
   return [...seen];
 }
