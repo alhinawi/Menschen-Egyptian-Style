@@ -334,12 +334,16 @@ async function cachedPage(request) {
    again. A successful probe clears the verdict immediately. */
 let offlineUntil = 0;
 
+/* A reader on a train moves between saved lessons for minutes at a time. After a failed probe the
+   following probes get a short budget instead of the full one, so a connection that comes back is
+   used again on the very next navigation and an offline reader does not pay the full timeout on
+   every tap. The verdict never blocks the network by itself: only a probe that fails does. */
 async function reachable() {
-  if (Date.now() < offlineUntil) return false;
+  const recentFailure = Date.now() < offlineUntil;
   try {
     await Promise.race([
       fetch('/__sw-probe__?t=' + Date.now(), {method: 'HEAD', cache: 'no-store'}),
-      new Promise((resolve, reject) => setTimeout(() => reject(new Error('probe timeout')), 1500)),
+      new Promise((resolve, reject) => setTimeout(() => reject(new Error('probe timeout')), recentFailure ? 400 : 1500)),
     ]);
     offlineUntil = 0;
     return true;
@@ -371,6 +375,7 @@ async function navigation(request) {
       fetch(request, {cache: 'no-store'}),
       new Promise((resolve, reject) => setTimeout(() => reject(new Error('navigation timeout')), 6000)),
     ]);
+    offlineUntil = 0;
     if (storeable(response, HTML)) {
       const clean = withoutRedirect(response);
       cache.put(request, clean.clone()).catch(() => {});
