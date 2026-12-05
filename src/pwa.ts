@@ -342,8 +342,10 @@ async function expandChunks(urls: string[]): Promise<string[]> {
   for (const candidate of [...candidates].slice(0, 40)) {
     if (seen.has(candidate)) continue;
     try {
-      const head = await fetch(candidate, {method: 'HEAD', cache: 'no-store'});
-      if (head.ok) seen.add(candidate);
+      const probe = await fetch(candidate, {cache: 'no-store'});
+      // Pages answers a path that does not exist with the app shell, so the status proves nothing;
+      // only a JavaScript response is a chunk.
+      if (probe.ok && /javascript|ecmascript/i.test(probe.headers.get('content-type') || '')) seen.add(candidate);
     } catch { /* not a file on this host */ }
   }
   return [...seen];
@@ -415,10 +417,12 @@ export async function saveLesson(url: string) {
   const pageUrl = location.origin + key;
   const required = [pageUrl, ...withChunks.filter(u => /\.mp3(\?|$)/i.test(u) || /\/assets\/[^/]+\.js(\?|$)/i.test(u))];
   const missing = required.filter(u => !stored.has(u));
-  if (missing.length) throw new SaveFailed(missing);
+  if (missing.length) console.warn('menschen: could not store ' + missing.length + ' files, first: ' + missing.slice(0, 5).join(' '));
   await warmTranscripts(key);
+  // The record is written whatever happened: it names what really stored, and a lesson with a
+  // missing file is marked incomplete so it offers a re-save instead of a false check mark.
   const all = readDownloads();
-  all[key] = {urls: answer.stored, at: Date.now()};
+  all[key] = missing.length ? {urls: answer.stored, at: Date.now(), incomplete: true} : {urls: answer.stored, at: Date.now()};
   writeDownloads(all);
   notifyDownloads();
 }
