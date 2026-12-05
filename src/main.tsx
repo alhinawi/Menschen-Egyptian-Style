@@ -13,6 +13,7 @@ installSeekableAudio();
 installTtsMode();
 void applyGeoDefaults();
 import {configs, loadLesson, applyRouteMeta} from './navigate';
+import {lessonSavedAnySpelling, offlineNow, showOfflineNotice} from './pwa';
 import './tailwind.gen.css';
 import './reader-fonts.css';
 
@@ -27,6 +28,14 @@ async function start() {
     return;
   }
   const normalizedFile = configs[file] ? file : configs[file + '.html'] ? file + '.html' : 'index.html';
+  // A lesson that was opened before but never saved has no data to draw once the network is
+  // gone: the stored copy of it is the library shell, which would silently show the cover.
+  const bareFile = file.replace(/\.html$/, '');
+  const lessonRequest = !!bareFile && bareFile !== 'index' && !(file === '' || file === 'index.html');
+  if (lessonRequest && !lessonSavedAnySpelling(location.pathname) && (await offlineNow())) {
+    showOfflineNotice();
+    return;
+  }
   // Unknown book routes must not silently open the first book.
   if (!configs[file] && !configs[file + '.html'] && /^(ab|kb)-/.test(file.replace(/\.html$/, ''))) {
     applyRouteMeta('index.html');
@@ -43,8 +52,10 @@ async function start() {
   ]);
   createRoot(document.getElementById('react-book-root')!).render(<App initial={lesson}/>);
 }
-start().catch(error => {
+start().catch(async error => {
   console.error(error);
+  // Offline with no lesson data is the "not saved" case, not a broken page.
+  if (await offlineNow().catch(() => false)) { showOfflineNotice(); return; }
   document.getElementById('react-book-root')!.textContent = 'تعذّر فتح الدرس. جرّب تحديث الصفحة.';
 });
 import {registerPwa} from './pwa';

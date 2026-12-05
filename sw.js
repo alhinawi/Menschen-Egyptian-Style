@@ -7,7 +7,7 @@
    - the recorded tracks are not files on this host. /assets/*.mp3 here is the SPA fallback, and
      the real recording lives on the audio host under the same path, so media always resolves
      through the audio host before anything is stored. */
-const VERSION = '2026-12-05.11';
+const VERSION = '2026-12-05.12';
 const SHELL = 'menschen-shell-' + VERSION;
 const PAGES = 'menschen-pages-' + VERSION;
 const ASSETS = 'menschen-assets-' + VERSION;
@@ -323,14 +323,22 @@ async function cachedPage(request) {
   return null;
 }
 
+/* A reader on a train moves between saved lessons for minutes at a time; a probe that has just
+   failed is remembered for half a minute so each of those navigations does not pay the timeout
+   again. A successful probe clears the verdict immediately. */
+let offlineUntil = 0;
+
 async function reachable() {
+  if (Date.now() < offlineUntil) return false;
   try {
     await Promise.race([
       fetch('/__sw-probe__?t=' + Date.now(), {method: 'HEAD', cache: 'no-store'}),
-      new Promise((resolve, reject) => setTimeout(() => reject(new Error('probe timeout')), 3000)),
+      new Promise((resolve, reject) => setTimeout(() => reject(new Error('probe timeout')), 1500)),
     ]);
+    offlineUntil = 0;
     return true;
   } catch (error) {
+    offlineUntil = Date.now() + 30000;
     return false;
   }
 }

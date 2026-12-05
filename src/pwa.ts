@@ -185,6 +185,45 @@ export function lessonSaved(url: string) {
   return !!readDownloads()[lessonKeyOf(url)];
 }
 
+/* Saved from the download flow, in either spelling of the URL: /l4-6 and /l4-6.html. */
+export function lessonSavedAnySpelling(url: string) {
+  const key = lessonKeyOf(url);
+  const record = readDownloads();
+  const bare = key.replace(/\.html$/, '');
+  return !!(record[key] || record[bare] || record[bare + '.html']);
+}
+
+/* Is the network actually answering? A HEAD to a URL no cache can hold answers that without
+   trusting the browser's own guess. */
+export async function offlineNow(): Promise<boolean> {
+  try {
+    await Promise.race([
+      fetch('/__sw-probe__?t=' + Date.now(), {method: 'HEAD', cache: 'no-store'}),
+      new Promise((resolve, reject) => setTimeout(() => reject(new Error('probe timeout')), 1500)),
+    ]);
+    return false;
+  } catch (error) {
+    return true;
+  }
+}
+
+/* The worker's own notice, rendered by the app when a lesson was opened before but never saved:
+   without this the reader lands on the library cover with no explanation. One language only. */
+export function showOfflineNotice() {
+  const copy = offlineCopy();
+  const root = document.getElementById('react-book-root');
+  if (!root) return;
+  document.documentElement.lang = copy.lang;
+  document.documentElement.dir = copy.dir;
+  document.title = copy.title;
+  root.innerHTML = '<div style="max-width:26rem;margin:0 auto;padding:28px;text-align:center;font-family:Georgia,serif">'
+    + '<h1 style="font-size:19px;margin:0 0 10px">' + copy.title + '</h1>'
+    + '<p style="font-size:14px;line-height:1.5;margin:0">' + copy.body + '</p>'
+    + '<a href="/" style="display:inline-block;margin-top:20px;padding:11px 20px;border-radius:999px;background:#713c46;color:#fff;text-decoration:none;font-size:14px">' + copy.link + '</a>'
+    + '</div>';
+  tellLanguage();
+}
+
 type WorkerAnswer = {type: string; stored?: string[]; failed?: string[]};
 
 /** Post to the worker and resolve with its answer; null when there is no worker or it stays silent. */
