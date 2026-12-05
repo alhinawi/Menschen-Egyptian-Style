@@ -80,13 +80,13 @@ export const MODULES: Record<string, ModuleInfo> = {
   'kb-b12-m3': {slug: 'kb-b12-m3', book: 'kb', level: 'B1.2', lessons: [lesson(19, range(45, 48)), lesson(20, range(49, 52)), lesson(21, range(53, 58)), lesson('Modul-Plus', range(59, 62))], extras: []},
   'kb-b12-m4': {slug: 'kb-b12-m4', book: 'kb', level: 'B1.2', lessons: [lesson(22, range(63, 66)), lesson(23, range(67, 70)), lesson(24, range(71, 76)), lesson('Modul-Plus', range(77, 80))], extras: []},
   'kb-b12-m5': {slug: 'kb-b12-m5', book: 'kb', level: 'B1.2', lessons: [lesson('Aktionsseiten', range(81, 97)), lesson('Wortliste', range(98, 104)), lesson('Anhang', range(105, 108), 'Anhang')], extras: []},
-  // AB B1.1 is an audio-only companion (no page scans available): the
-  // numeric "pages" are Lektion numbers 1-12, not printed Seite numbers;
-  // m5's token 13 is the all-tracks overview page.
-  'ab-b11-m1': {slug: 'ab-b11-m1', book: 'ab', level: 'B1.1', lessons: [lesson(1, [1]), lesson(2, [2]), lesson(3, [3])], extras: []},
-  'ab-b11-m2': {slug: 'ab-b11-m2', book: 'ab', level: 'B1.1', lessons: [lesson(4, [4]), lesson(5, [5]), lesson(6, [6])], extras: []},
-  'ab-b11-m3': {slug: 'ab-b11-m3', book: 'ab', level: 'B1.1', lessons: [lesson(7, [7]), lesson(8, [8]), lesson(9, [9])], extras: []},
-  'ab-b11-m4': {slug: 'ab-b11-m4', book: 'ab', level: 'B1.1', lessons: [lesson(10, [10]), lesson(11, [11]), lesson(12, [12])], extras: []},
+  // AB B1.1 is built from the real Arbeitsbuch scans (printed pages 1-111); the
+  // pages are the book's own Seite numbers, from its Inhalt. The old audio-only
+  // layout is recoverable in git history at b4bf4b7f.
+  'ab-b11-m1': {slug: 'ab-b11-m1', book: 'ab', level: 'B1.1', lessons: [lesson('Inhalt', range(3, 7), 'S3'), lesson(1, range(8, 13)), lesson(2, range(14, 19)), lesson(3, range(20, 27)), lesson('Modul-Plus', range(28, 33))], extras: []},
+  'ab-b11-m2': {slug: 'ab-b11-m2', book: 'ab', level: 'B1.1', lessons: [lesson(4, range(34, 41)), lesson(5, range(42, 47)), lesson(6, range(48, 53)), lesson('Modul-Plus', range(54, 59))], extras: []},
+  'ab-b11-m3': {slug: 'ab-b11-m3', book: 'ab', level: 'B1.1', lessons: [lesson(7, range(60, 65)), lesson(8, range(66, 71)), lesson(9, range(72, 79)), lesson('Modul-Plus', range(80, 85))], extras: []},
+  'ab-b11-m4': {slug: 'ab-b11-m4', book: 'ab', level: 'B1.1', lessons: [lesson(10, range(86, 93)), lesson(11, range(94, 99)), lesson(12, range(100, 105)), lesson('Modul-Plus', range(106, 111))], extras: []},
   'ab-b11-m5': {slug: 'ab-b11-m5', book: 'ab', level: 'B1.1', lessons: [lesson('Alle Titel', [13], 'Alle')], extras: []},
   'ab-b12-m1': {slug: 'ab-b12-m1', book: 'ab', level: 'B1.2', lessons: [lesson('Vorwort und Inhalt', range(3, 5), 'S3'), lesson(13, range(6, 11)), lesson(14, range(12, 17)), lesson(15, range(18, 25)), lesson('Modul-Plus', range(26, 31))], extras: []},
   'ab-b12-m2': {slug: 'ab-b12-m2', book: 'ab', level: 'B1.2', lessons: [lesson(16, range(32, 37)), lesson(17, range(38, 43)), lesson(18, range(44, 51)), lesson('Modul-Plus', range(52, 57))], extras: []},

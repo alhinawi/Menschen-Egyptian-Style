@@ -129,3 +129,15 @@ book/page), keeping header, footer and audio untouched. The cover node needs
 
 `scripts/build-ab-b11-lessons.py` is a first attempt that assumed top-level page nodes; it refuses to
 write rather than guess, and needs the container-aware rewrite above.
+
+## State at 01:02
+Done on the branch: 111 scan-data pages (with `groups` and `matchings` present, HybridScan filters them),
+the five lesson JSONs generated from the ab-b12 templates by `scripts/build-ab-b11-lessons.py`
+(109 printed pages, 3-111), `ab-b11-m1..m4.ts` adapters copied from `ab-b12-m1..m4.ts` with the book id
+swapped, and the `library-data.ts` ranges from the Inhalt.
+
+Not working yet: the page renders nothing and throws `window.initMeanings is not a function` and
+`Cannot set properties of null (setting 'value')`. The B1.2 adapter queries elements that its own lesson
+file provides; the B1.1 file now carries B1.2's header and footer, so the missing piece is one of those
+hooks, most likely the meanings bootstrap the B1.2 page shell loads. Next step: diff the B1.2 header and
+footer and the `initMeanings` bootstrap against what the B1.1 file carries, then re-run the 390 preview.
