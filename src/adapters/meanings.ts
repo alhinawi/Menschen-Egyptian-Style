@@ -4,6 +4,7 @@ import {serviceLifecycle} from './lifecycle';
 import {flushSync} from 'react-dom';
 import {selectionStore} from '../meanings/selectionStore';
 import {recordPronunciationUrl,ttsUrl} from '../tts-audio';
+import {loadUnreviewedTranslations,unreviewedTranslation} from '../meanings/unreviewedTranslations';
 import {meaningStore} from '../meanings/meaningStore';
 import {resolveSentence} from '../sentences/resolveSentence';
 import sentenceArabic from '../sentences/sentences-ar.json';
@@ -67,11 +68,11 @@ function refresh(autoplay=false){
  if(missing.length){
   const parts=current.selectionParts?current.selectionParts.map((p:any)=>hasCuratedTranslation(p.arabic)?p.arabic:'…'):[view.arabic];
   for(const item of missing)recordMissingTranslation(item.text,current.selectionParts?'selection':mode);
-  void Promise.all(missing.map(async item=>{try{return {index:item.index,text:await automaticArabic(item.text),failed:false}}catch{return {index:item.index,text:'الترجمة مش متاحة دلوقتي. جرّب تاني بعد شوية.',failed:true}}})).then(results=>{
+  void loadUnreviewedTranslations().then(()=>Promise.all(missing.map(async item=>{const precomputed=unreviewedTranslation(item.text);try{return {index:item.index,text:precomputed??await automaticArabic(item.text),failed:false,bundled:!!precomputed}}catch{return {index:item.index,text:precomputed??'الترجمة مش متاحة دلوقتي. جرّب تاني بعد شوية.',failed:false,bundled:!!precomputed}}})).then(results=>{
    if(version!==translationVersion)return;
    for(const result of results)parts[result.index]=result.text;
-   meaningStore.update({arabic:parts.join('\n\n'),machineState:results.some(r=>r.failed)?'error':'done'});
-  });
+   meaningStore.update({arabic:parts.join('\n\n'),machineBundled:results.some(r=>r.bundled),machineState:results.some(r=>r.failed)?'error':'done'});
+  }));
  }
 }
 

@@ -10,12 +10,14 @@ export interface MeaningSnapshot {
   pendingHidden: boolean;
   pending: string;
   machine: boolean;
+  /** True when the Arabic came from the unreviewed precomputed layer rather than a live call. */
+  machineBundled: boolean;
   machineState: 'idle'|'loading'|'done'|'error';
 }
 
 type ActionMap = Record<string, (() => void) | undefined>;
 
-const initial: MeaningSnapshot = {german: '', arabic: '', mode: 'word', wordDisabled: true, sentenceDisabled: true, audioDisabled: true, voice: 'none', pendingHidden: true, pending: '', machine:false, machineState:'idle'};
+const initial: MeaningSnapshot = {german: '', arabic: '', mode: 'word', wordDisabled: true, sentenceDisabled: true, audioDisabled: true, voice: 'none', pendingHidden: true, pending: '', machine:false, machineBundled:false, machineState:'idle'};
 let snapshot = initial, actions: ActionMap = {}, listeners = new Set<() => void>();
 
 export const meaningStore = {
