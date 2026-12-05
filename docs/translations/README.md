@@ -26,3 +26,27 @@ The free anonymous service has daily limits and depends on the visitor's connect
 ## Checks
 
 `node tests/react/automatic-translation.cjs` covers 320/390 layouts, reviewed translations unchanged, missing words, missing sentences, cached results, local queue, quota failures, retry, delayed-response races and mixed reviewed/missing selections. It also performs one live browser request to verify CORS and real German-to-Arabic output. Screenshots of the live result and failure state were inspected at phone size. Build, TypeScript, content and hybrid-scan regression pass.
+
+## Unreviewed machine layer (bundled)
+
+`src/meanings/unreviewed-machine-ar.json` carries Arabic that free machine translation produced for backlog items, so a reader still gets Arabic for a tapped word or sentence when the live service is rate limited or the phone is offline. It is a separate layer and is never merged into the curated dictionaries.
+
+- `entries` maps the normalized German text (NFC, trimmed, single spaces, lowercased) to Arabic, the same key the runtime uses.
+- It is used only where no curated Egyptian-Arabic entry exists. Curated always wins: a reviewed entry in a dictionary is returned before the layer is even consulted.
+- The popup carries the origin in `data-translation-source` (`curated`, `machine-unreviewed`, or `machine` for a live call) for tests and audits. Nothing is shown to the reader; the badge stays removed at the user's request.
+- Coverage at the last generation: 2,390 of the 6,190 backlog items (1,882 Google, 508 MyMemory). Items outside the layer still fall back to the live MyMemory call described above.
+- Machine text may be standard Arabic rather than Egyptian Arabic, and it is not approved content. Treat it as a placeholder that improves the reader's experience until a person reviews it.
+
+### Reviewing and replacing an entry
+
+```sh
+node scripts/unreviewed-translations.cjs count                 # how many, by provider
+node scripts/unreviewed-translations.cjs list "der Bahnhof"    # find the German text and its machine Arabic
+node scripts/unreviewed-translations.cjs remove "der Bahnhof"  # after the reviewed Arabic exists
+```
+
+1. Put the reviewed Egyptian Arabic into the right curated dictionary, using the same key.
+2. Run `remove` for that text so the machine placeholder stops shadowing the queue.
+3. Rebuild (`npm run build`) so the bundled layer matches the file.
+
+Deleting a key without adding a curated entry only sends that text back to the live fallback, so the two steps belong together. `provider` and `generatedAt` record how the layer was produced; they are informational and are not rewritten by `remove`.
