@@ -7,7 +7,7 @@
    - the recorded tracks are not files on this host. /assets/*.mp3 here is the SPA fallback, and
      the real recording lives on the audio host under the same path, so media always resolves
      through the audio host before anything is stored. */
-const VERSION = '2026-12-05.7';
+const VERSION = '2026-12-05.8';
 const SHELL = 'menschen-shell-' + VERSION;
 const PAGES = 'menschen-pages-' + VERSION;
 const ASSETS = 'menschen-assets-' + VERSION;
@@ -273,7 +273,12 @@ async function cachedPage(request) {
 async function navigation(request) {
   const cache = await caches.open(PAGES);
   try {
-    const response = await fetch(request);
+    // Bypass the browser's own HTTP cache: offline it can still answer a navigation with a stale
+    // shell, which hides the page that was saved and keeps the notice page from ever appearing.
+    const response = await Promise.race([
+      fetch(request, {cache: 'no-store'}),
+      new Promise((resolve, reject) => setTimeout(() => reject(new Error('navigation timeout')), 6000)),
+    ]);
     if (storeable(response, HTML)) cache.put(request, response.clone()).catch(() => {});
     return response;
   } catch (error) { /* offline or unreachable: answer from the device */ }
