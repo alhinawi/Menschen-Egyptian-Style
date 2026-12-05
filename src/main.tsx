@@ -47,3 +47,5 @@ start().catch(error => {
   console.error(error);
   document.getElementById('react-book-root')!.textContent = 'تعذّر فتح الدرس. جرّب تحديث الصفحة.';
 });
+import {registerPwa} from './pwa';
+registerPwa();

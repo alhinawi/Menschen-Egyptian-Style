@@ -170,6 +170,7 @@ export default defineConfig({define:{__MENSCHEN_TTS__:JSON.stringify(ON_CLOUDFLA
   }
   else if(/\.(css|svg|png|jpg|webp|mp3)$/.test(name))fs.copyFileSync(name,path.join('dist',name));
  }
+ if(fs.existsSync('sw.js'))fs.copyFileSync('sw.js',path.join('dist','sw.js'));
  const spa = fs.readFileSync('dist/index.html','utf8');
  const metas = JSON.parse(fs.readFileSync('src/route-meta.json','utf8'));
  for(const [file, m] of Object.entries(metas)){
