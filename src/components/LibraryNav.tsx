@@ -9,6 +9,7 @@ import {
   levelExtras, levelLessons, modulePages, levelCover,
 } from '../library-data';
 import {navigateLesson, prefetchLesson, resolveHref, lessonUrl as spaLessonUrl} from '../navigate';
+import {freeLesson, lessonSaved, onDownloadsChange, saveLesson} from '../pwa';
 // Styles: Tailwind utilities (see classNames) + authored shell rules in ../tailwind.css
 
 type Panel = 'nav' | 'pages' | null;
@@ -41,6 +42,8 @@ export function LibraryNav({slug}: {slug: string}) {
   const [headerSlot, setHeaderSlot] = useState<HTMLElement | null>(null);
   const [pageSlot, setPageSlot] = useState<HTMLElement | null>(null);
   const [pageIndex, setPageIndex] = useState(0);
+  const [, setDownloadTick] = useState(0);
+  useEffect(() => onDownloadsChange(() => setDownloadTick(tick => tick + 1)), []);
 
   useLayoutEffect(() => {
     const select = document.querySelector('.headerBrand select, #lessonNav');
@@ -205,13 +208,16 @@ export function LibraryNav({slug}: {slug: string}) {
                 {levelLessons(mod.book, level).map(entry => {
                   const isCurrent = entry.slug === slug && currentPage != null && entry.pages.includes(currentPage);
                   return (
-                    <a key={entry.slug + entry.label} className={'lnv-row flex items-center gap-[11px] px-5 py-[8.5px] font-normal text-[13.5px] font-[Arial,sans-serif] no-underline dark:text-[#ddd6c6]' + (isCurrent ? ' cur bg-[color-mix(in_srgb,var(--accent,#713c46)_12%,transparent)]' : ' text-[#3a332b]')}
+                    <div key={entry.slug + entry.label} className="lnv-rowWrap flex items-center">
+                    <a key={entry.slug + entry.label} className={'lnv-row flex-1 min-w-0 flex items-center gap-[11px] px-5 py-[8.5px] font-normal text-[13.5px] font-[Arial,sans-serif] no-underline dark:text-[#ddd6c6]' + (isCurrent ? ' cur bg-[color-mix(in_srgb,var(--accent,#713c46)_12%,transparent)]' : ' text-[#3a332b]')}
                       href={lessonUrl(entry)}
                       onClick={e => { e.preventDefault(); close(); void navigateLesson(entry.slug, String(entry.pages[0])); }}>
                       <span className={'lnv-no size-[26px] rounded-full border flex items-center justify-center font-bold text-[12px] font-[Georgia,serif] flex-none' + (isCurrent ? ' bg-[var(--accent,#713c46)] border-[var(--accent,#713c46)] text-white' : ' border-[#d8cba4] text-[#6b6152]')}>{entry.short === 'MP' ? '✦' : entry.short.replace('L', '')}</span>
                       <span className={'lnv-nm' + (isCurrent ? ' font-bold' : '') + (entry.short === 'MP' ? ' text-[#8a7d63] italic' : (isCurrent ? ' text-[var(--accent,#713c46)]' : ''))}>{entry.label}</span>
                       <span className="lnv-pp ml-auto text-[10.5px] text-[#a2946f] dark:text-[#9aa396]">pp. {entry.pages[0]}–{entry.pages[entry.pages.length - 1]}</span>
                     </a>
+                    <button type="button" className={'lnv-dl mr-3 size-8 min-h-8 flex-none rounded-full border text-[13px] p-0 ' + (lessonSaved(lessonUrl(entry)) ? 'border-[#2f7d4f] bg-[#e1f2e4] text-[#1f5a38]' : 'border-[#d8cba4] bg-white text-[#6b6152]')} aria-label={lessonSaved(lessonUrl(entry)) ? 'Offline gespeichert – Speicher freigeben' : 'Für offline speichern'} title={lessonSaved(lessonUrl(entry)) ? 'Offline gespeichert – Speicher freigeben' : 'Diese Lektion offline speichern'} onClick={e => { e.preventDefault(); e.stopPropagation(); const target = lessonUrl(entry); if (lessonSaved(target)) void freeLesson(target); else void saveLesson(target); }}>{lessonSaved(lessonUrl(entry)) ? '✓' : '⤓'}</button>
+                    </div>
                   );
                 })}
               </div>

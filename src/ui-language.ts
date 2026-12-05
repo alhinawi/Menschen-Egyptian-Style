@@ -43,7 +43,7 @@ export const UI_COPY: [string, string][] = [
  ['Check your details: a name of at least 2 characters, a valid email and a password of at least 8 characters','راجع البيانات: اسم من حرفين، بريد صحيح، وكلمة سر 8 أحرف على الأقل'],
  ['Connection problem. Please try again.','حصلت مشكلة في الاتصال. جرّب تاني.'],
  ['Progress saved & synced','تقدمك محفوظ ومتزامن'], ['Syncing your progress…','بيزامن تقدمك…'], ['Sync failed - will retry','المزامنة فشلت - هنحاول تاني'],
- ['Leaderboard','المتصدرين'], ['points','نقطة'], ['You','انت'], ['No scores yet - be the first!','لسه مفيش نتايج - كون أول واحد!'],
+ ['Leaderboard','المتصدرين'], ['points','نقطة'], ['Your rank','ترتيبك'], ['You','انت'], ['No scores yet - be the first!','لسه مفيش نتايج - كون أول واحد!'],
  ['The leaderboard is not available right now.','المتصدرين مش متاحين دلوقتي.'],
  ['Please verify your email address','أكّد بريدك الإلكتروني لو سمحت'], ['Resend verification email','ابعت إيميل التأكيد تاني'], ['Verification email sent','إيميل التأكيد اتبعت'],
  ['Email verified','تم تأكيد بريدك الإلكتروني'], ['Verification link expired or invalid','لينك التأكيد منتهي أو غلط'],
