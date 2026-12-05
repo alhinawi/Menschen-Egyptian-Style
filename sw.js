@@ -41,6 +41,8 @@ self.addEventListener('activate', event => {
       if (key.startsWith('menschen-') && !keep.has(key)) await caches.delete(key);
     }
     await offlineText();
+    const shell = await cachedShell();
+    if (shell) await keepShellAssets(shell);
     await self.clients.claim();
   })());
 });
@@ -187,6 +189,12 @@ async function cacheFirst(request, name, max, expected) {
     // a poisoned entry from an older build: drop it and go to the network
     await cache.delete(request, {ignoreVary: true}).catch(() => {});
   }
+  // The shell's own script and stylesheet live in the shell cache, which is never trimmed, so a
+  // full asset cache cannot take the app's bundle away from an offline reader.
+  if (name === ASSETS) {
+    const kept = await caches.match(request, {ignoreVary: true}).catch(() => null);
+    if (kept && typeOk(kept, expected)) return kept;
+  }
   const response = await fetch(request);
   if (storeable(response, expected) && !/__rangeprobe/.test(request.url)) {
     cache.put(request, response.clone()).then(() => trim(name, max)).catch(() => {});
@@ -289,6 +297,26 @@ async function offlineText() {
   return noticeCopy();
 }
 
+/* The shell's own script and stylesheet are kept in the shell cache, which trim() never touches:
+   without this a reader who has cached a few hundred assets can lose the app's bundle and the
+   shell boots to a blank page offline. */
+async function keepShellAssets(response) {
+  try {
+    const text = await response.clone().text();
+    const urls = [...new Set([...text.matchAll(/(?:src|href)="(\/assets\/[^"]+)"/g)].map(m => m[1]))];
+    if (!urls.length) return;
+    const shell = await caches.open(SHELL);
+    for (const url of urls) {
+      const have = await shell.match(url, {ignoreVary: true});
+      if (have) continue;
+      try {
+        const fresh = await fetch(url, {cache: 'no-store'});
+        if (fresh.ok && storeable(fresh, expectedType(url))) await shell.put(url, withoutRedirect(fresh));
+      } catch (error) { /* offline: the next online visit keeps them */ }
+    }
+  } catch (error) { /* a shell we cannot read is not fatal */ }
+}
+
 /* The app shell, rewritten as a plain response: a redirected entry may not answer a navigation. */
 async function cachedShell() {
   try {
@@ -379,6 +407,7 @@ async function navigation(request) {
     if (storeable(response, HTML)) {
       const clean = withoutRedirect(response);
       cache.put(request, clean.clone()).catch(() => {});
+      keepShellAssets(clean).catch(() => {});
       return clean;
     }
     return response;
