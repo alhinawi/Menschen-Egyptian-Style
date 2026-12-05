@@ -832,3 +832,8 @@ html body .hybridScan[data-scan-book='ab-a11'][data-scan-page='73'] .hybridField
 .hybridScan[data-auto-check] .hybridCheck{position:absolute;left:var(--chk-left,calc(100% - 38px));top:var(--chk-top,50%);font-size:1.3cqw}
 .hybridScan[data-auto-check] .hybridCheck output{font-size:1.3cqw;position:absolute;right:0;top:100%;background:#fff;white-space:nowrap}
 .hybridScan[data-auto-check]>.hybridCanvas{top:0;transform:translateX(-50%)}
+
+/* Scan pages keep the book page ratio: the sheet ends where the scan ends, so the docked player sits right under the page with no white strip. */
+:where(html[data-bookcss]) .page:has(>.hybridScan[data-auto-check]){height:var(--scan-page-h,1515px)!important;min-height:var(--scan-page-h,1515px)!important}
+/* The flip container paints the sheet behind the page; it takes the scan height too, so the desk shows instead of a white strip. */
+:where(html[data-bookcss]) .stf__parent{height:var(--scan-page-h,1515px)!important;min-height:var(--scan-page-h,1515px)!important}
