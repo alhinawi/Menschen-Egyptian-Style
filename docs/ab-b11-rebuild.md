@@ -141,3 +141,22 @@ Not working yet: the page renders nothing and throws `window.initMeanings is not
 file provides; the B1.1 file now carries B1.2's header and footer, so the missing piece is one of those
 hooks, most likely the meanings bootstrap the B1.2 page shell loads. Next step: diff the B1.2 header and
 footer and the `initMeanings` bootstrap against what the B1.1 file carries, then re-run the 390 preview.
+
+## Fixed audio player (owner's choice: option 1, exactly Netzwerky)
+Measured: the per-exercise play buttons are `.listen` controls inside the page markup, so they scroll
+and scale with the page; the dock (`.audioDock`, fixed, z 35, bottom 78px / 110px on small screens) is
+already anchored. Netzwerky has no in-page player at all: its player is a fixed pill above a fixed
+bottom bar (`components/Reader.tsx`, `fixed inset-x-0 bottom-16 ... rounded-full`).
+
+Plan for option 1:
+1. Hide `.listen` in the reader on the printed-page lessons (CSS only, `display:none` under the reader
+   themes), so no control floats over a scan.
+2. Make the dock always present on those lessons, with the track list for the current lesson reachable
+   from it (a small sheet listing the lesson's tracks, each one a row that plays in the same player).
+3. Track source per lesson comes from the existing per-lesson audio data (`data-src` values that the
+   `.listen` buttons carry today), so nothing new has to be authored for the audio itself.
+4. B1.1 note: the new scan pages carry no `.listen` markup at all, so B1.1 gets the dock and its track
+   sheet directly; the mapping is the per-Übung list already in `src/lessons/ab-b11-m5.json` (33 tracks,
+   each with its Lektion and Übung).
+Option 2 (a small marker per exercise that opens the fixed player on that track) stays available if
+teachers miss the per-exercise buttons; it is a smaller change on top of this one.
