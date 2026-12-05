@@ -7,7 +7,7 @@
    - the recorded tracks are not files on this host. /assets/*.mp3 here is the SPA fallback, and
      the real recording lives on the audio host under the same path, so media always resolves
      through the audio host before anything is stored. */
-const VERSION = '2026-12-05.16';
+const VERSION = '2026-12-05.17';
 // Cache names carry no build id. A build id in the name meant every upgrade deleted the caches,
 // and a reader's saved lessons live in them, so each release silently threw them away. Names are
 // now stable and activate() carries an older build's entries across instead of deleting them.
@@ -16,6 +16,9 @@ const PAGES = 'menschen-pages';
 const ASSETS = 'menschen-assets';
 const MEDIA = 'menschen-media';
 const MEDIA_MAX = 400;
+/* What the last activate() carried across from an older build, reported to the page so it can
+   wait for the migration before it judges whether a saved lesson is still there. */
+const migrationState = {done: false, migrated: 0, dropped: 0};
 const ASSETS_MAX = 3000;
 const AUDIO_ORIGIN = 'https://menscheny-audio.pages.dev';
 const OFFLINE_COPY = '/__menschen-offline-copy';
@@ -38,6 +41,8 @@ self.addEventListener('activate', event => {
     // stable cache of its kind, entry by entry, before it is dropped. Nothing a reader saved is
     // lost on upgrade, and no future build can lose it by renaming a cache.
     const keep = new Set([SHELL, PAGES, ASSETS, MEDIA]);
+    migrationState.migrated = 0;
+    migrationState.dropped = 0;
     const target = key =>
       key.startsWith('menschen-media') ? MEDIA
       : key.startsWith('menschen-pages') ? PAGES
@@ -55,12 +60,19 @@ self.addEventListener('activate', event => {
           if (!response) continue;
           // A redirected response cannot be stored again, so every entry is rewrapped first, the
           // same way stored pages already are. A failure is counted, never silently dropped.
-          try { await to.put(request, withoutRedirect(response)); } catch (error) { lost += 1; }
+          try { await to.put(request, withoutRedirect(response)); migrationState.migrated += 1; } catch (error) { lost += 1; }
         }
       } catch (error) { /* a cache we cannot read is dropped below */ }
-      if (lost) console.warn('menschen: could not carry ' + lost + ' entries out of ' + key);
-      await caches.delete(key);
+      if (lost) {
+        // Never drop the source while it still holds something we could not carry across.
+        migrationState.dropped += lost;
+        console.warn('menschen: could not carry ' + lost + ' entries out of ' + key);
+      } else {
+        await caches.delete(key);
+      }
     }
+    migrationState.done = true;
+    for (const client of await self.clients.matchAll()) client.postMessage({type: 'MIGRATED', migrated: migrationState.migrated, dropped: migrationState.dropped});
     await offlineText();
     const shell = await cachedShell();
     if (shell) await keepShellAssets(shell);
@@ -173,6 +185,9 @@ self.addEventListener('message', event => {
   if (data.type === 'SKIP_WAITING') self.skipWaiting();
   if (data.type === 'VERSION' && event.source) event.source.postMessage({type: 'VERSION', version: VERSION});
   if (data.type === 'LANG' && data.copy) event.waitUntil(saveOfflineCopy(data.copy));
+  if (data.type === 'MIGRATION_STATE' && event.source) {
+    event.source.postMessage({type: 'MIGRATED', done: migrationState.done, migrated: migrationState.migrated, dropped: migrationState.dropped});
+  }
   if (data.type === 'CACHE_URLS' && Array.isArray(data.urls)) event.waitUntil((async () => {
     const stored = [];
     const failed = [];

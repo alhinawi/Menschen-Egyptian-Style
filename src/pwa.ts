@@ -148,8 +148,36 @@ async function cachedUrlSet(): Promise<Set<string>> {
   return present;
 }
 
+/* The worker reports what its activate() carried across from an older build. Records are judged
+   only after that, so a migration still copying cannot look like a lesson whose files are gone. */
+let migrationWait: Promise<{migrated: number; dropped: number}> | null = null;
+
+function migrationFinished(timeout = 8000): Promise<{migrated: number; dropped: number}> {
+  if (migrationWait) return migrationWait;
+  migrationWait = new Promise(resolve => {
+    const worker = navigator.serviceWorker && navigator.serviceWorker.controller;
+    if (!worker) { resolve({migrated: 0, dropped: 0}); return; }
+    let settled = false;
+    const finish = (value: {migrated: number; dropped: number}) => {
+      if (settled) return;
+      settled = true;
+      navigator.serviceWorker.removeEventListener('message', onMessage as EventListener);
+      resolve(value);
+    };
+    const onMessage = (event: MessageEvent) => {
+      const data = event.data || {};
+      if (data.type === 'MIGRATED') finish({migrated: Number(data.migrated) || 0, dropped: Number(data.dropped) || 0});
+    };
+    navigator.serviceWorker.addEventListener('message', onMessage as EventListener);
+    worker.postMessage({type: 'MIGRATION_STATE'});
+    window.setTimeout(() => finish({migrated: -1, dropped: -1}), timeout);
+  });
+  return migrationWait;
+}
+
 export async function reconcileDownloads(): Promise<string[]> {
   if (typeof caches === 'undefined') return [];
+  await migrationFinished();
   const all = readDownloads();
   const keys = Object.keys(all);
   if (!keys.length) return [];
@@ -171,9 +199,12 @@ export async function reconcileDownloads(): Promise<string[]> {
     // Only a lesson whose page is gone is really gone. Missing files inside it mark it for a
     // repair; they never erase what the reader saved.
     if (!pagePresent) { delete all[key]; dropped.push(key); changed = true; continue; }
-    const complete = urls.every(url => has(url));
-    if (!complete && !record.incomplete) {
-      all[key] = {...record, incomplete: true};
+    const present = urls.filter(url => has(url));
+    const complete = present.length === urls.length;
+    if (!complete) {
+      // Keep what the reader did. Only the files that are really gone leave the list, and the
+      // record stays so a re-save repairs it instead of starting from nothing.
+      all[key] = {...record, urls: present, incomplete: true};
       changed = true;
       // A lesson that cannot run must not be served as if it could: with its page out of the
       // cache an offline open falls to the shell and the notice instead of hanging on a chunk
