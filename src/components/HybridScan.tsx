@@ -24,6 +24,8 @@ export function HybridScan({data}:{data:ScanData}){
  const [autoKey,setAutoKey]=useState('');
  const auto=autoKey===pageKey;
  useLayoutEffect(()=>{const el=tools.current;if(!el||auto)return;if(getComputedStyle(el).display!=='contents')setAutoKey(pageKey)},[pageKey,auto]);
+ // The book page is taller than the scan (it used to reserve room for the check row). With the checks beside their exercises and the player docked, the sheet takes the scan ratio, so no white strip is left under the page.
+ useLayoutEffect(()=>{const root=document.documentElement;if(!auto){root.style.removeProperty('--scan-page-h');return}root.style.setProperty('--scan-page-h',(900*data.height/data.width).toFixed(1)+'px');return()=>{root.style.removeProperty('--scan-page-h')}},[auto,data.width,data.height]);
  const groupTop=(g:string)=>{const ys=[...data.fields.filter(f=>f.group===g).map(f=>f.y),...(data.matchings||[]).filter(m=>m.group===g).flatMap(m=>m.ys||[])];return ys.length?Math.max(1,Math.min(...ys)/data.height*100):50};
  useLayoutEffect(()=>{const el=tools.current;if(!el)return;const measure=()=>{const h=Math.ceil(el.offsetHeight)+12;setToolSpace(Math.max(90,h))};measure();const observer=new ResizeObserver(measure);observer.observe(el);return ()=>observer.disconnect()},[data]);
  const box=(b:ScanBox):CSSProperties=>({left:b.x/data.width*100+'%',top:b.y/data.height*100+'%',width:b.w/data.width*100+'%',height:b.h/data.height*100+'%'});

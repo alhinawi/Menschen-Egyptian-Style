@@ -837,3 +837,9 @@ html body .hybridScan[data-scan-book='ab-a11'][data-scan-page='73'] .hybridField
    with a touch area that reaches 10px past it on every side. The result label stacks under the button. */
 .hybridScan[data-auto-check] .hybridCheck button.compactCheckButton{width:max(32px,6.7cqw)!important;height:max(32px,6.7cqw)!important;min-width:0!important;min-height:0!important;font-size:max(21px,4.6cqw)!important}
 .hybridScan[data-auto-check] .hybridCheck button.compactCheckButton::after{width:auto;height:auto;inset:-2.3cqw}
+
+
+/* Scan pages keep the book page ratio: the sheet ends where the scan ends, so the docked player sits right under the page with no white strip. */
+:where(html[data-bookcss]) .page:has(>.hybridScan[data-auto-check]){height:var(--scan-page-h,1515px)!important;min-height:var(--scan-page-h,1515px)!important}
+/* The flip container paints the sheet behind the page; it takes the scan height too, so the desk shows instead of a white strip. */
+:where(html[data-bookcss]) .stf__parent{height:var(--scan-page-h,1515px)!important;min-height:var(--scan-page-h,1515px)!important}
