@@ -78,6 +78,14 @@ export const UI_COPY: [string, string][] = [
  ['Go to any lesson','روح لأي درس'], ['Switch lessons and books from the menu above','بدّل بين الدروس والكتب من القايمة اللي فوق'],
  ['Audio uses the original recording when available, and a generated voice otherwise.','الصوت في النسخة دي: النطق بيتشغّل بالتسجيل الأصلي لما يكون موجود، وبصوت مولّد تلقائيًا لما يكونش.'],
  ['Could not open the lesson. Please refresh the page.','تعذّر فتح الدرس. جرّب تحديث الصفحة.'],
+ ['Save for offline','نزّل أوفلاين'], ['Saving…','بيحفظ…'],
+ ['Saved offline - free up space','محفوظ أوفلاين - امسحه عشان تفضى مساحة'],
+ ['Save this lesson for offline use','نزّل الدرس ده عشان يفتح من غير نت'],
+ ['Could not save the lesson. Please try again.','تعذّر حفظ الدرس. جرّب تاني.'],
+ ['New version available','فيه نسخة جديدة'], ['Update','حدّث'], ['Loading …','بيحمّل …'],
+ ['This page is not saved for offline','الصفحة دي مش محفوظة أوفلاين'],
+ ['To use it offline, download the lesson first.','عشان تستخدمها أوفلاين، نزّل الدرس الأول.'],
+ ['Back to the library','ارجع للمكتبة'],
 ];
 const toArabic = new Map(UI_COPY), toEnglish = new Map(UI_COPY.map(([en, ar]) => [ar, en]));
 export function uiText(text: string, lang: UiLanguage = language): string {

@@ -128,5 +128,16 @@
   "Follow UI": "Wie UI",
   "Sign in and save your progress": "Melde dich an und speichere deinen Fortschritt",
   "Create an account or sign in to save your progress. The more you solve, the higher your name climbs on the leaderboard.": "Erstelle ein Konto oder melde dich an, um deinen Fortschritt zu speichern. Je mehr du löst, desto höher steigt dein Name in der Rangliste.",
-  "Use another Google account": "Anderes Google-Konto verwenden"
+  "Use another Google account": "Anderes Google-Konto verwenden",
+  "Save for offline": "Für offline speichern",
+  "Saving…": "Speichert …",
+  "Saved offline - free up space": "Offline gespeichert - Speicher freigeben",
+  "Save this lesson for offline use": "Diese Lektion offline speichern",
+  "Could not save the lesson. Please try again.": "Speichern fehlgeschlagen. Bitte versuche es erneut.",
+  "New version available": "Neue Version verfügbar",
+  "Update": "Aktualisieren",
+  "Loading …": "Lädt …",
+  "This page is not saved for offline": "Diese Seite ist offline nicht gespeichert",
+  "To use it offline, download the lesson first.": "Für offline musst du die Lektion vorher herunterladen.",
+  "Back to the library": "Zur Bibliothek"
 }

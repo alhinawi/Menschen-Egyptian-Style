@@ -216,7 +216,7 @@ export function LibraryNav({slug}: {slug: string}) {
                       <span className={'lnv-nm' + (isCurrent ? ' font-bold' : '') + (entry.short === 'MP' ? ' text-[#8a7d63] italic' : (isCurrent ? ' text-[var(--accent,#713c46)]' : ''))}>{entry.label}</span>
                       <span className="lnv-pp ml-auto text-[10.5px] text-[#a2946f] dark:text-[#9aa396]">pp. {entry.pages[0]}–{entry.pages[entry.pages.length - 1]}</span>
                     </a>
-                    <button type="button" className={'lnv-dl mr-3 size-8 min-h-8 flex-none rounded-full border text-[13px] p-0 ' + (lessonSaved(lessonUrl(entry)) ? 'border-[#2f7d4f] bg-[#e1f2e4] text-[#1f5a38]' : 'border-[#d8cba4] bg-white text-[#6b6152]')} aria-label={lessonSaved(lessonUrl(entry)) ? 'Offline gespeichert – Speicher freigeben' : 'Für offline speichern'} title={lessonSaved(lessonUrl(entry)) ? 'Offline gespeichert – Speicher freigeben' : 'Diese Lektion offline speichern'} onClick={e => { e.preventDefault(); e.stopPropagation(); const target = lessonUrl(entry); if (lessonSaved(target)) void freeLesson(target); else void saveLesson(target); }}>{lessonSaved(lessonUrl(entry)) ? '✓' : '⤓'}</button>
+                    <LessonDownload target={lessonUrl(entry)}/>
                     </div>
                   );
                 })}
@@ -264,4 +264,33 @@ export function LibraryNav({slug}: {slug: string}) {
         </div>
       </div>, document.body)}
   </>;
+}
+
+/**
+ * The download control for one lesson. While the files are being cached it is disabled and shows
+ * progress, so a second tap cannot start a second save; the check mark only appears after the
+ * worker confirmed the page and the recordings are really in a cache, and a failed save shows a
+ * retry mark instead of a check.
+ */
+function LessonDownload({target}: {target: string}) {
+  const {t} = useUiLanguage();
+  const [saving, setSaving] = useState(false);
+  const [failed, setFailed] = useState(false);
+  const [, setTick] = useState(0);
+  useEffect(() => onDownloadsChange(() => setTick(tick => tick + 1)), []);
+  const saved = lessonSaved(target);
+  const label = saving ? t('Saving…') : saved ? t('Saved offline - free up space') : failed ? t('Could not save the lesson. Please try again.') : t('Save for offline');
+  const glyph = saving ? '…' : saved ? '✓' : failed ? '!' : '⤓';
+  const tone = saved ? 'border-[#2f7d4f] bg-[#e1f2e4] text-[#1f5a38]' : failed ? 'border-[#a8422f] bg-[#fbe6e1] text-[#8a2f20]' : 'border-[#d8cba4] bg-white text-[#6b6152]';
+  return <button type="button" disabled={saving} aria-busy={saving || undefined} aria-label={label} title={saved ? label : t('Save this lesson for offline use')}
+    className={'lnv-dl mr-3 size-8 min-h-8 flex-none rounded-full border text-[13px] p-0 ' + tone + (saving ? ' animate-pulse' : '')}
+    onClick={async e => {
+      e.preventDefault();
+      e.stopPropagation();
+      if (saving) return;
+      if (saved) { await freeLesson(target); return; }
+      setFailed(false);
+      setSaving(true);
+      try { await saveLesson(target); } catch { setFailed(true); } finally { setSaving(false); }
+    }}>{glyph}</button>;
 }

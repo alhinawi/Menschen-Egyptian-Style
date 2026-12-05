@@ -1,5 +1,56 @@
 // Installability and offline: the service worker keeps the reader shell, the pages he opened and
 // the audio he played, and offers a refresh as soon as a newer build is waiting.
+//
+// The download flow only ever reports a lesson as saved when the files really are in a cache:
+// the worker answers CACHE_URLS with the URLs it stored, and saveLesson checks the page and the
+// recordings against that answer. A lesson whose files are missing shows as not saved, never as a
+// green check over nothing.
+import {trackAudioUrl} from './tts-audio';
+import {getUiLanguage, subscribeUiLanguage, uiText} from './ui-language';
+
+const DOWNLOADS = 'menschen-offline-lessons';
+const HTML = /^text\/html/i;
+const AUDIO = /^audio\//i;
+
+type DownloadRecord = {urls: string[]; at: number};
+
+function readDownloads(): Record<string, DownloadRecord> {
+  try { return JSON.parse(localStorage.getItem(DOWNLOADS) || '{}'); } catch { return {}; }
+}
+
+function writeDownloads(value: Record<string, DownloadRecord>) {
+  try { localStorage.setItem(DOWNLOADS, JSON.stringify(value)); } catch {}
+}
+
+function lessonKeyOf(url: string) {
+  return new URL(url, location.origin).pathname;
+}
+
+/* The wording of the worker's own offline page, in the reader's interface language. */
+function offlineCopy() {
+  const lang = getUiLanguage();
+  return {
+    lang: lang === 'ar' ? 'ar-EG' : lang,
+    dir: lang === 'ar' ? 'rtl' : 'ltr',
+    title: uiText('This page is not saved for offline', lang),
+    body: uiText('To use it offline, download the lesson first.', lang),
+    link: uiText('Back to the library', lang),
+  };
+}
+
+function tellLanguage(worker?: ServiceWorker | null) {
+  const target = worker || navigator.serviceWorker.controller;
+  if (target) target.postMessage({type: 'LANG', copy: offlineCopy()});
+}
+
+/* The recorded tracks are not files on this host: /assets/*.mp3 answers the SPA fallback here and
+   the recording itself lives on the audio host, so a lesson is saved from the real URL. */
+function playableAudioUrl(src: string): string {
+  const absolute = new URL(src, location.href);
+  if (absolute.origin !== location.origin) return absolute.href;
+  return new URL(trackAudioUrl(absolute.pathname.replace(/^\//, '')), location.href).href;
+}
+
 function savePageResources() {
   const controller = navigator.serviceWorker.controller;
   if (!controller) return;
@@ -16,14 +67,22 @@ export function registerPwa() {
   const hadController = !!navigator.serviceWorker.controller;
   let reloading = false;
   navigator.serviceWorker.addEventListener('controllerchange', () => {
+    if (navigator.serviceWorker.controller) tellLanguage(navigator.serviceWorker.controller);
+    void reconcileDownloads();
     if (!hadController || reloading) return;
     reloading = true;
     location.reload();
   });
+  navigator.serviceWorker.addEventListener('message', event => {
+    if (event.data && event.data.type === 'VERSION') tellLanguage(navigator.serviceWorker.controller);
+  });
+  subscribeUiLanguage(() => tellLanguage());
   window.addEventListener('load', () => {
     navigator.serviceWorker.ready.then(ready => {
       const page = ready.active;
       if (page) page.postMessage({type: 'CACHE_URL', url: location.href});
+      tellLanguage(ready.active);
+      void reconcileDownloads();
     }).catch(() => {});
     navigator.serviceWorker.register('/sw.js', {scope: '/'}).then(registration => {
       const offer = (worker: ServiceWorker) => {
@@ -33,14 +92,14 @@ export function registerPwa() {
         bar.setAttribute('role', 'status');
         bar.style.cssText = 'position:fixed;left:12px;right:12px;bottom:calc(var(--reader-controls-height,56px) + 12px);z-index:80;display:flex;align-items:center;gap:10px;justify-content:space-between;padding:10px 12px;border-radius:10px;background:#315a4a;color:#fffefa;font:600 14px system-ui,sans-serif;box-shadow:0 6px 18px #0003';
         const label = document.createElement('span');
-        label.textContent = 'Neue Version verfügbar';
+        label.textContent = uiText('New version available');
         const button = document.createElement('button');
         button.type = 'button';
-        button.textContent = 'Aktualisieren';
+        button.textContent = uiText('Update');
         button.style.cssText = 'flex:none;padding:8px 12px;border:0;border-radius:8px;background:#fffefa;color:#315a4a;font:700 14px system-ui,sans-serif;cursor:pointer';
         button.addEventListener('click', () => {
           button.disabled = true;
-          button.textContent = 'Lädt …';
+          button.textContent = uiText('Loading …');
           worker.postMessage({type: 'SKIP_WAITING'});
         });
         bar.append(label, button);
@@ -60,51 +119,47 @@ export function registerPwa() {
   });
 }
 
-
-type DownloadRecord = {urls: string[]; at: number};
-const DOWNLOADS = 'menschen-offline-lessons';
-
-function readDownloads(): Record<string, DownloadRecord> {
-  try { return JSON.parse(localStorage.getItem(DOWNLOADS) || '{}'); } catch { return {}; }
+/** True when the URL is in a cache and the stored response really is of the wanted type. */
+async function cachedAs(url: string, type: RegExp): Promise<boolean> {
+  if (typeof caches === 'undefined') return false;
+  try {
+    const response = await caches.match(url, {ignoreVary: true});
+    if (!response || !response.ok) return false;
+    return type.test(response.headers.get('content-type') || '');
+  } catch {
+    return false;
+  }
 }
 
-function writeDownloads(value: Record<string, DownloadRecord>) {
-  try { localStorage.setItem(DOWNLOADS, JSON.stringify(value)); } catch {}
-}
-
-function lessonResources(): string[] {
-  const urls = new Set<string>();
-  urls.add(location.origin + location.pathname);
-  document.querySelectorAll<HTMLImageElement>('img[src]').forEach(img => {
-    if (img.src.startsWith(location.origin)) urls.add(img.src);
-  });
-  document.querySelectorAll<HTMLAudioElement>('audio').forEach(audio => {
-    const src = audio.getAttribute('src') || audio.querySelector('source')?.getAttribute('src') || '';
-    if (src) urls.add(new URL(src, location.href).href);
-  });
-  performance.getEntriesByType('resource').forEach(entry => {
-    if (entry.name.startsWith(location.origin) && !entry.name.includes('/api/')) urls.add(entry.name);
-  });
-  return [...urls];
-}
-
-function send(message: unknown): Promise<void> {
-  return new Promise(resolve => {
-    const worker = navigator.serviceWorker.controller;
-    if (!worker) { resolve(); return; }
-    const done = (event: MessageEvent) => {
-      if (event.data && (event.data.type === 'CACHED' || event.data.type === 'FREED')) {
-        navigator.serviceWorker.removeEventListener('message', done);
-        resolve();
+/**
+ * A new worker version deletes the previous version's caches, so the download records can point
+ * at files that no longer exist. Check every record against the caches that survived and drop the
+ * ones whose page or recordings are gone: the lesson shows as not saved instead of a check mark
+ * over nothing.
+ */
+export async function reconcileDownloads(): Promise<string[]> {
+  if (typeof caches === 'undefined') return [];
+  const all = readDownloads();
+  const keys = Object.keys(all);
+  const dropped: string[] = [];
+  for (const key of keys) {
+    const record = all[key];
+    const urls = Array.isArray(record?.urls) ? record.urls : [];
+    const pageUrl = urls.find(url => { try { return new URL(url).pathname === key; } catch { return false; } }) || location.origin + key;
+    let intact = await cachedAs(pageUrl, HTML);
+    if (intact) {
+      for (const url of urls.filter(u => /\.mp3(\?|$)/i.test(u))) {
+        if (!(await cachedAs(url, AUDIO))) { intact = false; break; }
       }
-    };
-    navigator.serviceWorker.addEventListener('message', done);
-    worker.postMessage(message);
-    window.setTimeout(() => { navigator.serviceWorker.removeEventListener('message', done); resolve(); }, 60000);
-  });
+    }
+    if (!intact) { delete all[key]; dropped.push(key); }
+  }
+  if (dropped.length) {
+    writeDownloads(all);
+    notifyDownloads();
+  }
+  return dropped;
 }
-
-
 
 const transcriptLoaders = import.meta.glob('./audio-transcripts/*.json');
 
@@ -126,16 +181,47 @@ export function onDownloadsChange(listener: () => void) {
   return () => { downloadListeners.delete(listener); };
 }
 
-function lessonKeyOf(url: string) {
-  return new URL(url, location.origin).pathname;
-}
-
 export function lessonSaved(url: string) {
   return !!readDownloads()[lessonKeyOf(url)];
 }
 
+type WorkerAnswer = {type: string; stored?: string[]; failed?: string[]};
+
+/** Post to the worker and resolve with its answer; null when there is no worker or it stays silent. */
+function send(message: unknown, timeout = 60000): Promise<WorkerAnswer | null> {
+  return new Promise(resolve => {
+    const worker = navigator.serviceWorker.controller;
+    if (!worker) { resolve(null); return; }
+    const done = (event: MessageEvent) => {
+      if (event.data && (event.data.type === 'CACHED' || event.data.type === 'FREED')) {
+        navigator.serviceWorker.removeEventListener('message', done);
+        resolve(event.data as WorkerAnswer);
+      }
+    };
+    navigator.serviceWorker.addEventListener('message', done);
+    worker.postMessage(message);
+    window.setTimeout(() => { navigator.serviceWorker.removeEventListener('message', done); resolve(null); }, timeout);
+  });
+}
+
+/** Wait for a controlling worker; a save without one would cache nothing. */
+async function controlled(timeout = 8000): Promise<boolean> {
+  if (navigator.serviceWorker.controller) return true;
+  try { await navigator.serviceWorker.ready; } catch { return false; }
+  const started = Date.now();
+  while (Date.now() - started < timeout) {
+    if (navigator.serviceWorker.controller) return true;
+    await new Promise(resolve => setTimeout(resolve, 200));
+  }
+  return !!navigator.serviceWorker.controller;
+}
+
 function collect(frame: HTMLIFrameElement, key: string) {
   const urls = new Set<string>([location.origin + key]);
+  const audio = (src: string) => {
+    if (!src || src.startsWith('blob:') || src.includes('/api/')) return;
+    urls.add(playableAudioUrl(src));
+  };
   try {
     const doc = frame.contentDocument;
     if (!doc) return [...urls];
@@ -144,22 +230,34 @@ function collect(frame: HTMLIFrameElement, key: string) {
     });
     doc.querySelectorAll('[data-audio-src]').forEach(marker => {
       const src = marker.getAttribute('data-audio-src');
-      if (src) urls.add(new URL(src, location.href).href);
+      if (src) audio(src);
     });
-    doc.querySelectorAll<HTMLAudioElement>('audio').forEach(audio => {
-      const src = audio.getAttribute('src') || audio.querySelector('source')?.getAttribute('src') || '';
-      if (src) urls.add(new URL(src, location.href).href);
+    doc.querySelectorAll<HTMLAudioElement>('audio').forEach(element => {
+      const src = element.getAttribute('src') || element.querySelector('source')?.getAttribute('src') || '';
+      if (src) audio(src);
     });
     frame.contentWindow?.performance.getEntriesByType('resource').forEach(entry => {
-      if (entry.name.startsWith(location.origin) && !entry.name.includes('/api/')) urls.add(entry.name);
+      if (!entry.name.startsWith(location.origin) || entry.name.includes('/api/')) return;
+      if (/\.mp3(\?|$)/i.test(entry.name)) audio(entry.name);
+      else urls.add(entry.name.split('#')[0]);
     });
   } catch {}
   return [...urls];
 }
 
+export class SaveFailed extends Error {
+  missing: string[];
+  constructor(missing: string[]) {
+    super('offline save incomplete');
+    this.name = 'SaveFailed';
+    this.missing = missing;
+  }
+}
+
 /** Save one lesson for offline use: its page, every scan and audio file, transcripts and the assets it loads. */
 export async function saveLesson(url: string) {
   const key = lessonKeyOf(url);
+  if (!(await controlled())) throw new SaveFailed(['service worker']);
   const frame = document.createElement('iframe');
   frame.setAttribute('aria-hidden', 'true');
   frame.style.cssText = 'position:fixed;left:-9999px;top:0;width:412px;height:915px;border:0;visibility:hidden';
@@ -173,10 +271,16 @@ export async function saveLesson(url: string) {
   await new Promise(resolve => setTimeout(resolve, 2500));
   const urls = collect(frame, key);
   frame.remove();
-  await send({type: 'CACHE_URLS', urls});
+  const answer = await send({type: 'CACHE_URLS', urls});
+  if (!answer || !Array.isArray(answer.stored)) throw new SaveFailed(['service worker']);
+  const stored = new Set(answer.stored);
+  const pageUrl = location.origin + key;
+  const required = [pageUrl, ...urls.filter(u => /\.mp3(\?|$)/i.test(u))];
+  const missing = required.filter(u => !stored.has(u));
+  if (missing.length) throw new SaveFailed(missing);
   await warmTranscripts(key);
   const all = readDownloads();
-  all[key] = {urls, at: Date.now()};
+  all[key] = {urls: answer.stored, at: Date.now()};
   writeDownloads(all);
   notifyDownloads();
 }

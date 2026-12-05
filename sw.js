@@ -1,12 +1,26 @@
 /* Menschen service worker: app shell plus on-demand caching of reader pages, transcripts and audio,
-   so the books he teaches from open without internet. Audio is capped so the cache stays sensible. */
-const VERSION = '2026-12-05.5';
+   so the books he teaches from open without internet. Audio is capped so the cache stays sensible.
+
+   Two rules this worker never breaks, learned from a run that saved HTML under .mp3 keys:
+   - a response is only stored (and only served from cache) when its content-type matches the
+     cache it goes into: audio/* for the media cache, image/* for images, never HTML for a script;
+   - the recorded tracks are not files on this host. /assets/*.mp3 here is the SPA fallback, and
+     the real recording lives on the audio host under the same path, so media always resolves
+     through the audio host before anything is stored. */
+const VERSION = '2026-12-05.6';
 const SHELL = 'menschen-shell-' + VERSION;
 const PAGES = 'menschen-pages-' + VERSION;
 const ASSETS = 'menschen-assets-' + VERSION;
 const MEDIA = 'menschen-media-' + VERSION;
 const MEDIA_MAX = 400;
+const ASSETS_MAX = 400;
 const AUDIO_ORIGIN = 'https://menscheny-audio.pages.dev';
+const OFFLINE_COPY = '/__menschen-offline-copy';
+
+const AUDIO = /^audio\//i;
+const IMAGE = /^image\//i;
+const HTML = /^text\/html/i;
+const NOT_HTML = /^(?!text\/html)/i;
 
 self.addEventListener('install', event => {
   event.waitUntil((async () => {
@@ -25,33 +39,37 @@ self.addEventListener('activate', event => {
   })());
 });
 
-self.addEventListener('message', event => {
-  const data = event.data || {};
-  if (data.type === 'SKIP_WAITING') self.skipWaiting();
-  if (data.type === 'VERSION' && event.source) event.source.postMessage({type: 'VERSION', version: VERSION});
-  if (data.type === 'CACHE_URLS' && Array.isArray(data.urls)) event.waitUntil((async () => {
-    const assets = await caches.open(ASSETS);
-    const media = await caches.open(MEDIA);
-    for (const url of data.urls.slice(0, 400)) {
-      try {
-        const target = /\.mp3$/i.test(new URL(url).pathname) ? media : assets;
-        if (await target.match(url)) continue;
-        const response = await fetch(url);
-        if (response && response.ok) await target.put(url, response);
-      } catch (error) { /* a missing side file must not fail the rest */ }
-    }
-    await trim(MEDIA, MEDIA_MAX);
-    if (event.source) event.source.postMessage({type: 'CACHED'});
-  })());
-  if (data.type === 'DELETE_URLS' && Array.isArray(data.urls)) event.waitUntil((async () => {
-    for (const name of [PAGES, ASSETS, MEDIA]) {
-      const cache = await caches.open(name);
-      for (const url of data.urls) await cache.delete(url, {ignoreVary: true}).catch(() => {});
-    }
-    if (event.source) event.source.postMessage({type: 'FREED'});
-  })());
-  if (data.type === 'CACHE_URL' && data.url) event.waitUntil(caches.open(PAGES).then(cache => cache.add(new Request(data.url, {cache: 'reload'}))).catch(() => {}));
-});
+/* Which content type a URL must answer with before it may sit in a cache. */
+function expectedType(pathname) {
+  if (/\.mp3$/i.test(pathname)) return AUDIO;
+  if (/\.(?:png|jpe?g|webp|gif|svg|ico|avif)$/i.test(pathname)) return IMAGE;
+  if (/\.(?:js|mjs|css|json|webmanifest|woff2?|ttf|otf|map)$/i.test(pathname)) return NOT_HTML;
+  if (/\.html?$/i.test(pathname) || pathname === '/') return HTML;
+  return null;
+}
+
+function typeOk(response, expected) {
+  if (!response) return false;
+  if (response.status === 206 || response.type === 'opaque' || response.type === 'opaqueredirect') return false;
+  if (!expected) return response.ok;
+  return expected.test(response.headers.get('content-type') || '');
+}
+
+function storeable(response, expected) {
+  return !!response && response.status === 200 && typeOk(response, expected);
+}
+
+/* The same recording answers at /assets/x.mp3 on the audio host and, as the SPA fallback, on this
+   host. Both keys are checked so a lesson saved before the split still plays. */
+function twinUrls(href) {
+  const url = new URL(href, self.location.href);
+  const list = [url.href];
+  if (/\.mp3$/i.test(url.pathname)) {
+    if (url.origin === self.location.origin) list.unshift(AUDIO_ORIGIN + url.pathname + url.search);
+    else if (url.origin === AUDIO_ORIGIN) list.push(self.location.origin + url.pathname + url.search);
+  }
+  return [...new Set(list)];
+}
 
 async function trim(name, max) {
   const cache = await caches.open(name);
@@ -60,53 +78,177 @@ async function trim(name, max) {
   for (const key of keys.slice(0, keys.length - max)) await cache.delete(key);
 }
 
-async function cacheFirst(request, name, max) {
+/* Fetch one URL for the download flow. Returns true only when the bytes really landed in a cache
+   with the content type that cache is for. */
+async function storeOne(href) {
+  let target;
+  try { target = new URL(href, self.location.href); } catch { return false; }
+  const expected = expectedType(target.pathname);
+  if (!expected || target.pathname.startsWith('/api/')) return false;
+  const name = expected === AUDIO ? MEDIA : expected === HTML ? PAGES : ASSETS;
+  const cache = await caches.open(name);
+  const existing = await cache.match(target.href, {ignoreVary: true});
+  if (existing && typeOk(existing, expected)) return true;
+  if (existing) await cache.delete(target.href, {ignoreVary: true}).catch(() => {});
+  for (const candidate of twinUrls(target.href)) {
+    let response;
+    try {
+      response = await fetch(candidate, {cache: 'reload', credentials: 'omit', mode: 'cors'});
+    } catch (error) { continue; }
+    if (!storeable(response, expected)) continue;
+    await cache.put(target.href, response.clone()).catch(() => {});
+    const stored = await cache.match(target.href, {ignoreVary: true});
+    if (stored && typeOk(stored, expected)) return true;
+  }
+  return false;
+}
+
+async function saveOfflineCopy(copy) {
+  try {
+    const cache = await caches.open(SHELL);
+    await cache.put(OFFLINE_COPY, new Response(JSON.stringify(copy), {headers: {'content-type': 'application/json'}}));
+  } catch (error) { /* the page will send it again */ }
+}
+
+self.addEventListener('message', event => {
+  const data = event.data || {};
+  if (data.type === 'SKIP_WAITING') self.skipWaiting();
+  if (data.type === 'VERSION' && event.source) event.source.postMessage({type: 'VERSION', version: VERSION});
+  if (data.type === 'LANG' && data.copy) event.waitUntil(saveOfflineCopy(data.copy));
+  if (data.type === 'CACHE_URLS' && Array.isArray(data.urls)) event.waitUntil((async () => {
+    const stored = [];
+    const failed = [];
+    for (const url of data.urls.slice(0, 400)) {
+      let ok = false;
+      try { ok = await storeOne(url); } catch (error) { ok = false; }
+      (ok ? stored : failed).push(url);
+    }
+    await trim(MEDIA, MEDIA_MAX);
+    await trim(ASSETS, ASSETS_MAX);
+    if (event.source) event.source.postMessage({type: 'CACHED', stored, failed});
+  })());
+  if (data.type === 'DELETE_URLS' && Array.isArray(data.urls)) event.waitUntil((async () => {
+    const names = (await caches.keys()).filter(key => key.startsWith('menschen-'));
+    for (const name of names) {
+      const cache = await caches.open(name);
+      for (const url of data.urls) {
+        for (const key of twinUrls(url)) await cache.delete(key, {ignoreVary: true}).catch(() => {});
+      }
+    }
+    if (event.source) event.source.postMessage({type: 'FREED'});
+  })());
+  if (data.type === 'CACHE_URL' && data.url) event.waitUntil((async () => {
+    const cache = await caches.open(PAGES);
+    const response = await fetch(new Request(data.url, {cache: 'reload'})).catch(() => null);
+    if (storeable(response, HTML)) await cache.put(new Request(data.url), response.clone()).catch(() => {});
+  })());
+});
+
+async function cacheFirst(request, name, max, expected) {
   const cache = await caches.open(name);
   const hit = await cache.match(request, {ignoreVary: true});
-  if (hit) return hit;
+  if (hit) {
+    if (typeOk(hit, expected)) return hit;
+    // a poisoned entry from an older build: drop it and go to the network
+    await cache.delete(request, {ignoreVary: true}).catch(() => {});
+  }
   const response = await fetch(request);
-  if (response && (response.ok || response.type === 'opaque')) {
-    const copy = response.clone();
-    cache.put(request, copy).then(() => trim(name, max)).catch(() => {});
+  if (storeable(response, expected) && !/__rangeprobe/.test(request.url)) {
+    cache.put(request, response.clone()).then(() => trim(name, max)).catch(() => {});
   }
   return response;
 }
 
-/* Last-resort page so a lesson that was never saved offline never lands on the browser's
-   own error screen: it says the page is not saved yet and links back to the library. */
-const OFFLINE_HTML = '<!doctype html><html lang="de"><head><meta charset="utf-8">'
-  + '<meta name="viewport" content="width=device-width,initial-scale=1"><title>Offline</title>'
-  + '<style>body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;'
-  + 'background:#fdfaf2;color:#2b2620;font-family:Georgia,serif;padding:28px;text-align:center}'
-  + 'h1{font-size:19px;margin:0 0 10px}p{font-size:14px;line-height:1.5;margin:0 0 6px}'
-  + 'p.ar{direction:rtl;font-size:14px;margin-top:10px}'
-  + 'a{display:inline-block;margin-top:20px;padding:11px 20px;border-radius:999px;background:#713c46;'
-  + 'color:#fff;text-decoration:none;font-size:14px}</style></head><body><div>'
-  + '<h1>Diese Seite ist offline nicht gespeichert</h1>'
-  + '<p>Für offline musst du die Lektion vorher herunterladen.</p>'
-  + '<p class="ar">الصفحة دي مش محفوظة أوفلاين. نزّل الدرس الأول عشان تفتحه من غير نت.</p>'
-  + '<a href="/">Zur Bibliothek</a></div></body></html>';
-
-async function offlineShell() {
-  const shell = await caches.open(SHELL);
-  for (const key of ['/index.html', '/']) {
-    const hit = await shell.match(key, {ignoreVary: true});
-    if (hit) return hit;
+/* Recorded audio: the real file is on the audio host, whatever URL the page asked for. */
+async function mediaFirst(request, url) {
+  const cache = await caches.open(MEDIA);
+  const keys = twinUrls(url.href);
+  for (const key of keys) {
+    const hit = await cache.match(key, {ignoreVary: true});
+    if (hit && typeOk(hit, AUDIO)) {
+      if (key !== url.href) cache.put(request, hit.clone()).catch(() => {});
+      return hit;
+    }
+    if (hit) await cache.delete(key, {ignoreVary: true}).catch(() => {});
   }
-  return new Response(OFFLINE_HTML, {status: 200, headers: {'content-type': 'text/html; charset=utf-8'}});
+  for (const key of keys) {
+    let response;
+    try { response = await fetch(key); } catch (error) { continue; }
+    if (storeable(response, AUDIO)) {
+      cache.put(request, response.clone()).then(() => trim(MEDIA, MEDIA_MAX)).catch(() => {});
+      return response;
+    }
+    // A player must never receive the HTML fallback as if it were a recording.
+  }
+  return Response.error();
 }
 
-async function networkFirst(request, name) {
-  const cache = await caches.open(name);
+/* Last-resort page so a lesson that was never saved offline never lands on the browser's
+   own error screen: it says the page is not saved yet and links back to the library.
+   The wording comes from the page (ui-language.ts) through the LANG message, so an Arabic
+   reader gets Arabic here too. */
+const FALLBACK_COPY = {
+  lang: 'de',
+  dir: 'ltr',
+  title: 'Diese Seite ist offline nicht gespeichert',
+  body: 'Für offline musst du die Lektion vorher herunterladen.',
+  link: 'Zur Bibliothek',
+};
+let copy = null;
+
+function offlinePage(text) {
+  const lang = text.lang || 'de';
+  const dir = text.dir || (lang === 'ar' ? 'rtl' : 'ltr');
+  return '<!doctype html><html lang="' + lang + '" dir="' + dir + '"><head><meta charset="utf-8">'
+    + '<meta name="viewport" content="width=device-width,initial-scale=1"><title>' + text.title + '</title>'
+    + '<style>body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;'
+    + 'background:#fdfaf2;color:#2b2620;font-family:Georgia,serif;padding:28px;text-align:center}'
+    + 'h1{font-size:19px;margin:0 0 10px}p{font-size:14px;line-height:1.5;margin:0 0 6px}'
+    + 'a{display:inline-block;margin-top:20px;padding:11px 20px;border-radius:999px;background:#713c46;'
+    + 'color:#fff;text-decoration:none;font-size:14px}</style></head><body><div>'
+    + '<h1>' + text.title + '</h1>'
+    + '<p>' + text.body + '</p>'
+    + '<a href="/">' + text.link + '</a></div></body></html>';
+}
+
+async function offlineText() {
+  if (copy) return copy;
+  try {
+    const cache = await caches.open(SHELL);
+    const hit = await cache.match(OFFLINE_COPY);
+    if (hit) { copy = await hit.json(); return copy; }
+  } catch (error) { /* fall back to German */ }
+  return FALLBACK_COPY;
+}
+
+async function offlineShell() {
+  try {
+    const shell = await caches.open(SHELL);
+    for (const key of ['/index.html', '/']) {
+      const hit = await shell.match(key, {ignoreVary: true});
+      if (hit) return hit;
+    }
+  } catch (error) { /* fall through to the notice page */ }
+  return new Response(offlinePage(await offlineText()), {status: 200, headers: {'content-type': 'text/html; charset=utf-8'}});
+}
+
+async function navigation(request) {
+  const cache = await caches.open(PAGES);
   try {
     const response = await fetch(request);
-    if (response && response.ok) cache.put(request, response.clone()).catch(() => {});
+    if (storeable(response, HTML)) cache.put(request, response.clone()).catch(() => {});
     return response;
-  } catch (error) {
-    const hit = await cache.match(request, {ignoreVary: true});
-    if (hit) return hit;
-    return offlineShell();
-  }
+  } catch (error) { /* offline or unreachable: answer from the device */ }
+  // The page may have been saved by the download flow rather than by a visit, so look in every cache.
+  const hit = await caches.match(request, {ignoreVary: true}).catch(() => null);
+  if (hit && hit.ok && typeOk(hit, HTML)) return hit;
+  return offlineShell();
+}
+
+function guard(job, isNavigation) {
+  return job.catch(() => isNavigation
+    ? offlineShell().catch(() => new Response('<!doctype html><meta charset="utf-8"><title>Offline</title><p>Offline</p>', {status: 200, headers: {'content-type': 'text/html; charset=utf-8'}}))
+    : Response.error());
 }
 
 self.addEventListener('fetch', event => {
@@ -114,14 +256,16 @@ self.addEventListener('fetch', event => {
   if (request.method !== 'GET') return;
   const url = new URL(request.url);
   if (request.mode === 'navigate') {
-    event.respondWith(networkFirst(request, PAGES));
+    event.respondWith(guard(navigation(request), true));
     return;
   }
-  if (url.origin === self.location.origin && /\.(?:js|css|woff2?|svg|png|jpe?g|webp|json|webmanifest)$/.test(url.pathname)) {
-    event.respondWith(cacheFirst(request, ASSETS, MEDIA_MAX));
+  const expected = expectedType(url.pathname);
+  if (!expected) return;
+  if (expected === AUDIO && (url.origin === self.location.origin || url.href.startsWith(AUDIO_ORIGIN))) {
+    event.respondWith(guard(mediaFirst(request, url), false));
     return;
   }
-  if (/\.mp3$/i.test(url.pathname) && (url.origin === self.location.origin || url.href.startsWith(AUDIO_ORIGIN))) {
-    event.respondWith(cacheFirst(request, MEDIA, MEDIA_MAX));
+  if (url.origin === self.location.origin && expected !== HTML) {
+    event.respondWith(guard(cacheFirst(request, ASSETS, ASSETS_MAX, expected), false));
   }
 });
