@@ -7,7 +7,7 @@
    - the recorded tracks are not files on this host. /assets/*.mp3 here is the SPA fallback, and
      the real recording lives on the audio host under the same path, so media always resolves
      through the audio host before anything is stored. */
-const VERSION = '2026-12-05.9';
+const VERSION = '2026-12-05.10';
 const SHELL = 'menschen-shell-' + VERSION;
 const PAGES = 'menschen-pages-' + VERSION;
 const ASSETS = 'menschen-assets-' + VERSION;
@@ -287,6 +287,16 @@ async function cachedPage(request) {
 
 async function navigation(request) {
   const cache = await caches.open(PAGES);
+  const pathname = new URL(request.url).pathname;
+  // The library is the app shell; any other page is a lesson that was not saved on this device.
+  const isShell = pathname === '/' || pathname === '/index.html';
+  // Offline, never ask the network: Chrome's own HTTP cache can answer a navigation with a stale
+  // copy of the shell, which would hide the saved page and keep the notice from ever appearing.
+  if (self.navigator.onLine === false) {
+    const saved = await cachedPage(request);
+    if (saved) return withoutRedirect(saved);
+    return isShell ? offlineShell() : noticeResponse();
+  }
   try {
     // Bypass the browser's own HTTP cache: offline it can still answer a navigation with a stale
     // shell, which hides the page that was saved and keeps the notice page from ever appearing.
@@ -304,9 +314,7 @@ async function navigation(request) {
   // The page may have been saved by the download flow rather than by a visit, so look in every cache.
   const hit = await cachedPage(request);
   if (hit) return withoutRedirect(hit);
-  const pathname = new URL(request.url).pathname;
-  // The library is the app shell; any other page is a lesson that was not saved on this device.
-  return pathname === '/' || pathname === '/index.html' ? offlineShell() : noticeResponse();
+  return isShell ? offlineShell() : noticeResponse();
 }
 
 self.addEventListener('fetch', event => {
