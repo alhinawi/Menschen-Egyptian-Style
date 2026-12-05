@@ -1241,6 +1241,10 @@
       "ab-b11-audio.css"
     ],
     "initializers": [
+      "glossary",
+      "pronunciation-index",
+      "base-vocab",
+      "meanings",
       "ab-b11-m1"
     ],
     "bodyAttrs": {},
@@ -1257,6 +1261,10 @@
       "ab-b11-audio.css"
     ],
     "initializers": [
+      "glossary",
+      "pronunciation-index",
+      "base-vocab",
+      "meanings",
       "ab-b11-m2"
     ],
     "bodyAttrs": {},
@@ -1273,6 +1281,10 @@
       "ab-b11-audio.css"
     ],
     "initializers": [
+      "glossary",
+      "pronunciation-index",
+      "base-vocab",
+      "meanings",
       "ab-b11-m3"
     ],
     "bodyAttrs": {},
@@ -1289,6 +1301,10 @@
       "ab-b11-audio.css"
     ],
     "initializers": [
+      "glossary",
+      "pronunciation-index",
+      "base-vocab",
+      "meanings",
       "ab-b11-m4"
     ],
     "bodyAttrs": {},
@@ -1305,6 +1321,10 @@
       "ab-b11-audio.css"
     ],
     "initializers": [
+      "glossary",
+      "pronunciation-index",
+      "base-vocab",
+      "meanings",
       "ab-b11-m5"
     ],
     "bodyAttrs": {},
