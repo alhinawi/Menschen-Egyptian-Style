@@ -1,4 +1,198 @@
 {
+  "assets/ab-b11-pista01.mp3": {
+    "cd": 1,
+    "track": 1,
+    "aufgabe": "",
+    "source": "audio",
+    "lines": [
+      {
+        "de": "Menschen B1. Ein Lehrwerk für Deutsch als Fremdsprache.",
+        "ar": "Menschen B1. كتاب لتعليم الألماني كلغة أجنبية.",
+        "start": 0.0,
+        "end": 5.32
+      },
+      {
+        "de": "Arbeitsbuch.",
+        "ar": "كتاب التمارين.",
+        "start": 6.0,
+        "end": 7.2
+      },
+      {
+        "de": "Hueber Verlag.",
+        "ar": "دار نشر Hueber.",
+        "start": 8.0,
+        "end": 8.98
+      }
+    ]
+  },
+  "assets/ab-b11-pista02.mp3": {
+    "cd": 1,
+    "track": 2,
+    "aufgabe": "1",
+    "source": "audio",
+    "lines": [
+      {
+        "de": "Lektion 1. Training Aussprache. Übung 1.",
+        "ar": "الدرس 1. تدريب النطق. تمرين 1.",
+        "start": 0.0,
+        "end": 6.64
+      },
+      {
+        "de": "Nervös.",
+        "ar": "متوتر.",
+        "sp": "A",
+        "start": 9.34,
+        "end": 10.32
+      },
+      {
+        "de": "Ziemlich nervös.",
+        "ar": "متوتر أوي.",
+        "sp": "A",
+        "start": 11.18,
+        "end": 13.76
+      },
+      {
+        "de": "Intelligent.",
+        "ar": "ذكي.",
+        "sp": "B",
+        "start": 15.48,
+        "end": 16.54
+      },
+      {
+        "de": "Total intelligent.",
+        "ar": "ذكي خالص.",
+        "sp": "B",
+        "start": 17.62,
+        "end": 19.24
+      },
+      {
+        "de": "Ordentlich.",
+        "ar": "منظم.",
+        "sp": "C",
+        "start": 22.38,
+        "end": 23.34
+      },
+      {
+        "de": "Gar nicht ordentlich.",
+        "ar": "مش منظم خالص.",
+        "sp": "C",
+        "start": 24.58,
+        "end": 25.96
+      },
+      {
+        "de": "Kritisch.",
+        "ar": "بيحب ينتقد.",
+        "sp": "D",
+        "start": 27.98,
+        "end": 29.86
+      },
+      {
+        "de": "Wahnsinnig kritisch.",
+        "ar": "بينتقد في كل حاجة.",
+        "sp": "D",
+        "start": 31.26,
+        "end": 34.12
+      },
+      {
+        "de": "Kreativ.",
+        "ar": "مبدع.",
+        "sp": "E",
+        "start": 35.76,
+        "end": 36.66
+      },
+      {
+        "de": "Wirklich kreativ.",
+        "ar": "مبدع بجد.",
+        "sp": "E",
+        "start": 37.96,
+        "end": 39.6
+      }
+    ]
+  },
+  "assets/ab-b11-pista03.mp3": {
+    "cd": 1,
+    "track": 3,
+    "aufgabe": "1",
+    "source": "audio",
+    "lines": [
+      {
+        "de": "Übung 1",
+        "ar": "تمرين 1",
+        "start": 0.0,
+        "end": 0.9
+      },
+      {
+        "de": "Nervös.",
+        "ar": "متوتر.",
+        "sp": "A",
+        "start": 3.8,
+        "end": 4.72
+      },
+      {
+        "de": "Ziemlich nervös.",
+        "ar": "متوتر أوي.",
+        "sp": "A",
+        "start": 5.6,
+        "end": 7.6
+      },
+      {
+        "de": "Intelligent.",
+        "ar": "ذكي.",
+        "sp": "B",
+        "start": 15.4,
+        "end": 16.18
+      },
+      {
+        "de": "Total intelligent.",
+        "ar": "ذكي خالص.",
+        "sp": "B",
+        "start": 17.5,
+        "end": 19.34
+      },
+      {
+        "de": "Ordentlich.",
+        "ar": "منظم.",
+        "sp": "C",
+        "start": 28.2,
+        "end": 28.96
+      },
+      {
+        "de": "Gar nicht ordentlich.",
+        "ar": "مش منظم خالص.",
+        "sp": "C",
+        "start": 37.68,
+        "end": 39.08
+      },
+      {
+        "de": "Kritisch.",
+        "ar": "بيحب ينتقد.",
+        "sp": "D",
+        "start": 40.96,
+        "end": 41.9
+      },
+      {
+        "de": "Wahnsinnig kritisch.",
+        "ar": "بينتقد في كل حاجة.",
+        "sp": "D",
+        "start": 42.96,
+        "end": 45.96
+      },
+      {
+        "de": "Kreativ.",
+        "ar": "مبدع.",
+        "sp": "E",
+        "start": 52.96,
+        "end": 54.38
+      },
+      {
+        "de": "Wirklich kreativ.",
+        "ar": "مبدع بجد.",
+        "sp": "E",
+        "start": 54.96,
+        "end": 57.34
+      }
+    ]
+  },
   "assets/ab-b11-pista04.mp3": {
     "cd": 1,
     "track": 4,
@@ -309,6 +503,228 @@
       }
     ]
   },
+  "assets/ab-b11-pista10.mp3": {
+    "cd": 1,
+    "track": 10,
+    "aufgabe": "1",
+    "source": "audio",
+    "lines": [
+      {
+        "de": "Lektion 3. Training Aussprache. Übung 1.",
+        "ar": "الدرس 3. تدريب النطق. تمرين 1.",
+        "start": 0.0,
+        "end": 7.06
+      },
+      {
+        "de": "Innenstadt.",
+        "ar": "وسط البلد.",
+        "start": 8.54,
+        "end": 9.68
+      },
+      {
+        "de": "Ofen.",
+        "ar": "فرن.",
+        "start": 13.74,
+        "end": 15.14
+      },
+      {
+        "de": "Fläche.",
+        "ar": "مساحة.",
+        "start": 18.7,
+        "end": 20.1
+      },
+      {
+        "de": "Bewohner.",
+        "ar": "السكان.",
+        "start": 24.08,
+        "end": 25.48
+      },
+      {
+        "de": "Mangel.",
+        "ar": "نقص.",
+        "start": 29.24,
+        "end": 30.64
+      },
+      {
+        "de": "Bürste.",
+        "ar": "فرشة.",
+        "start": 34.48,
+        "end": 35.88
+      },
+      {
+        "de": "Kosten.",
+        "ar": "التكاليف.",
+        "start": 41.2,
+        "end": 42.6
+      },
+      {
+        "de": "Lage.",
+        "ar": "الموقع.",
+        "start": 44.56,
+        "end": 45.96
+      },
+      {
+        "de": "Suche.",
+        "ar": "بحث.",
+        "start": 49.5,
+        "end": 50.9
+      },
+      {
+        "de": "Bevölkerung.",
+        "ar": "عدد السكان.",
+        "start": 54.96,
+        "end": 56.36
+      },
+      {
+        "de": "Gebiet.",
+        "ar": "منطقة.",
+        "start": 60.08,
+        "end": 61.48
+      },
+      {
+        "de": "Drittel.",
+        "ar": "ثلث.",
+        "start": 65.12,
+        "end": 66.52
+      },
+      {
+        "de": "Beruf.",
+        "ar": "مهنة.",
+        "start": 69.96,
+        "end": 71.36
+      },
+      {
+        "de": "Geburtstag.",
+        "ar": "عيد ميلاد.",
+        "start": 75.54,
+        "end": 76.94
+      },
+      {
+        "de": "Terrasse.",
+        "ar": "تراس.",
+        "start": 80.5,
+        "end": 81.9
+      },
+      {
+        "de": "Wagen.",
+        "ar": "عربية.",
+        "start": 85.94,
+        "end": 86.6
+      }
+    ]
+  },
+  "assets/ab-b11-pista11.mp3": {
+    "cd": 1,
+    "track": 11,
+    "aufgabe": "3",
+    "source": "audio",
+    "lines": [
+      {
+        "de": "Übung 3.",
+        "ar": "تمرين 3.",
+        "start": 0.0,
+        "end": 1.3
+      },
+      {
+        "de": "Auch, wenn ich bald 70. Geburtstag habe, möchte ich noch lange arbeiten.",
+        "ar": "حتى لو عيد ميلادي السبعين قرب، عايز أشتغل كتير لسه.",
+        "sp": "A",
+        "start": 1.3,
+        "end": 10.9
+      },
+      {
+        "de": "Mein Beruf ist meine Leidenschaft.",
+        "ar": "مهنتي هي شغفي.",
+        "sp": "A",
+        "start": 12.16,
+        "end": 14.4
+      },
+      {
+        "de": "Der Sohn von Freunden war mein erster Kunde.",
+        "ar": "ابن أصحابي كان أول عميل ليا.",
+        "sp": "B",
+        "start": 16.48,
+        "end": 21.76
+      },
+      {
+        "de": "Damals herrschte Wohnungsmangel für Studenten.",
+        "ar": "وقتها كان في نقص كبير في سكن الطلبة.",
+        "sp": "B",
+        "start": 22.8,
+        "end": 26.34
+      },
+      {
+        "de": "Die Kosten für ein Zimmer waren sehr hoch.",
+        "ar": "تكلفة الأوضة كانت عالية أوي.",
+        "sp": "B",
+        "start": 26.34,
+        "end": 30.98
+      },
+      {
+        "de": "Nach langer Suche fanden wir einen Circuswagen.",
+        "ar": "بعد بحث طويل لقينا عربية سيرك.",
+        "sp": "B",
+        "start": 32.34,
+        "end": 35.94
+      },
+      {
+        "de": "Für die Ettenhubers fand ich ein Haus mit über 200 Quadratmetern Wohnfläche.",
+        "ar": "للعيلة إيتن هوبر لقيت بيت مساحته أكتر من 200 متر.",
+        "sp": "C",
+        "start": 38.14,
+        "end": 45.98
+      },
+      {
+        "de": "Die Bewohner zogen zu ihren Kindern und so übernahmen die Ettenhubers die ganze Einrichtung.",
+        "ar": "السكان نقلوا عند ولادهم، فإيتن هوبر خدوا العفش كله.",
+        "sp": "C",
+        "start": 46.72,
+        "end": 54.28
+      },
+      {
+        "de": "Auch den schönen Ofen und sogar die Klobürste.",
+        "ar": "وكمان الفرن الحلو، وحتى فرشة الحمام.",
+        "sp": "C",
+        "start": 54.28,
+        "end": 59.96
+      },
+      {
+        "de": "Am schönsten war die Begegnung mit einer Dame.",
+        "ar": "أحلى حاجة كانت مقابلة ست.",
+        "sp": "D",
+        "start": 61.88,
+        "end": 66.44
+      },
+      {
+        "de": "Sie suchte nur in der besten Lage.",
+        "ar": "كانت بتدور بس في أحسن موقع.",
+        "sp": "D",
+        "start": 67.54,
+        "end": 70.2
+      },
+      {
+        "de": "Eine Wohnung mit Dachterrasse und Lift in der Innenstadt von Frankfurt.",
+        "ar": "شقة بتراس على السطوح وأسانسير في وسط فرانكفورت.",
+        "sp": "D",
+        "start": 71.42,
+        "end": 76.72
+      },
+      {
+        "de": "Fast ein Drittel der deutschen Bevölkerung lebt heute auf 4% der Fläche in den Großstädten.",
+        "ar": "تقريباً تلث سكان ألمانيا عايشين دلوقتي على 4% من المساحة في المدن الكبيرة.",
+        "sp": "E",
+        "start": 78.34,
+        "end": 87.48
+      },
+      {
+        "de": "In wenig besiedelten Gebieten geht die Bevölkerung zurück.",
+        "ar": "وفي المناطق اللي سكانها قليلين عدد السكان بيقل.",
+        "sp": "E",
+        "start": 87.48,
+        "end": 93.0
+      }
+    ]
+  },
   "assets/ab-b11-pista12.mp3": {
     "cd": 1,
     "track": 12,
@@ -377,6 +793,302 @@
         "ar": "مؤسف إنك عايز تلغي اشتراكك في المجلة. الإلغاء مش ممكن يتم عن طريق التليفون. وخد بالك كمان إن لازم تلغي اشتراكك قبل ما يخلص بست أسابيع. ابعتنا خطاب الإلغاء بالبريد أو بالإيميل. ومتنساش تكتب رقم العميل بتاعك. عنواننا هو شارع بروم 17، 60643 فرانكفورت.",
         "start": 434.32,
         "end": 461.36
+      }
+    ]
+  },
+  "assets/ab-b11-pista14.mp3": {
+    "cd": 1,
+    "track": 14,
+    "aufgabe": "1",
+    "source": "audio",
+    "lines": [
+      {
+        "de": "Lektion 5. Training Aussprache. Übung 1.",
+        "ar": "الدرس 5. تدريب النطق. تمرين 1.",
+        "start": 0.0,
+        "end": 7.62
+      },
+      {
+        "de": "Das Laufwerk.",
+        "ar": "محرك الأقراص.",
+        "start": 9.04,
+        "end": 10.82
+      },
+      {
+        "de": "Die Tastatur.",
+        "ar": "الكيبورد.",
+        "start": 12.28,
+        "end": 13.74
+      },
+      {
+        "de": "Die Festplatte.",
+        "ar": "الهارد ديسك.",
+        "start": 15.64,
+        "end": 17.4
+      },
+      {
+        "de": "Die Kommunikation.",
+        "ar": "التواصل.",
+        "start": 19.02,
+        "end": 20.82
+      },
+      {
+        "de": "Das Diplom.",
+        "ar": "الدبلومة.",
+        "start": 22.78,
+        "end": 24.22
+      },
+      {
+        "de": "Der Computer.",
+        "ar": "الكمبيوتر.",
+        "start": 25.98,
+        "end": 27.32
+      },
+      {
+        "de": "Das System.",
+        "ar": "السيستم.",
+        "start": 27.32,
+        "end": 30.72
+      },
+      {
+        "de": "Der Assistent.",
+        "ar": "المساعد.",
+        "start": 30.72,
+        "end": 34.18
+      },
+      {
+        "de": "Der Roboter.",
+        "ar": "الروبوت.",
+        "start": 34.18,
+        "end": 37.12
+      }
+    ]
+  },
+  "assets/ab-b11-pista15.mp3": {
+    "cd": 1,
+    "track": 15,
+    "aufgabe": "1",
+    "source": "audio",
+    "lines": [
+      {
+        "de": "Übung 1.",
+        "ar": "تمرين 1.",
+        "start": 0.0,
+        "end": 1.32
+      },
+      {
+        "de": "Das Laufwerk.",
+        "ar": "محرك الأقراص.",
+        "start": 3.0,
+        "end": 4.62
+      },
+      {
+        "de": "Die Tastatur.",
+        "ar": "الكيبورد.",
+        "start": 9.0,
+        "end": 10.56
+      },
+      {
+        "de": "Die Festplatte.",
+        "ar": "الهارد ديسك.",
+        "start": 15.0,
+        "end": 17.12
+      },
+      {
+        "de": "Die Kommunikation.",
+        "ar": "التواصل.",
+        "start": 17.12,
+        "end": 23.32
+      },
+      {
+        "de": "Das Diplom.",
+        "ar": "الدبلومة.",
+        "start": 26.84,
+        "end": 29.24
+      },
+      {
+        "de": "Der Computer.",
+        "ar": "الكمبيوتر.",
+        "start": 29.24,
+        "end": 36.86
+      },
+      {
+        "de": "Das System.",
+        "ar": "السيستم.",
+        "start": 38.56,
+        "end": 40.88
+      },
+      {
+        "de": "Der Assistent.",
+        "ar": "المساعد.",
+        "start": 44.5,
+        "end": 46.92
+      },
+      {
+        "de": "Der Roboter.",
+        "ar": "الروبوت.",
+        "start": 50.52,
+        "end": 52.64
+      }
+    ]
+  },
+  "assets/ab-b11-pista16.mp3": {
+    "cd": 1,
+    "track": 16,
+    "aufgabe": "1",
+    "source": "audio",
+    "lines": [
+      {
+        "de": "Lektion 6. Training Aussprache. Übung 1.",
+        "ar": "الدرس 6. تدريب النطق. تمرين 1.",
+        "start": 0.0,
+        "end": 8.02
+      },
+      {
+        "de": "Der Braten.",
+        "ar": "اللحمة المشوية.",
+        "start": 9.28,
+        "end": 10.46
+      },
+      {
+        "de": "Die Freundschaft.",
+        "ar": "الصداقة.",
+        "start": 14.52,
+        "end": 16.04
+      },
+      {
+        "de": "Der Hemdkragen.",
+        "ar": "ياقة القميص.",
+        "start": 19.92,
+        "end": 21.86
+      },
+      {
+        "de": "Der Blumenstrauß.",
+        "ar": "باقة ورد.",
+        "start": 24.46,
+        "end": 27.02
+      },
+      {
+        "de": "Die Begrüßung.",
+        "ar": "الترحيب.",
+        "start": 29.94,
+        "end": 32.64
+      },
+      {
+        "de": "Trinken.",
+        "ar": "يشرب.",
+        "start": 35.6,
+        "end": 37.0
+      },
+      {
+        "de": "Sich freuen.",
+        "ar": "يتبسط.",
+        "start": 39.96,
+        "end": 41.94
+      },
+      {
+        "de": "Streiten.",
+        "ar": "يتخانق.",
+        "start": 45.62,
+        "end": 47.02
+      },
+      {
+        "de": "Verbringen.",
+        "ar": "يقضي.",
+        "start": 50.6,
+        "end": 52.0
+      },
+      {
+        "de": "Probieren.",
+        "ar": "يدوق.",
+        "start": 55.88,
+        "end": 57.28
+      },
+      {
+        "de": "Gruß.",
+        "ar": "سلام.",
+        "start": 60.76,
+        "end": 62.16
+      },
+      {
+        "de": "Betrunken.",
+        "ar": "سكران.",
+        "start": 65.86,
+        "end": 67.26
+      }
+    ]
+  },
+  "assets/ab-b11-pista17.mp3": {
+    "cd": 1,
+    "track": 17,
+    "aufgabe": "2",
+    "source": "audio",
+    "lines": [
+      {
+        "de": "Übung 2.",
+        "ar": "تمرين 2.",
+        "start": 0.0,
+        "end": 1.5
+      },
+      {
+        "de": "Zur Begrüßung einen Blumenstrauß.",
+        "ar": "للترحيب باقة ورد.",
+        "start": 2.8,
+        "end": 5.66
+      },
+      {
+        "de": "Ich freue mich.",
+        "ar": "أنا مبسوط.",
+        "start": 6.58,
+        "end": 7.88
+      },
+      {
+        "de": "Serviette im Hemdkragen, großer Fehler.",
+        "ar": "فوطة في ياقة القميص، غلطة كبيرة.",
+        "start": 9.8,
+        "end": 13.32
+      },
+      {
+        "de": "Den Braten probieren.",
+        "ar": "تدوق اللحمة المشوية.",
+        "start": 15.34,
+        "end": 16.8
+      },
+      {
+        "de": "Oh, wie lecker!",
+        "ar": "أوه، إيه الحلاوة دي!",
+        "start": 17.94,
+        "end": 19.16
+      },
+      {
+        "de": "Streiten vor Gästen, keine Gastfreundschaft.",
+        "ar": "تخانق قدام الضيوف، ده مش كرم ضيافة.",
+        "start": 21.16,
+        "end": 25.22
+      },
+      {
+        "de": "Zu viel Rotwein getrunken.",
+        "ar": "شربت نبيت أحمر كتير.",
+        "start": 26.22,
+        "end": 29.14
+      },
+      {
+        "de": "Total betrunken.",
+        "ar": "سكران خالص.",
+        "start": 29.6,
+        "end": 31.82
+      },
+      {
+        "de": "Einen schönen Abend verbracht.",
+        "ar": "قضيت ليلة حلوة.",
+        "start": 32.82,
+        "end": 35.6
+      },
+      {
+        "de": "Oh ja!",
+        "ar": "أيوه بجد!",
+        "start": 36.82,
+        "end": 37.34
       }
     ]
   },
@@ -692,6 +1404,62 @@
       }
     ]
   },
+  "assets/ab-b11-pista22.mp3": {
+    "cd": 1,
+    "track": 22,
+    "aufgabe": "1",
+    "source": "audio",
+    "lines": [
+      {
+        "de": "Training, Aussprache, Übung eins.",
+        "ar": "تدريب النطق. تمرين 1.",
+        "start": 0.0,
+        "end": 4.86
+      },
+      {
+        "de": "Am Morgen hole ich mir die Aufträge im Büro und fahre direkt zum ersten Kunden.",
+        "ar": "الصبح باخد الطلبات من المكتب وبسوق على طول لأول عميل.",
+        "start": 6.42,
+        "end": 13.6
+      },
+      {
+        "de": "Den ganzen Tag bin ich unterwegs, hole, transportiere und liefere Waren.",
+        "ar": "طول اليوم أنا بره، باستلم وأنقل واسلّم بضايع.",
+        "start": 15.32,
+        "end": 23.62
+      },
+      {
+        "de": "Ich fahre gern LKW, auch wenn ich oft lange sitzen muss.",
+        "ar": "بحب أسوق تريلا، حتى لو لازم أقعد كتير.",
+        "start": 25.18,
+        "end": 30.62
+      },
+      {
+        "de": "Da es oft Staus gibt, komme ich nicht immer pünktlich zu den Kunden.",
+        "ar": "وبما إن الزحمة كتير، مش دايماً بوصل للعميل في الميعاد.",
+        "start": 32.46,
+        "end": 37.3
+      },
+      {
+        "de": "Die meisten haben zum Glück Verständnis.",
+        "ar": "الحمد لله أغلبهم بيتفهموا.",
+        "start": 39.06,
+        "end": 41.66
+      },
+      {
+        "de": "Bevor ich nach Hause gehe, stelle ich den LKW in der Firma ab.",
+        "ar": "قبل ما أروح البيت، باركن التريلا في الشركة.",
+        "start": 43.24,
+        "end": 48.54
+      },
+      {
+        "de": "Am Abend faulenze ich, sehe ich fern und esse Chips.",
+        "ar": "بالليل بكسّل وأتفرج على التلفزيون وأكل شيبسي.",
+        "start": 49.64,
+        "end": 55.5
+      }
+    ]
+  },
   "assets/ab-b11-pista23.mp3": {
     "cd": 1,
     "track": 23,
@@ -755,6 +1523,132 @@
         "ar": "كمثال هحكيلك عن الوضع في الشركة بتاعتي: حماية غير المدخنين ليها دور كبير هناك. المدخنين لازم يدخنوا برة. وغير المدخنين ليهم بريك التفاحة. وفي الوقت اللي المدخنين بيدخنوا فيه، غير المدخنين يقدروا ياكلوا تفاحة. فكرة جامدة، مش كده؟",
         "start": 21.02,
         "end": 56.16
+      }
+    ]
+  },
+  "assets/ab-b11-pista25.mp3": {
+    "cd": 1,
+    "track": 25,
+    "aufgabe": "1",
+    "source": "audio",
+    "lines": [
+      {
+        "de": "Lektion 8. Training Aussprache. Übung 1.",
+        "ar": "الدرس 8. تدريب النطق. تمرين 1.",
+        "start": 0.0,
+        "end": 6.7
+      },
+      {
+        "de": "Gestern bin ich zu spät aufgewacht und habe deshalb den Bus verpasst.",
+        "ar": "امبارح صحيت متأخر، وعشان كده فاتني الباص.",
+        "sp": "A",
+        "start": 7.9,
+        "end": 14.84
+      },
+      {
+        "de": "Hätte ich nur meinen Wecker gestellt, dann wäre das alles nicht passiert.",
+        "ar": "لو كنت ظبّطت المنبه، كان ده كله ماحصلش.",
+        "sp": "A",
+        "start": 15.76,
+        "end": 20.28
+      },
+      {
+        "de": "Ich wollte das Auto nehmen, aber die Batterie war leer.",
+        "ar": "كنت عايز آخد العربية، بس البطارية كانت فاضية.",
+        "sp": "B",
+        "start": 22.3,
+        "end": 27.48
+      },
+      {
+        "de": "Das war vielleicht blöd. Ich habe mich so geärgert.",
+        "ar": "كانت حاجة تضايق بجد. اتضايقت أوي.",
+        "sp": "B",
+        "start": 27.48,
+        "end": 32.84
+      },
+      {
+        "de": "Dann habe ich das Auto von meiner Freundin genommen.",
+        "ar": "بعدها خدت عربية صاحبتي.",
+        "sp": "C",
+        "start": 34.48,
+        "end": 39.02
+      },
+      {
+        "de": "Hätte ich bloß das Fahrrad genommen.",
+        "ar": "لو كنت خدت العجلة بس.",
+        "sp": "C",
+        "start": 39.96,
+        "end": 42.24
+      },
+      {
+        "de": "Denn auf der Autobahn war Stau.",
+        "ar": "لأن الأوتوستراد كان زحمة.",
+        "sp": "D",
+        "start": 44.02,
+        "end": 48.08
+      },
+      {
+        "de": "Wäre ich wenigstens eine andere Strecke gefahren.",
+        "ar": "لو كنت مشيت طريق تاني على الأقل.",
+        "sp": "D",
+        "start": 49.08,
+        "end": 51.88
+      },
+      {
+        "de": "Ich wollte unbedingt noch pünktlich kommen und bin so schnell wie möglich gefahren.",
+        "ar": "كنت مصمم أوصل في الميعاد، وسوقت بأسرع ما يمكن.",
+        "sp": "E",
+        "start": 53.66,
+        "end": 60.42
+      },
+      {
+        "de": "Leider bin ich geblitzt worden.",
+        "ar": "للأسف الرادار صوّرني.",
+        "sp": "E",
+        "start": 61.46,
+        "end": 63.24
+      },
+      {
+        "de": "Wäre ich nur langsamer gefahren.",
+        "ar": "لو كنت سوقت أهدى بس.",
+        "sp": "E",
+        "start": 64.16,
+        "end": 66.08
+      },
+      {
+        "de": "Als ich in der Firma ankam, war ich so in Eile, dass ich den Schlüssel stecken ließ.",
+        "ar": "لما وصلت الشركة، كنت مستعجل لدرجة إني سبت المفتاح في الكونتاكت.",
+        "sp": "F",
+        "start": 68.02,
+        "end": 75.52
+      },
+      {
+        "de": "Hätte ich nur an den Autoschlüssel gedacht.",
+        "ar": "لو كنت افتكرت مفتاح العربية بس.",
+        "sp": "F",
+        "start": 76.28,
+        "end": 78.52
+      },
+      {
+        "de": "Denn als ich nach meinem Termin wieder zum Auto kam, war es weg.",
+        "ar": "لأني لما رجعت للعربية بعد المشوار، كانت مش موجودة.",
+        "sp": "G",
+        "start": 81.46,
+        "end": 87.0
+      },
+      {
+        "de": "Gestohlen. Muss denn wirklich alles schief gehen?",
+        "ar": "اتسرقت. يعني لازم كل حاجة تبوظ؟",
+        "sp": "G",
+        "start": 87.88,
+        "end": 92.3
+      },
+      {
+        "de": "Also das nächste Mal würde ich es ganz anders machen.",
+        "ar": "يعني المرة الجاية هعمل كل حاجة غير كده خالص.",
+        "sp": "H",
+        "start": 94.66,
+        "end": 99.96
       }
     ]
   },
@@ -947,6 +1841,385 @@
         "ar": "يعني، أنا مشجع كورة والسعادة بالنسبالي هي إن بروسيا دورتموند يكسب. بتفرج على الماتشات في الغالب في البار. أحلى من إني أقعد لوحدي في البيت قدام التلفزيون. ولما دورتموند يكسب، كل الناس بتحتفل مع بعض في الشارع. زي السنة اللي فاتت لما بروسيا خد الدوري الألماني. فضلنا نحتفل طول الليل. كان رائع!",
         "start": 165.28,
         "end": 195.78
+      }
+    ]
+  },
+  "assets/ab-b11-pista30.mp3": {
+    "cd": 1,
+    "track": 30,
+    "aufgabe": "1",
+    "source": "audio",
+    "lines": [
+      {
+        "de": "Training Aussprache. Übung 1.",
+        "ar": "تدريب النطق. تمرين 1.",
+        "start": 0.0,
+        "end": 4.9
+      },
+      {
+        "de": "bar.",
+        "ar": "بار.",
+        "start": 6.08,
+        "end": 6.8
+      },
+      {
+        "de": "Kasse.",
+        "ar": "الكاشير.",
+        "start": 8.68,
+        "end": 9.52
+      },
+      {
+        "de": "jahrelang.",
+        "ar": "سنين طويلة.",
+        "start": 10.92,
+        "end": 12.32
+      },
+      {
+        "de": "Lächeln.",
+        "ar": "ابتسامة.",
+        "start": 13.64,
+        "end": 14.72
+      },
+      {
+        "de": "erzählen.",
+        "ar": "يحكي.",
+        "start": 16.12,
+        "end": 17.44
+      },
+      {
+        "de": "Tee.",
+        "ar": "شاي.",
+        "start": 20.56,
+        "end": 21.96
+      },
+      {
+        "de": "rennen.",
+        "ar": "يجري.",
+        "start": 21.96,
+        "end": 22.74
+      },
+      {
+        "de": "bitter.",
+        "ar": "مرّ.",
+        "start": 24.48,
+        "end": 25.3
+      },
+      {
+        "de": "frieren.",
+        "ar": "يبردان.",
+        "start": 26.82,
+        "end": 28.22
+      },
+      {
+        "de": "genießen.",
+        "ar": "يستمتع.",
+        "start": 29.1,
+        "end": 30.44
+      },
+      {
+        "de": "Hoffnung.",
+        "ar": "أمل.",
+        "start": 31.86,
+        "end": 32.96
+      },
+      {
+        "de": "so.",
+        "ar": "كده.",
+        "start": 34.26,
+        "end": 34.98
+      },
+      {
+        "de": "plötzlich.",
+        "ar": "فجأة.",
+        "start": 36.58,
+        "end": 37.98
+      },
+      {
+        "de": "fröhlich.",
+        "ar": "مبسوط.",
+        "start": 39.4,
+        "end": 40.8
+      },
+      {
+        "de": "Jugend.",
+        "ar": "شباب.",
+        "start": 42.3,
+        "end": 43.0
+      },
+      {
+        "de": "Wunsch.",
+        "ar": "أمنية.",
+        "start": 44.94,
+        "end": 45.76
+      },
+      {
+        "de": "Gefühle.",
+        "ar": "مشاعر.",
+        "start": 47.26,
+        "end": 48.66
+      },
+      {
+        "de": "glücklich.",
+        "ar": "مبسوط أوي.",
+        "start": 48.66,
+        "end": 50.68
+      }
+    ]
+  },
+  "assets/ab-b11-pista31.mp3": {
+    "cd": 1,
+    "track": 31,
+    "aufgabe": "3",
+    "source": "audio",
+    "lines": [
+      {
+        "de": "Übung 3.",
+        "ar": "تمرين 3.",
+        "start": 0.0,
+        "end": 1.36
+      },
+      {
+        "de": "bar.",
+        "ar": "بار.",
+        "start": 2.8,
+        "end": 3.62
+      },
+      {
+        "de": "Kasse.",
+        "ar": "الكاشير.",
+        "start": 7.5,
+        "end": 8.22
+      },
+      {
+        "de": "jahrelang.",
+        "ar": "سنين طويلة.",
+        "start": 12.64,
+        "end": 14.04
+      },
+      {
+        "de": "Lächeln.",
+        "ar": "ابتسامة.",
+        "start": 18.14,
+        "end": 19.54
+      },
+      {
+        "de": "erzählen.",
+        "ar": "يحكي.",
+        "start": 22.92,
+        "end": 24.32
+      },
+      {
+        "de": "Tee.",
+        "ar": "شاي."
+      },
+      {
+        "de": "rennen.",
+        "ar": "يجري.",
+        "start": 26.92,
+        "end": 33.56
+      },
+      {
+        "de": "bitter.",
+        "ar": "مرّ.",
+        "start": 37.32,
+        "end": 38.08
+      },
+      {
+        "de": "frieren.",
+        "ar": "يبردان.",
+        "start": 42.32,
+        "end": 43.18
+      },
+      {
+        "de": "genießen.",
+        "ar": "يستمتع.",
+        "start": 47.32,
+        "end": 48.02
+      },
+      {
+        "de": "Hoffnung.",
+        "ar": "أمل.",
+        "start": 51.74,
+        "end": 52.44
+      },
+      {
+        "de": "so.",
+        "ar": "كده.",
+        "start": 55.42,
+        "end": 57.56
+      },
+      {
+        "de": "plötzlich.",
+        "ar": "فجأة.",
+        "start": 61.84,
+        "end": 62.54
+      },
+      {
+        "de": "fröhlich.",
+        "ar": "مبسوط.",
+        "start": 66.76,
+        "end": 68.16
+      },
+      {
+        "de": "Jugend.",
+        "ar": "شباب.",
+        "start": 71.92,
+        "end": 73.32
+      },
+      {
+        "de": "Wunsch.",
+        "ar": "أمنية."
+      },
+      {
+        "de": "Gefühle.",
+        "ar": "مشاعر.",
+        "start": 76.56,
+        "end": 82.88
+      },
+      {
+        "de": "glücklich.",
+        "ar": "مبسوط أوي.",
+        "start": 86.58,
+        "end": 87.98
+      }
+    ]
+  },
+  "assets/ab-b11-pista32.mp3": {
+    "cd": 1,
+    "track": 32,
+    "aufgabe": "1",
+    "source": "audio",
+    "note": "The word at 27.94-29.34 comes out as 'Geehrte' on three separate speech-to-text passes and cannot be checked against a printed list here. It may be a form of geehrte from a letter opening. Worth one listen before this track is called done.",
+    "lines": [
+      {
+        "de": "Lektion 12. Training Aussprache. Übung 1.",
+        "ar": "الدرس 12. تدريب النطق. تمرين 1.",
+        "start": 0.0,
+        "end": 6.76
+      },
+      {
+        "de": "Tagesordnung.",
+        "ar": "جدول الأعمال.",
+        "start": 6.76,
+        "end": 10.56
+      },
+      {
+        "de": "Mitarbeiter.",
+        "ar": "الزمايل.",
+        "start": 15.5,
+        "end": 16.9
+      },
+      {
+        "de": "Vereinbarung.",
+        "ar": "اتفاق.",
+        "start": 22.3,
+        "end": 23.7
+      },
+      {
+        "de": "Geehrte.",
+        "ar": "المحترمة.",
+        "start": 27.98,
+        "end": 29.38
+      },
+      {
+        "de": "Betriebsausflug.",
+        "ar": "رحلة الشركة.",
+        "start": 34.54,
+        "end": 35.94
+      },
+      {
+        "de": "geeignet.",
+        "ar": "مناسب.",
+        "start": 40.5,
+        "end": 41.2
+      },
+      {
+        "de": "verabschieden.",
+        "ar": "يودّع.",
+        "start": 47.4,
+        "end": 48.8
+      },
+      {
+        "de": "beachten.",
+        "ar": "ياخد باله.",
+        "start": 52.06,
+        "end": 52.76
+      },
+      {
+        "de": "unermüdlich.",
+        "ar": "ما بيكلّش.",
+        "start": 58.32,
+        "end": 59.72
+      }
+    ]
+  },
+  "assets/ab-b11-pista33.mp3": {
+    "cd": 1,
+    "track": 33,
+    "aufgabe": "2",
+    "source": "audio",
+    "lines": [
+      {
+        "de": "Übung 2.",
+        "ar": "تمرين 2.",
+        "start": 0.0,
+        "end": 1.48
+      },
+      {
+        "de": "Sehr geehrte Frau Altmann.",
+        "ar": "حضرة الأستاذة ألتمان المحترمة.",
+        "sp": "A",
+        "start": 2.9,
+        "end": 7.38
+      },
+      {
+        "de": "Ich schicke Ihnen die Tagesordnung noch einmal im Anhang.",
+        "ar": "هبعتلك جدول الأعمال تاني في المرفقات.",
+        "sp": "A",
+        "start": 8.16,
+        "end": 12.18
+      },
+      {
+        "de": "Mein Praktikum ist zu Ende.",
+        "ar": "تدريبي خلص.",
+        "sp": "B",
+        "start": 23.46,
+        "end": 27.12
+      },
+      {
+        "de": "Ich bedanke mich für die herzliche Aufnahme und die kollegiale Unterstützung und verabschiede mich von Ihnen.",
+        "ar": "بشكركم على الاستقبال الحلو والدعم من الزمايل، وبودعكم.",
+        "sp": "B",
+        "start": 27.12,
+        "end": 35.16
+      },
+      {
+        "de": "Liebe Mitarbeiterinnen und Mitarbeiter",
+        "ar": "أعزائي الزملاء والزميلات",
+        "sp": "C",
+        "start": 50.0,
+        "end": 54.18
+      },
+      {
+        "de": "Vielen Dank für Ihren unermüdlichen Einsatz.",
+        "ar": "شكراً جزيلاً على مجهودكم اللي مبيوقفش.",
+        "sp": "C",
+        "start": 54.18,
+        "end": 58.28
+      },
+      {
+        "de": "Bitte beachten Sie, nicht alle Themen sind für Small Talk geeignet.",
+        "ar": "خدوا بالكم، مش كل المواضيع تنفع للكلام العابر.",
+        "sp": "D",
+        "start": 69.94,
+        "end": 77.12
+      },
+      {
+        "de": "Ich schicke Ihnen, nicht alle Themen sind für Small Talk geeignet.",
+        "ar": "خدوا بالكم، مش كل المواضيع تنفع للكلام العابر.",
+        "sp": "D",
+        "start": 84.94,
+        "end": 86.34
       }
     ]
   }
