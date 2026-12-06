@@ -2810,28 +2810,28 @@
       {
         "sp": "Rebekka",
         "de": "Ja, welche Farbe haben sie denn, Fabian?",
-        "ar": "أيوه، وهي لونها إيه بقى يا فابيان؟",
+        "ar": "أيوه، وهم لونهم إيه بقى يا فابيان؟",
         "start": 52.52,
         "end": 55.28
       },
       {
         "sp": "Fabian",
         "de": "Moment, sie sind … sie sind … grün … und ein bisschen braun …",
-        "ar": "لحظة، هي … هي … خضرا … وشوية بني …",
+        "ar": "لحظة، هم … هم … خضر … وشوية بني",
         "start": 56.4,
         "end": 63.24
       },
       {
         "sp": "Rebekka",
         "de": "Und grau, oder? Sind sie nicht auch ein bisschen grau?",
-        "ar": "ورمادي، مش كده؟ مش فيها شوية رمادي كمان؟",
+        "ar": "ورمادي، مش كده؟ مش فيهم شوية رمادي كمان؟",
         "start": 63.76,
         "end": 67.98
       },
       {
         "sp": "Fabian",
         "de": "Grau? Ich weiß nicht. Deine Augen sind sehr schön!",
-        "ar": "رمادي؟ معرفش. عينيكي حلوة أوي!",
+        "ar": "رمادي؟ معرفش. عينيكي حلوين أوي!",
         "start": 68.82,
         "end": 73.98
       },
@@ -2969,7 +2969,7 @@
       {
         "sp": "Paulina",
         "de": "Hallo, ich heiße Paulina. Ich höre gern Musik und ich mache selbst gern Musik. Ich spiele Cello. Mein Lieblingskomponist ist Johann Sebastian Bach. Aber auch Jazz finde ich toll. … Naja, ich liebe Musik.",
-        "ar": "أهلاً، اسمي باولينا. بحب أسمع موسيقى وبحب كمان أعزف موسيقى. بعزف تشيلو. المؤلف الموسيقي المفضل عندي يوهان سيباستيان باخ. بس كمان الجاز شايفاه جميل. … يعني، أنا بحب الموسيقى.",
+        "ar": "أهلاً، اسمي باولينا. بحب أسمع موسيقى وبحب كمان أعزف موسيقى. بعزف تشيلو. المؤلف الموسيقي المفضل عندي يوهان سيباستيان باخ. بس كمان الجاز بحبه برضه. … يعني، أنا بحب الموسيقى.",
         "start": 2.54,
         "end": 43.88
       }
@@ -3200,14 +3200,14 @@
       {
         "sp": "Onkel Harry",
         "de": "So, mal sehen. … Möchtest du ein Schinkenbrot?",
-        "ar": "طيب، نشوف. … تحب ساندوتش لحمة مدخنة؟",
+        "ar": "طيب، نشوف. … تحب ساندوتش لانشون؟",
         "start": 48.14,
         "end": 52.64
       },
       {
         "sp": "Tim",
         "de": "Nein, Schinken mag ich nicht.",
-        "ar": "لأ، مبحبش اللحمة المدخنة.",
+        "ar": "لأ، مبحبش اللانشون.",
         "start": 53.14,
         "end": 54.72
       },
@@ -3769,7 +3769,7 @@
       {
         "sp": "Interviewer",
         "de": "Und? Wie hat es euch da gefallen?",
-        "ar": "وإيه؟ عجبكم إزاي؟",
+        "ar": "وإيه؟ إيه رأيكم فيه؟",
         "start": 24.78,
         "end": 27.08
       },
