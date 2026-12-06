@@ -58,6 +58,15 @@ function watchFailure(a: HTMLAudioElement) {
     showNotice('Aufnahme konnte nicht geladen werden.', {
       label: 'Erneut versuchen',
       run: () => {
+        // Retry has to fetch again. If this element was playing a blob, drop that blob and go back
+        // to the recording's own URL, otherwise load() would reload the same broken bytes and the
+        // reader would be told the app tried when it had not.
+        const original = a.dataset.originalSrc;
+        if (original) {
+          blobs.delete(original);
+          delete a.dataset.originalSrc;
+          a.src = original;
+        }
         a.load();
         void a.play().catch(() => {});
       },
