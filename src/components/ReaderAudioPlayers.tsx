@@ -5,7 +5,7 @@ import './reader-audio-players.css';
 import {loadTranscript,transcriptFor} from '../audio-transcripts';
 import type {AudioTranscript} from '../audio-transcripts';
 const time=(n:number)=>Number.isFinite(n)?`${Math.floor(n/60)}:${String(Math.floor(n%60)).padStart(2,'0')}`:'0:00';
-function Player({audio}:{audio:HTMLAudioElement}){
+function Player({audio,onClose}:{audio:HTMLAudioElement;onClose?:()=>void}){
  const [state,setState]=useState({time:audio.currentTime,duration:audio.duration,paused:audio.paused});
  useEffect(()=>{const sync=()=>setState({time:audio.currentTime,duration:audio.duration,paused:audio.paused});const events=['timeupdate','durationchange','loadedmetadata','play','pause','ended','seeked'];events.forEach(e=>audio.addEventListener(e,sync));audio.preload='metadata';sync();return()=>events.forEach(e=>audio.removeEventListener(e,sync))},[audio]);
  // After the no-range host fix swaps in a blob: URL, the track label still
@@ -66,7 +66,7 @@ function Player({audio}:{audio:HTMLAudioElement}){
  const seekTo=(t:number)=>{audio.currentTime=t;void audio.play().catch(()=>{})};
  const hasTranscript=!!(transcript&&transcript.lines.length>0);
  return <section className="readerAudioPlayer" aria-label={label}>
-  <div className="readerAudioHeading"><strong>{label}</strong>{hasTranscript&&<button type="button" className="readerAudioTranscriptToggle" aria-pressed={showTranscript} aria-label="Transkript anzeigen" onClick={()=>setShowTranscript(v=>!v)}>Transkript</button>}<output aria-label="Playback time">{time(state.time)} / {time(duration)}</output></div>
+  <div className="readerAudioHeading"><strong>{label}</strong>{onClose&&<button type="button" className="readerAudioPanelClose" aria-label="Player schließen" title="Player schließen" onClick={onClose}>×</button>}{hasTranscript&&<button type="button" className="readerAudioTranscriptToggle" aria-pressed={showTranscript} aria-label="Transkript anzeigen" onClick={()=>setShowTranscript(v=>!v)}>Transkript</button>}<output aria-label="Playback time">{time(state.time)} / {time(duration)}</output></div>
   <div className="readerAudioTransport"><button type="button" disabled={!src} aria-label={state.paused?'Play '+label:'Pause '+label} onClick={()=>{if(audio.paused){document.querySelectorAll('audio').forEach(a=>{if(a!==audio)a.pause()});void audio.play()}else audio.pause()}}>{state.paused?'▶':'Ⅱ'}</button><input type="range" aria-label={'Seek '+label} min={0} max={duration||1} step={0.1} value={Math.min(state.time,duration||1)} disabled={!duration} onChange={e=>{audio.currentTime=Number(e.target.value);setState(s=>({...s,time:Number(e.target.value)}))}}/></div>
   {hasTranscript&&showTranscript&&<div className="readerAudioTranscript">
    <p className="readerAudioTranscriptHead">Transkript <span className="readerAudioTranscriptHeadAr" lang="ar" dir="rtl">النص</span><button type="button" className="readerAudioTranscriptClose" aria-label="Transkript schließen" onClick={()=>setShowTranscript(false)}>×</button></p>
@@ -118,17 +118,28 @@ function exerciseOf(btn:Element):string|null{
  return best+letter;
 }
 let lastListen:{task:string|null;ts:number}|null=null;
+/** The control the reader pressed, so the panel can keep it in view. */
+let lastPressed:Element|null=null;
 export function ReaderAudioPlayers(){
  const [active,setActive]=useState<HTMLAudioElement|null>(null);
+ // The panel covers the bottom of the page, so it can be dismissed: the close control
+ // in its heading, or Escape. A new playback brings it back.
+ const [dismissed,setDismissed]=useState(false);
  const [idle]=useState(()=>new Audio());
  const hostApi=useRef<{ensure?:()=>void}>({});
  useEffect(()=>{
   // A play request must resurrect a wiped panel immediately, not one tick later.
-  const reveal=(audio:HTMLAudioElement)=>{if(isFeedbackAudio(audio))return;noteLessonAudio(audio);hostApi.current.ensure?.();setActive(audio)};
+  const reveal=(audio:HTMLAudioElement)=>{if(isFeedbackAudio(audio))return;noteLessonAudio(audio);hostApi.current.ensure?.();setDismissed(false);setActive(audio);
+   // The panel sits over the bottom of the page, so the control that started it is
+   // scrolled back into the visible area above the panel: the marker stays tappable.
+   const pressed=lastPressed;
+   if(pressed){requestAnimationFrame(()=>{const box=pressed.getBoundingClientRect();const dock=parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--reader-audio-dock'))||0;if(box.top<0||box.bottom>window.innerHeight-dock)pressed.scrollIntoView({block:'center'})})}};
   const show=(event:Event)=>{if(event.target instanceof HTMLAudioElement)reveal(event.target)};
   // Observe playback requests so the permanent player follows every source.
   const original=HTMLMediaElement.prototype.play;
-  const note=(event:MouseEvent)=>{const btn=(event.target as Element|null)?.closest?.(listenSelector);if(btn)lastListen={task:exerciseOf(btn),ts:Date.now()}};
+  const note=(event:MouseEvent)=>{const btn=(event.target as Element|null)?.closest?.(listenSelector);if(btn){lastListen={task:exerciseOf(btn),ts:Date.now()};lastPressed=btn}};
+  const onKey=(event:KeyboardEvent)=>{if(event.key==='Escape')setDismissed(true)};
+  document.addEventListener('keydown',onKey);
   const play=function(this:HTMLMediaElement){
    if(this instanceof HTMLAudioElement&&!isFeedbackAudio(this)){
     document.querySelectorAll('audio').forEach(a=>{if(a!==this&&!isFeedbackAudio(a))a.pause()});
@@ -142,7 +153,7 @@ export function ReaderAudioPlayers(){
    return result;
   };
   HTMLMediaElement.prototype.play=play;document.addEventListener('play',show,true);document.addEventListener('click',note,true);
-  return()=>{document.removeEventListener('play',show,true);document.removeEventListener('click',note,true);if(HTMLMediaElement.prototype.play===play)HTMLMediaElement.prototype.play=original};
+  return()=>{document.removeEventListener('play',show,true);document.removeEventListener('click',note,true);document.removeEventListener('keydown',onKey);if(HTMLMediaElement.prototype.play===play)HTMLMediaElement.prototype.play=original};
  },[]);
  const [slot,setSlot]=useState<HTMLElement|null>(null),[audios,setAudios]=useState<HTMLAudioElement[]>([]);
  useEffect(()=>{
@@ -172,5 +183,6 @@ export function ReaderAudioPlayers(){
  // Pages without any audio source get no player at all; the idle element only
  // keeps the hook order stable and is never rendered.
  const shown=active||audios[0]||null;
- return <>{slot&&shown&&createPortal(<Player audio={shown}/>,slot)}</>;
+ const dismiss=()=>{const playing=active||audios[0];if(playing&&!playing.paused)playing.pause();setDismissed(true)};
+ return <>{slot&&shown&&!dismissed&&createPortal(<Player audio={shown} onClose={dismiss}/>,slot)}</>;
 }
