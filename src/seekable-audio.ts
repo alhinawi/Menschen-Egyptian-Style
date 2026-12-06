@@ -83,6 +83,19 @@ function watchFailure(a: HTMLAudioElement) {
       showNotice('Konnte nicht zu ' + Math.floor(asked / 60) + ':' + String(Math.floor(asked % 60)).padStart(2, '0') + ' springen.', {
         label: 'Erneut versuchen',
         run: () => {
+          // Same rule as the load retry: if the element is playing a blob, a short blob is a download
+          // that failed, so the retry fetches the recording again and then seeks to the position that
+          // missed, instead of asking the same short blob for it a second time.
+          const original = a.dataset.originalSrc;
+          if (original) {
+            blobs.delete(original);
+            delete a.dataset.originalSrc;
+            a.src = original;
+            void ensureSeekable(a, asked)
+              .then(() => a.play())
+              .catch(() => {});
+            return;
+          }
           a.currentTime = asked;
           void a.play().catch(() => {});
         },
