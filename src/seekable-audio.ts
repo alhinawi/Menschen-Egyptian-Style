@@ -1,22 +1,109 @@
-// The book's mp3s are static assets. Some hosts (Cloudflare Pages) answer HTTP
-// Range requests with 200 and the full body instead of 206, and Chrome then
-// restarts playback from 0 whenever the user drags the progress bar to an
-// unbuffered position. Detect that once per session; on such hosts, download
-// the whole track into a blob: URL before the first play. Blob media is fully
-// seekable in memory, so the progress bar works everywhere.
+// The book's mp3s are static assets, and this host answers an HTTP Range request with 200 and the
+// whole body instead of 206 (measured in the browser, same-origin, for mp3, js, webp and sw.js on
+// every project we deploy). A media element therefore cannot seek past what it has buffered, so the
+// track is downloaded once into a blob: URL before the first play: blob media is fully seekable in
+// memory, and the progress bar works everywhere.
 //
-// The probe uses a cache-busting query on purpose: Cloudflare honors ranges
-// for edge-cached variants but answers 200 on a cache miss, and media-element
-// requests key the cache differently than fetch(), so probing the plain URL
-// can say 206 while real playback requests still get 200. A cache-miss probe
-// is the worst case; hosts that serve 206 even on a miss (Vercel) skip the
-// conversion entirely.
+// The range probe that used to decide whether to convert is gone. On this host it can never
+// succeed, and it made every play cost two full downloads.
+//
+// Three failures are made visible instead of silent, because each one used to look like the book
+// lying:
+// - a recording that cannot be loaded, whatever the cause, including a truncated download that
+//   still says audio/mpeg: a notice with a retry;
+// - a response that is a web page rather than a recording: the same notice, at once;
+// - a seek that does not land where it was asked: a notice with a retry. On a host without byte
+//   ranges a seek past the buffered part silently snaps back, so the panel would say 0:16 while
+//   the reader hears 0:00.
 
 const MAX_BLOBS = 10; // cap held track bytes; oldest unused blobs are revoked
+const SEEK_TOLERANCE = 1.0; // seconds; anything further off is reported
 
-let probe: Promise<boolean> | null = null;
 const blobs = new Map<string, Promise<string>>(); // original src -> blob url
 const busy = new WeakSet<HTMLAudioElement>();
+const watched = new WeakSet<HTMLAudioElement>();
+
+type Action = { label: string; run: () => void };
+
+function showNotice(message: string, action?: Action) {
+  document.getElementById('audioNotice')?.remove();
+  const box = document.createElement('div');
+  box.id = 'audioNotice';
+  box.setAttribute('role', 'status');
+  box.style.cssText = 'position:fixed;left:50%;transform:translateX(-50%);bottom:calc(var(--reader-audio-dock,80px) + 12px);z-index:60;background:#7a1f1f;color:#fff;padding:8px 12px;border-radius:8px;font:14px/1.3 system-ui,sans-serif;max-width:80vw;display:flex;gap:10px;align-items:center';
+  const text = document.createElement('span');
+  text.textContent = message;
+  box.append(text);
+  if (action) {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.textContent = action.label;
+    button.style.cssText = 'background:#fff;color:#7a1f1f;border:0;border-radius:6px;padding:4px 10px;font:inherit;font-weight:600;cursor:pointer';
+    button.addEventListener('click', () => {
+      box.remove();
+      action.run();
+    });
+    box.append(button);
+  }
+  document.body.append(box);
+  setTimeout(() => box.remove(), action ? 15000 : 8000);
+}
+
+function watchFailure(a: HTMLAudioElement) {
+  if (watched.has(a)) return;
+  watched.add(a);
+  a.addEventListener('error', () => {
+    // Any unplayable element says so: a truncated download, a web page served as a track, a dead
+    // source. The retry reloads the same source rather than silently swapping it.
+    showNotice('Aufnahme konnte nicht geladen werden.', {
+      label: 'Erneut versuchen',
+      run: () => {
+        // Retry has to fetch again. If this element was playing a blob, drop that blob and go back
+        // to the recording's own URL, otherwise load() would reload the same broken bytes and the
+        // reader would be told the app tried when it had not.
+        const original = a.dataset.originalSrc;
+        if (original) {
+          blobs.delete(original);
+          delete a.dataset.originalSrc;
+          a.src = original;
+        }
+        a.load();
+        void a.play().catch(() => {});
+      },
+    });
+  });
+  a.addEventListener('seeking', () => {
+    const asked = a.currentTime;
+    const startedAt = Date.now();
+    const check = () => {
+      if (Date.now() - startedAt < 600 || a.seeking) return setTimeout(check, 200);
+      if (Math.abs(a.currentTime - asked) <= SEEK_TOLERANCE) return;
+      const landed = a.currentTime;
+      a.dataset.seekMissed = asked.toFixed(2) + '->' + landed.toFixed(2);
+      showNotice('Konnte nicht zu ' + Math.floor(asked / 60) + ':' + String(Math.floor(asked % 60)).padStart(2, '0') + ' springen.', {
+        label: 'Erneut versuchen',
+        run: () => {
+          // Same rule as the load retry: if the element is playing a blob, a short blob is a download
+          // that failed, so the retry fetches the recording again and then seeks to the position that
+          // missed, instead of asking the same short blob for it a second time.
+          const original = a.dataset.originalSrc;
+          if (original) {
+            blobs.delete(original);
+            delete a.dataset.originalSrc;
+            a.src = original;
+            void ensureSeekable(a, asked)
+              .then(() => a.play())
+              .catch(() => {});
+            return;
+          }
+          a.currentTime = asked;
+          void a.play().catch(() => {});
+        },
+      });
+    };
+    setTimeout(check, 600);
+  });
+}
 
 function httpSrc(a: HTMLAudioElement): string | undefined {
   const attr = a.getAttribute('src');
@@ -25,18 +112,7 @@ function httpSrc(a: HTMLAudioElement): string | undefined {
   return s && !s.startsWith('blob:') ? s : undefined;
 }
 
-function rangesBroken(src: string): Promise<boolean> {
-  if (!probe) {
-    const miss = src + (src.includes('?') ? '&' : '?') + '__rangeprobe=1';
-    probe = fetch(miss, {headers: {Range: 'bytes=0-0'}})
-      .then(r => {
-        void r.body?.cancel().catch(() => {});
-        return r.status !== 206;
-      })
-      .catch(() => false); // network trouble: leave playback alone
-  }
-  return probe;
-}
+class NotAudio extends Error {}
 
 function blobFor(src: string): Promise<string> {
   let p = blobs.get(src);
@@ -44,11 +120,17 @@ function blobFor(src: string): Promise<string> {
     p = fetch(src)
       .then(r => {
         if (!r.ok) throw new Error('audio fetch failed: ' + r.status);
+        const type = r.headers.get('content-type') || '';
+        // audio/* is a recording. Some hosts send application/octet-stream for mp3; anything else,
+        // above all text/html, is the app shell answering for a file that is not there.
+        if (type && !/^audio\//i.test(type) && !/^application\/octet-stream/i.test(type)) {
+          throw new NotAudio('not audio: ' + type);
+        }
         return r.blob();
       })
       .then(b => URL.createObjectURL(b));
     blobs.set(src, p);
-    void p.then(() => trimBlobs()).catch(() => {});
+    void p.then(() => trimBlobs()).catch(() => { blobs.delete(src); });
   }
   return p;
 }
@@ -70,7 +152,8 @@ function trimBlobs() {
 
 export async function ensureSeekable(a: HTMLAudioElement, resumeAt?: number): Promise<void> {
   const src = httpSrc(a);
-  if (!src || busy.has(a) || !(await rangesBroken(src))) return;
+  if (!src || busy.has(a)) return;
+  watchFailure(a);
   busy.add(a);
   try {
     const url = await blobFor(src);
@@ -92,10 +175,23 @@ export async function ensureSeekable(a: HTMLAudioElement, resumeAt?: number): Pr
       a.src = url;
     }
     if (wasPlaying) void HTMLMediaElement.prototype.play.call(a);
-  } catch {
-    // conversion failed; the original src still plays, seeking stays limited
+  } catch (error) {
+    // A web page is not a recording: say so at once and leave the original source in place, so the
+    // slow path still plays. Anything else stays quiet here; the element's own error event above
+    // reports it if playback actually fails.
+    if (error instanceof NotAudio) {
+      // A web page where a recording should be is worth a retry too: the next response may be the
+      // recording, and the reader should not have to leave the page to find out.
+      showNotice('Aufnahme konnte nicht geladen werden.', {
+        label: 'Erneut versuchen',
+        run: () => {
+          void ensureSeekable(a)
+            .then(() => a.play())
+            .catch(() => {});
+        },
+      });
+    }
   } finally {
     busy.delete(a);
   }
 }
-
