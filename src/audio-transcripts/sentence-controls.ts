@@ -82,7 +82,17 @@ async function markContainer(container: HTMLElement): Promise<void> {
     mark.addEventListener('click', (event) => {
       event.preventDefault();
       event.stopPropagation();
-      void playSentence(mark, group.text);
+      // The seek lands a moment after the press (the audio layer has to make the
+      // track playable first), so the mark shows that it was heard.
+      mark.dataset.state = 'waiting';
+      const settle = () => {
+        delete mark.dataset.state;
+      };
+      const safety = window.setTimeout(settle, 4000);
+      void playSentence(mark, group.text).finally(() => {
+        window.clearTimeout(safety);
+        settle();
+      });
     });
     parent.appendChild(mark);
     placed += 1;
