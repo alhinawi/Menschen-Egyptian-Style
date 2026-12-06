@@ -22,7 +22,7 @@ function wordText(span: HTMLElement): string {
   return (span.dataset.word || span.textContent || '').replace(/\s+/g, ' ').trim();
 }
 
-async function markContainer(container: HTMLElement): Promise<void> {
+async function markContainer(container: HTMLElement, attempt: number): Promise<void> {
   const spans = [...container.querySelectorAll<HTMLElement>(WORD_SELECTOR)];
   if (!spans.length) {
     container.setAttribute(MARK, 'none');
@@ -43,7 +43,7 @@ async function markContainer(container: HTMLElement): Promise<void> {
   // including the ones the reader has not flipped to yet. Only a book that has not
   // laid out at all (no offsets anywhere) is left unclaimed for a later pass.
   if (!spans.some((span) => span.offsetParent && (span.offsetLeft || span.offsetTop))) {
-    defer(container);
+    defer(container, attempt);
     return;
   }
   if (!groups.length) {
@@ -52,7 +52,7 @@ async function markContainer(container: HTMLElement): Promise<void> {
   }
   const track = nearestTrack(spans[groups[0].from]);
   if (!track) {
-    defer(container);
+    defer(container, attempt);
     return;
   }
   const record = await loadTranscript(track.src);
@@ -77,8 +77,18 @@ async function markContainer(container: HTMLElement): Promise<void> {
     mark.dataset.sentence = group.text;
     mark.dataset.track = track.src;
     mark.dataset.start = String(match.start);
-    mark.style.left = `${Math.max(0, word.offsetLeft - 15)}px`;
+    // Clear of the glyph before the sentence: a mark on top of a word would take
+    // that word's meaning popup away from the reader.
+    mark.style.left = `${Math.max(0, word.offsetLeft - 21)}px`;
     mark.style.top = `${word.offsetTop}px`;
+    // On a phone the page is scaled down to fit, so a fixed hit area shrinks with it.
+    // The pressable area is measured in page pixels: 44 real pixels divided by the
+    // scale the page is drawn at.
+    const canvas = word.offsetParent as HTMLElement | null;
+    if (canvas && canvas.offsetWidth) {
+      const scale = canvas.getBoundingClientRect().width / canvas.offsetWidth;
+      if (scale > 0) mark.style.setProperty('--hit', `${Math.min(160, Math.round(44 / scale))}px`);
+    }
     mark.addEventListener('click', (event) => {
       event.preventDefault();
       event.stopPropagation();
@@ -89,9 +99,15 @@ async function markContainer(container: HTMLElement): Promise<void> {
         delete mark.dataset.state;
       };
       const safety = window.setTimeout(settle, 4000);
-      void playSentence(mark, group.text).finally(() => {
+      void playSentence(mark, group.text).then((result) => {
         window.clearTimeout(safety);
-        settle();
+        if (result.started) {
+          settle();
+          return;
+        }
+        // Nothing is going to play: say so on the mark instead of leaving it waiting.
+        mark.dataset.state = 'failed';
+        window.setTimeout(settle, 1600);
       });
     });
     parent.appendChild(mark);
@@ -116,18 +132,24 @@ function claimable(container: HTMLElement): boolean {
   return !!retry && Number(retry[1]) < MAX_ATTEMPTS;
 }
 
-function defer(container: HTMLElement): void {
-  const state = container.getAttribute(MARK);
-  const retry = /^retry(\d+)$/.exec(state ?? '');
-  container.setAttribute(MARK, `retry${retry ? Number(retry[1]) + 1 : 1}`);
+function defer(container: HTMLElement, attempt: number): void {
+  container.setAttribute(MARK, `retry${attempt + 1}`);
+}
+
+function attemptsSoFar(container: HTMLElement): number {
+  const retry = /^retry(\d+)$/.exec(container.getAttribute(MARK) ?? '');
+  return retry ? Number(retry[1]) : 0;
 }
 
 export async function installSentenceControls(root: ParentNode = document): Promise<void> {
   const containers = [...root.querySelectorAll<HTMLElement>(CONTAINER_SELECTOR)];
   const fresh = containers.filter(claimable);
+  // The attempt count is read before the container is claimed, otherwise the claim
+  // itself hides how many tries it has already had.
+  const attempts = new Map(fresh.map((container) => [container, attemptsSoFar(container)]));
   for (const container of fresh) container.setAttribute(MARK, 'pending');
-  await Promise.all(fresh.map((container) => markContainer(container).catch(() => {
-    defer(container);
+  await Promise.all(fresh.map((container) => markContainer(container, attempts.get(container) ?? 0).catch(() => {
+    defer(container, attempts.get(container) ?? 0);
   })));
   // A page that was mid-flip when it was looked at cannot be measured, and the DOM
   // may not change again, so the deferred pages get their own retry.
