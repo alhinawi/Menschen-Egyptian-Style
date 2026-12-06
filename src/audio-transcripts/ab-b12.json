@@ -1236,6 +1236,87 @@
       }
     ]
   },
+  "assets/ab-b12-pista17.mp3": {
+    "cd": 2,
+    "track": 17,
+    "aufgabe": "2",
+    "source": "audio",
+    "note": "Two words here were confirmed by isolating and slowing the segments: the sixth is heard as Friedensschutz, which does not follow from the other Schutz compounds, and part B opens with what the recording runs together as Kinderschuetzen, written here as Kinder schuetzen because the rest of B is verb phrases. The printed book settles both.",
+    "lines": [
+      {
+        "de": "Übung 2.",
+        "ar": "تمرين 2.",
+        "start": 0.0,
+        "end": 1.12
+      },
+      {
+        "de": "Umweltschutz.",
+        "ar": "حماية البيئة.",
+        "start": 1.62,
+        "end": 4.68
+      },
+      {
+        "de": "Klimaschutz.",
+        "ar": "حماية المناخ.",
+        "start": 10.04,
+        "end": 10.78
+      },
+      {
+        "de": "Kündigungsschutz.",
+        "ar": "حماية من الفصل من الشغل.",
+        "start": 10.78,
+        "end": 17.42
+      },
+      {
+        "de": "Tierschutz.",
+        "ar": "حماية الحيوان.",
+        "start": 17.42,
+        "end": 18.82
+      },
+      {
+        "de": "Mutterschutz.",
+        "ar": "حماية الأمومة.",
+        "start": 22.86,
+        "end": 24.38
+      },
+      {
+        "de": "Friedensschutz.",
+        "ar": "حماية السلام.",
+        "start": 29.12,
+        "end": 37.36
+      },
+      {
+        "de": "Kinder schützen.",
+        "ar": "نحمي الأطفال.",
+        "start": 43.18,
+        "end": 46.74
+      },
+      {
+        "de": "Die Natur schützen.",
+        "ar": "نحمي الطبيعة.",
+        "start": 51.02,
+        "end": 53.66
+      },
+      {
+        "de": "Blumen schützen.",
+        "ar": "نحمي الورد.",
+        "start": 58.76,
+        "end": 60.28
+      },
+      {
+        "de": "Die Bürger schützen.",
+        "ar": "نحمي المواطنين.",
+        "start": 64.98,
+        "end": 66.92
+      },
+      {
+        "de": "Die Demokratie schützen.",
+        "ar": "نحمي الديمقراطية.",
+        "start": 70.84,
+        "end": 73.72
+      }
+    ]
+  },
   "assets/ab-b12-pista18.mp3": {
     "cd": 2,
     "track": 18,
