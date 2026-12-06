@@ -516,7 +516,13 @@ export function NativeAB12L23({page}:{page:string}){
   {kb(32,387,'KB 3')}
   <div className="naSide naSideB" style={{left:56,top:437}}>HÖREN</div>
   {title('5',55,382,640,'Was ist richtig? Hören Sie und kreuzen Sie an.','naRB naNw')}
-  <button data-audio-src={seq[i]} className="naAudio" style={{left:20,top:398}} aria-label="Originalaudio 2 40–43 abspielen" onClick={()=>{const p=c.player.current;if(!p)return;const seq=['assets/ab-cd2-track40.mp3','assets/ab-cd2-track41.mp3','assets/ab-cd2-track42.mp3','assets/ab-cd2-track43.mp3'];let i=0;p.onended=()=>{i+=1;if(i<seq.length){p.src=seq[i];p.play().catch(()=>{})}else{p.onended=null}};p.src=seq[0];p.play().catch(()=>{})}}>▶ 2 40–43</button>
+  <button data-audio-src={'assets/ab-cd2-track40.mp3'} className="naAudio" style={{left:20,top:398}} aria-label="Originalaudio 2 40–43 abspielen" onClick={()=>{const p=c.player.current;if(!p)return;const seq=['assets/ab-cd2-track40.mp3','assets/ab-cd2-track41.mp3','assets/ab-cd2-track42.mp3','assets/ab-cd2-track43.mp3'];let i=0;p.onended=()=>{i+=1;if(i<seq.length){p.src=seq[i];p.play().catch(()=>{})}else{p.onended=null}};p.src=seq[0];p.play().catch(()=>{})}}>▶ 2 40–43</button>
+  {/* The marker plays tracks 40-43 in sequence, and the offline saver reads one URL per
+      [data-audio-src] element, so the three later tracks are named here too. They carry no marker
+      class, are hidden and inert: nothing can focus, tap, announce or lay them out. */}
+  <span hidden aria-hidden="true" inert="" data-audio-src={'assets/ab-cd2-track41.mp3'} />
+  <span hidden aria-hidden="true" inert="" data-audio-src={'assets/ab-cd2-track42.mp3'} />
+  <span hidden aria-hidden="true" inert="" data-audio-src={'assets/ab-cd2-track43.mp3'} />
   {text(108,412,16,'a','naBookSerif')}{text(126,412,380,'Am 23. August kann man die Praxis wieder besuchen.','naBookSerif naNw')}
   {text(108,432,16,'b','naBookSerif')}{text(126,432,300,'Luisa schafft es sicher um 15.30 Uhr.','naBookSerif naNw')}
   {text(108,452,16,'c','naBookSerif')}{text(126,452,380,'Der Anrufer wartet noch 10 Minuten vor dem Kino.','naBookSerif naNw')}
