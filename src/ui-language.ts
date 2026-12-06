@@ -86,6 +86,9 @@ export const UI_COPY: [string, string][] = [
  ['This page is not saved for offline','الصفحة دي مش محفوظة أوفلاين'],
  ['To use it offline, download the lesson first.','عشان تستخدمها أوفلاين، نزّل الدرس الأول.'],
  ['Back to the library','ارجع للمكتبة'],
+ ['♫ Device voice','♫ اسمع بصوت الجهاز'],
+ ['Play in the device voice','اسمع بصوت الجهاز'],
+ ['No recording for this word, the device voice is used','مفيش تسجيل للكلمة دي، ده صوت الجهاز'],
 ];
 const toArabic = new Map(UI_COPY), toEnglish = new Map(UI_COPY.map(([en, ar]) => [ar, en]));
 export function uiText(text: string, lang: UiLanguage = language): string {
