@@ -425,6 +425,44 @@ function lessonStartsIn(key: string): number[] {
   return mod.lessons.map(lesson => lesson.pages[0]).filter(page => Number.isFinite(page));
 }
 
+/* The Originalbuch view shows the whole printed page from assets/<book>-p<page>.png
+   (a few books ship the same page as .webp). The lesson page never requests those
+   files, so a save that only collects what the lesson rendered leaves the
+   Originalbuch view blank once the network is gone. Add the scans of the pages
+   this lesson covers, and only those. */
+const SCAN_BOOK: Record<string, string> = {
+  'kb:A1.1': 'kb-a11', 'kb:A1.2': 'kb-a12', 'kb:A2.1': 'kb-a21', 'kb:A2.2': 'kb-a22', 'kb:B1.1': 'kb-b11', 'kb:B1.2': 'kb-b12',
+  'ab:A1.1': 'ab-a11', 'ab:A1.2': 'ab-a12', 'ab:A2.1': 'ab-a21', 'ab:A2.2': 'ab-a22', 'ab:B1.1': 'ab-b11', 'ab:B1.2': 'ab-b12',
+};
+
+function scansForLesson(key: string, page: string): string[] {
+  const slug = key.replace(/^\//, '').replace(/\.html$/, '');
+  const mod = MODULES[slug];
+  if (!mod) return [];
+  const book = SCAN_BOOK[`${mod.book}:${mod.level}`];
+  if (!book) return [];
+  const number = Number(page);
+  const lesson = mod.lessons.find(item => item.pages.includes(number)) || mod.lessons[0];
+  if (!lesson) return [];
+  return lesson.pages.map(p => new URL(`assets/${book}-p${p}.png`, location.origin).href);
+}
+
+/* The Originalbuch view is a page file of its own, so a saved lesson needs that file
+   and its chunk too, or the view cannot even open offline. One route per book. */
+const VIEWER_ROUTE: Record<string, string> = {
+  'kb-a11': 'original-viewer.html',
+  'kb-a12': 'kb-a12-original-viewer.html',
+  'ab-a11': 'ab-original-viewer.html',
+  'ab-a12': 'ab-a12-original-viewer.html',
+};
+
+function viewerForLesson(key: string): string | null {
+  const slug = key.replace(/^\//, '').replace(/\.html$/, '');
+  const mod = MODULES[slug];
+  const book = mod && SCAN_BOOK[`${mod.book}:${mod.level}`];
+  return book ? VIEWER_ROUTE[book] || null : null;
+}
+
 /** Save one lesson for offline use: its page, every scan and audio file, transcripts and the assets it loads. */
 export async function saveLesson(url: string, onProgress?: (pct: number) => void) {
   const key = lessonKeyOf(url);
@@ -451,6 +489,27 @@ export async function saveLesson(url: string, onProgress?: (pct: number) => void
   // Collect the audio of every lesson in the same file: the iframe renders one lesson at a time,
   // so each sibling has to be opened to see which tracks it plays.
   const current = new URL(url, location.origin).hash.replace('#', '');
+  for (const scan of scansForLesson(key, current)) if (!urls.includes(scan)) urls.push(scan);
+  // The Originalbuch view opens its own page file and asks for the full-page scan, so
+  // saving the lesson alone leaves it broken offline. Open it once, on a page of this
+  // lesson, and collect what it loads: the file, its chunk and the scan it shows.
+  const viewer = viewerForLesson(key);
+  if (viewer) {
+    // The viewer addresses a page by ?page=, so each page of the lesson is its own
+    // URL: cache them all, or offline only the page that was open when saving works.
+    for (const scan of scansForLesson(key, current)) {
+      const page = scan.match(/-p(\d+)\.png$/)?.[1];
+      if (!page) continue;
+      frame.src = `${viewer}?page=${page}`;
+      const openedViewer = Date.now();
+      while (Date.now() - openedViewer < 15000) {
+        if (frame.contentDocument?.querySelector('#paper')) break;
+        await new Promise(resolve => setTimeout(resolve, 250));
+      }
+      await new Promise(resolve => setTimeout(resolve, 900));
+      for (const found of collect(frame, viewer)) if (!urls.includes(found)) urls.push(found);
+    }
+  }
   for (const page of lessonStartsIn(key)) {
     if (String(page) === current) continue;
     frame.src = key + '#' + page;
@@ -465,7 +524,8 @@ export async function saveLesson(url: string, onProgress?: (pct: number) => void
   // The sentence popup translates with a live call and only remembers what it has already shown,
   // so a lesson saved without this opens its popup offline and finds nothing. Every sentence the
   // page offers is translated once, now, while the network is there.
-  const phrases = [...new Set([...((frame.contentDocument?.querySelectorAll('.tapSentence[data-phrase]') ?? []) as unknown as HTMLElement[])].map(el => el.getAttribute('data-phrase') || '').filter(Boolean))].slice(0, 200) as string[];
+  const prefetch = (frame.contentWindow as unknown as {__menschenPrefetchTranslations?: (limit?: number) => Promise<number>})?.__menschenPrefetchTranslations;
+  if (typeof prefetch === 'function') await prefetch(150).catch(() => {});
   const withChunks = await expandChunks(urls);
   frame.remove();
   const answer = await send({type: 'CACHE_URLS', urls: withChunks}, 60000, (done, total) => onProgress?.(total ? Math.round((done / total) * 100) : 0));
@@ -476,10 +536,6 @@ export async function saveLesson(url: string, onProgress?: (pct: number) => void
   const missing = required.filter(u => !stored.has(u));
   if (missing.length) console.warn('menschen: could not store ' + missing.length + ' files, first: ' + missing.slice(0, 5).join(' '));
   await warmTranscripts(key);
-  if (phrases.length) {
-    const {automaticArabic} = await import('./meanings/automaticTranslation');
-    for (const phrase of phrases) await automaticArabic(phrase).catch(() => {});
-  }
   // The record is written whatever happened: it names what really stored, and a lesson with a
   // missing file is marked incomplete so it offers a re-save instead of a false check mark.
   const all = readDownloads();
