@@ -76,7 +76,7 @@
       {
         "sp": "Mann hinter der Theke",
         "de": "Hallo? … Was möchten Sie?",
-        "ar": "ألو؟ ... حضرتك عايز إيه؟",
+        "ar": "لو سمحت؟ ... حضرتك عايز إيه؟",
         "start": 54.4,
         "end": 56.38
       },
@@ -306,7 +306,7 @@
       {
         "sp": "Paul",
         "de": "Ja, genau. … Das ist genau wie mit dem Führerschein: … In der Fahrschule lernst du Technik und Regeln, … zum perfekten Fahrer wirst du aber erst draußen im Straßenverkehr. … Eeeänn, eeeänn! Wrrrmmm, wrrmm!",
-        "ar": "أيوه بالظبط... ده زي رخصة السواقة بالظبط: ... في مدرسة السواقة بتتعلم التقنية والقواعد... بس السواق الممتاز بتبقى بره في الشارع. ... إييييين، إييييين! فرررم، فرررم!",
+        "ar": "أيوه بالظبط... ده زي رخصة السواقة بالظبط: ... في مدرسة السواقة بتتعلم التقنية والقواعد... بس اللي يخليك سواق ممتاز هو التدريب بره في الشارع. ... إييييين، إييييين! فرررم، فرررم!",
         "start": 164.6,
         "end": 177.0
       },
@@ -403,7 +403,7 @@
       {
         "sp": "Erna",
         "de": "Nicht die mit den Nüssen. Nüsse sind nicht erlaubt.",
-        "ar": "مش اللي فيها بندق. البندق مش مسموح.",
+        "ar": "مش اللي فيها مكسرات. المكسرات مش مسموحة.",
         "start": 80.8,
         "end": 85.06
       },
@@ -482,7 +482,7 @@
       {
         "sp": "Sie",
         "de": "Jetzt hätt‘ ich sooo gerne was zu knabbern …",
-        "ar": "دلوقتي كنت نفسي أوي في حاجة أتسلى بيها...",
+        "ar": "دلوقتي كنت نفسي أوي في حاجة أقرمشها...",
         "start": 20.72,
         "end": 24.04
       },
@@ -560,7 +560,7 @@
       {
         "sp": "22jährige Studentin",
         "de": "Meine Lieblingssendung ist der Tatort. ... Ich treffe mich jeden Sonntagabend mit zwei Freundinnen aus der Uni. ... Dann kochen wir zusammen und anschließend sehen wir uns den neuen Tatort an. ... Das macht echt Spaß.",
-        "ar": "برنامجي المفضل هو «تاتورت»... كل مساء أحد بتقابل مع صاحبتين من الجامعة... بعدين بنطبخ مع بعض وبعدها بنتفرج على «تاتورت» الجديد... ده بجد بيبسطنا.",
+        "ar": "برنامجي المفضل هو «تاتورت»... كل مساء أحد بقابل صاحبتين من الجامعة... بعدين بنطبخ مع بعض وبعدها بنتفرج على «تاتورت» الجديد... ده بجد بيبسطنا.",
         "start": 35.62,
         "end": 50.3
       }
@@ -624,7 +624,7 @@
       {
         "sp": "Schüler/Kunde",
         "de": "Hallo!??",
-        "ar": "هالو!؟؟",
+        "ar": "لو سمحت!؟؟",
         "start": 35.4,
         "end": 35.74
       },
@@ -680,7 +680,7 @@
       {
         "sp": "Schüler/Kunde",
         "de": "Hallo!!! Ich rede mit Ihnen!",
-        "ar": "هالو!!! أنا بكلم حضرتك!",
+        "ar": "لو سمحت!!! أنا بكلم حضرتك!",
         "start": 54.9,
         "end": 57.1
       },
@@ -943,7 +943,7 @@
       {
         "sp": "Er",
         "de": "Wuahh, ist das eisig! … Und dabei ist es erst Mitte Januar! … Wenn wir Pech haben, bleibt es noch zwei bis drei Monate lang so kalt. … MISTWETTER! … Naja, ist doch wahr, oder? … Ich HASSE sie einfach, diese dauernde Kälte! Puuhh! …",
-        "ar": "آه، الجو متلّج! ... وده لسه نص يناير! ... لو حظنا وحش، هيفضل بارد كده شهرين تلاتة كمان... جوّ وحش! ... طيب، ده صح ولا إيه؟ ... أنا بصراحة بكره البرد المستمر ده! ... أوووف!",
+        "ar": "آه، الجو تلج! ... وده لسه نص يناير! ... لو حظنا وحش، هيفضل بارد كده شهرين تلاتة كمان... جوّ وحش! ... طيب، ده صح ولا إيه؟ ... أنا بصراحة بكره البرد المستمر ده! ... أوووف!",
         "start": 17.82,
         "end": 36.34
       },
@@ -1271,7 +1271,7 @@
       {
         "sp": "Interviewer",
         "de": "Hallo? … Hallo?!",
-        "ar": "هالو؟ ... هالو؟!",
+        "ar": "لو سمحت؟ ... لو سمحت؟!",
         "start": 14.38,
         "end": 16.42
       },
@@ -1404,7 +1404,7 @@
       {
         "sp": "Pit",
         "de": "Hi Bruno. Du bist ja total außer Atem. Woher kommst du denn?",
-        "ar": "هاي برونو. انت لسه مقطوع من النفس خالص. جاي منين؟",
+        "ar": "هاي برونو. انت مقطوع من النفس خالص. جاي منين؟",
         "start": 13.28,
         "end": 17.76
       },
@@ -1467,7 +1467,7 @@
       {
         "sp": "Jana",
         "de": "Also, ich weiß nicht. Hört sich ja nicht so toll an...",
-        "ar": "بصراحة مش عارفة. مش حاسس إنه حلو أوي...",
+        "ar": "بصراحة مش عارفة. مش حاسة إنه حلو أوي...",
         "start": 53.18,
         "end": 57.1
       },
@@ -1539,7 +1539,7 @@
       {
         "sp": "Mädchen",
         "de": "Mischa sitzt am Tisch und wartet. Endlich klingelt das Telefon. Ihr Herz schlägt schneller. Durchsage in der U-Bahn: Nächste Haltestelle Schlossstraße.",
-        "ar": "ميشا قاعدة على الترابيزة ومستنية. وأخيرًا التليفون رن. قلبها دق أسرع. إعلان في المترو: المحطة الجاية شلوسشتراسه.",
+        "ar": "ميشا قاعدة عند الترابيزة ومستنية. وأخيرًا التليفون رن. قلبها دق أسرع. إعلان في المترو: المحطة الجاية شلوسشتراسه.",
         "start": 20.16,
         "end": 26.2
       },
@@ -1553,7 +1553,7 @@
       {
         "sp": "Mädchen",
         "de": "Mischas Herz schlägt noch schneller. Dann fragt sie unsicher: „Meinst du, Daniel mag mich ein bisschen?“ Durchsage in der U-Bahn: Zurückbleiben bitte!",
-        "ar": "قلب ميشا دق أسرع كمان. وبعدين سألت بتردد: «انت فاكرة دانيال بيحبني شوية؟» إعلان في المترو: يرجى البقاء في مكانكم!",
+        "ar": "قلب ميشا دق أسرع كمان. وبعدين سألت بتردد: «انت فاكرة دانيال بيحبني شوية؟» إعلان في المترو: برجاء الابتعاد عن الأبواب!",
         "start": 46.76,
         "end": 57.76
       },
@@ -1587,7 +1587,7 @@
       {
         "sp": "Herr Abelein",
         "de": "Hey! … Hallo! … Was machen Sie denn da? … Hey, Finger weg! … Das ist mein Auto! …Bleib stehen! … Du sollst stehenbleiben! …Hach, das gibt’s doch nicht, oder? … Das darf doch alles gar nicht wahr sein! … So ein verdammter Mist! … Ja? Hallo? … Ist da die Polizei? … Mein Name ist Gerd Abelein … Es geht um einen Einbruch … In mein Auto. … Gerade jetzt, vor einer Minute …",
-        "ar": "هي! ... هالو! ... بتعمل إيه هناك؟ ... هي! ابعد إيدك! ... دي عربيتي! ... قف مكانك! ... بقولك قف مكانك! ... آه، ده مش معقول! ... ده كله ما ينفعش يكون بجد! ... يا خرابي على الخرا ده! ... أيوه؟ هالو؟ ... إنتوا الشرطة؟ ... اسمي جيرد أبيليين... الموضوع سرقة... في عربيتي... دلوقتي حالًا، من دقيقة...",
+        "ar": "هي! ... لو سمحت! ... بتعمل إيه هناك؟ ... هي! ابعد إيدك! ... دي عربيتي! ... قف مكانك! ... بقولك قف مكانك! ... آه، ده مش معقول! ... ده كله ما ينفعش يكون بجد! ... يا خرابي على القرف ده! ... أيوه؟ هالو؟ ... إنتوا الشرطة؟ ... اسمي جيرد أبيليين... الموضوع سرقة... في عربيتي... دلوقتي حالًا، من دقيقة...",
         "start": 32.86,
         "end": 88.26
       }
@@ -1808,7 +1808,7 @@
       {
         "sp": "Dana Radic",
         "de": "Ich bin sehr viel unterwegs, seitdem ich als Firmenberaterin arbeite, … vor allem in Österreich und in Deutschland. … Die Verkehrsmittel – Bahn, Taxi, Mietwagen oder Carsharing – wähle je nach Reiseziel. … Sie werden lachen: … bei schönem Wetter … und wenn mein Ziel nicht zu weit vom Bahnhof entfernt ist, … nehme ich im Zug sogar mein Fahrrad mit. … So ein Verkehrsmittel-Mix ist nicht teuer, praktisch, UND auch noch gut für die Umwelt! … Ich glaube, es dauert nicht mehr lange, bis die meisten Geschäftsleute so reisen wie ich.",
-        "ar": "أنا بسافر كتير جدًا من ساعة ما بقيت بشتغل مستشارة شركات… خصوصًا في النمسا وألمانيا… والمواصلة — قطر، تاكسي، عربية إيجار أو مشاركة عربيات — بختارها على حسب المشوار… هتضحك:… في الجو الحلو… ولو مشواري مش بعيد أوي عن المحطة،… باخد عجلي معايا في القطر كمان… الخلطة دي من المواصلات مش غالية، وعملية، وكمان كويسة للبيئة!… أنا فاكرة إنه مش هيطول، وأغلب رجال الأعمال هيسافروا زيي.",
+        "ar": "أنا بسافر كتير جدًا من ساعة ما بقيت بشتغل مستشارة شركات… خصوصًا في النمسا وألمانيا… والمواصلات — قطر، تاكسي، عربية إيجار أو مشاركة عربيات — بختارها على حسب المشوار… هتضحك:… في الجو الحلو… ولو مشواري مش بعيد أوي عن المحطة،… باخد عجلي معايا في القطر كمان… الخلطة دي من المواصلات مش غالية، وعملية، وكمان كويسة للبيئة!… أنا فاكرة إنه مش هيطول، وأغلب رجال الأعمال هيسافروا زيي.",
         "start": 142.2,
         "end": 185.26
       },
