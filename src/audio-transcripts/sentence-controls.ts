@@ -22,7 +22,7 @@ function wordText(span: HTMLElement): string {
   return (span.dataset.word || span.textContent || '').replace(/\s+/g, ' ').trim();
 }
 
-async function markContainer(container: HTMLElement, attempt: number): Promise<void> {
+async function markContainer(container: HTMLElement): Promise<void> {
   const spans = [...container.querySelectorAll<HTMLElement>(WORD_SELECTOR)];
   if (!spans.length) {
     container.setAttribute(MARK, 'none');
@@ -42,8 +42,10 @@ async function markContainer(container: HTMLElement, attempt: number): Promise<v
   // Every page of the book is laid out at once, so every page can be marked now,
   // including the ones the reader has not flipped to yet. Only a book that has not
   // laid out at all (no offsets anywhere) is left unclaimed for a later pass.
+  // A page the book has not laid out yet is left exactly as it was found: no state
+  // attribute, no attempt spent. The DOM change that lays it out brings the next pass.
   if (!spans.some((span) => span.offsetParent && (span.offsetLeft || span.offsetTop))) {
-    defer(container, attempt);
+    container.removeAttribute(MARK);
     return;
   }
   if (!groups.length) {
@@ -52,7 +54,7 @@ async function markContainer(container: HTMLElement, attempt: number): Promise<v
   }
   const track = nearestTrack(spans[groups[0].from]);
   if (!track) {
-    defer(container, attempt);
+    container.setAttribute(MARK, 'none');
     return;
   }
   const record = await loadTranscript(track.src);
@@ -119,45 +121,20 @@ async function markContainer(container: HTMLElement, attempt: number): Promise<v
 /** Mark every words container under `root` that has not been looked at yet. Safe to
  *  call repeatedly: a container is claimed before the first await, so a page flip or
  *  a re-render cannot produce a second set of marks. */
-const MAX_ATTEMPTS = 6;
-let retryTimer = 0;
-
-/** A container that could not be measured yet (its page was mid-flip, so the
- *  marker had no box) is tried again on the next pass, a few times, instead of
- *  being written off. */
+/** A container is looked at until it is settled: a page that has not been laid out
+ *  keeps no state at all, so the next DOM change tries it again. There is no attempt
+ *  budget and no timer, so there is nothing to exhaust. */
 function claimable(container: HTMLElement): boolean {
-  const state = container.getAttribute(MARK);
-  if (state === null) return true;
-  const retry = /^retry(\d+)$/.exec(state);
-  return !!retry && Number(retry[1]) < MAX_ATTEMPTS;
-}
-
-function defer(container: HTMLElement, attempt: number): void {
-  container.setAttribute(MARK, `retry${attempt + 1}`);
-}
-
-function attemptsSoFar(container: HTMLElement): number {
-  const retry = /^retry(\d+)$/.exec(container.getAttribute(MARK) ?? '');
-  return retry ? Number(retry[1]) : 0;
+  return !container.hasAttribute(MARK);
 }
 
 export async function installSentenceControls(root: ParentNode = document): Promise<void> {
   const containers = [...root.querySelectorAll<HTMLElement>(CONTAINER_SELECTOR)];
   const fresh = containers.filter(claimable);
-  // The attempt count is read before the container is claimed, otherwise the claim
-  // itself hides how many tries it has already had.
-  const attempts = new Map(fresh.map((container) => [container, attemptsSoFar(container)]));
   for (const container of fresh) container.setAttribute(MARK, 'pending');
-  await Promise.all(fresh.map((container) => markContainer(container, attempts.get(container) ?? 0).catch(() => {
-    defer(container, attempts.get(container) ?? 0);
+  await Promise.all(fresh.map((container) => markContainer(container).catch(() => {
+    // Anything unexpected leaves the page unclaimed, so a later pass can try again
+    // instead of writing it off in silence.
+    container.removeAttribute(MARK);
   })));
-  // A page that was mid-flip when it was looked at cannot be measured, and the DOM
-  // may not change again, so the deferred pages get their own retry.
-  const waiting = containers.some((container) => /^retry\d+$/.test(container.getAttribute(MARK) ?? ''));
-  if (waiting && !retryTimer) {
-    retryTimer = window.setTimeout(() => {
-      retryTimer = 0;
-      void installSentenceControls(root);
-    }, 700);
-  }
 }
