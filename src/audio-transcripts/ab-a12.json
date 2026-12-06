@@ -1137,6 +1137,106 @@
       }
     ]
   },
+  "assets/ab-a12-track22.mp3": {
+    "cd": 2,
+    "track": 22,
+    "aufgabe": "3",
+    "source": "audio",
+    "lines": [
+      {
+        "de": "Übung 3.",
+        "ar": "تمرين 3.",
+        "start": 0.0,
+        "end": 1.02
+      },
+      {
+        "de": "Haben Sie Husten?",
+        "ar": "عندك كحة؟",
+        "start": 1.7,
+        "end": 5.8
+      },
+      {
+        "de": "Probieren Sie Heilkräuter.",
+        "ar": "جرّب أعشاب طبية.",
+        "start": 6.94,
+        "end": 10.7
+      },
+      {
+        "de": "Schlafen Sie viel.",
+        "ar": "نام كتير.",
+        "start": 12.22,
+        "end": 16.0
+      },
+      {
+        "de": "Essen Sie regelmäßig Obst?",
+        "ar": "بتاكل فاكهة بانتظام؟",
+        "start": 17.46,
+        "end": 22.0
+      },
+      {
+        "de": "Gehen Sie schwimmen?",
+        "ar": "بتروح تعوم؟",
+        "start": 23.92,
+        "end": 26.88
+      },
+      {
+        "de": "Machen Sie Sport?",
+        "ar": "بتعمل رياضة؟",
+        "start": 27.88,
+        "end": 31.86
+      }
+    ]
+  },
+  "assets/ab-a12-track23.mp3": {
+    "cd": 2,
+    "track": 23,
+    "aufgabe": "3",
+    "source": "audio",
+    "lines": [
+      {
+        "de": "Übung 3.",
+        "ar": "تمرين 3.",
+        "start": 0.0,
+        "end": 0.92
+      },
+      {
+        "de": "Haben Sie Husten?",
+        "ar": "عندك كحة؟",
+        "start": 1.58,
+        "end": 5.84
+      },
+      {
+        "de": "Probieren Sie Heilkräuter.",
+        "ar": "جرّب أعشاب طبية.",
+        "start": 10.36,
+        "end": 14.32
+      },
+      {
+        "de": "Schlafen Sie viel.",
+        "ar": "نام كتير.",
+        "start": 20.0,
+        "end": 23.82
+      },
+      {
+        "de": "Essen Sie regelmäßig Obst?",
+        "ar": "بتاكل فاكهة بانتظام؟",
+        "start": 28.54,
+        "end": 34.74
+      },
+      {
+        "de": "Gehen Sie schwimmen?",
+        "ar": "بتروح تعوم؟",
+        "start": 38.54,
+        "end": 42.38
+      },
+      {
+        "de": "Machen Sie Sport?",
+        "ar": "بتعمل رياضة؟",
+        "start": 47.82,
+        "end": 51.04
+      }
+    ]
+  },
   "assets/ab-a12-track24.mp3": {
     "cd": 2,
     "track": 24,

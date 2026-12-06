@@ -413,6 +413,94 @@
       }
     ]
   },
+  "assets/ab-a22-cd2-track12.mp3": {
+    "cd": 2,
+    "track": 12,
+    "aufgabe": "1",
+    "source": "audio",
+    "lines": [
+      {
+        "de": "Lektion 16. Training Aussprache. Übung 1.",
+        "ar": "الدرس 16. تدريب النطق. تمرين 1.",
+        "start": 0.0,
+        "end": 5.96
+      },
+      {
+        "de": "Parkplatz, Parkplatz, Parkplatz, Parkplatz, Parkplatz, Parkplatz, Parkplatz.",
+        "ar": "باركنج، باركنج، باركنج، باركنج، باركنج، باركنج، باركنج.",
+        "start": 7.74,
+        "end": 14.26
+      },
+      {
+        "de": "Hat das Hotel einen Parkplatz?",
+        "ar": "الفندق عنده باركنج؟",
+        "start": 14.26,
+        "end": 16.5
+      }
+    ]
+  },
+  "assets/ab-a22-cd2-track13.mp3": {
+    "cd": 2,
+    "track": 13,
+    "aufgabe": "2",
+    "source": "audio",
+    "lines": [
+      {
+        "de": "Übung 2.",
+        "ar": "تمرين 2.",
+        "start": 0.0,
+        "end": 1.12
+      },
+      {
+        "de": "Konferenzraum.",
+        "ar": "قاعة اجتماعات.",
+        "start": 1.78,
+        "end": 5.28
+      },
+      {
+        "de": "Wo ist bitte der Konferenzraum?",
+        "ar": "فين قاعة الاجتماعات لو سمحت؟",
+        "start": 6.24,
+        "end": 8.86
+      },
+      {
+        "de": "Aufenthalt.",
+        "ar": "إقامة.",
+        "start": 10.46,
+        "end": 13.26
+      },
+      {
+        "de": "Angenehmen Aufenthalt.",
+        "ar": "إقامة سعيدة.",
+        "start": 14.68,
+        "end": 16.34
+      },
+      {
+        "de": "Öffnungszeiten.",
+        "ar": "مواعيد العمل.",
+        "start": 17.58,
+        "end": 21.3
+      },
+      {
+        "de": "Die Öffnungszeiten sind täglich von 19 bis 23 Uhr.",
+        "ar": "مواعيد العمل يومياً من 19 لـ23.",
+        "start": 22.08,
+        "end": 27.2
+      },
+      {
+        "de": "Empfangshalle.",
+        "ar": "صالة الاستقبال.",
+        "start": 27.2,
+        "end": 31.28
+      },
+      {
+        "de": "Gehen Sie durch die Empfangshalle.",
+        "ar": "عدّي من صالة الاستقبال.",
+        "start": 32.14,
+        "end": 34.28
+      }
+    ]
+  },
   "assets/ab-a22-cd2-track14.mp3": {
     "cd": 2,
     "track": 14,
@@ -601,6 +689,44 @@
       }
     ]
   },
+  "assets/ab-a22-cd2-track22.mp3": {
+    "cd": 2,
+    "track": 22,
+    "aufgabe": "3",
+    "source": "audio",
+    "lines": [
+      {
+        "de": "Übung 3.",
+        "ar": "تمرين 3.",
+        "start": 0.0,
+        "end": 1.12
+      },
+      {
+        "de": "Bei Hitze gehe ich nicht aus dem Haus.",
+        "ar": "في الحر مبنزلش من البيت.",
+        "start": 1.84,
+        "end": 6.58
+      },
+      {
+        "de": "Im Herbst schon Skifahren. Ach nein.",
+        "ar": "في الخريف نتزحلق على التلج. لأ بلاش.",
+        "start": 12.7,
+        "end": 18.06
+      },
+      {
+        "de": "Ist das heiß! Da will ich Eis.",
+        "ar": "إيه الحر ده! عايز آيس كريم.",
+        "start": 25.46,
+        "end": 30.2
+      },
+      {
+        "de": "In der kalten Jahreszeit trinkt man gern Glühwein.",
+        "ar": "في البرد بنحب نشرب نبيت سخن.",
+        "start": 37.44,
+        "end": 43.5
+      }
+    ]
+  },
   "assets/ab-a22-cd2-track23.mp3": {
     "cd": 2,
     "track": 23,
@@ -662,6 +788,86 @@
         "ar": "دي كانت نصايحنا لنهاية الأسبوع. أكيد فيه حاجة للكل! وأتمنى لكم ويك إند جميل جداً!",
         "start": 136.54,
         "end": 145.36
+      }
+    ]
+  },
+  "assets/ab-a22-cd2-track25.mp3": {
+    "cd": 2,
+    "track": 25,
+    "aufgabe": "2",
+    "source": "audio",
+    "lines": [
+      {
+        "de": "Übung 2.",
+        "ar": "تمرين 2.",
+        "start": 0.0,
+        "end": 1.14
+      },
+      {
+        "de": "der Klub.",
+        "ar": "النادي.",
+        "start": 2.24,
+        "end": 4.18
+      },
+      {
+        "de": "das Theater.",
+        "ar": "المسرح.",
+        "start": 7.74,
+        "end": 9.1
+      },
+      {
+        "de": "die Oper.",
+        "ar": "الأوبرا.",
+        "start": 13.62,
+        "end": 14.32
+      },
+      {
+        "de": "der Zirkus.",
+        "ar": "السيرك.",
+        "start": 14.32,
+        "end": 21.82
+      },
+      {
+        "de": "das Ballett.",
+        "ar": "الباليه.",
+        "start": 25.02,
+        "end": 27.82
+      },
+      {
+        "de": "das Konzert.",
+        "ar": "الحفلة.",
+        "start": 27.82,
+        "end": 33.32
+      },
+      {
+        "de": "das Café.",
+        "ar": "الكافيه.",
+        "start": 33.32,
+        "end": 41.32
+      },
+      {
+        "de": "die Bar.",
+        "ar": "البار.",
+        "start": 43.34,
+        "end": 44.62
+      },
+      {
+        "de": "die Jury.",
+        "ar": "لجنة التحكيم.",
+        "start": 48.42,
+        "end": 50.26
+      },
+      {
+        "de": "das Musical.",
+        "ar": "الميوزيكال.",
+        "start": 56.94,
+        "end": 59.74
+      },
+      {
+        "de": "das Restaurant.",
+        "ar": "المطعم.",
+        "start": 64.62,
+        "end": 65.98
       }
     ]
   },

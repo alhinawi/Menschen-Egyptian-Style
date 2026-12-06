@@ -1,4 +1,90 @@
 {
+  "assets/ab-a21-cd1-track02.mp3": {
+    "cd": 1,
+    "track": 2,
+    "aufgabe": "1",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "",
+        "de": "e: Neffe – Brezel",
+        "ar": "ابن الأخ – بريتسل",
+        "start": 8.44,
+        "end": 13.56
+      },
+      {
+        "sp": "",
+        "de": "o: Opa – Onkel",
+        "ar": "جدو – عم",
+        "start": 16.36,
+        "end": 19.34
+      },
+      {
+        "sp": "",
+        "de": "ö: Söhne – Töchter",
+        "ar": "أولاد – بنات",
+        "start": 24.18,
+        "end": 29.38
+      },
+      {
+        "sp": "",
+        "de": "u: Puppe – Bruder",
+        "ar": "عروسة – أخ",
+        "start": 31.52,
+        "end": 37.0
+      },
+      {
+        "sp": "",
+        "de": "ü: Brüder – Mütter",
+        "ar": "إخوات – أمهات",
+        "start": 41.62,
+        "end": 45.58
+      }
+    ]
+  },
+  "assets/ab-a21-cd1-track03.mp3": {
+    "cd": 1,
+    "track": 3,
+    "aufgabe": "3",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "",
+        "de": "der Bäcker – die Brezel – Der Bäcker backt Brezeln.",
+        "ar": "الخباز – البريتسل – الخباز بيخبز بريتسل.",
+        "start": 3.86,
+        "end": 17.06
+      },
+      {
+        "sp": "",
+        "de": "Jugendliche – die Puppe – Jugendliche spielen nicht mit Puppen.",
+        "ar": "المراهقين – العروسة – المراهقين مبيلعبوش بالعرايس.",
+        "start": 26.08,
+        "end": 39.5
+      },
+      {
+        "sp": "",
+        "de": "Brüder – verrückt – Meine fünf Brüder sind verrückt.",
+        "ar": "إخوات – مجنون – إخواتي الخمسة مجانين.",
+        "start": 47.7,
+        "end": 60.4
+      },
+      {
+        "sp": "",
+        "de": "der Onkel – komisch – Dein Onkel ist aber komisch!",
+        "ar": "العم – غريب – عمك ده غريب أوي!",
+        "start": 69.32,
+        "end": 82.46
+      },
+      {
+        "sp": "",
+        "de": "Töchter – Söhne – Meine Großeltern hatten sechs Töchter und zehn Söhne.",
+        "ar": "بنات – أولاد – أجدادي كان عندهم 6 بنات و10 أولاد.",
+        "start": 90.24,
+        "end": 104.72
+      }
+    ]
+  },
   "assets/ab-a21-cd1-track04.mp3": {
     "cd": 1,
     "track": 4,
@@ -41,6 +127,126 @@
         "ar": "أهلا، أنا تينا. بص، أنا لسه شايفة في محل رف تحفة أوي لأوضة القعدة بتاعتنا. يمكن تروح تشوفه كمان. انت رايح المدينة النهارده برضه. يعني: محل الأثاث في شارع زوننشتراسه على طول جنب محطة الباص. الاسم نسيته دلوقتي. بس هتلاقيه. الرف في الدور الأول. بس مش اللي جنب السلم. هو ورا على اليمين في الركن. قدام الرف فيه كام كنبة. أتمنى يعجبك. يبقى نشتريه. طيب، أشوفك النهارده بالليل!",
         "start": 4.12,
         "end": 46.9
+      }
+    ]
+  },
+  "assets/ab-a21-cd1-track07.mp3": {
+    "cd": 1,
+    "track": 7,
+    "aufgabe": "1",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "",
+        "de": "unter den Schrank",
+        "ar": "تحت الدولاب",
+        "start": 7.08,
+        "end": 8.94
+      },
+      {
+        "sp": "",
+        "de": "hinter das Regal",
+        "ar": "ورا الرف",
+        "start": 14.0,
+        "end": 15.98
+      },
+      {
+        "sp": "",
+        "de": "über das Gerät",
+        "ar": "فوق الجهاز",
+        "start": 20.78,
+        "end": 22.76
+      },
+      {
+        "sp": "",
+        "de": "vor den Raum",
+        "ar": "قدام الأوضة",
+        "start": 27.58,
+        "end": 29.16
+      }
+    ]
+  },
+  "assets/ab-a21-cd1-track08.mp3": {
+    "cd": 1,
+    "track": 8,
+    "aufgabe": "1",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "",
+        "de": "unter den Schrank",
+        "ar": "تحت الدولاب",
+        "start": 4.7,
+        "end": 6.4
+      },
+      {
+        "sp": "",
+        "de": "hinter das Regal",
+        "ar": "ورا الرف",
+        "start": 14.2,
+        "end": 16.16
+      },
+      {
+        "sp": "",
+        "de": "über das Gerät",
+        "ar": "فوق الجهاز",
+        "start": 23.62,
+        "end": 25.46
+      },
+      {
+        "sp": "",
+        "de": "vor den Raum",
+        "ar": "قدام الأوضة"
+      }
+    ]
+  },
+  "assets/ab-a21-cd1-track09.mp3": {
+    "cd": 1,
+    "track": 9,
+    "aufgabe": "2",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "",
+        "de": "Rüdiger und Rita",
+        "ar": "روديجر وريتا",
+        "start": 2.66,
+        "end": 4.8
+      },
+      {
+        "sp": "",
+        "de": "Rüdiger und Rita renovieren.",
+        "ar": "روديجر وريتا بيجددوا البيت.",
+        "start": 6.28,
+        "end": 9.2
+      },
+      {
+        "sp": "",
+        "de": "Sie diskutieren:",
+        "ar": "بيتناقشوا:",
+        "start": 10.08,
+        "end": 11.42
+      },
+      {
+        "sp": "",
+        "de": "Welche Farbe an die Wand?",
+        "ar": "أنهي لون على الحيطة؟",
+        "start": 12.44,
+        "end": 14.26
+      },
+      {
+        "sp": "",
+        "de": "Rot? Grün? Braun? Orange?",
+        "ar": "أحمر؟ أخضر؟ بني؟ برتقالي؟",
+        "start": 16.98,
+        "end": 20.0
+      },
+      {
+        "sp": "",
+        "de": "Ach, Rita! Nimm du das in die Hand!",
+        "ar": "يا ريتا! إنتي اللي تتولي الموضوع!",
+        "start": 21.34,
+        "end": 23.96
       }
     ]
   },
@@ -199,6 +405,294 @@
         "end": 72.7
       }
     ]
+  },
+  "assets/ab-a21-cd1-track12.mp3": {
+    "cd": 1,
+    "track": 12,
+    "aufgabe": "1",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "",
+        "de": "Beratung – Erfahrung – Erholung – Wanderung – Ordnung – Ausstellung",
+        "ar": "استشارة – خبرة – راحة – رحلة مشي – نظام – معرض",
+        "start": 5.98,
+        "end": 21.84
+      }
+    ]
+  },
+  "assets/ab-a21-cd1-track13.mp3": {
+    "cd": 1,
+    "track": 13,
+    "aufgabe": "2",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "",
+        "de": "Velo-Touren zwischen Kreuzlingen und Rorschach: ohne Anstrengung am See-Ufer entlangfahren. Beratung und Ausrüstung bei Velo-Mann!",
+        "ar": "جولات بالعجل بين كرويتسلينجن ورورشاخ: من غير تعب على شاطئ البحيرة. استشارة ومعدات عند فيلو-مان!",
+        "start": 5.36,
+        "end": 29.72
+      },
+      {
+        "sp": "",
+        "de": "Erholung pur: Bei uns dürfen Sie langsam sein, lange schlafen, lange frühstücken und unsere gute Luft genießen. Hier ist die Welt noch in Ordnung!",
+        "ar": "راحة تامة: عندنا حضرتك تقدر تاخد وقتك، وتنام كتير، وتفطر براحتك وتتمتع بهوانا الحلو. هنا الدنيا لسه بخير!",
+        "start": 40.28,
+        "end": 71.22
+      },
+      {
+        "sp": "",
+        "de": "Am Langwieder See: Die Vögel singen, die Frösche quaken. Im Zelt auf Campingplätzen übernachten. Die perfekte Erholung!",
+        "ar": "عند بحيرة لانجفيدر: العصافير بتغني والضفادع بتنق. بيات في خيمة في أماكن التخييم. الراحة الكاملة!",
+        "start": 79.66,
+        "end": 111.86
+      }
+    ]
+  },
+  "assets/ab-a21-cd1-track14.mp3": {
+    "cd": 1,
+    "track": 14,
+    "aufgabe": "1",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "",
+        "de": "einen milden Käse – einen mageren Schinken – grüne Bohnen – ein weich gekochtes Ei – eine warme Milch – einen grünen Tee – ein helles Brötchen – harte Birnen",
+        "ar": "جبنة خفيفة – هام قليل الدهن – فاصوليا خضرا – بيضة مسلوقة طرية – لبن دافي – شاي أخضر – عيش فاتح – كمثرى جامدة",
+        "start": 8.02,
+        "end": 35.32
+      }
+    ]
+  },
+  "assets/ab-a21-cd1-track15.mp3": {
+    "cd": 1,
+    "track": 15,
+    "aufgabe": "2",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "",
+        "de": "Ich hätte gern einen milden Käse. Möchten Sie lieber einen weichen Käse oder einen harten?",
+        "ar": "كنت عايز جبنة خفيفة. تحب حضرتك جبنة طرية ولا جامدة؟",
+        "start": 4.0,
+        "end": 10.88
+      },
+      {
+        "sp": "",
+        "de": "Ich hätte gern einen mageren Schinken. Soll es ein roher Schinken sein oder ein gekochter?",
+        "ar": "كنت عايز هام قليل الدهن. تحب النوع الني ولا المطبوخ؟",
+        "start": 15.04,
+        "end": 22.26
+      },
+      {
+        "sp": "",
+        "de": "Möchtest du ein weich gekochtes Ei? Oh ja. Weich gekochte Eier esse ich gern. Wirklich? Ich nicht. Ich möchte lieber ein hart gekochtes Ei.",
+        "ar": "عايز بيضة مسلوقة طرية؟ أيوه. بحب البيض المسلوق الطري. بجد؟ أنا لأ. أنا أفضل بيضة مسلوقة جامدة.",
+        "start": 26.64,
+        "end": 39.76
+      }
+    ]
+  },
+  "assets/ab-a21-cd1-track16.mp3": {
+    "cd": 1,
+    "track": 16,
+    "aufgabe": "2",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "",
+        "de": "Ich hätte gern einen milden Käse. Möchten Sie lieber einen weichen Käse oder einen harten?",
+        "ar": "كنت عايز جبنة خفيفة. تحب حضرتك جبنة طرية ولا جامدة؟",
+        "start": 4.22,
+        "end": 17.48
+      },
+      {
+        "sp": "",
+        "de": "Ich hätte gern einen mageren Schinken. Soll es ein roher Schinken sein oder ein gekochter?",
+        "ar": "كنت عايز هام قليل الدهن. تحب النوع الني ولا المطبوخ؟",
+        "start": 26.6,
+        "end": 41.0
+      },
+      {
+        "sp": "",
+        "de": "Möchtest du ein weich gekochtes Ei? Oh ja. Weich gekochte Eier esse ich gern. Wirklich? Ich nicht. Ich möchte lieber ein hart gekochtes Ei.",
+        "ar": "عايز بيضة مسلوقة طرية؟ أيوه. بحب البيض المسلوق الطري. بجد؟ أنا لأ. أنا أفضل بيضة مسلوقة جامدة.",
+        "start": 51.66,
+        "end": 77.82
+      }
+    ]
+  },
+  "assets/ab-a21-cd1-track17.mp3": {
+    "cd": 1,
+    "track": 17,
+    "aufgabe": "1 a und b",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Theo",
+        "de": "Hallo, Klara. Wie geht‘s?",
+        "ar": "أهلاً يا كلارا. عاملة إيه؟",
+        "start": 9.16,
+        "end": 11.8
+      },
+      {
+        "sp": "Klara",
+        "de": "Hallo Theo. Super! Ich habe nämlich Montag und Dienstag frei.",
+        "ar": "أهلاً يا تيو. تمام الحمد لله! أصل عندي يوم الاتنين والتلات أجازة.",
+        "start": 12.0,
+        "end": 16.78
+      },
+      {
+        "sp": "Theo",
+        "de": "Oh! Ein langes Wochenende, wie schön. Was machst du denn?",
+        "ar": "يا سلام! ويك إند طويل، حلو أوي. هتعملي إيه؟",
+        "start": 17.48,
+        "end": 21.58
+      },
+      {
+        "sp": "Klara",
+        "de": "Ich bekomme Besuch. Lorenzo aus Italien kommt zwei Tage. Ich freue mich schon.",
+        "ar": "جايلي ضيف. لورينزو من إيطاليا جاي يومين. أنا فرحانة أوي.",
+        "start": 22.28,
+        "end": 28.08
+      },
+      {
+        "sp": "Theo",
+        "de": "Ach, Lorenzo. Toll! Und was willst du mit ihm machen? Hast du denn schon Pläne?",
+        "ar": "آه، لورينزو. حلو! وناوية تعملي معاه إيه؟ عندك خطط؟",
+        "start": 28.96,
+        "end": 35.24
+      },
+      {
+        "sp": "Klara",
+        "de": "Also am Montagnachmittag zeige ich ihm erst mal die Stadt: die Stadtmauer und die ganzen anderen Sehenswürdigkeiten. Leider sind ja die Museen montags nicht geöffnet. Na ja, vielleicht interessiert er sich auch gar nicht so für Museen. Später möchte ich dann noch mit ihm essen gehen. Sag mal, kennst du ein gutes Restaurant? Ich kann ja nicht mit ihm in mein italienisches Lieblingsrestaurant gehen.",
+        "ar": "يعني الاتنين بعد الضهر هفرجه على البلد أول حاجة: سور المدينة وكل الأماكن السياحية التانية. للأسف المتاحف مقفولة يوم الاتنين. بس يمكن مش مهتم بالمتاحف أصلاً. وبعدين عايزة أخده ناكل. قولي، تعرفي مطعم كويس؟ مينفعش آخده مطعمي الإيطالي المفضل.",
+        "start": 35.88,
+        "end": 65.8
+      },
+      {
+        "sp": "Theo",
+        "de": "Na ja, das würde deinem italienischen Freund vielleicht nicht so gut schmecken. Aber in der Altstadt gibt es ein traditionelles Brauhaus. Da kann man ganz gut essen.",
+        "ar": "أيوه، يمكن صاحبك الإيطالي مش هيعجبه أوي. بس في البلد القديمة فيه براوهاوس تقليدي. الأكل هناك حلو.",
+        "start": 67.1,
+        "end": 78.06
+      },
+      {
+        "sp": "Klara",
+        "de": "Oh, gute Idee! Das gefällt ihm sicher. Aber was sollen wir am Dienstagnachmittag machen?",
+        "ar": "فكرة حلوة! أكيد هيعجبه. بس نعمل إيه التلات بعد الضهر؟",
+        "start": 79.02,
+        "end": 86.98
+      },
+      {
+        "sp": "Theo",
+        "de": "Zeig ihm doch den Wasserturm. Bei schönem Wetter hat man einen tollen Blick auf die Stadt. Das ist wirklich beeindruckend.",
+        "ar": "وريله برج المياه. لو الجو حلو بتشوفي البلد من فوق منظر جميل. ده مبهر بجد.",
+        "start": 88.12,
+        "end": 95.32
+      },
+      {
+        "sp": "Klara",
+        "de": "Das ist eine gute Idee. Hoffentlich ist das Wetter am Dienstag gut.",
+        "ar": "فكرة حلوة. إن شاء الله الجو يبقى حلو يوم التلات.",
+        "start": 96.06,
+        "end": 100.6
+      },
+      {
+        "sp": "Theo",
+        "de": "Dann könnt ihr eine Schifffahrt machen.",
+        "ar": "يبقى تعملوا رحلة بالمركب.",
+        "start": 101.12,
+        "end": 102.62
+      },
+      {
+        "sp": "Klara",
+        "de": "Hmm. Ich weiß nicht ... Lieber nicht. Das finde ich nicht so gut. Das ist doch sicher langweilig.",
+        "ar": "همم. مش عارفة... الأحسن لأ. مش عاجبني أوي. أكيد هتبقى مملة.",
+        "start": 103.16,
+        "end": 111.6
+      },
+      {
+        "sp": "Theo",
+        "de": "Aber am Abend gehen wir dann alle zusammen in den neuen Club, oder? Das gefällt Lorenzo bestimmt auch. Was denkst du?",
+        "ar": "بس بالليل نروح كلنا النادي الجديد، صح؟ أكيد هيعجب لورينزو كمان. رأيك إيه؟",
+        "start": 111.6,
+        "end": 119.9
+      },
+      {
+        "sp": "Klara",
+        "de": "Gute Idee! Das wird bestimmt lustig. Am Mittwoch muss Lorenzo sowieso schon wieder abfahren. Da frühstücken wir noch gemütlich und dann bringe ich ihn zum Zug.",
+        "ar": "فكرة حلوة! أكيد هتبقى ممتعة. وكده كده لورينزو لازم يمشي يوم الأربع. هنفطر براحتنا وبعدين أوصله القطر.",
+        "start": 120.94,
+        "end": 132.32
+      },
+      {
+        "sp": "Theo",
+        "de": "Na, dann sehe ich Lorenzo ja am Dienstag.",
+        "ar": "يبقى هشوف لورينزو يوم التلات.",
+        "start": 133.14,
+        "end": 136.14
+      },
+      {
+        "sp": "Klara",
+        "de": "Ja, bis Dienstag dann.",
+        "ar": "أيوه، نتقابل التلات إذن.",
+        "start": 136.82,
+        "end": 138.58
+      }
+    ]
+  },
+  "assets/ab-a21-cd1-track18.mp3": {
+    "cd": 1,
+    "track": 18,
+    "aufgabe": "1",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "",
+        "de": "Schaut mal, das schöne Schloss!",
+        "ar": "بصوا، القصر الحلو!",
+        "start": 6.26,
+        "end": 9.74
+      },
+      {
+        "sp": "",
+        "de": "Eine Schifffahrt auf dem Rhein ist schön.",
+        "ar": "رحلة بالمركب على نهر الراين حلوة.",
+        "start": 17.26,
+        "end": 20.54
+      },
+      {
+        "sp": "",
+        "de": "Das Römisch-Germanische Museum ist heute leider geschlossen.",
+        "ar": "المتحف الروماني الجرماني مقفول النهارده للأسف.",
+        "start": 28.16,
+        "end": 34.54
+      }
+    ]
+  },
+  "assets/ab-a21-cd1-track19.mp3": {
+    "cd": 1,
+    "track": 19,
+    "aufgabe": "2",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "",
+        "de": "der Prospekt – der Spaß – später – spielen – die Stadt – das Kloster – der Tourist – die Ausstellung",
+        "ar": "الكتيب – المتعة – بعدين – يلعب – المدينة – الدير – السايح – المعرض",
+        "start": 2.36,
+        "end": 25.06
+      }
+    ]
+  },
+  "assets/ab-a21-cd1-track20.mp3": {
+    "cd": 1,
+    "track": 20,
+    "aufgabe": "3",
+    "source": "printed",
+    "lines": []
   },
   "assets/ab-a21-cd1-track21.mp3": {
     "cd": 1,
@@ -380,123 +874,175 @@
       }
     ]
   },
-  "assets/ab-a21-cd1-track17.mp3": {
+  "assets/ab-a21-cd1-track23.mp3": {
     "cd": 1,
-    "track": 17,
-    "aufgabe": "1 a und b",
+    "track": 23,
+    "aufgabe": "1",
     "source": "printed",
     "lines": [
       {
-        "sp": "Theo",
-        "de": "Hallo, Klara. Wie geht‘s?",
-        "ar": "أهلاً يا كلارا. عاملة إيه؟",
-        "start": 9.16,
-        "end": 11.8
+        "sp": "",
+        "de": "Feuer – Fest – fantastisch",
+        "ar": "نار – حفلة – رائع",
+        "start": 7.04,
+        "end": 19.58
       },
       {
-        "sp": "Klara",
-        "de": "Hallo Theo. Super! Ich habe nämlich Montag und Dienstag frei.",
-        "ar": "أهلاً يا تيو. تمام الحمد لله! أصل عندي يوم الاتنين والتلات أجازة.",
-        "start": 12.0,
-        "end": 16.78
+        "sp": "",
+        "de": "Vortrag – Veranstaltung – verabreden",
+        "ar": "محاضرة – فعالية – يتفقوا على معاد",
+        "start": 26.48,
+        "end": 41.32
       },
       {
-        "sp": "Theo",
-        "de": "Oh! Ein langes Wochenende, wie schön. Was machst du denn?",
-        "ar": "يا سلام! ويك إند طويل، حلو أوي. هتعملي إيه؟",
-        "start": 17.48,
-        "end": 21.58
+        "sp": "",
+        "de": "Karneval – Event – Video",
+        "ar": "كرنفال – فعالية – فيديو",
+        "start": 51.58,
+        "end": 58.2
       },
       {
-        "sp": "Klara",
-        "de": "Ich bekomme Besuch. Lorenzo aus Italien kommt zwei Tage. Ich freue mich schon.",
-        "ar": "جايلي ضيف. لورينزو من إيطاليا جاي يومين. أنا فرحانة أوي.",
-        "start": 22.28,
-        "end": 28.08
+        "sp": "",
+        "de": "Schweiz – weltweit – Wissenschaft",
+        "ar": "سويسرا – في العالم كله – علم",
+        "start": 65.08,
+        "end": 77.14
+      }
+    ]
+  },
+  "assets/ab-a21-cd1-track24.mp3": {
+    "cd": 1,
+    "track": 24,
+    "aufgabe": "3",
+    "source": "printed",
+    "lines": []
+  },
+  "assets/ab-a21-cd1-track25.mp3": {
+    "cd": 1,
+    "track": 25,
+    "aufgabe": "1",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "",
+        "de": "ach – ich",
+        "ar": "آه – أنا",
+        "start": 10.24,
+        "end": 13.06
       },
       {
-        "sp": "Theo",
-        "de": "Ach, Lorenzo. Toll! Und was willst du mit ihm machen? Hast du denn schon Pläne?",
-        "ar": "آه، لورينزو. حلو! وناوية تعملي معاه إيه؟ عندك خطط؟",
-        "start": 28.96,
-        "end": 35.24
+        "sp": "",
+        "de": "auch – euch",
+        "ar": "كمان – ليكم",
+        "start": 18.2,
+        "end": 21.36
       },
       {
-        "sp": "Klara",
-        "de": "Also am Montagnachmittag zeige ich ihm erst mal die Stadt: die Stadtmauer und die ganzen anderen Sehenswürdigkeiten. Leider sind ja die Museen montags nicht geöffnet. Na ja, vielleicht interessiert er sich auch gar nicht so für Museen. Später möchte ich dann noch mit ihm essen gehen. Sag mal, kennst du ein gutes Restaurant? Ich kann ja nicht mit ihm in mein italienisches Lieblingsrestaurant gehen.",
-        "ar": "يعني الاتنين بعد الضهر هفرجه على البلد أول حاجة: سور المدينة وكل الأماكن السياحية التانية. للأسف المتاحف مقفولة يوم الاتنين. بس يمكن مش مهتم بالمتاحف أصلاً. وبعدين عايزة أخده ناكل. قولي، تعرفي مطعم كويس؟ مينفعش آخده مطعمي الإيطالي المفضل.",
-        "start": 35.88,
-        "end": 65.8
+        "sp": "",
+        "de": "mach – mich",
+        "ar": "اعمل – أنا",
+        "start": 26.52,
+        "end": 27.32
       },
       {
-        "sp": "Theo",
-        "de": "Na ja, das würde deinem italienischen Freund vielleicht nicht so gut schmecken. Aber in der Altstadt gibt es ein traditionelles Brauhaus. Da kann man ganz gut essen.",
-        "ar": "أيوه، يمكن صاحبك الإيطالي مش هيعجبه أوي. بس في البلد القديمة فيه براوهاوس تقليدي. الأكل هناك حلو.",
-        "start": 67.1,
-        "end": 78.06
+        "sp": "",
+        "de": "doch – dich",
+        "ar": "بس – إنت",
+        "start": 34.12,
+        "end": 40.54
       },
       {
-        "sp": "Klara",
-        "de": "Oh, gute Idee! Das gefällt ihm sicher. Aber was sollen wir am Dienstagnachmittag machen?",
-        "ar": "فكرة حلوة! أكيد هيعجبه. بس نعمل إيه التلات بعد الضهر؟",
-        "start": 79.02,
-        "end": 86.98
+        "sp": "",
+        "de": "macht – möchte",
+        "ar": "بيعمل – عايز",
+        "start": 42.32,
+        "end": 45.86
       },
       {
-        "sp": "Theo",
-        "de": "Zeig ihm doch den Wasserturm. Bei schönem Wetter hat man einen tollen Blick auf die Stadt. Das ist wirklich beeindruckend.",
-        "ar": "وريله برج المياه. لو الجو حلو بتشوفي البلد من فوق منظر جميل. ده مبهر بجد.",
-        "start": 88.12,
-        "end": 95.32
+        "sp": "",
+        "de": "nachts – nichts",
+        "ar": "بالليل – مفيش حاجة",
+        "start": 52.84,
+        "end": 53.54
+      }
+    ]
+  },
+  "assets/ab-a21-cd1-track26.mp3": {
+    "cd": 1,
+    "track": 26,
+    "aufgabe": "1",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "",
+        "de": "ach – ich",
+        "ar": "آه – أنا",
+        "start": 4.76,
+        "end": 7.64
       },
       {
-        "sp": "Klara",
-        "de": "Das ist eine gute Idee. Hoffentlich ist das Wetter am Dienstag gut.",
-        "ar": "فكرة حلوة. إن شاء الله الجو يبقى حلو يوم التلات.",
-        "start": 96.06,
-        "end": 100.6
+        "sp": "",
+        "de": "auch – euch",
+        "ar": "كمان – ليكم",
+        "start": 15.68,
+        "end": 19.22
       },
       {
-        "sp": "Theo",
-        "de": "Dann könnt ihr eine Schifffahrt machen.",
-        "ar": "يبقى تعملوا رحلة بالمركب.",
-        "start": 101.12,
-        "end": 102.62
+        "sp": "",
+        "de": "mach – mich",
+        "ar": "اعمل – أنا",
+        "start": 26.72,
+        "end": 35.6
       },
       {
-        "sp": "Klara",
-        "de": "Hmm. Ich weiß nicht ... Lieber nicht. Das finde ich nicht so gut. Das ist doch sicher langweilig.",
-        "ar": "همم. مش عارفة... الأحسن لأ. مش عاجبني أوي. أكيد هتبقى مملة.",
-        "start": 103.16,
-        "end": 111.6
+        "sp": "",
+        "de": "doch – dich",
+        "ar": "بس – إنت",
+        "start": 37.46,
+        "end": 40.8
       },
       {
-        "sp": "Theo",
-        "de": "Aber am Abend gehen wir dann alle zusammen in den neuen Club, oder? Das gefällt Lorenzo bestimmt auch. Was denkst du?",
-        "ar": "بس بالليل نروح كلنا النادي الجديد، صح؟ أكيد هيعجب لورينزو كمان. رأيك إيه؟",
-        "start": 111.6,
-        "end": 119.9
+        "sp": "",
+        "de": "macht – möchte",
+        "ar": "بيعمل – عايز",
+        "start": 48.46,
+        "end": 52.08
       },
       {
-        "sp": "Klara",
-        "de": "Gute Idee! Das wird bestimmt lustig. Am Mittwoch muss Lorenzo sowieso schon wieder abfahren. Da frühstücken wir noch gemütlich und dann bringe ich ihn zum Zug.",
-        "ar": "فكرة حلوة! أكيد هتبقى ممتعة. وكده كده لورينزو لازم يمشي يوم الأربع. هنفطر براحتنا وبعدين أوصله القطر.",
-        "start": 120.94,
-        "end": 132.32
+        "sp": "",
+        "de": "nachts – nichts",
+        "ar": "بالليل – مفيش حاجة",
+        "start": 60.08,
+        "end": 63.54
+      }
+    ]
+  },
+  "assets/ab-a21-cd1-track27.mp3": {
+    "cd": 1,
+    "track": 27,
+    "aufgabe": "3",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "",
+        "de": "Ich achte auf mich. Ich hebe Gewichte: mittwochs und am Wochenende, nachmittags und nachts.",
+        "ar": "أنا باخد بالي من نفسي. برفع أوزان: يوم الأربع وفي الويك إند، بعد الضهر وبالليل.",
+        "start": 2.76,
+        "end": 12.72
       },
       {
-        "sp": "Theo",
-        "de": "Na, dann sehe ich Lorenzo ja am Dienstag.",
-        "ar": "يبقى هشوف لورينزو يوم التلات.",
-        "start": 133.14,
-        "end": 136.14
+        "sp": "",
+        "de": "Ach ja? Ich mache nachts nichts.",
+        "ar": "بجد؟ أنا مبعملش حاجة بالليل.",
+        "start": 13.42,
+        "end": 17.14
       },
       {
-        "sp": "Klara",
-        "de": "Ja, bis Dienstag dann.",
-        "ar": "أيوه، نتقابل التلات إذن.",
-        "start": 136.82,
-        "end": 138.58
+        "sp": "",
+        "de": "Das macht doch nichts. Ich auch nicht. Nachts möchte ich schlafen.",
+        "ar": "ولا يهمك. وأنا كمان. بالليل عايز أنام.",
+        "start": 17.94,
+        "end": 23.28
       }
     ]
   },
@@ -660,736 +1206,6 @@
       }
     ]
   },
-  "assets/ab-a21-cd1-track33.mp3": {
-    "cd": 1,
-    "track": 33,
-    "aufgabe": "12",
-    "source": "printed",
-    "note": "Source oddity, do not 'correct' the numbers: the waiter says Fischsuppe 4,80 and Steak 14,50, then a total of 31,50. The total only works if the orange juice, the ice cream and the coffee ordered earlier are inside it, and the waiter never itemises them. The transcript follows the audio.",
-    "lines": [
-      {
-        "sp": "Frau",
-        "de": "Entschuldigung! Ich möchte bitte bestellen.",
-        "ar": "لو سمحت! عايزة أطلب.",
-        "start": 9.26,
-        "end": 12.38
-      },
-      {
-        "sp": "Kellner",
-        "de": "Einen Moment, ich komme gleich. So. – Sie bekommen?",
-        "ar": "لحظة، جاي حالاً. تمام. حضرتك تطلبي إيه؟",
-        "start": 13.22,
-        "end": 22.12
-      },
-      {
-        "sp": "Frau",
-        "de": "Ich hätte gern die Fischsuppe und das Steak. Aber nicht mit Reis bitte, sondern mit Pommes frites.",
-        "ar": "عايزة شوربة سمك وستيك. بس من غير رز لو سمحت، بدالها بطاطس مقلية.",
-        "start": 23.34,
-        "end": 28.54
-      },
-      {
-        "sp": "Kellner",
-        "de": "Was möchten Sie trinken?",
-        "ar": "حضرتك تشربي إيه؟",
-        "start": 30.0,
-        "end": 31.24
-      },
-      {
-        "sp": "Frau",
-        "de": "Bringen Sie mir einen großen Orangensaft.",
-        "ar": "هاتلي عصير برتقال كبير.",
-        "start": 32.14,
-        "end": 34.2
-      },
-      {
-        "sp": "Kellner",
-        "de": "Möchten Sie noch ein Dessert? Vielleicht einen Obstsalat mit Eis?",
-        "ar": "حضرتك تحبي حاجة حلوة؟ يمكن سلطة فواكه بالأيس كريم؟",
-        "start": 39.44,
-        "end": 43.9
-      },
-      {
-        "sp": "Frau",
-        "de": "Hm, bringen Sie mir bitte lieber eine kleine Portion Eis.",
-        "ar": "همم، هاتلي بدلها حتة أيس كريم صغيرة لو سمحت.",
-        "start": 45.54,
-        "end": 48.5
-      },
-      {
-        "sp": "Kellner",
-        "de": "Gern.",
-        "ar": "حاضر."
-      },
-      {
-        "sp": "Frau",
-        "de": "Ach, und ich nehme noch ein Kännchen Kaffee.",
-        "ar": "وكمان هاخد براد قهوة.",
-        "start": 50.4,
-        "end": 51.78
-      },
-      {
-        "sp": "Frau",
-        "de": "Die Rechnung bitte.",
-        "ar": "الحساب لو سمحت.",
-        "start": 58.22,
-        "end": 59.84
-      },
-      {
-        "sp": "Kellner",
-        "de": "Einen Augenblick bitte. Die Fischsuppe 4,80 und das Steak 14,50. Das macht 31,50 bitte.",
-        "ar": "لحظة لو سمحتي. شوربة السمك 4.80 والستيك 14.50. المجموع 31.50 لو سمحتي.",
-        "start": 60.5,
-        "end": 76.48
-      },
-      {
-        "sp": "Frau",
-        "de": "Hier bitte, stimmt so.",
-        "ar": "اتفضل، الباقي معاك.",
-        "start": 77.06,
-        "end": 78.54
-      },
-      {
-        "sp": "Kellner",
-        "de": "Oh! Danke. Das ist aber sehr großzügig...",
-        "ar": "يا سلام! شكراً. ده كرم كبير منك...",
-        "start": 79.26,
-        "end": 82.1
-      }
-    ]
-  },
-  "assets/ab-a21-cd1-track40.mp3": {
-    "cd": 1,
-    "track": 40,
-    "aufgabe": "9a",
-    "source": "printed",
-    "lines": [
-      {
-        "sp": "Moderator",
-        "de": "Und hier unser Fernsehtipp der Woche! Ab nächster Woche gibt es eine neue Koch-Show im Fernsehen. Der bekannte TV-Koch Tom Bälzer kocht bei TV 1. Es soll viele gesunde und vegetarische Gerichte geben. Das Motto der Show: „Gesund, einfach und lecker“ Deshalb fragen wir unsere Hörerinnen und Hörer heute: Was halten Sie von Kochsendungen im Fernsehen?",
-        "ar": "واقتراحنا التلفزيوني للأسبوع ده! من الأسبوع الجاي هيبدأ برنامج طبخ جديد في التلفزيون. الشيف المعروف توم بيلتسر هيطبخ على قناة تي في 1. المفروض يقدم أكلات صحية ونباتية كتير. شعار البرنامج: «صحي وسهل ولذيذ». عشان كده بنسأل مستمعينا ومستمعاتنا النهارده: رأيكم إيه في برامج الطبخ في التلفزيون؟",
-        "start": 11.61,
-        "end": 38.62
-      }
-    ]
-  },
-  "assets/ab-a21-cd1-track41.mp3": {
-    "cd": 1,
-    "track": 41,
-    "aufgabe": "9b",
-    "source": "printed",
-    "lines": [
-      {
-        "sp": "Moderator",
-        "de": "Und hier ist schon die erste Anruferin aus Lübeck: Frau Bah, was halten Sie von Kochsendungen?",
-        "ar": "وأول متصلة معانا من لوبيك: مدام باه، حضرتك رأيك إيه في برامج الطبخ؟",
-        "start": 1.62,
-        "end": 8.54
-      },
-      {
-        "sp": "Frau Bah",
-        "de": "Ich find‘ Kochsendungen super. Ich sehe sie mir total gern an und koche die Rezepte auch oft nach. Das macht Spaß und so bekomme ich immer neue Ideen für spannende und leckere Gerichte.",
-        "ar": "أنا شايفة برامج الطبخ حلوة أوي. بحب أتفرج عليها وبطبخ الوصفات كتير. ده ممتع وبكده بيجيلي أفكار جديدة لأكلات شيقة ولذيذة.",
-        "start": 9.36,
-        "end": 22.88
-      },
-      {
-        "sp": "Moderator",
-        "de": "Nächste Woche beginnt auf TV1 die neue Koch-Show mit Tom Bälzer. Er will nur Bioprodukte verwenden und mit viel Gemüse kochen. Werden Sie sich die auch ansehen?",
-        "ar": "الأسبوع الجاي هيبدأ على تي في 1 برنامج الطبخ الجديد مع توم بيلتسر. هيستخدم منتجات عضوية بس وهيطبخ بخضار كتير. هتتفرجي عليه؟",
-        "start": 23.44,
-        "end": 34.56
-      },
-      {
-        "sp": "Frau Bah",
-        "de": "Ja, klar! Auf jeden Fall. Ich freue mich schon.",
-        "ar": "أيوه طبعاً! أكيد. أنا متحمسة أوي.",
-        "start": 35.34,
-        "end": 39.64
-      },
-      {
-        "sp": "Moderator",
-        "de": "Sehr schön. Na dann viel Spaß und vielen Dank, Frau Bah … Unsere nächste Anruferin ist Frau Meißner. Frau Meißner, guten Tag. Was sagen Sie zu Kochsendungen?",
-        "ar": "حلو أوي. يبقى استمتعي، وشكراً جزيلاً يا مدام باه... المتصلة اللي بعدها مدام مايسنر. أهلاً يا مدام مايسنر. حضرتك تقولي إيه عن برامج الطبخ؟",
-        "start": 40.48,
-        "end": 52.26
-      },
-      {
-        "sp": "Frau Meißner",
-        "de": "Also, mal ehrlich. Ich finde, es gibt schon so viele Kochsendungen. Ich kann die einfach nicht mehr sehen. Man macht den Fernseher an und was sieht man: Kochen, kochen und noch mal kochen. Warum brauchen wir noch eine Kochsendung? Das verstehe ich nicht. Also nee – ich schau mir die bestimmt nicht an. Außerdem ist Kochen für mich kein Hobby.",
-        "ar": "بصراحة، أنا شايفة إن فيه برامج طبخ كتير أصلاً. مبقتش أطيقها. تفتح التلفزيون تشوف إيه؟ طبخ وطبخ وطبخ تاني. ليه محتاجين برنامج طبخ كمان؟ مش فاهمة. لأ، أكيد مش هتفرج عليه. وكمان الطبخ مش هواية عندي.",
-        "start": 52.98,
-        "end": 81.94
-      },
-      {
-        "sp": "Moderator",
-        "de": "Gut, Frau Meißner, verstehe. Vielen Dank für Ihren Anruf. … Und nun Herr Bielenberg aus Gütersloh. Was ist Ihre Meinung, Herr Bielenberg?",
-        "ar": "تمام يا مدام مايسنر، فاهم. شكراً على اتصال حضرتك... والآن معانا الأستاذ بيلينبرج من جوترسلو. رأي حضرتك إيه يا أستاذ بيلينبرج؟",
-        "start": 83.46,
-        "end": 92.82
-      },
-      {
-        "sp": "Herr Bielenberg",
-        "de": "Ich finde Kochsendungen nicht uninteressant. Ich bin immer auf der Suche nach neuen Ideen und Rezepten, denn ich koche für mein Leben gern. Aber mir ist das oft viel zu viel Fleisch. Immer muss Schweinefleisch, Rindfleisch oder Huhn mit dabei sein. Das liegt doch gar nicht mehr im Trend. Also ich esse schon lange kein Fleisch mehr.",
-        "ar": "أنا شايف برامج الطبخ مش وحشة. دايماً بدور على أفكار ووصفات جديدة، لأني بحب الطبخ جداً. بس كتير بلاقي اللحمة زيادة عن اللزوم. لازم دايماً لحمة خنزير أو بقري أو فراخ. ده مبقاش موضة. وأنا بقالي زمان مبكلش لحمة.",
-        "start": 93.6,
-        "end": 120.14
-      },
-      {
-        "sp": "Moderator",
-        "de": "Na dann ist die neue Koch-Show ja wahrscheinlich genau das Richtige für Sie! Es soll ja vor allem gesund und mit viel Gemüse gekocht werden.",
-        "ar": "يبقى برنامج الطبخ الجديد غالباً هو بالظبط المناسب لحضرتك! المفروض الطبخ فيه يبقى صحي وبخضار كتير.",
-        "start": 120.74,
-        "end": 129.32
-      },
-      {
-        "sp": "Herr Bielenberg",
-        "de": "Ja, das klingt wirklich interessant. Die werde ich mir mal ansehen.",
-        "ar": "أيوه، ده شكله ممتع بجد. هتفرج عليه.",
-        "start": 129.9,
-        "end": 135.46
-      },
-      {
-        "sp": "Moderator",
-        "de": "Herr Bielenberg, danke für Ihren Anruf. So, liebe Hörerinnen und Hörer. Das war’s wieder für heute. Freuen Sie sich auf nächste Woche bei TV1, Mittwoch, 18 Uhr 15…",
-        "ar": "شكراً على اتصال حضرتك يا أستاذ بيلينبرج. وبكده يا مستمعينا الأعزاء، كده خلصنا النهارده. استنوا الأسبوع الجاي على تي في 1، الأربع الساعة 6 وربع...",
-        "start": 136.42,
-        "end": 148.74
-      }
-    ]
-  },
-  "assets/ab-a21-cd1-track02.mp3": {
-    "cd": 1,
-    "track": 2,
-    "aufgabe": "1",
-    "source": "printed",
-    "lines": [
-      {
-        "sp": "",
-        "de": "e: Neffe – Brezel",
-        "ar": "ابن الأخ – بريتسل",
-        "start": 8.44,
-        "end": 13.56
-      },
-      {
-        "sp": "",
-        "de": "o: Opa – Onkel",
-        "ar": "جدو – عم",
-        "start": 16.36,
-        "end": 19.34
-      },
-      {
-        "sp": "",
-        "de": "ö: Söhne – Töchter",
-        "ar": "أولاد – بنات",
-        "start": 24.18,
-        "end": 29.38
-      },
-      {
-        "sp": "",
-        "de": "u: Puppe – Bruder",
-        "ar": "عروسة – أخ",
-        "start": 31.52,
-        "end": 37.0
-      },
-      {
-        "sp": "",
-        "de": "ü: Brüder – Mütter",
-        "ar": "إخوات – أمهات",
-        "start": 41.62,
-        "end": 45.58
-      }
-    ]
-  },
-  "assets/ab-a21-cd1-track03.mp3": {
-    "cd": 1,
-    "track": 3,
-    "aufgabe": "3",
-    "source": "printed",
-    "lines": [
-      {
-        "sp": "",
-        "de": "der Bäcker – die Brezel – Der Bäcker backt Brezeln.",
-        "ar": "الخباز – البريتسل – الخباز بيخبز بريتسل.",
-        "start": 3.86,
-        "end": 17.06
-      },
-      {
-        "sp": "",
-        "de": "Jugendliche – die Puppe – Jugendliche spielen nicht mit Puppen.",
-        "ar": "المراهقين – العروسة – المراهقين مبيلعبوش بالعرايس.",
-        "start": 26.08,
-        "end": 39.5
-      },
-      {
-        "sp": "",
-        "de": "Brüder – verrückt – Meine fünf Brüder sind verrückt.",
-        "ar": "إخوات – مجنون – إخواتي الخمسة مجانين.",
-        "start": 47.7,
-        "end": 60.4
-      },
-      {
-        "sp": "",
-        "de": "der Onkel – komisch – Dein Onkel ist aber komisch!",
-        "ar": "العم – غريب – عمك ده غريب أوي!",
-        "start": 69.32,
-        "end": 82.46
-      },
-      {
-        "sp": "",
-        "de": "Töchter – Söhne – Meine Großeltern hatten sechs Töchter und zehn Söhne.",
-        "ar": "بنات – أولاد – أجدادي كان عندهم 6 بنات و10 أولاد.",
-        "start": 90.24,
-        "end": 104.72
-      }
-    ]
-  },
-  "assets/ab-a21-cd1-track07.mp3": {
-    "cd": 1,
-    "track": 7,
-    "aufgabe": "1",
-    "source": "printed",
-    "lines": [
-      {
-        "sp": "",
-        "de": "unter den Schrank",
-        "ar": "تحت الدولاب",
-        "start": 7.08,
-        "end": 8.94
-      },
-      {
-        "sp": "",
-        "de": "hinter das Regal",
-        "ar": "ورا الرف",
-        "start": 14.0,
-        "end": 15.98
-      },
-      {
-        "sp": "",
-        "de": "über das Gerät",
-        "ar": "فوق الجهاز",
-        "start": 20.78,
-        "end": 22.76
-      },
-      {
-        "sp": "",
-        "de": "vor den Raum",
-        "ar": "قدام الأوضة",
-        "start": 27.58,
-        "end": 29.16
-      }
-    ]
-  },
-  "assets/ab-a21-cd1-track08.mp3": {
-    "cd": 1,
-    "track": 8,
-    "aufgabe": "1",
-    "source": "printed",
-    "lines": [
-      {
-        "sp": "",
-        "de": "unter den Schrank",
-        "ar": "تحت الدولاب",
-        "start": 4.7,
-        "end": 6.4
-      },
-      {
-        "sp": "",
-        "de": "hinter das Regal",
-        "ar": "ورا الرف",
-        "start": 14.2,
-        "end": 16.16
-      },
-      {
-        "sp": "",
-        "de": "über das Gerät",
-        "ar": "فوق الجهاز",
-        "start": 23.62,
-        "end": 25.46
-      },
-      {
-        "sp": "",
-        "de": "vor den Raum",
-        "ar": "قدام الأوضة"
-      }
-    ]
-  },
-  "assets/ab-a21-cd1-track09.mp3": {
-    "cd": 1,
-    "track": 9,
-    "aufgabe": "2",
-    "source": "printed",
-    "lines": [
-      {
-        "sp": "",
-        "de": "Rüdiger und Rita",
-        "ar": "روديجر وريتا",
-        "start": 2.66,
-        "end": 4.8
-      },
-      {
-        "sp": "",
-        "de": "Rüdiger und Rita renovieren.",
-        "ar": "روديجر وريتا بيجددوا البيت.",
-        "start": 6.28,
-        "end": 9.2
-      },
-      {
-        "sp": "",
-        "de": "Sie diskutieren:",
-        "ar": "بيتناقشوا:",
-        "start": 10.08,
-        "end": 11.42
-      },
-      {
-        "sp": "",
-        "de": "Welche Farbe an die Wand?",
-        "ar": "أنهي لون على الحيطة؟",
-        "start": 12.44,
-        "end": 14.26
-      },
-      {
-        "sp": "",
-        "de": "Rot? Grün? Braun? Orange?",
-        "ar": "أحمر؟ أخضر؟ بني؟ برتقالي؟",
-        "start": 16.98,
-        "end": 20.0
-      },
-      {
-        "sp": "",
-        "de": "Ach, Rita! Nimm du das in die Hand!",
-        "ar": "يا ريتا! إنتي اللي تتولي الموضوع!",
-        "start": 21.34,
-        "end": 23.96
-      }
-    ]
-  },
-  "assets/ab-a21-cd1-track12.mp3": {
-    "cd": 1,
-    "track": 12,
-    "aufgabe": "1",
-    "source": "printed",
-    "lines": [
-      {
-        "sp": "",
-        "de": "Beratung – Erfahrung – Erholung – Wanderung – Ordnung – Ausstellung",
-        "ar": "استشارة – خبرة – راحة – رحلة مشي – نظام – معرض",
-        "start": 5.98,
-        "end": 21.84
-      }
-    ]
-  },
-  "assets/ab-a21-cd1-track13.mp3": {
-    "cd": 1,
-    "track": 13,
-    "aufgabe": "2",
-    "source": "printed",
-    "lines": [
-      {
-        "sp": "",
-        "de": "Velo-Touren zwischen Kreuzlingen und Rorschach: ohne Anstrengung am See-Ufer entlangfahren. Beratung und Ausrüstung bei Velo-Mann!",
-        "ar": "جولات بالعجل بين كرويتسلينجن ورورشاخ: من غير تعب على شاطئ البحيرة. استشارة ومعدات عند فيلو-مان!",
-        "start": 5.36,
-        "end": 29.72
-      },
-      {
-        "sp": "",
-        "de": "Erholung pur: Bei uns dürfen Sie langsam sein, lange schlafen, lange frühstücken und unsere gute Luft genießen. Hier ist die Welt noch in Ordnung!",
-        "ar": "راحة تامة: عندنا حضرتك تقدر تاخد وقتك، وتنام كتير، وتفطر براحتك وتتمتع بهوانا الحلو. هنا الدنيا لسه بخير!",
-        "start": 40.28,
-        "end": 71.22
-      },
-      {
-        "sp": "",
-        "de": "Am Langwieder See: Die Vögel singen, die Frösche quaken. Im Zelt auf Campingplätzen übernachten. Die perfekte Erholung!",
-        "ar": "عند بحيرة لانجفيدر: العصافير بتغني والضفادع بتنق. بيات في خيمة في أماكن التخييم. الراحة الكاملة!",
-        "start": 79.66,
-        "end": 111.86
-      }
-    ]
-  },
-  "assets/ab-a21-cd1-track14.mp3": {
-    "cd": 1,
-    "track": 14,
-    "aufgabe": "1",
-    "source": "printed",
-    "lines": [
-      {
-        "sp": "",
-        "de": "einen milden Käse – einen mageren Schinken – grüne Bohnen – ein weich gekochtes Ei – eine warme Milch – einen grünen Tee – ein helles Brötchen – harte Birnen",
-        "ar": "جبنة خفيفة – هام قليل الدهن – فاصوليا خضرا – بيضة مسلوقة طرية – لبن دافي – شاي أخضر – عيش فاتح – كمثرى جامدة",
-        "start": 8.02,
-        "end": 35.32
-      }
-    ]
-  },
-  "assets/ab-a21-cd1-track15.mp3": {
-    "cd": 1,
-    "track": 15,
-    "aufgabe": "2",
-    "source": "printed",
-    "lines": [
-      {
-        "sp": "",
-        "de": "Ich hätte gern einen milden Käse. Möchten Sie lieber einen weichen Käse oder einen harten?",
-        "ar": "كنت عايز جبنة خفيفة. تحب حضرتك جبنة طرية ولا جامدة؟",
-        "start": 4.0,
-        "end": 10.88
-      },
-      {
-        "sp": "",
-        "de": "Ich hätte gern einen mageren Schinken. Soll es ein roher Schinken sein oder ein gekochter?",
-        "ar": "كنت عايز هام قليل الدهن. تحب النوع الني ولا المطبوخ؟",
-        "start": 15.04,
-        "end": 22.26
-      },
-      {
-        "sp": "",
-        "de": "Möchtest du ein weich gekochtes Ei? Oh ja. Weich gekochte Eier esse ich gern. Wirklich? Ich nicht. Ich möchte lieber ein hart gekochtes Ei.",
-        "ar": "عايز بيضة مسلوقة طرية؟ أيوه. بحب البيض المسلوق الطري. بجد؟ أنا لأ. أنا أفضل بيضة مسلوقة جامدة.",
-        "start": 26.64,
-        "end": 39.76
-      }
-    ]
-  },
-  "assets/ab-a21-cd1-track16.mp3": {
-    "cd": 1,
-    "track": 16,
-    "aufgabe": "2",
-    "source": "printed",
-    "lines": [
-      {
-        "sp": "",
-        "de": "Ich hätte gern einen milden Käse. Möchten Sie lieber einen weichen Käse oder einen harten?",
-        "ar": "كنت عايز جبنة خفيفة. تحب حضرتك جبنة طرية ولا جامدة؟",
-        "start": 4.22,
-        "end": 17.48
-      },
-      {
-        "sp": "",
-        "de": "Ich hätte gern einen mageren Schinken. Soll es ein roher Schinken sein oder ein gekochter?",
-        "ar": "كنت عايز هام قليل الدهن. تحب النوع الني ولا المطبوخ؟",
-        "start": 26.6,
-        "end": 41.0
-      },
-      {
-        "sp": "",
-        "de": "Möchtest du ein weich gekochtes Ei? Oh ja. Weich gekochte Eier esse ich gern. Wirklich? Ich nicht. Ich möchte lieber ein hart gekochtes Ei.",
-        "ar": "عايز بيضة مسلوقة طرية؟ أيوه. بحب البيض المسلوق الطري. بجد؟ أنا لأ. أنا أفضل بيضة مسلوقة جامدة.",
-        "start": 51.66,
-        "end": 77.82
-      }
-    ]
-  },
-  "assets/ab-a21-cd1-track18.mp3": {
-    "cd": 1,
-    "track": 18,
-    "aufgabe": "1",
-    "source": "printed",
-    "lines": [
-      {
-        "sp": "",
-        "de": "Schaut mal, das schöne Schloss!",
-        "ar": "بصوا، القصر الحلو!",
-        "start": 6.26,
-        "end": 9.74
-      },
-      {
-        "sp": "",
-        "de": "Eine Schifffahrt auf dem Rhein ist schön.",
-        "ar": "رحلة بالمركب على نهر الراين حلوة.",
-        "start": 17.26,
-        "end": 20.54
-      },
-      {
-        "sp": "",
-        "de": "Das Römisch-Germanische Museum ist heute leider geschlossen.",
-        "ar": "المتحف الروماني الجرماني مقفول النهارده للأسف.",
-        "start": 28.16,
-        "end": 34.54
-      }
-    ]
-  },
-  "assets/ab-a21-cd1-track19.mp3": {
-    "cd": 1,
-    "track": 19,
-    "aufgabe": "2",
-    "source": "printed",
-    "lines": [
-      {
-        "sp": "",
-        "de": "der Prospekt – der Spaß – später – spielen – die Stadt – das Kloster – der Tourist – die Ausstellung",
-        "ar": "الكتيب – المتعة – بعدين – يلعب – المدينة – الدير – السايح – المعرض",
-        "start": 2.36,
-        "end": 25.06
-      }
-    ]
-  },
-  "assets/ab-a21-cd1-track23.mp3": {
-    "cd": 1,
-    "track": 23,
-    "aufgabe": "1",
-    "source": "printed",
-    "lines": [
-      {
-        "sp": "",
-        "de": "Feuer – Fest – fantastisch",
-        "ar": "نار – حفلة – رائع",
-        "start": 7.04,
-        "end": 19.58
-      },
-      {
-        "sp": "",
-        "de": "Vortrag – Veranstaltung – verabreden",
-        "ar": "محاضرة – فعالية – يتفقوا على معاد",
-        "start": 26.48,
-        "end": 41.32
-      },
-      {
-        "sp": "",
-        "de": "Karneval – Event – Video",
-        "ar": "كرنفال – فعالية – فيديو",
-        "start": 51.58,
-        "end": 58.2
-      },
-      {
-        "sp": "",
-        "de": "Schweiz – weltweit – Wissenschaft",
-        "ar": "سويسرا – في العالم كله – علم",
-        "start": 65.08,
-        "end": 77.14
-      }
-    ]
-  },
-  "assets/ab-a21-cd1-track25.mp3": {
-    "cd": 1,
-    "track": 25,
-    "aufgabe": "1",
-    "source": "printed",
-    "lines": [
-      {
-        "sp": "",
-        "de": "ach – ich",
-        "ar": "آه – أنا",
-        "start": 10.24,
-        "end": 13.06
-      },
-      {
-        "sp": "",
-        "de": "auch – euch",
-        "ar": "كمان – ليكم",
-        "start": 18.2,
-        "end": 21.36
-      },
-      {
-        "sp": "",
-        "de": "mach – mich",
-        "ar": "اعمل – أنا",
-        "start": 26.52,
-        "end": 27.32
-      },
-      {
-        "sp": "",
-        "de": "doch – dich",
-        "ar": "بس – إنت",
-        "start": 34.12,
-        "end": 40.54
-      },
-      {
-        "sp": "",
-        "de": "macht – möchte",
-        "ar": "بيعمل – عايز",
-        "start": 42.32,
-        "end": 45.86
-      },
-      {
-        "sp": "",
-        "de": "nachts – nichts",
-        "ar": "بالليل – مفيش حاجة",
-        "start": 52.84,
-        "end": 53.54
-      }
-    ]
-  },
-  "assets/ab-a21-cd1-track26.mp3": {
-    "cd": 1,
-    "track": 26,
-    "aufgabe": "1",
-    "source": "printed",
-    "lines": [
-      {
-        "sp": "",
-        "de": "ach – ich",
-        "ar": "آه – أنا",
-        "start": 4.76,
-        "end": 7.64
-      },
-      {
-        "sp": "",
-        "de": "auch – euch",
-        "ar": "كمان – ليكم",
-        "start": 15.68,
-        "end": 19.22
-      },
-      {
-        "sp": "",
-        "de": "mach – mich",
-        "ar": "اعمل – أنا",
-        "start": 26.72,
-        "end": 35.6
-      },
-      {
-        "sp": "",
-        "de": "doch – dich",
-        "ar": "بس – إنت",
-        "start": 37.46,
-        "end": 40.8
-      },
-      {
-        "sp": "",
-        "de": "macht – möchte",
-        "ar": "بيعمل – عايز",
-        "start": 48.46,
-        "end": 52.08
-      },
-      {
-        "sp": "",
-        "de": "nachts – nichts",
-        "ar": "بالليل – مفيش حاجة",
-        "start": 60.08,
-        "end": 63.54
-      }
-    ]
-  },
-  "assets/ab-a21-cd1-track27.mp3": {
-    "cd": 1,
-    "track": 27,
-    "aufgabe": "3",
-    "source": "printed",
-    "lines": [
-      {
-        "sp": "",
-        "de": "Ich achte auf mich. Ich hebe Gewichte: mittwochs und am Wochenende, nachmittags und nachts.",
-        "ar": "أنا باخد بالي من نفسي. برفع أوزان: يوم الأربع وفي الويك إند، بعد الضهر وبالليل.",
-        "start": 2.76,
-        "end": 12.72
-      },
-      {
-        "sp": "",
-        "de": "Ach ja? Ich mache nachts nichts.",
-        "ar": "بجد؟ أنا مبعملش حاجة بالليل.",
-        "start": 13.42,
-        "end": 17.14
-      },
-      {
-        "sp": "",
-        "de": "Das macht doch nichts. Ich auch nicht. Nachts möchte ich schlafen.",
-        "ar": "ولا يهمك. وأنا كمان. بالليل عايز أنام.",
-        "start": 17.94,
-        "end": 23.28
-      }
-    ]
-  },
   "assets/ab-a21-cd1-track29.mp3": {
     "cd": 1,
     "track": 29,
@@ -1530,6 +1346,142 @@
         "ar": "تصنيع قطع – زي ما هو – الشغل على خط الإنتاج – السفر كتير – الصناعة والتكنولوجيا",
         "start": 8.48,
         "end": 39.16
+      }
+    ]
+  },
+  "assets/ab-a21-cd1-track32.mp3": {
+    "cd": 1,
+    "track": 32,
+    "aufgabe": "3",
+    "source": "audio",
+    "lines": [
+      {
+        "de": "Übung 3.",
+        "ar": "تمرين 3.",
+        "start": 0.0,
+        "end": 1.2
+      },
+      {
+        "de": "Die Preise steigen, aber nicht bei uns.",
+        "ar": "الأسعار بتزيد، بس مش عندنا.",
+        "start": 2.06,
+        "end": 7.74
+      },
+      {
+        "de": "Mitarbeiter gesucht. Top Arbeitsbedingungen.",
+        "ar": "مطلوب موظفين. ظروف شغل ممتازة.",
+        "start": 10.84,
+        "end": 16.9
+      },
+      {
+        "de": "Erfolgreicher Industriebetrieb bietet flexible Arbeitszeiten.",
+        "ar": "مصنع ناجح بيوفر مواعيد شغل مرنة.",
+        "start": 19.1,
+        "end": 27.12
+      },
+      {
+        "de": "Kleine Büros frei. Jetzt mieten zu günstigen Preisen.",
+        "ar": "مكاتب صغيرة فاضية. اجرها دلوقتي بسعر حلو.",
+        "start": 28.94,
+        "end": 37.04
+      }
+    ]
+  },
+  "assets/ab-a21-cd1-track33.mp3": {
+    "cd": 1,
+    "track": 33,
+    "aufgabe": "12",
+    "source": "printed",
+    "note": "Source oddity, do not 'correct' the numbers: the waiter says Fischsuppe 4,80 and Steak 14,50, then a total of 31,50. The total only works if the orange juice, the ice cream and the coffee ordered earlier are inside it, and the waiter never itemises them. The transcript follows the audio.",
+    "lines": [
+      {
+        "sp": "Frau",
+        "de": "Entschuldigung! Ich möchte bitte bestellen.",
+        "ar": "لو سمحت! عايزة أطلب.",
+        "start": 9.26,
+        "end": 12.38
+      },
+      {
+        "sp": "Kellner",
+        "de": "Einen Moment, ich komme gleich. So. – Sie bekommen?",
+        "ar": "لحظة، جاي حالاً. تمام. حضرتك تطلبي إيه؟",
+        "start": 13.22,
+        "end": 22.12
+      },
+      {
+        "sp": "Frau",
+        "de": "Ich hätte gern die Fischsuppe und das Steak. Aber nicht mit Reis bitte, sondern mit Pommes frites.",
+        "ar": "عايزة شوربة سمك وستيك. بس من غير رز لو سمحت، بدالها بطاطس مقلية.",
+        "start": 23.34,
+        "end": 28.54
+      },
+      {
+        "sp": "Kellner",
+        "de": "Was möchten Sie trinken?",
+        "ar": "حضرتك تشربي إيه؟",
+        "start": 30.0,
+        "end": 31.24
+      },
+      {
+        "sp": "Frau",
+        "de": "Bringen Sie mir einen großen Orangensaft.",
+        "ar": "هاتلي عصير برتقال كبير.",
+        "start": 32.14,
+        "end": 34.2
+      },
+      {
+        "sp": "Kellner",
+        "de": "Möchten Sie noch ein Dessert? Vielleicht einen Obstsalat mit Eis?",
+        "ar": "حضرتك تحبي حاجة حلوة؟ يمكن سلطة فواكه بالأيس كريم؟",
+        "start": 39.44,
+        "end": 43.9
+      },
+      {
+        "sp": "Frau",
+        "de": "Hm, bringen Sie mir bitte lieber eine kleine Portion Eis.",
+        "ar": "همم، هاتلي بدلها حتة أيس كريم صغيرة لو سمحت.",
+        "start": 45.54,
+        "end": 48.5
+      },
+      {
+        "sp": "Kellner",
+        "de": "Gern.",
+        "ar": "حاضر."
+      },
+      {
+        "sp": "Frau",
+        "de": "Ach, und ich nehme noch ein Kännchen Kaffee.",
+        "ar": "وكمان هاخد براد قهوة.",
+        "start": 50.4,
+        "end": 51.78
+      },
+      {
+        "sp": "Frau",
+        "de": "Die Rechnung bitte.",
+        "ar": "الحساب لو سمحت.",
+        "start": 58.22,
+        "end": 59.84
+      },
+      {
+        "sp": "Kellner",
+        "de": "Einen Augenblick bitte. Die Fischsuppe 4,80 und das Steak 14,50. Das macht 31,50 bitte.",
+        "ar": "لحظة لو سمحتي. شوربة السمك 4.80 والستيك 14.50. المجموع 31.50 لو سمحتي.",
+        "start": 60.5,
+        "end": 76.48
+      },
+      {
+        "sp": "Frau",
+        "de": "Hier bitte, stimmt so.",
+        "ar": "اتفضل، الباقي معاك.",
+        "start": 77.06,
+        "end": 78.54
+      },
+      {
+        "sp": "Kellner",
+        "de": "Oh! Danke. Das ist aber sehr großzügig...",
+        "ar": "يا سلام! شكراً. ده كرم كبير منك...",
+        "start": 79.26,
+        "end": 82.1
       }
     ]
   },
@@ -1695,6 +1647,106 @@
       }
     ]
   },
+  "assets/ab-a21-cd1-track40.mp3": {
+    "cd": 1,
+    "track": 40,
+    "aufgabe": "9a",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Moderator",
+        "de": "Und hier unser Fernsehtipp der Woche! Ab nächster Woche gibt es eine neue Koch-Show im Fernsehen. Der bekannte TV-Koch Tom Bälzer kocht bei TV 1. Es soll viele gesunde und vegetarische Gerichte geben. Das Motto der Show: „Gesund, einfach und lecker“ Deshalb fragen wir unsere Hörerinnen und Hörer heute: Was halten Sie von Kochsendungen im Fernsehen?",
+        "ar": "واقتراحنا التلفزيوني للأسبوع ده! من الأسبوع الجاي هيبدأ برنامج طبخ جديد في التلفزيون. الشيف المعروف توم بيلتسر هيطبخ على قناة تي في 1. المفروض يقدم أكلات صحية ونباتية كتير. شعار البرنامج: «صحي وسهل ولذيذ». عشان كده بنسأل مستمعينا ومستمعاتنا النهارده: رأيكم إيه في برامج الطبخ في التلفزيون؟",
+        "start": 11.61,
+        "end": 38.62
+      }
+    ]
+  },
+  "assets/ab-a21-cd1-track41.mp3": {
+    "cd": 1,
+    "track": 41,
+    "aufgabe": "9b",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Moderator",
+        "de": "Und hier ist schon die erste Anruferin aus Lübeck: Frau Bah, was halten Sie von Kochsendungen?",
+        "ar": "وأول متصلة معانا من لوبيك: مدام باه، حضرتك رأيك إيه في برامج الطبخ؟",
+        "start": 1.62,
+        "end": 8.54
+      },
+      {
+        "sp": "Frau Bah",
+        "de": "Ich find‘ Kochsendungen super. Ich sehe sie mir total gern an und koche die Rezepte auch oft nach. Das macht Spaß und so bekomme ich immer neue Ideen für spannende und leckere Gerichte.",
+        "ar": "أنا شايفة برامج الطبخ حلوة أوي. بحب أتفرج عليها وبطبخ الوصفات كتير. ده ممتع وبكده بيجيلي أفكار جديدة لأكلات شيقة ولذيذة.",
+        "start": 9.36,
+        "end": 22.88
+      },
+      {
+        "sp": "Moderator",
+        "de": "Nächste Woche beginnt auf TV1 die neue Koch-Show mit Tom Bälzer. Er will nur Bioprodukte verwenden und mit viel Gemüse kochen. Werden Sie sich die auch ansehen?",
+        "ar": "الأسبوع الجاي هيبدأ على تي في 1 برنامج الطبخ الجديد مع توم بيلتسر. هيستخدم منتجات عضوية بس وهيطبخ بخضار كتير. هتتفرجي عليه؟",
+        "start": 23.44,
+        "end": 34.56
+      },
+      {
+        "sp": "Frau Bah",
+        "de": "Ja, klar! Auf jeden Fall. Ich freue mich schon.",
+        "ar": "أيوه طبعاً! أكيد. أنا متحمسة أوي.",
+        "start": 35.34,
+        "end": 39.64
+      },
+      {
+        "sp": "Moderator",
+        "de": "Sehr schön. Na dann viel Spaß und vielen Dank, Frau Bah … Unsere nächste Anruferin ist Frau Meißner. Frau Meißner, guten Tag. Was sagen Sie zu Kochsendungen?",
+        "ar": "حلو أوي. يبقى استمتعي، وشكراً جزيلاً يا مدام باه... المتصلة اللي بعدها مدام مايسنر. أهلاً يا مدام مايسنر. حضرتك تقولي إيه عن برامج الطبخ؟",
+        "start": 40.48,
+        "end": 52.26
+      },
+      {
+        "sp": "Frau Meißner",
+        "de": "Also, mal ehrlich. Ich finde, es gibt schon so viele Kochsendungen. Ich kann die einfach nicht mehr sehen. Man macht den Fernseher an und was sieht man: Kochen, kochen und noch mal kochen. Warum brauchen wir noch eine Kochsendung? Das verstehe ich nicht. Also nee – ich schau mir die bestimmt nicht an. Außerdem ist Kochen für mich kein Hobby.",
+        "ar": "بصراحة، أنا شايفة إن فيه برامج طبخ كتير أصلاً. مبقتش أطيقها. تفتح التلفزيون تشوف إيه؟ طبخ وطبخ وطبخ تاني. ليه محتاجين برنامج طبخ كمان؟ مش فاهمة. لأ، أكيد مش هتفرج عليه. وكمان الطبخ مش هواية عندي.",
+        "start": 52.98,
+        "end": 81.94
+      },
+      {
+        "sp": "Moderator",
+        "de": "Gut, Frau Meißner, verstehe. Vielen Dank für Ihren Anruf. … Und nun Herr Bielenberg aus Gütersloh. Was ist Ihre Meinung, Herr Bielenberg?",
+        "ar": "تمام يا مدام مايسنر، فاهم. شكراً على اتصال حضرتك... والآن معانا الأستاذ بيلينبرج من جوترسلو. رأي حضرتك إيه يا أستاذ بيلينبرج؟",
+        "start": 83.46,
+        "end": 92.82
+      },
+      {
+        "sp": "Herr Bielenberg",
+        "de": "Ich finde Kochsendungen nicht uninteressant. Ich bin immer auf der Suche nach neuen Ideen und Rezepten, denn ich koche für mein Leben gern. Aber mir ist das oft viel zu viel Fleisch. Immer muss Schweinefleisch, Rindfleisch oder Huhn mit dabei sein. Das liegt doch gar nicht mehr im Trend. Also ich esse schon lange kein Fleisch mehr.",
+        "ar": "أنا شايف برامج الطبخ مش وحشة. دايماً بدور على أفكار ووصفات جديدة، لأني بحب الطبخ جداً. بس كتير بلاقي اللحمة زيادة عن اللزوم. لازم دايماً لحمة خنزير أو بقري أو فراخ. ده مبقاش موضة. وأنا بقالي زمان مبكلش لحمة.",
+        "start": 93.6,
+        "end": 120.14
+      },
+      {
+        "sp": "Moderator",
+        "de": "Na dann ist die neue Koch-Show ja wahrscheinlich genau das Richtige für Sie! Es soll ja vor allem gesund und mit viel Gemüse gekocht werden.",
+        "ar": "يبقى برنامج الطبخ الجديد غالباً هو بالظبط المناسب لحضرتك! المفروض الطبخ فيه يبقى صحي وبخضار كتير.",
+        "start": 120.74,
+        "end": 129.32
+      },
+      {
+        "sp": "Herr Bielenberg",
+        "de": "Ja, das klingt wirklich interessant. Die werde ich mir mal ansehen.",
+        "ar": "أيوه، ده شكله ممتع بجد. هتفرج عليه.",
+        "start": 129.9,
+        "end": 135.46
+      },
+      {
+        "sp": "Moderator",
+        "de": "Herr Bielenberg, danke für Ihren Anruf. So, liebe Hörerinnen und Hörer. Das war’s wieder für heute. Freuen Sie sich auf nächste Woche bei TV1, Mittwoch, 18 Uhr 15…",
+        "ar": "شكراً على اتصال حضرتك يا أستاذ بيلينبرج. وبكده يا مستمعينا الأعزاء، كده خلصنا النهارده. استنوا الأسبوع الجاي على تي في 1، الأربع الساعة 6 وربع...",
+        "start": 136.42,
+        "end": 148.74
+      }
+    ]
+  },
   "assets/ab-a21-cd1-track42.mp3": {
     "cd": 1,
     "track": 42,
@@ -1759,19 +1811,5 @@
         "end": 48.36
       }
     ]
-  },
-  "assets/ab-a21-cd1-track20.mp3": {
-    "cd": 1,
-    "track": 20,
-    "aufgabe": "3",
-    "source": "printed",
-    "lines": []
-  },
-  "assets/ab-a21-cd1-track24.mp3": {
-    "cd": 1,
-    "track": 24,
-    "aufgabe": "3",
-    "source": "printed",
-    "lines": []
   }
 }
