@@ -127,6 +127,12 @@ export function ReaderAudioPlayers(){
  const [dismissed,setDismissed]=useState(false);
  const [idle]=useState(()=>new Audio());
  const hostApi=useRef<{ensure?:()=>void}>({});
+ const shownRef=useRef<HTMLAudioElement|null>(null);
+ // One dismiss path for both controls. Escape must pause the track exactly as the
+ // close control does: without the pause a reader ends up with sound playing and no
+ // way back to the panel, because pressing the same marker again does nothing while
+ // its track is already playing.
+ const dismiss=()=>{const playing=shownRef.current;if(playing&&!playing.paused)playing.pause();setDismissed(true)};
  useEffect(()=>{
   // A play request must resurrect a wiped panel immediately, not one tick later.
   const reveal=(audio:HTMLAudioElement)=>{if(isFeedbackAudio(audio))return;noteLessonAudio(audio);hostApi.current.ensure?.();setDismissed(false);setActive(audio);
@@ -138,7 +144,7 @@ export function ReaderAudioPlayers(){
   // Observe playback requests so the permanent player follows every source.
   const original=HTMLMediaElement.prototype.play;
   const note=(event:MouseEvent)=>{const btn=(event.target as Element|null)?.closest?.(listenSelector);if(btn){lastListen={task:exerciseOf(btn),ts:Date.now()};lastPressed=btn}};
-  const onKey=(event:KeyboardEvent)=>{if(event.key==='Escape')setDismissed(true)};
+  const onKey=(event:KeyboardEvent)=>{if(event.key==='Escape')dismiss()};
   document.addEventListener('keydown',onKey);
   const play=function(this:HTMLMediaElement){
    if(this instanceof HTMLAudioElement&&!isFeedbackAudio(this)){
@@ -183,6 +189,6 @@ export function ReaderAudioPlayers(){
  // Pages without any audio source get no player at all; the idle element only
  // keeps the hook order stable and is never rendered.
  const shown=active||audios[0]||null;
- const dismiss=()=>{const playing=active||audios[0];if(playing&&!playing.paused)playing.pause();setDismissed(true)};
+ shownRef.current=shown;
  return <>{slot&&shown&&!dismissed&&createPortal(<Player audio={shown} onClose={dismiss}/>,slot)}</>;
 }
