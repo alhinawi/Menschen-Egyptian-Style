@@ -139,5 +139,8 @@
   "Loading …": "Lädt …",
   "This page is not saved for offline": "Diese Seite ist offline nicht gespeichert",
   "To use it offline, download the lesson first.": "Für offline musst du die Lektion vorher herunterladen.",
-  "Back to the library": "Zur Bibliothek"
+  "Back to the library": "Zur Bibliothek",
+  "♫ Device voice": "♫ Gerätestimme",
+  "Play in the device voice": "In der Gerätestimme abspielen",
+  "No recording for this word, the device voice is used": "Für dieses Wort gibt es keine Aufnahme, es spricht die Gerätestimme"
 }
