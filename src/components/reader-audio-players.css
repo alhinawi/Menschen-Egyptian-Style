@@ -3,8 +3,9 @@ audio[data-reader-audio-source]{display:none!important}
 .readerAudioPanel:empty{display:none}
 .readerAudioPlayer{background:#fffefa;border:1px solid #c7d4c7;border-radius:10px;padding:10px 12px;color:#315a4a;font:13px Arial;box-sizing:border-box;min-width:0}
 .readerAudioHeading{display:flex;justify-content:space-between;gap:10px;align-items:center;min-height:24px}
-.readerAudioPanelClose{flex:none;width:32px;height:32px;padding:0;border:1px solid #c7d4c7;border-radius:50%;background:#fffefa;color:#315a4a;font:16px/1 Arial;cursor:pointer}
-.readerAudioPanelClose:hover{border-color:#789784}
+.readerAudioPanelClose{flex:none;display:grid;place-items:center;width:40px;height:40px;min-height:40px;padding:0;border:2.5px solid currentColor;border-radius:50%;background:transparent;color:#c0262d;cursor:pointer}
+.readerAudioPanelClose:hover{background:rgba(192,38,45,.08)}
+.readerAudioPanelClose:focus-visible{outline:3px solid #c0262d;outline-offset:2px}
 .readerAudioHeading output{font-variant-numeric:tabular-nums;white-space:nowrap}
 .readerAudioTransport{display:flex;align-items:center;gap:12px}
 .readerAudioTransport button{flex:none;width:44px;height:44px;min-height:44px;padding:0;border:1px solid #789784;border-radius:50%;background:#eaf2e9;color:#315a4a;font:16px Arial}
@@ -26,7 +27,7 @@ html:has(body.hasActiveAudio),body.hasActiveAudio #viewport{scroll-padding-botto
 html[data-theme=dark] .readerActiveAudio{background:var(--night-paper,#202a25);color:var(--night-ink,#f9fbff);border-color:var(--night-detail,#a8d4f1)}
 button[data-reader-reset]{background:#b4232d!important;color:#fff!important;border:1px solid #b4232d!important;box-shadow:none!important}
 button[data-reader-reset]:hover{background:#941d26!important;border-color:#941d26!important}
-button[data-reader-reset]:focus-visible{outline:3px solid #ef9aa0;outline-offset:2px}
+button[data-reader-reset]:focus-visible{outline:3px solid #c0262d;outline-offset:2px}
 html[data-theme=dark] button[data-reader-reset]{background:#ffb5bd!important;color:#570c18!important;border-color:#ffb5bd!important}
 html[data-theme=dark] button[data-reader-reset]:hover{background:#ffcbd0!important;border-color:#ffcbd0!important}
 
@@ -75,7 +76,7 @@ html[data-theme=dark] .readerAudioArabic{color:#d7e6dd}
 .readerAudioTranscriptToggle{flex:none;border:1px solid #b6c8ba;border-radius:6px;background:transparent;color:#5d7a6b;font:600 11px Arial;padding:4px 8px;min-height:0;cursor:pointer}
 .readerAudioTranscriptToggle:hover{border-color:#b4232d;color:#b4232d}
 .readerAudioTranscriptToggle[aria-pressed=true]{background:#b4232d;border-color:#b4232d;color:#fff}
-.readerAudioTranscriptToggle:focus-visible{outline:3px solid #ef9aa0;outline-offset:2px}
+.readerAudioTranscriptToggle:focus-visible{outline:3px solid #c0262d;outline-offset:2px}
 html[data-theme=dark] .readerAudioTranscriptToggle{border-color:var(--night-detail,#a8d4f1);color:var(--night-detail,#a8d4f1)}
 html[data-theme=dark] .readerAudioTranscriptToggle:hover{border-color:#ffb5bd;color:#ffb5bd}
 html[data-theme=dark] .readerAudioTranscriptToggle[aria-pressed=true]{background:#ffb5bd;border-color:#ffb5bd;color:#570c18}

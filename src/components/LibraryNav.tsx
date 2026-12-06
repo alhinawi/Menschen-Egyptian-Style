@@ -308,7 +308,7 @@ function LessonDownload({target}: {target: string}) {
         ? <svg viewBox="0 0 24 24" className="size-4" fill="none" stroke="currentColor" strokeWidth="2.2" aria-hidden="true"><path d="M12 7v6M12 16.5v.5" strokeLinecap="round"/></svg>
         : <svg viewBox="0 0 24 24" className="size-4" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true"><path d="M12 4v10m0 0l-3.5-3.5M12 14l3.5-3.5" strokeLinecap="round" strokeLinejoin="round"/><path d="M5 17.5v1A1.5 1.5 0 006.5 20h11a1.5 1.5 0 001.5-1.5v-1" strokeLinecap="round"/></svg>;
   return <button type="button" disabled={saving} aria-busy={saving || undefined} aria-label={label} title={saved ? label : t('Save this lesson for offline use')}
-    className={'lnv-dl mr-3 size-7 min-h-7 flex-none grid place-items-center rounded-full border p-0 ' + tone}
+    className={'lnv-dl me-5 size-7 min-h-7 flex-none grid place-items-center rounded-full border p-0 ' + tone}
     onClick={async e => {
       e.preventDefault();
       e.stopPropagation();
