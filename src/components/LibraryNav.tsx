@@ -202,7 +202,9 @@ export function LibraryNav({slug}: {slug: string}) {
           </div>
           <div className="lnv-scroll flex-1 overflow-y-auto overscroll-contain touch-pan-y pb-6">
             <a className="lnv-home flex items-baseline gap-2.5 mx-5 mt-0.5 mb-1.5 py-[9px] font-bold text-[13.5px] font-[Arial,sans-serif] text-[#3a332b] no-underline border-b border-[#eee3c8] dark:text-[#ddd6c6] dark:border-[#3a443e]" href={spaLessonUrl(cover.slug, cover.token)} onClick={e => { e.preventDefault(); close(); void navigateLesson(cover.slug, cover.token); }}>Cover</a>
-            {levels.map(level => (
+            {/* Only the volume that is open: the drawer listed all six levels of the book at once,
+                which buried the open lesson under a hundred rows of other volumes. */}
+            {[mod.level].map(level => (
               <div key={level}>
                 <div className="lnv-lvl font-extrabold text-[11px] font-[Arial,sans-serif] tracking-[.14em] text-[var(--accent,#713c46)] px-5 pt-3 pb-1.5">{bookInfo.title.toUpperCase()} · {level}</div>
                 {levelLessons(mod.book, level).map(entry => {
@@ -277,6 +279,10 @@ export function LibraryNav({slug}: {slug: string}) {
 function LessonDownload({target}: {target: string}) {
   const {t} = useUiLanguage();
   const [saving, setSaving] = useState(false);
+  // How far the save has got, as a percentage of the files the worker has to store. The other
+  // book shows the number inside the circle while a lesson downloads; a ring alone leaves the
+  // reader guessing whether a slow save is stuck.
+  const [pct, setPct] = useState(0);
   const [failed, setFailed] = useState(false);
   const [, setTick] = useState(0);
   useEffect(() => onDownloadsChange(() => setTick(tick => tick + 1)), []);
@@ -288,7 +294,9 @@ function LessonDownload({target}: {target: string}) {
      really in the cache, a spinning ring while it saves (the save reports no percentage, so the ring
      stays honest instead of inventing a number). */
   const glyph = saving
-    ? <span className="lnv-dlSpin block size-4 animate-spin rounded-full border-2 border-[#e6dcc0] border-t-[var(--accent,#713c46)]"/>
+    ? <span className="lnv-dlRing relative grid size-[22px] place-items-center rounded-full" style={{background: `conic-gradient(var(--accent,#713c46) ${Math.max(4, Math.round(pct * 3.6))}deg, #e6dcc0 0deg)`}}>
+        <span className="grid size-[16px] place-items-center rounded-full bg-white text-[8px] font-bold leading-none text-[#6b6152]">{pct}</span>
+      </span>
     : saved
       ? <svg viewBox="0 0 24 24" className="size-4" fill="none" stroke="currentColor" strokeWidth="2.4" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7" strokeLinecap="round" strokeLinejoin="round"/></svg>
       : failed
@@ -302,7 +310,8 @@ function LessonDownload({target}: {target: string}) {
       if (saving) return;
       if (saved) { await freeLesson(target); return; }
       setFailed(false);
+      setPct(0);
       setSaving(true);
-      try { await saveLesson(target); } catch { setFailed(true); } finally { setSaving(false); }
+      try { await saveLesson(target, setPct); } catch { setFailed(true); } finally { setSaving(false); }
     }}>{glyph}</button>;
 }

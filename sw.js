@@ -191,10 +191,15 @@ self.addEventListener('message', event => {
   if (data.type === 'CACHE_URLS' && Array.isArray(data.urls)) event.waitUntil((async () => {
     const stored = [];
     const failed = [];
-    for (const url of data.urls.slice(0, 400)) {
+    const list = data.urls.slice(0, 400);
+    let done = 0;
+    for (const url of list) {
       let ok = false;
       try { ok = await storeOne(url); } catch (error) { ok = false; }
       (ok ? stored : failed).push(url);
+      done++;
+      // Tell the page how far the save has got, so the drawer can show a real percentage.
+      if (event.source) event.source.postMessage({type: 'CACHE_PROGRESS', id: data.id, done, total: list.length});
     }
     await trim(MEDIA, MEDIA_MAX);
     await trim(ASSETS, ASSETS_MAX);
