@@ -22,7 +22,7 @@ export function NativeAB11P93(){
  
  if(it.k==='art')return <PageImage key={i} className="p93Art" src={it.src} alt="Gedrucktes Beispiel" style={pos}/>;
  if(it.k==='card'||it.k==='tip'||it.k==='bubble')return <div key={i} className={'p93'+it.k} style={pos}/>;
- if(it.k==='audio')return <button key={i} type="button" className="p93Audio" data-track={String(Number(it.t)-100)} aria-label={'Audio '+it.t} onClick={()=>{const a=document.querySelector<HTMLAudioElement>('#audio');if(a){a.src='/assets/ab-cd1-track'+String(Number(it.t)-100)+'.mp3';const d=document.querySelector<HTMLElement>('.audioDock');if(d)d.hidden=false;void a.play().catch(()=>{});}}} style={pos}>▶ 1 {String(Number(it.t)-100)}</button>;
+ if(it.k==='audio')return <button data-audio-src={'/assets/ab-cd1-track'+String(Number(it.t)-100)+'.mp3'} key={i} type="button" className="p93Audio" data-track={String(Number(it.t)-100)} aria-label={'Audio '+it.t} onClick={()=>{const a=document.querySelector<HTMLAudioElement>('#audio');if(a){a.src='/assets/ab-cd1-track'+String(Number(it.t)-100)+'.mp3';const d=document.querySelector<HTMLElement>('.audioDock');if(d)d.hidden=false;void a.play().catch(()=>{});}}} style={pos}>▶ 1 {String(Number(it.t)-100)}</button>;
  if(it.k==='line')return <div key={i} className="p93Line" style={{...pos,height:it.h||1,background:it.color}}/>;
  if(it.k==='highlight')return <div key={i} className="p93Highlight" style={pos}/>;
  if(it.k==='badge')return <div key={i} className="p93Badge" style={{...pos,...(it.large?{fontSize:60,lineHeight:'65px'}:{})}}>{it.t}</div>;
