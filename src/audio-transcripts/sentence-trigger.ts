@@ -17,22 +17,24 @@ export interface SentenceTriggerResult {
   /** Seconds the track was moved to. */
   start?: number;
   /** Why nothing played, when started is false. */
-  reason?: 'no-track' | 'no-record' | 'no-match' | 'no-player' | 'no-src' | 'bad-start' | 'rejected';
+  reason?: 'no-track' | 'no-record' | 'no-match' | 'no-player' | 'no-src' | 'bad-start' | 'stalled' | 'rejected';
 }
 
-let player: HTMLAudioElement | null = null;
+/** The element the page's own marker plays through. A second element would give the
+ *  reader two copies of the recording at once, so the press reuses this one and the
+ *  play-from rule keeps the track it already holds. */
+function pagePlayer(element: Element | null | undefined): HTMLAudioElement | null {
+  const scope: ParentNode = element?.closest('.hybridScan') ?? document;
+  const players = [...scope.querySelectorAll('audio')];
+  const playing = players.find((audio) => !audio.paused && !!(audio.currentSrc || audio.src));
+  return playing ?? players[0] ?? null;
+}
 
-/** One audio element for sentence playback, kept in the document but out of sight,
- *  so a press on a second sentence moves the same element instead of stacking a new
- *  one, and so the reader's own tools can see what is playing. */
-function sentencePlayer(): HTMLAudioElement {
-  if (player) return player;
-  player = new Audio();
-  player.preload = 'auto';
-  player.hidden = true;
-  player.setAttribute('data-sentence-player', '');
-  document.body.appendChild(player);
-  return player;
+/** Anything else making noise is stopped, so only the sentence plays. */
+function silenceOthers(keep: HTMLAudioElement): void {
+  for (const audio of document.querySelectorAll('audio')) {
+    if (audio !== keep && !audio.paused) audio.pause();
+  }
 }
 
 export async function playSentence(
@@ -45,7 +47,10 @@ export async function playSentence(
   if (!record) return {started: false, src: track.src, reason: 'no-record'};
   const match = matchSentence(record, sentence);
   if (!match) return {started: false, src: track.src, reason: 'no-match'};
-  const played = await playFromLine(sentencePlayer(), track.src, match.start);
+  const player = pagePlayer(element);
+  if (!player) return {started: false, src: track.src, start: match.start, reason: 'no-player'};
+  silenceOthers(player);
+  const played = await playFromLine(player, track.src, match.start);
   return {
     started: played.started,
     src: played.src,
