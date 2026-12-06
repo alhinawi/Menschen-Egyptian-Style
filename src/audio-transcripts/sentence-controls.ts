@@ -39,12 +39,11 @@ async function markContainer(container: HTMLElement): Promise<void> {
     block: Math.round((span.offsetTop + span.offsetHeight / 2) / LINE_BAND),
   }));
   const groups = groupSentences(words);
-  const pageEl = container.closest('.page,[data-page],#pageStage') as HTMLElement | null;
-  const box = pageEl ? pageEl.getBoundingClientRect() : null;
-  // A page that is not laid out yet (another page is showing, or the book has not
-  // painted) cannot be measured. Leave it unclaimed so a later pass can mark it.
-  if (box && !box.width) {
-    container.removeAttribute(MARK);
+  // Every page of the book is laid out at once, so every page can be marked now,
+  // including the ones the reader has not flipped to yet. Only a book that has not
+  // laid out at all (no offsets anywhere) is left unclaimed for a later pass.
+  if (!spans.some((span) => span.offsetParent && (span.offsetLeft || span.offsetTop))) {
+    defer(container);
     return;
   }
   if (!groups.length) {
@@ -53,7 +52,7 @@ async function markContainer(container: HTMLElement): Promise<void> {
   }
   const track = nearestTrack(spans[groups[0].from]);
   if (!track) {
-    container.setAttribute(MARK, 'none');
+    defer(container);
     return;
   }
   const record = await loadTranscript(track.src);
@@ -94,11 +93,39 @@ async function markContainer(container: HTMLElement): Promise<void> {
 /** Mark every words container under `root` that has not been looked at yet. Safe to
  *  call repeatedly: a container is claimed before the first await, so a page flip or
  *  a re-render cannot produce a second set of marks. */
+const MAX_ATTEMPTS = 6;
+let retryTimer = 0;
+
+/** A container that could not be measured yet (its page was mid-flip, so the
+ *  marker had no box) is tried again on the next pass, a few times, instead of
+ *  being written off. */
+function claimable(container: HTMLElement): boolean {
+  const state = container.getAttribute(MARK);
+  if (state === null) return true;
+  const retry = /^retry(\d+)$/.exec(state);
+  return !!retry && Number(retry[1]) < MAX_ATTEMPTS;
+}
+
+function defer(container: HTMLElement): void {
+  const state = container.getAttribute(MARK);
+  const retry = /^retry(\d+)$/.exec(state ?? '');
+  container.setAttribute(MARK, `retry${retry ? Number(retry[1]) + 1 : 1}`);
+}
+
 export async function installSentenceControls(root: ParentNode = document): Promise<void> {
   const containers = [...root.querySelectorAll<HTMLElement>(CONTAINER_SELECTOR)];
-  const fresh = containers.filter((container) => !container.hasAttribute(MARK));
+  const fresh = containers.filter(claimable);
   for (const container of fresh) container.setAttribute(MARK, 'pending');
   await Promise.all(fresh.map((container) => markContainer(container).catch(() => {
-    container.setAttribute(MARK, 'none');
+    defer(container);
   })));
+  // A page that was mid-flip when it was looked at cannot be measured, and the DOM
+  // may not change again, so the deferred pages get their own retry.
+  const waiting = containers.some((container) => /^retry\d+$/.test(container.getAttribute(MARK) ?? ''));
+  if (waiting && !retryTimer) {
+    retryTimer = window.setTimeout(() => {
+      retryTimer = 0;
+      void installSentenceControls(root);
+    }, 700);
+  }
 }
