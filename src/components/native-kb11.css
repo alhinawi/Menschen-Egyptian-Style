@@ -9,7 +9,11 @@
    tall, centred on the word, that paints nothing: the printed page stays pixel-identical.
    --nkbHitL/--nkbHitR widen it sideways only into the empty space beside the word (set
    from the word map in NativeKb11.tsx). Rows can sit 7 px apart, so neighbouring areas do
-   overlap; NativeKb11 sends the tap to the word whose centre is nearest the finger. */
+   overlap; NativeKb11 sends the tap to the word whose centre is nearest the finger.
+   The band is capped at 24 px and the resolution is nearest centre because on dense tables
+   the midpoint between two baselines is the physical maximum a word can own, while on an
+   isolated word the band is what makes the target usable at all. The 24 px is a floor, not
+   the target: do not "fix" the overlap by shrinking it. */
 .nkbCanvas .nkbWord.nkbGhost::after{content:'';position:absolute;left:calc(-1*var(--nkbHitL,0px));right:calc(-1*var(--nkbHitR,0px));top:50%;height:max(24px,100%);transform:translateY(-50%)}
 .nkbCanvas .nkbLine .tapWord{position:relative}
 .nkbCanvas .nkbLine .tapWord::after{content:'';position:absolute;left:0;right:0;top:50%;height:max(24px,1.24em);transform:translateY(-50%)}
