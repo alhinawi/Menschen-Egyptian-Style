@@ -322,5 +322,5 @@ function LessonDownload({target}: {target: string}) {
       setSaving(true);
       try { await saveLesson(target, setPct); } catch { setFailed(true); } finally { setSaving(false); }
     }}>{glyph}</button>
-    {preparing && <span className="lnv-dlCue pointer-events-none absolute end-[68px] bottom-[1px] text-[10.5px] leading-none text-[#a2946f]" role="status">{t('Preparing')}</span>}</>;
+    {preparing && <span className="lnv-dlCue pointer-events-none absolute end-[68px] bottom-[1px] text-[10.5px] leading-none text-[#a2946f]" role="status">{t('Preparing…')}</span>}</>;
 }
