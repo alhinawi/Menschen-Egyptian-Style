@@ -78,7 +78,7 @@ export const UI_COPY: [string, string][] = [
  ['Go to any lesson','روح لأي درس'], ['Switch lessons and books from the menu above','بدّل بين الدروس والكتب من القايمة اللي فوق'],
  ['Audio uses the original recording when available, and a generated voice otherwise.','الصوت في النسخة دي: النطق بيتشغّل بالتسجيل الأصلي لما يكون موجود، وبصوت مولّد تلقائيًا لما يكونش.'],
  ['Could not open the lesson. Please refresh the page.','تعذّر فتح الدرس. جرّب تحديث الصفحة.'],
- ['Save for offline','نزّل أوفلاين'], ['Saving…','بيحفظ…'],
+ ['Save for offline','نزّل أوفلاين'], ['Saving…','بيحفظ…'], ['Preparing…','بيتجهّز…'], /* Arabic wording authored by the reader's side, pending approval. Changed on the reader's judgement from the bare transitive form: during this cue nothing is downloading yet, the lesson is being scanned and counted, so a word for downloading would claim work that has not started. */
  ['Saved offline - free up space','محفوظ أوفلاين - امسحه عشان تفضى مساحة'],
  ['Save this lesson for offline use','نزّل الدرس ده عشان يفتح من غير نت'],
  ['Could not save the lesson. Please try again.','تعذّر حفظ الدرس. جرّب تاني.'],
