@@ -7,6 +7,7 @@
 // green check over nothing.
 import {trackAudioUrl} from './tts-audio';
 import {getUiLanguage, subscribeUiLanguage, uiText} from './ui-language';
+import {MODULES} from './library-data';
 
 const DOWNLOADS = 'menschen-offline-lessons';
 const HTML = /^text\/html/i;
@@ -418,6 +419,17 @@ export class SaveFailed extends Error {
   }
 }
 
+
+/* Every lesson that lives in the same page file, by the page number each one opens on. Five lessons
+   can share one file, and the reader sees a check mark per lesson, so a save has to cover all of
+   them: their audio is per lesson, and a mark on a row that stored no recording would be a lie. */
+function lessonStartsIn(key: string): number[] {
+  const slug = key.replace(/^\//, '').replace(/\.html$/, '');
+  const mod = MODULES[slug];
+  if (!mod) return [];
+  return mod.lessons.map(lesson => lesson.pages[0]).filter(page => Number.isFinite(page));
+}
+
 /** Save one lesson for offline use: its page, every scan and audio file, transcripts and the assets it loads. */
 export async function saveLesson(url: string, onProgress?: (pct: number) => void) {
   const key = lessonKeyOf(url);
@@ -435,9 +447,26 @@ export async function saveLesson(url: string, onProgress?: (pct: number) => void
   await new Promise(resolve => setTimeout(resolve, 2500));
   // A lesson can pull more chunks while it paints, so read the timeline again a few seconds
   // later: a chunk that is not named here is a chunk reconcile can never check for.
+  // The seekable-audio helper is loaded on the first play, after this save has already read the
+  // page's resources, so it would never be stored and an offline track would lose its progress bar.
+  await import('./seekable-audio').catch(() => {});
   const urls = collect(frame, key);
   const later = await new Promise<string[]>(resolve => setTimeout(() => resolve(collect(frame, key)), 8000));
   for (const url of later) if (!urls.includes(url)) urls.push(url);
+  // Collect the audio of every lesson in the same file: the iframe renders one lesson at a time,
+  // so each sibling has to be opened to see which tracks it plays.
+  const current = new URL(url, location.origin).hash.replace('#', '');
+  for (const page of lessonStartsIn(key)) {
+    if (String(page) === current) continue;
+    frame.src = key + '#' + page;
+    const opened = Date.now();
+    while (Date.now() - opened < 20000) {
+      if (frame.contentDocument?.documentElement?.dataset?.bookReady === 'true') break;
+      await new Promise(resolve => setTimeout(resolve, 250));
+    }
+    await new Promise(resolve => setTimeout(resolve, 1200));
+    for (const found of collect(frame, key)) if (!urls.includes(found)) urls.push(found);
+  }
   const withChunks = await expandChunks(urls);
   frame.remove();
   const answer = await send({type: 'CACHE_URLS', urls: withChunks}, 60000, (done, total) => onProgress?.(total ? Math.round((done / total) * 100) : 0));
