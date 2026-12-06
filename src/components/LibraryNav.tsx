@@ -282,7 +282,7 @@ function LessonDownload({target}: {target: string}) {
   // How far the save has got, as a percentage of the files the worker has to store. The other
   // book shows the number inside the circle while a lesson downloads; a ring alone leaves the
   // reader guessing whether a slow save is stuck.
-  const [pct, setPct] = useState(0);
+  const [pct, setPct] = useState<number|null>(null);
   const [failed, setFailed] = useState(false);
   const [, setTick] = useState(0);
   useEffect(() => onDownloadsChange(() => setTick(tick => tick + 1)), []);
@@ -293,10 +293,15 @@ function LessonDownload({target}: {target: string}) {
      circle. Same shape as the one the other book uses - arrow into a tray, a check when the lesson is
      really in the cache, a spinning ring while it saves (the save reports no percentage, so the ring
      stays honest instead of inventing a number). */
+  // A save spends its first seconds opening the lesson and reading what it loads, before the worker
+  // stores a single file. A number there would sit at 0 and read as stuck, so the ring only starts
+  // once the worker reports real progress; until then the mark spins.
   const glyph = saving
-    ? <span className="lnv-dlRing relative grid size-[22px] place-items-center rounded-full" style={{background: `conic-gradient(var(--accent,#713c46) ${Math.max(4, Math.round(pct * 3.6))}deg, #e6dcc0 0deg)`}}>
-        <span className="grid size-[16px] place-items-center rounded-full bg-white text-[8px] font-bold leading-none text-[#6b6152]">{pct}</span>
-      </span>
+    ? pct === null
+      ? <span className="lnv-dlSpin block size-4 animate-spin rounded-full border-2 border-[#e6dcc0] border-t-[var(--accent,#713c46)]"/>
+      : <span className="lnv-dlRing relative grid size-[22px] place-items-center rounded-full" style={{background: `conic-gradient(var(--accent,#713c46) ${Math.max(4, Math.round(pct * 3.6))}deg, #e6dcc0 0deg)`}}>
+          <span className="grid size-[16px] place-items-center rounded-full bg-white text-[8px] font-bold leading-none text-[#6b6152]">{pct}</span>
+        </span>
     : saved
       ? <svg viewBox="0 0 24 24" className="size-4" fill="none" stroke="currentColor" strokeWidth="2.4" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7" strokeLinecap="round" strokeLinejoin="round"/></svg>
       : failed
@@ -310,7 +315,7 @@ function LessonDownload({target}: {target: string}) {
       if (saving) return;
       if (saved) { await freeLesson(target); return; }
       setFailed(false);
-      setPct(0);
+      setPct(null);
       setSaving(true);
       try { await saveLesson(target, setPct); } catch { setFailed(true); } finally { setSaving(false); }
     }}>{glyph}</button>;
