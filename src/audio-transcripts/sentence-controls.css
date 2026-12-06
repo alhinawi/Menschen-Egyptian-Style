@@ -30,6 +30,13 @@
   -webkit-tap-highlight-color:transparent;
 }
 .sentenceMark::before{content:'\25B8'}
+.sentenceMark[data-state='waiting']{
+  opacity:1;
+  border-color:rgba(138,122,85,.95);
+  background:rgba(255,253,242,1);
+  color:rgba(90,78,50,.95);
+}
+.sentenceMark[data-state='waiting']::before{content:'\2026'}
 .sentenceMark:hover,
 .sentenceMark:focus-visible{opacity:1;outline:none;border-color:rgba(138,122,85,.9)}
 .sentenceMark:active{opacity:1;background:rgba(255,253,242,1)}
