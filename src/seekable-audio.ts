@@ -75,7 +75,12 @@ export async function ensureSeekable(a: HTMLAudioElement, resumeAt?: number): Pr
   try {
     const url = await blobFor(src);
     const wasPlaying = !a.paused && !a.ended;
-    const restore = resumeAt ?? a.currentTime;
+    // A transcript row tapped while this conversion was in flight recorded its
+    // target on the element; honouring it is what keeps the tap from restarting
+    // the track at 0 once the blob is in place.
+    const wanted = Number(a.dataset.seekTarget);
+    delete a.dataset.seekTarget;
+    const restore = Number.isFinite(wanted) && wanted > 0 ? wanted : resumeAt ?? a.currentTime;
     a.dataset.originalSrc = src;
     const onMeta = () => {
       a.removeEventListener('loadedmetadata', onMeta);
