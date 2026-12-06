@@ -71,7 +71,7 @@ function watchFailure(a: HTMLAudioElement) {
       if (Math.abs(a.currentTime - asked) <= SEEK_TOLERANCE) return;
       const landed = a.currentTime;
       a.dataset.seekMissed = asked.toFixed(2) + '->' + landed.toFixed(2);
-      showNotice('Konnte nicht auf ' + Math.floor(asked / 60) + ':' + String(Math.floor(asked % 60)).padStart(2, '0') + ' springen.', {
+      showNotice('Konnte nicht zu ' + Math.floor(asked / 60) + ':' + String(Math.floor(asked % 60)).padStart(2, '0') + ' springen.', {
         label: 'Erneut versuchen',
         run: () => {
           a.currentTime = asked;
