@@ -6,6 +6,8 @@ import App from './App';
 import './adapters/page-flip';
 import {installSeekableAudio} from './audio-bootstrap';
 import {installTtsMode} from './tts-audio';
+import {installSentenceControls} from './audio-transcripts/sentence-controls';
+import './audio-transcripts/sentence-controls.css';
 import {applyGeoDefaults} from './geo-language';
 
 installUiLanguage();
@@ -16,6 +18,22 @@ import {configs, loadLesson, applyRouteMeta} from './navigate';
 import {offlineNow, showOfflineNotice} from './pwa';
 import './tailwind.gen.css';
 import './reader-fonts.css';
+
+// The book pages arrive as scanned images with word spans laid over them, so the
+// sentence marks are placed after the page has painted and re-placed whenever a
+// page flip brings new words in. Debounced: a page flip mutates the DOM many times.
+let sentenceControlsTimer = 0;
+function installSentenceControlsSoon() {
+  const run = () => {
+    window.clearTimeout(sentenceControlsTimer);
+    sentenceControlsTimer = window.setTimeout(() => {
+      void installSentenceControls();
+    }, 250);
+  };
+  const root = document.getElementById('react-book-root');
+  if (root) new MutationObserver(run).observe(root, {childList: true, subtree: true});
+  run();
+}
 
 async function start() {
   const file = location.pathname.split('/').pop() || 'index.html';
@@ -43,6 +61,7 @@ async function start() {
     )),
   ]);
   createRoot(document.getElementById('react-book-root')!).render(<App initial={lesson}/>);
+  installSentenceControlsSoon();
 }
 start().catch(async error => {
   console.error(error);
