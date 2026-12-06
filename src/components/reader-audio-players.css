@@ -97,3 +97,14 @@ html[data-theme=dark] .readerAudioPanel{background:var(--night-paper,#202a25);bo
 /* No track on this page: the dock leaves no strip and no spacer. */
 .readerAudioPanel:empty{display:none!important}
 html body.readerSplitControls{padding-bottom:calc(var(--reader-controls-height,56px) + var(--reader-audio-dock,0px) + 32px)}
+
+/* Option 1 (owner's choice): the player is the anchored one, exactly Netzwerky. While a page has
+   audio, the exercise's own small play buttons stay out of the page, so nothing floats over the
+   scan as it scrolls or zooms; the player's track row keeps every track on the page reachable. */
+body.readerAudioDocked .page :is(.listen,.nkbListen,.abPistaPlay){display:none!important}
+.readerAudioTracks{display:flex;gap:6px;overflow-x:auto;padding:2px 0 4px;scrollbar-width:none}
+.readerAudioTracks::-webkit-scrollbar{display:none}
+.readerAudioTrack{flex:none;min-height:36px;padding:6px 12px;border:1px solid #a9bdaa;border-radius:999px;background:#f2f6f0;color:#315a4a;font:600 12px Arial;cursor:pointer}
+.readerAudioTrack.isCurrent{background:#315a4a;border-color:#315a4a;color:#fffefa}
+html[data-theme=dark] .readerAudioTrack{background:var(--night-control,#29372f);color:var(--night-ink,#e9eee8);border-color:#718276}
+html[data-theme=dark] .readerAudioTrack.isCurrent{background:var(--night-accent,#d0efdb);color:#1b2a22;border-color:var(--night-accent,#d0efdb)}

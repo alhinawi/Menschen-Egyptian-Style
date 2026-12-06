@@ -145,6 +145,9 @@ export function ReaderAudioPlayers(){
   return()=>{document.removeEventListener('play',show,true);document.removeEventListener('click',note,true);if(HTMLMediaElement.prototype.play===play)HTMLMediaElement.prototype.play=original};
  },[]);
  const [slot,setSlot]=useState<HTMLElement|null>(null),[audios,setAudios]=useState<HTMLAudioElement[]>([]);
+ // Every track on the page, including the ones that only carry data-src until they are played:
+ // the track row has to offer them all, otherwise hiding the page buttons loses the track.
+ const [tracks,setTracks]=useState<HTMLAudioElement[]>([]);
  useEffect(()=>{
   let host:HTMLElement|null=null;let dockObserver:ResizeObserver|null=null;const marked=new Set<HTMLAudioElement>();
   const ensure=()=>{
@@ -161,16 +164,27 @@ export function ReaderAudioPlayers(){
    setActive(old=>old&&!old.isConnected&&old.paused?null:old);
    document.querySelectorAll<HTMLElement>('button').forEach(el=>{el.toggleAttribute('data-reader-reset',/^Noch einmal$/i.test(el.textContent?.trim()||''))});
    ensure();
-   const jump=document.querySelector<HTMLSelectElement>('#pageJump');const page=jump?document.querySelectorAll('.page')[Number(jump.value)]:null;
+   const jump=document.querySelector<HTMLSelectElement>('#pageJump');const visible=[...document.querySelectorAll<HTMLElement>('.page')].find(el=>!el.hidden&&el.getAttribute('aria-hidden')!=='true')||null;const page=visible||(jump?document.querySelectorAll('.page')[Number(jump.value)]:null);
    const canvas=page?.querySelector<HTMLElement>('.nkbCanvas');
    document.body.classList.toggle('readerNativeFrame',!!canvas);if(canvas){const height=canvas.getBoundingClientRect().height;if(Number.isFinite(height)&&height>0)document.documentElement.style.setProperty('--reader-native-height',`${height}px`);}
    const next=page?[...page.querySelectorAll<HTMLAudioElement>('audio')].filter(a=>a.getAttribute('src')||a.querySelector('source[src]')):[];
    next.forEach(a=>{a.dataset.readerAudioSource='true';marked.add(a)});
+   // The player is anchored under the page, so the per-exercise buttons inside the page would
+   // float over the text while the page scrolls and zooms. While a page has audio, the page's
+   // own buttons are hidden and every track is reachable from the player's track row.
+   const all=page?[...page.querySelectorAll<HTMLAudioElement>('audio')].filter(a=>!isFeedbackAudio(a)&&(a.getAttribute('src')||a.querySelector('source[src]')||a.dataset.src)):[];
+   document.body.dataset.audioTracks=String(all.length);
+   setTracks(old=>old.length===all.length&&old.every((a,i)=>a===all[i])?old:all);
+   document.body.classList.toggle('readerAudioDocked', all.length > 0);
    setAudios(old=>old.length===next.length&&old.every((a,i)=>a===next[i])?old:next);
   };update();const timer=setInterval(update,250);return()=>{clearInterval(timer);dockObserver?.disconnect();document.documentElement.style.removeProperty('--reader-audio-dock');hostApi.current.ensure=undefined;(host as HTMLElement|null)?.remove();marked.forEach(a=>delete a.dataset.readerAudioSource)};
  },[]);
  // Pages without any audio source get no player at all; the idle element only
  // keeps the hook order stable and is never rendered.
  const shown=active||audios[0]||null;
- return <>{slot&&shown&&createPortal(<Player audio={shown}/>,slot)}</>;
+ const trackLabel=(a:HTMLAudioElement,i:number)=>{const task=a.getAttribute('data-aufgabe');if(task)return 'Übung '+task;const src=a.getAttribute('src')||'';const m=src.match(/(?:track|pista)(\d+)/i);return m?'Track '+m[1]:'Track '+(i+1)};
+ return <>{slot&&shown&&createPortal(<>
+  {tracks.length>1&&<div className="readerAudioTracks" role="group" aria-label="Tracks auf dieser Seite">{tracks.map((a,i)=><button key={i} type="button" className={'readerAudioTrack'+(a===shown?' isCurrent':'')} aria-pressed={a===shown} onClick={()=>{document.querySelectorAll('audio').forEach(x=>{if(x!==a)x.pause()});if(!a.getAttribute('src')&&a.dataset.src)a.src=a.dataset.src;setActive(a);void a.play().catch(()=>{})}}>{trackLabel(a,i)}</button>)}</div>}
+  <Player audio={shown}/>
+ </>,slot)}</>;
 }
