@@ -4,6 +4,19 @@
 .nkbCanvas .nkbArt{position:absolute;display:block;object-fit:fill;max-width:none!important;max-height:none!important;margin:0!important;border:0!important;pointer-events:none;user-select:none}
 .nkbCanvas .nkbWord{position:absolute;white-space:nowrap;overflow:visible;font-family:'Palatino Linotype',Palatino,'Book Antiqua','Liberation Serif',Georgia,serif;display:block;margin:0;padding:0;box-sizing:border-box;touch-action:manipulation;cursor:pointer}
 .nkbCanvas .nkbGhost{color:transparent;font-size:1px}
+/* A tap word used to be exactly the size of the printed word: 4-5 CSS px tall at 390 px
+   wide, so a finger mostly missed it. Every word now carries a transparent hit area 24 px
+   tall, centred on the word, that paints nothing: the printed page stays pixel-identical.
+   --nkbHitL/--nkbHitR widen it sideways only into the empty space beside the word (set
+   from the word map in NativeKb11.tsx). Rows can sit 7 px apart, so neighbouring areas do
+   overlap; NativeKb11 sends the tap to the word whose centre is nearest the finger.
+   The band is capped at 24 px and the resolution is nearest centre because on dense tables
+   the midpoint between two baselines is the physical maximum a word can own, while on an
+   isolated word the band is what makes the target usable at all. The 24 px is a floor, not
+   the target: do not "fix" the overlap by shrinking it. */
+.nkbCanvas .nkbWord.nkbGhost::after{content:'';position:absolute;left:calc(-1*var(--nkbHitL,0px));right:calc(-1*var(--nkbHitR,0px));top:50%;height:max(24px,100%);transform:translateY(-50%)}
+.nkbCanvas .nkbLine .tapWord{position:relative}
+.nkbCanvas .nkbLine .tapWord::after{content:'';position:absolute;left:0;right:0;top:50%;height:max(24px,1.24em);transform:translateY(-50%)}
 .nkbCanvas .nkbWord:focus-visible{outline:2px solid #b88124}
 .nkbCanvas .nkbField{position:absolute;box-sizing:border-box;margin:0!important;padding:0 2px!important;min-width:0!important;min-height:0!important;max-width:none!important;background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important;color:#173c62!important;font-family:Arial,sans-serif;line-height:1!important;accent-color:#26764c;z-index:3}
 .nkbCanvas :is(input[type=text],select[data-fixed-choice]).nkbField:focus,.nkbCanvas select.nkbField:focus{background:#fffce9cc!important;outline:2px solid #26764c}
