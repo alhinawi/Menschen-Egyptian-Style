@@ -610,7 +610,7 @@
       {
         "sp": "Schüler/Post",
         "de": "Guten Tag. Ein Paket für Hotel Domino. Bitte hier unterschreiben.",
-        "ar": "نهارك سعيد. طرد لفندق دومينو. اتفضل امضي هنا.",
+        "ar": "السلام عليكم. طرد لفندق دومينو. اتفضل امضي هنا.",
         "start": 30.0,
         "end": 33.6
       },
@@ -673,7 +673,7 @@
       {
         "sp": "Telefonstimme",
         "de": "Guten Tag, ich würde gern... ein Zimmer reservieren.",
-        "ar": "نهارك سعيد، كنت عايز... أحجز أوضة.",
+        "ar": "السلام عليكم، كنت عايز... أحجز أوضة.",
         "start": 52.2,
         "end": 54.74
       },
@@ -1000,14 +1000,14 @@
       {
         "sp": "Schülerin/Kundin",
         "de": "Hallo, guten Tag.",
-        "ar": "أهلا، نهارك سعيد.",
+        "ar": "أهلا، السلام عليكم.",
         "start": 24.46,
         "end": 25.88
       },
       {
         "sp": "Schüler an der Rezeption",
         "de": "Guten Tag, kann ich Ihnen helfen?",
-        "ar": "نهارك سعيد، أقدر أساعد حضرتك؟",
+        "ar": "السلام عليكم، أقدر أساعد حضرتك؟",
         "start": 26.3,
         "end": 27.96
       },
@@ -1131,7 +1131,7 @@
       {
         "sp": "Telefonstimme",
         "de": "Guten Tag, ich würde gerne... ein Zimmer reservieren.",
-        "ar": "نهارك سعيد، كنت عايز... أحجز أوضة.",
+        "ar": "السلام عليكم، كنت عايز... أحجز أوضة.",
         "start": 124.5,
         "end": 126.96
       },

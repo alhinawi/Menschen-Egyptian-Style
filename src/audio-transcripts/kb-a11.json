@@ -8,7 +8,7 @@
       {
         "sp": "Frau",
         "de": "Ja, hallo? Wer ist denn da?",
-        "ar": "أيوه، ألو؟ مين معايا؟",
+        "ar": "أيوه، ألو؟ مين على الخط؟",
         "start": 18.68,
         "end": 21.38
       },
@@ -277,35 +277,35 @@
       {
         "sp": "Nicole",
         "de": "Hallo, Frau Wachter! Wie geht’s?",
-        "ar": "أهلاً يا فراو فاختر! عاملة إيه؟",
+        "ar": "أهلاً يا مدام فاختر! عاملة إيه؟",
         "start": 16.8,
         "end": 19.08
       },
       {
         "sp": "Frau Wachter",
         "de": "Gut, danke! Und wie geht’s Ihnen?",
-        "ar": "كويسة، شكراً! وحضرتك عامل إيه؟",
+        "ar": "كويسة، شكراً! وحضرتك عاملة إيه؟",
         "start": 19.52,
         "end": 22.12
       },
       {
         "sp": "Nicole",
         "de": "Auch gut. Ähm, ach ja: Das ist Paco. Und das ist Frau Wachter.",
-        "ar": "كويسة برضه. أمم، آه صح: ده باكو. ودي فراو فاختر.",
+        "ar": "كويسة برضه. أمم، آه صح: ده باكو. ودي مدام فاختر.",
         "start": 22.72,
         "end": 29.36
       },
       {
         "sp": "Paco",
         "de": "Guten Tag, Frau Wachter.",
-        "ar": "أهلاً بحضرتك يا فراو فاختر.",
+        "ar": "أهلاً بحضرتك يا مدام فاختر.",
         "start": 29.9,
         "end": 31.24
       },
       {
         "sp": "Frau Wachter",
         "de": "Guten Tag, Herr ... ähm ...",
-        "ar": "أهلاً بيك يا هير ... أمم ...",
+        "ar": "أهلاً بيك يا أستاذ ... أمم ...",
         "start": 31.54,
         "end": 33.24
       },
@@ -352,14 +352,14 @@
       {
         "sp": "Frau Wachter",
         "de": "Tja, also dann. Auf Wiedersehen, Herr Rodriguez!",
-        "ar": "طيب إذن. مع السلامة يا هير رودريجيز!",
+        "ar": "طيب إذن. مع السلامة يا أستاذ رودريجيز!",
         "start": 49.62,
         "end": 52.8
       },
       {
         "sp": "Paco",
         "de": "Auf Wiedersehen, Frau Wachter!",
-        "ar": "مع السلامة يا فراو فاختر!",
+        "ar": "مع السلامة يا مدام فاختر!",
         "start": 53.86,
         "end": 55.26
       },
@@ -384,21 +384,21 @@
       {
         "sp": "Nicole",
         "de": "Ähm, ach ja: Das ist Paco. Und das ist Frau Wachter.",
-        "ar": "أمم، آه صح: ده باكو. ودي فراو فاختر.",
+        "ar": "أمم، آه صح: ده باكو. ودي مدام فاختر.",
         "start": 5.7,
         "end": 11.34
       },
       {
         "sp": "Paco",
         "de": "Guten Tag, Frau Wachter!",
-        "ar": "أهلاً بحضرتك يا فراو فاختر!",
+        "ar": "أهلاً بحضرتك يا مدام فاختر!",
         "start": 11.9,
         "end": 13.22
       },
       {
         "sp": "Frau Wachter",
         "de": "Guten Tag, Herr ... ähm ...",
-        "ar": "أهلاً بيك يا هير ... أمم ...",
+        "ar": "أهلاً بيك يا أستاذ ... أمم ...",
         "start": 13.52,
         "end": 16.4
       },
@@ -460,14 +460,14 @@
       {
         "sp": "Nicole",
         "de": "Hallo, Frau Wachter! Wie geht’s?",
-        "ar": "أهلاً يا فراو فاختر! عاملة إيه؟",
+        "ar": "أهلاً يا مدام فاختر! عاملة إيه؟",
         "start": 6.64,
         "end": 8.92
       },
       {
         "sp": "Frau Wachter",
         "de": "Gut, danke! Und wie geht’s Ihnen?",
-        "ar": "كويسة، شكراً! وحضرتك عامل إيه؟",
+        "ar": "كويسة، شكراً! وحضرتك عاملة إيه؟",
         "start": 9.32,
         "end": 11.98
       },
@@ -496,7 +496,7 @@
       {
         "sp": "",
         "de": "Guten Tag",
-        "ar": "نهارك سعيد",
+        "ar": "السلام عليكم",
         "start": 5.98,
         "end": 7.14
       },
@@ -1108,7 +1108,7 @@
       {
         "sp": "",
         "de": "Hallo! Ich bin Mark. Und das sind meine Eltern: Berndt und Olga Poppenreuther. Sie leben in Freiburg und arbeiten als Schauspieler. Mein Opa Carl und meine Schwester Angelica sind auch Schauspieler. Ich nicht. Ich studiere Physik in Stuttgart.",
-        "ar": "أهلاً! أنا مارك. وده أهلي: برند وأولجا بوبنرويتر. عايشين في فرايبورج وبيشتغلوا ممثلين. جدي كارل وأختي أنجليكا كمان ممثلين. أنا لأ. أنا بدرس فيزياء في شتوتجارت.",
+        "ar": "أهلاً! أنا مارك. وده أبوي وأمي: برند وأولجا بوبنرويتر. عايشين في فرايبورج وبيشتغلوا ممثلين. جدي كارل وأختي أنجليكا كمان ممثلين. أنا لأ. أنا بدرس فيزياء في شتوتجارت.",
         "start": 2.8,
         "end": 24.5
       }
@@ -1215,7 +1215,7 @@
       {
         "sp": "",
         "de": "Vater – Mutter – Eltern – Sohn – Tochter – Bruder – Schwester – Geschwister – Großvater/Opa – Großmutter/Oma – Großeltern – Enkelin – Enkel – Ehemann – Ehefrau",
-        "ar": "أب – أم – أهل – ابن – بنت – أخ – أخت – إخوات – جد/جدو – جدة/تيتة – الأجداد – حفيدة – حفيد – زوج – زوجة",
+        "ar": "أبويا – أمي – أهل – ابن – بنت – أخ – أخت – إخوات – جد/جدو – جدة/تيتة – الأجداد – حفيدة – حفيد – جوز – مرات",
         "start": 3.34,
         "end": 42.8
       }
@@ -1229,7 +1229,7 @@
       {
         "sp": "Frau",
         "de": "Ja, hallo? Wer ist denn da?",
-        "ar": "أيوه، ألو؟ مين معايا؟",
+        "ar": "أيوه، ألو؟ مين على الخط؟",
         "start": 14.02,
         "end": 16.82
       },
@@ -1386,7 +1386,7 @@
       {
         "sp": "Artur",
         "de": "Naja … Der Tisch ist zu groß. Findest du nicht?",
-        "ar": "يعني … الترابيزة كبيرة أوي. مش شايفة كده؟",
+        "ar": "يعني … الترابيزة كبيرة زيادة. مش شايفة كده؟",
         "start": 60.18,
         "end": 63.08
       },
@@ -1429,7 +1429,7 @@
       {
         "sp": "Verkäufer",
         "de": "Hallo! Brauchen Sie Hilfe?",
-        "ar": "أهلاً! تحتاجوا مساعدة؟",
+        "ar": "أهلاً! حضرتك محتاجة مساعدة؟",
         "start": 25.38,
         "end": 27.46
       },
@@ -1464,7 +1464,7 @@
       {
         "sp": "Sibylle",
         "de": "Ja, das ist zu teuer.",
-        "ar": "أيوه، ده غالي أوي.",
+        "ar": "أيوه، ده غالي زيادة.",
         "start": 47.42,
         "end": 49.4
       },
@@ -1930,7 +1930,7 @@
       {
         "sp": "Augenarzt",
         "de": "Gut, Frau Paulig. Und jetzt bitte hier weiter.",
-        "ar": "كويس يا فراو باوليج. وكمان من هنا لو سمحتي.",
+        "ar": "كويس يا مدام باوليج. ودلوقتي كمّلي من هنا لو سمحتي.",
         "start": 22.14,
         "end": 26.3
       },
@@ -1958,7 +1958,7 @@
       {
         "sp": "Augenarzt",
         "de": "Nein, Frau Paulig. Das ist kein „F“. Es ist ein „P“.",
-        "ar": "لأ يا فراو باوليج. ده مش «F». ده «P».",
+        "ar": "لأ يا مدام باوليج. ده مش «F». ده «P».",
         "start": 39.18,
         "end": 43.72
       },
@@ -2172,7 +2172,7 @@
       {
         "sp": "",
         "de": "Ah ja. Sehr nett! Danke!",
-        "ar": "آه أيوه. لطيف جداً! شكراً!",
+        "ar": "آه أيوه. ده لطف منك، شكراً!",
         "start": 59.2,
         "end": 61.16
       },
@@ -2215,7 +2215,7 @@
       {
         "sp": "",
         "de": "S-T-R-E-I-C-H-H-O-L-Z. … Au!",
-        "ar": "S-T-R-E-I-C-H-H-O-L-Z. … آه!",
+        "ar": "S-T-R-E-I-C-H-H-O-L-Z. … آخ!",
         "start": 21.3,
         "end": 33.82
       },
@@ -2373,21 +2373,21 @@
       {
         "sp": "Frau Feser",
         "de": "Hallo, Herr Schmidt. Hier ist Anne Feser.",
-        "ar": "أهلاً يا هير شميدت. معاك آنه فيزر.",
+        "ar": "أهلاً يا أستاذ شميدت. معاك آنه فيزر.",
         "start": 15.5,
         "end": 18.84
       },
       {
         "sp": "Christian Schmidt",
         "de": "Ah, hallo Frau Feser!",
-        "ar": "آه، أهلاً يا فراو فيزر!",
+        "ar": "آه، أهلاً يا مدام فيزر!",
         "start": 19.64,
         "end": 21.46
       },
       {
         "sp": "Frau Feser",
         "de": "Ich habe eine Frage, Herr Schmidt: Wo ist denn der Schlüssel?",
-        "ar": "عندي سؤال يا هير شميدت: فين المفتاح؟",
+        "ar": "عندي سؤال يا أستاذ شميدت: فين المفتاح؟",
         "start": 22.14,
         "end": 26.06
       },
@@ -2408,14 +2408,14 @@
       {
         "sp": "Christian Schmidt",
         "de": "Ach bitte, Frau Feser, fragen Sie doch Frau Esebeck. Sie hat doch den Schlüssel.",
-        "ar": "لو سمحتي يا فراو فيزر، اسألي فراو إيزيبك. هي معاها المفتاح.",
+        "ar": "لو سمحتي يا مدام فيزر، اسألي مدام إيزيبك. هي معاها المفتاح.",
         "start": 34.52,
         "end": 39.38
       },
       {
         "sp": "Frau Feser",
         "de": "Tja, Frau Esebeck ist aber heute in Frankfurt. Und Sie haben den Schlüssel doch auch.",
-        "ar": "يعني، فراو إيزيبك النهارده في فرانكفورت. وحضرتك كمان معاك المفتاح.",
+        "ar": "يعني، مدام إيزيبك النهارده في فرانكفورت. وحضرتك كمان معاك المفتاح.",
         "start": 40.88,
         "end": 45.66
       },
@@ -2429,7 +2429,7 @@
       {
         "sp": "Christian Schmidt",
         "de": "Äh … Moment bitte, Frau Feser!",
-        "ar": "أمم … لحظة لو سمحتي يا فراو فيزر!",
+        "ar": "أمم … لحظة لو سمحتي يا مدام فيزر!",
         "start": 50.18,
         "end": 51.7
       },
@@ -2492,7 +2492,7 @@
       {
         "sp": "Christian Schmidt",
         "de": "Rechnungen? Formulare? Hach! Mann!",
-        "ar": "الفواتير؟ الاستمارات؟ آه! يا رجل!",
+        "ar": "الفواتير؟ الاستمارات؟ آه! يا ربي!",
         "start": 79.44,
         "end": 84.24
       },
@@ -2506,7 +2506,7 @@
       {
         "sp": "Christian Schmidt",
         "de": "Hallo Chef? Hier ist Christian Schmidt.",
-        "ar": "ألو يا رئيس؟ معاك كريستيان شميدت.",
+        "ar": "ألو يا ريّس؟ معاك كريستيان شميدت.",
         "start": 95.52,
         "end": 97.86
       },
@@ -2520,7 +2520,7 @@
       {
         "sp": "Christian Schmidt",
         "de": "Die Rechnungen? Tja, Moment … die sind, äh … Ach was, vergessen Sie’s, Herr Brenner! Ich komme. Ich komme. Bis gleich. Auf Wiederhören! Mann! So was! Das gibt‘s doch nicht!",
-        "ar": "الفواتير؟ يعني، لحظة … هي، أمم … خلاص، انسى يا هير برينر! أنا جاي. أنا جاي. نتقابل حالاً. مع السلامة! يا رجل! ده مش معقول!",
+        "ar": "الفواتير؟ يعني، لحظة … هي، أمم … خلاص، انسى يا أستاذ برينر! أنا جاي. أنا جاي. نتقابل حالاً. مع السلامة! يا ربي! ده مش معقول!",
         "start": 107.42,
         "end": 129.78
       }
@@ -2535,7 +2535,7 @@
       {
         "sp": "Frau Feser",
         "de": "Ich habe eine Frage, Herr Schmidt: Wo ist denn der Schlüssel?",
-        "ar": "عندي سؤال يا هير شميدت: فين المفتاح؟",
+        "ar": "عندي سؤال يا أستاذ شميدت: فين المفتاح؟",
         "start": 5.16,
         "end": 9.46
       },
@@ -2556,14 +2556,14 @@
       {
         "sp": "Christian Schmidt",
         "de": "Ach bitte, Frau Feser, fragen Sie doch Frau Esebeck. Sie hat doch den Schlüssel.",
-        "ar": "لو سمحتي يا فراو فيزر، اسألي فراو إيزيبك. هي معاها المفتاح.",
+        "ar": "لو سمحتي يا مدام فيزر، اسألي مدام إيزيبك. هي معاها المفتاح.",
         "start": 17.96,
         "end": 22.82
       },
       {
         "sp": "Frau Feser",
         "de": "Tja, Frau Esebeck ist aber heute in Frankfurt. Und Sie haben den Schlüssel doch auch.",
-        "ar": "يعني، فراو إيزيبك النهارده في فرانكفورت. وحضرتك كمان معاك المفتاح.",
+        "ar": "يعني، مدام إيزيبك النهارده في فرانكفورت. وحضرتك كمان معاك المفتاح.",
         "start": 24.28,
         "end": 29.12
       }
