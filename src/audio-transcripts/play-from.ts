@@ -50,15 +50,52 @@ export async function playFromLine(
       element.addEventListener('error', done);
     });
   }
-  try {
-    element.currentTime = start;
-  } catch {
-    return {started: false, src, start, reason: 'rejected'};
+  // The reader's own audio layer swaps in a blob for offline playback, and that
+  // swap can land after the metadata is known and put the element back at 0:00.
+  // So the seek is applied again once the media is playable, and once more after
+  // play() if it still drifted.
+  const seek = (): boolean => {
+    try {
+      element.currentTime = start;
+      return true;
+    } catch {
+      return false;
+    }
+  };
+  if (!seek()) return {started: false, src, start, reason: 'rejected'};
+  if (!element.readyState || element.readyState < 3) {
+    await new Promise<void>((resolve) => {
+      const done = () => {
+        element.removeEventListener('canplay', done);
+        element.removeEventListener('error', done);
+        resolve();
+      };
+      element.addEventListener('canplay', done);
+      element.addEventListener('error', done);
+      window.setTimeout(done, 1500);
+    });
   }
+  if (Math.abs((element.currentTime || 0) - start) > 0.4) seek();
   try {
     await element.play();
-    return {started: true, src, start};
   } catch {
     return {started: false, src, start, reason: 'rejected'};
   }
+  // The blob swap can land after play() too, so the position is watched for a
+  // moment and put back if it was thrown to the top. Bounded: three corrections,
+  // two seconds, then whatever the element is doing is what the reader gets.
+  let corrections = 0;
+  for (let tick = 0; tick < 20; tick += 1) {
+    await new Promise<void>((resolve) => window.setTimeout(resolve, 100));
+    const now = element.currentTime || 0;
+    if (Math.abs(now - start) > 0.5) {
+      if (corrections < 3) {
+        corrections += 1;
+        seek();
+      }
+      continue;
+    }
+    if (now >= start) break;
+  }
+  return {started: true, src, start};
 }

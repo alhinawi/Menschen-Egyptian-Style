@@ -6,6 +6,13 @@
   z-index:3;
   width:13px;
   height:13px;
+  max-width:13px;
+  max-height:13px;
+  min-width:0;
+  min-height:0;
+  flex:none;
+  align-self:flex-start;
+  box-sizing:border-box;
   margin:0;
   padding:0;
   display:flex;
