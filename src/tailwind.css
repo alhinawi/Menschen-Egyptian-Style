@@ -881,3 +881,8 @@ button.profileVoiceChoice,button.profileVoiceChoice:is(:hover,:active,:focus,:fo
    instead of running under the reader chrome. */
 body[data-profile-open="true"] .controls{z-index:70}
 .profilePanel{max-height:calc(100dvh - 120px);overflow-y:auto;overscroll-behavior:contain}
+
+/* The current lesson is a rounded pill inset from the drawer edges, the shape the Netzwerky drawer
+   uses. It is painted behind the row instead of shrinking the row, so the lesson name, the page
+   range and the download button stay in exactly the same columns as every other row. */
+.lnv-rowWrap.cur::before{content:"";position:absolute;inset:0 12px;border-radius:12px;background:color-mix(in srgb,var(--accent,#713c46) 12%,transparent);pointer-events:none}

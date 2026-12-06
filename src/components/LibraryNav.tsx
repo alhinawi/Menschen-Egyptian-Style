@@ -210,8 +210,8 @@ export function LibraryNav({slug}: {slug: string}) {
                   // The current lesson is a rounded pill inset from the drawer edges, the shape the
                   // Netzwerky drawer uses, and it wraps the download button with the row.
                   return (
-                    <div key={entry.slug + entry.label} className={'lnv-rowWrap flex items-center' + (isCurrent ? ' cur mx-3 my-[2px] rounded-[12px] bg-[color-mix(in_srgb,var(--accent,#713c46)_12%,transparent)]' : '')}>
-                    <a key={entry.slug + entry.label} className={'lnv-row flex-1 min-w-0 flex items-center gap-[11px] py-[8.5px] font-normal text-[13.5px] font-[Arial,sans-serif] no-underline dark:text-[#ddd6c6]' + (isCurrent ? ' px-2' : ' px-5 text-[#3a332b]')}
+                    <div key={entry.slug + entry.label} className={'lnv-rowWrap relative flex items-center' + (isCurrent ? ' cur' : '')}>
+                    <a key={entry.slug + entry.label} className={'lnv-row flex-1 min-w-0 flex items-center gap-[11px] px-5 py-[8.5px] font-normal text-[13.5px] font-[Arial,sans-serif] no-underline dark:text-[#ddd6c6]' + (isCurrent ? '' : ' text-[#3a332b]')}
                       href={lessonUrl(entry)}
                       onClick={e => { e.preventDefault(); close(); void navigateLesson(entry.slug, String(entry.pages[0])); }}>
                       <span className={'lnv-no size-[26px] rounded-full border flex items-center justify-center font-bold text-[12px] font-[Georgia,serif] flex-none' + (isCurrent ? ' bg-[var(--accent,#713c46)] border-[var(--accent,#713c46)] text-white' : ' border-[#d8cba4] text-[#6b6152]')}>{entry.short === 'MP' ? '✦' : entry.short.replace('L', '')}</span>
