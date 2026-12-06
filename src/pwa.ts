@@ -314,18 +314,28 @@ export function showOfflineNotice() {
 type WorkerAnswer = {type: string; stored?: string[]; failed?: string[]};
 
 /** Post to the worker and resolve with its answer; null when there is no worker or it stays silent. */
-function send(message: unknown, timeout = 60000): Promise<WorkerAnswer | null> {
+function send(message: unknown, timeout = 60000, onProgress?: (done: number, total: number) => void): Promise<WorkerAnswer | null> {
   return new Promise(resolve => {
     const worker = navigator.serviceWorker.controller;
     if (!worker) { resolve(null); return; }
+    // Two saves can run at once (a lesson the reader tapped, and the page-resource save that
+    // follows a worker taking control), so progress carries the id of the request it belongs to
+    // and only that request's numbers reach this caller.
+    const id = Math.random().toString(36).slice(2);
     const done = (event: MessageEvent) => {
+      // The worker reports every file it stores, so the drawer can show how far a save has got
+      // instead of an indeterminate ring (the other book shows the number in the circle).
+      if (event.data && event.data.type === 'CACHE_PROGRESS' && onProgress && event.data.id === id) {
+        onProgress(Number(event.data.done) || 0, Number(event.data.total) || 0);
+        return;
+      }
       if (event.data && (event.data.type === 'CACHED' || event.data.type === 'FREED')) {
         navigator.serviceWorker.removeEventListener('message', done);
         resolve(event.data as WorkerAnswer);
       }
     };
     navigator.serviceWorker.addEventListener('message', done);
-    worker.postMessage(message);
+    worker.postMessage(message && typeof message === 'object' ? {...(message as object), id} : message);
     window.setTimeout(() => { navigator.serviceWorker.removeEventListener('message', done); resolve(null); }, timeout);
   });
 }
@@ -409,7 +419,7 @@ export class SaveFailed extends Error {
 }
 
 /** Save one lesson for offline use: its page, every scan and audio file, transcripts and the assets it loads. */
-export async function saveLesson(url: string) {
+export async function saveLesson(url: string, onProgress?: (pct: number) => void) {
   const key = lessonKeyOf(url);
   if (!(await controlled())) throw new SaveFailed(['service worker']);
   const frame = document.createElement('iframe');
@@ -430,7 +440,7 @@ export async function saveLesson(url: string) {
   for (const url of later) if (!urls.includes(url)) urls.push(url);
   const withChunks = await expandChunks(urls);
   frame.remove();
-  const answer = await send({type: 'CACHE_URLS', urls: withChunks});
+  const answer = await send({type: 'CACHE_URLS', urls: withChunks}, 60000, (done, total) => onProgress?.(total ? Math.round((done / total) * 100) : 0));
   if (!answer || !Array.isArray(answer.stored)) throw new SaveFailed(['service worker']);
   const stored = new Set(answer.stored);
   const pageUrl = location.origin + key;
