@@ -21,6 +21,9 @@ const SEEK_TOLERANCE = 1.0; // seconds; anything further off is reported
 
 const blobs = new Map<string, Promise<string>>(); // original src -> blob url
 const busy = new WeakSet<HTMLAudioElement>();
+// The newest source each element asked for. A press during a pending download supersedes it, so the
+// reader gets the track they pressed last and never the one before it.
+const wanted = new WeakMap<HTMLAudioElement, string>();
 const watched = new WeakSet<HTMLAudioElement>();
 
 type Action = { label: string; run: () => void };
@@ -49,6 +52,16 @@ function showNotice(message: string, action?: Action) {
   setTimeout(() => box.remove(), action ? 15000 : 8000);
 }
 
+/* Revoke the blob URL an element has just stopped using, so a retry does not leak the old bytes. */
+function dropStale(a: HTMLAudioElement, stale?: Promise<string>) {
+  if (!stale) return;
+  void stale
+    .then(url => {
+      if (a.getAttribute('src') !== url) URL.revokeObjectURL(url);
+    })
+    .catch(() => {});
+}
+
 function watchFailure(a: HTMLAudioElement) {
   if (watched.has(a)) return;
   watched.add(a);
@@ -61,11 +74,14 @@ function watchFailure(a: HTMLAudioElement) {
         // Retry has to fetch again. If this element was playing a blob, drop that blob and go back
         // to the recording's own URL, otherwise load() would reload the same broken bytes and the
         // reader would be told the app tried when it had not.
+        // The element keeps claiming its blob until the new one is assigned, so a cache trim can
+        // never revoke a URL the element is still pointing at.
         const original = a.dataset.originalSrc;
         if (original) {
+          const stale = blobs.get(original);
           blobs.delete(original);
-          delete a.dataset.originalSrc;
           a.src = original;
+          dropStale(a, stale);
         }
         a.load();
         void a.play().catch(() => {});
@@ -88,11 +104,14 @@ function watchFailure(a: HTMLAudioElement) {
           // missed, instead of asking the same short blob for it a second time.
           const original = a.dataset.originalSrc;
           if (original) {
+            const stale = blobs.get(original);
             blobs.delete(original);
-            delete a.dataset.originalSrc;
             a.src = original;
             void ensureSeekable(a, asked)
-              .then(() => a.play())
+              .then(() => {
+                dropStale(a, stale);
+                return a.play();
+              })
               .catch(() => {});
             return;
           }
@@ -152,29 +171,39 @@ function trimBlobs() {
 
 export async function ensureSeekable(a: HTMLAudioElement, resumeAt?: number): Promise<void> {
   const src = httpSrc(a);
-  if (!src || busy.has(a)) return;
+  if (!src) return;
   watchFailure(a);
+  // Remember what this element asks for now, then let the download in flight notice it has been
+  // superseded instead of overwriting the newer press when it lands.
+  wanted.set(a, src);
+  if (busy.has(a)) return;
   busy.add(a);
   try {
-    const url = await blobFor(src);
-    const wasPlaying = !a.paused && !a.ended;
-    const restore = resumeAt ?? a.currentTime;
-    a.dataset.originalSrc = src;
-    const onMeta = () => {
-      a.removeEventListener('loadedmetadata', onMeta);
-      try {
-        if (restore > 0 && restore <= (a.duration || restore)) a.currentTime = restore;
-      } catch {}
-    };
-    a.addEventListener('loadedmetadata', onMeta);
-    const child = a.querySelector('source');
-    if (!a.getAttribute('src') && child) {
-      child.setAttribute('src', url);
-      a.load();
-    } else {
-      a.src = url;
+    for (let attempt = 0; attempt < 5; attempt++) {
+      const want = wanted.get(a);
+      if (!want) return;
+      const url = await blobFor(want);
+      if (wanted.get(a) !== want) continue; // superseded while downloading: fetch the newer source
+      const wasPlaying = !a.paused && !a.ended;
+      const restore = (attempt === 0 ? resumeAt : undefined) ?? a.currentTime;
+      a.dataset.originalSrc = want;
+      const onMeta = () => {
+        a.removeEventListener('loadedmetadata', onMeta);
+        try {
+          if (restore > 0 && restore <= (a.duration || restore)) a.currentTime = restore;
+        } catch {}
+      };
+      a.addEventListener('loadedmetadata', onMeta);
+      const child = a.querySelector('source');
+      if (!a.getAttribute('src') && child) {
+        child.setAttribute('src', url);
+        a.load();
+      } else {
+        a.src = url;
+      }
+      if (wasPlaying) void HTMLMediaElement.prototype.play.call(a);
+      return;
     }
-    if (wasPlaying) void HTMLMediaElement.prototype.play.call(a);
   } catch (error) {
     // A web page is not a recording: say so at once and leave the original source in place, so the
     // slow path still plays. Anything else stays quiet here; the element's own error event above
