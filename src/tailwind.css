@@ -315,6 +315,10 @@ label.answerCorrect{outline:1px solid #6ca47b;border-radius:4px}
 .p9content{padding-top:26px}
 .p9 .pageNo{bottom:25px}
 .helpBanner{font:11px Arial;text-align:center;padding:10px;color:#414c39}
+/* The reader help line must always show in full, above the fixed control bar.
+   Its height follows its content, so a longer translation, a larger system font
+   or mobile text autosizing grows the strip instead of cutting a line off. */
+.helpBanner{box-sizing:border-box;height:auto;min-height:0;max-height:none;overflow:visible;white-space:normal;line-height:1.6;padding:10px 12px;text-align:center;bottom:var(--reader-controls-height,56px);-webkit-text-size-adjust:100%}
 :where(html[data-bookcss]) .notes:focus,:where(html[data-bookcss]) input:focus,:where(html[data-bookcss]) select:focus{outline:2px solid #8ca99b;outline-offset:2px}
 @media(max-width:550px){
   :where(html[data-bookcss]) header:not(.page header){padding:8px;gap:4px}
@@ -549,6 +553,7 @@ html[data-theme="dark"] .page :is(input,textarea):is(.isCorrect,.correct){backgr
 html[data-theme="dark"] .page :is(input,textarea):is(.isWrong,.wrong){background-color:#fbe4de!important;border-color:#b56d67!important}
 html[data-theme="dark"] :is(header,.controls,.audioDock,.meaningPopup,.themesMenu){background:var(--night-paper,#202a25);color:var(--night-ink,#e9eee8);border-color:#617066}
 html[data-theme="dark"] :is(.helpBanner,.controls span,.meaningPopup small,.themesMenu p,.themesMenu legend){color:#b9c6bd}
+html[data-theme="dark"] body.readerSplitControls .helpBanner{background:var(--night-paper,#202a25);border-top-color:#718276}
 /* Struck-through corrections stay readable on night surfaces (was #7a7a6a on dark). */
 html[data-theme="dark"] .page .corrections46 s{color:#b9b9a8}
 
@@ -684,7 +689,7 @@ button.profileRow:hover{background:#f1e9d8}
 
 .readerPageNavigation{position:fixed;z-index:30;top:var(--reader-header-height,60px);left:0;right:0;display:flex;justify-content:center;align-items:center;gap:8px;padding:4px;background:#fffefa;border-bottom:1px solid #d7d7ce;height:52px;box-sizing:border-box}
 .readerPageNavigation button{min-width:44px;min-height:44px;box-sizing:border-box}
-body.readerSplitControls{padding-top:calc(var(--reader-header-height,60px) + 60px);padding-bottom:calc(var(--reader-controls-height,56px) + 32px)}
+body.readerSplitControls{padding-top:calc(var(--reader-header-height,60px) + 60px);padding-bottom:calc(var(--reader-controls-height,56px) + var(--help-banner-height,0px) + 20px + env(safe-area-inset-bottom,0px))}
 body.readerSplitControls .helpBanner{bottom:var(--reader-controls-height,56px)}
 body.readerSplitControls .controls{min-height:56px;flex-wrap:nowrap;gap:5px}
 body.readerSplitControls .controls .translationControls button{padding:5px 7px;font-size:11px}
@@ -770,7 +775,9 @@ body.readerSplitControls .controls .translationControls button{font-size:clamp(8
 .page input:is([type=radio],[type=checkbox]):checked:is(.bad,.hybridWrong,.answerWrong){--answer-mark:#bd3838!important}
 
 /* Shared reader help stays in normal flow, above the fixed one-row controls. */
-body.readerSplitControls .helpBanner{position:static;box-sizing:border-box;width:100%;height:auto;min-height:0;max-height:none;overflow:visible;white-space:normal;padding:10px 12px;line-height:1.7;margin:0 0 12px;font-size:13px}
+/* Fixed just above the control bar, so a taller help line (longer translation,
+   larger system font, text autosizing) grows upward and is never cut by the bar. */
+body.readerSplitControls .helpBanner{position:fixed;left:0;right:0;bottom:calc(var(--reader-controls-height,56px) + env(safe-area-inset-bottom,0px));z-index:29;box-sizing:border-box;width:100%;height:auto;min-height:0;max-height:none;overflow:visible;white-space:normal;padding:10px 12px;line-height:1.7;margin:0;font-size:13px;background:#eeece7;border-top:1px solid #d3d4cd}
 body.readerSplitControls .controls .lnv-pageSlot{display:contents}
 
 .legacyReaderTools{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:8px;padding:12px;background:var(--paper,#fffefa);color:var(--ink,#26382e)}

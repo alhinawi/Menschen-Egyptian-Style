@@ -140,10 +140,17 @@ export const BookMarkup = memo(function BookMarkup({nodes, quizEnabled = false}:
     const bar = document.querySelector<HTMLElement>('.controls');
     const sync = () => {
       document.body.classList.add('readerSplitControls');
+      const banner = document.querySelector<HTMLElement>('.helpBanner');
       document.documentElement.style.setProperty('--reader-header-height', `${header?.getBoundingClientRect().height || 60}px`);
       document.documentElement.style.setProperty('--reader-controls-height', `${bar?.getBoundingClientRect().height || 56}px`);
+      // The help line sits fixed above the control bar, so its measured height is
+      // what the page must reserve at the bottom. A longer translation or a larger
+      // system font then grows the strip instead of hiding a line behind the bar.
+      document.documentElement.style.setProperty('--help-banner-height', `${banner ? Math.ceil(banner.getBoundingClientRect().height) : 0}px`);
     };
-    const observer = new ResizeObserver(sync);if(header)observer.observe(header);if(bar)observer.observe(bar);sync();
+    const observer = new ResizeObserver(sync);if(header)observer.observe(header);if(bar)observer.observe(bar);
+    const bannerEl = document.querySelector<HTMLElement>('.helpBanner');if(bannerEl)observer.observe(bannerEl);
+    sync();
     return () => {observer.disconnect();document.body.classList.remove('readerSplitControls');};
   }, [nodes]);
   const standalone = nodes.some(node => typeof node !== 'string' && node[1].id === 'canvas');
