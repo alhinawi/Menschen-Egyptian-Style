@@ -8,7 +8,7 @@
       {
         "sp": "Prüferin",
         "de": "Als Nächste kommt jetzt bitte Frau Lisa Schwan.",
-        "ar": "التالية من فضلك فراو ليزا شفان.",
+        "ar": "التالية من فضلك مدام ليزا شفان.",
         "start": 24.76,
         "end": 28.54
       },
@@ -29,7 +29,7 @@
       {
         "sp": "Prüferin",
         "de": "Hallo, Frau Schwan!",
-        "ar": "أهلاً يا فراو شفان!"
+        "ar": "أهلاً يا مدام شفان!"
       },
       {
         "sp": "Lisa",
@@ -68,7 +68,7 @@
       {
         "sp": "Schwester Angelika",
         "de": "Ach! Hallo, Frau Brehm! Wie geht es Ihnen?",
-        "ar": "آه! أهلاً يا فراو بريم! حضرتك عاملة إيه؟",
+        "ar": "آه! أهلاً يا مدام بريم! حضرتك عاملة إيه؟",
         "start": 50.22,
         "end": 54.5
       },
@@ -349,7 +349,7 @@
       {
         "sp": "Er",
         "de": "Und wenn dein Plan falsch ist?",
-        "ar": "وإذا كانت خريطتك غلط؟",
+        "ar": "ولو خريطتك طلعت غلط؟",
         "start": 78.88,
         "end": 81.12
       },
@@ -418,7 +418,7 @@
       {
         "sp": "Er",
         "de": "Hallo? Entschuldigung? Können Sie uns helfen?",
-        "ar": "ألو؟ لو سمحت؟ تقدر تساعدنا؟",
+        "ar": "لو سمحت؟ تقدر تساعدنا؟",
         "start": 13.7,
         "end": 17.48
       },
@@ -657,7 +657,7 @@
       {
         "sp": "Sie",
         "de": "Super! Sehr nett! Vielen Dank! …",
-        "ar": "ممتاز! لطيف جداً! متشكرة جداً! …",
+        "ar": "ممتاز! ده لطف منك! متشكرة جداً! …",
         "start": 100.44,
         "end": 103.36
       },
@@ -747,7 +747,7 @@
       {
         "sp": "Stimme 1",
         "de": "Oh, das finde ich auch. Schön dich zu sehen.",
-        "ar": "أوه، أنا كمان. حلو إني أشوفك.",
+        "ar": "أوه، أنا كمان. نورتيني.",
         "start": 21.38,
         "end": 24.16
       },
@@ -893,7 +893,7 @@
       {
         "sp": "Maria",
         "de": "Seine Frau? Otto hat keine Frau.",
-        "ar": "مراته؟ أوتو معندوش مراة.",
+        "ar": "مراته؟ أوتو معندوش مرات.",
         "start": 68.92,
         "end": 70.86
       },
@@ -928,7 +928,7 @@
       {
         "sp": "Elena",
         "de": "Okay! Dann braucht er jetzt eine Frau! Zum Beispiel seine Nachbarin",
-        "ar": "تمام! يبقى محتاج مراة دلوقتي! مثلاً جارته",
+        "ar": "تمام! يبقى محتاج مرات دلوقتي! مثلاً جارته",
         "start": 83.2,
         "end": 92.26
       },
@@ -1207,7 +1207,7 @@
       {
         "sp": "Frau",
         "de": "Oh! Das ist sehr nett! … Aber Sie …?",
-        "ar": "أوه! ده لطيف أوي! … بس حضرتك …؟",
+        "ar": "أوه! ده لطف منك! … بس حضرتك …؟",
         "start": 70.4,
         "end": 74.04
       },
@@ -1397,7 +1397,7 @@
       {
         "sp": "Sie",
         "de": "Sieh nicht gleich hin! Da drüben … am Eingang.",
-        "ar": "متلفتش على طول! هناك… عند المدخل.",
+        "ar": "متبصش على طول! هناك… عند المدخل.",
         "start": 15.76,
         "end": 20.42
       },
@@ -1460,7 +1460,7 @@
       {
         "sp": "Er",
         "de": "Dick!? Walter hatte eine Figur wie ein Marathonläufer.",
-        "ar": "تخين!؟ والتر كان جسمه زي العدّاء!",
+        "ar": "تخين!؟ والتر كان جسمه زي عدّاء الماراثون!",
         "start": 53.35,
         "end": 57.24
       },
@@ -1610,7 +1610,7 @@
       {
         "sp": "Fabian",
         "de": "Du? Mama?",
-        "ar": "يا ماما؟ إنتي!",
+        "ar": "ماما؟ إنتي؟",
         "start": 24.08,
         "end": 25.92
       },
@@ -1723,7 +1723,7 @@
       {
         "sp": "Sandra",
         "de": "Tja, tut mir leid. Das ist sinnlos. Es sind viel zu viele.",
-        "ar": "للأسف، متأسفة. مفيش فايدة. هما كتير أوي.",
+        "ar": "للأسف، متأسفة. مفيش فايدة. هما كتير أكتر من اللازم.",
         "start": 63.56,
         "end": 68.08
       },
@@ -2006,7 +2006,7 @@
       {
         "sp": "Alisa",
         "de": "Na, die leben doch jetzt getrennt.",
-        "ar": "أصلهما بقوا عايشين منفصلين دلوقتي.",
+        "ar": "أصلهم بقوا عايشين منفصلين دلوقتي.",
         "start": 15.84,
         "end": 17.54
       },
@@ -2091,7 +2091,7 @@
       {
         "sp": "Bekki",
         "de": "Das war sie. Es gibt sie nämlich nicht mehr.",
-        "ar": "كان. أصله بقى مش موجود خلاص.",
+        "ar": "كانت. أصله بقى مش موجودة خلاص.",
         "start": 17.96,
         "end": 21.3
       },
@@ -2240,7 +2240,7 @@
       {
         "sp": "Bekki",
         "de": "Das war sie. Es gibt sie nämlich nicht mehr.",
-        "ar": "كان. أصله بقى مش موجود خلاص.",
+        "ar": "كانت. أصله بقى مش موجودة خلاص.",
         "start": 4.62,
         "end": 7.92
       },
@@ -2651,14 +2651,14 @@
       {
         "sp": "Alisa",
         "de": "Oh, mein Gott! Ja, natürlich! Wie war's denn? Hat sie ihr Examen bestanden!?",
-        "ar": "يا إلهي! أيوه، طبعاً! كان إيه؟ نجحت في الامتحان؟",
+        "ar": "يا إلهي! أيوه، طبعاً! كانت إزاي؟ نجحت في الامتحان؟",
         "start": 53.06,
         "end": 60.7
       },
       {
         "sp": "Nick",
         "de": "Ja! Mit einer Zwei!",
-        "ar": "أيوه! بتقدير جيد جداً!",
+        "ar": "أيوه! بتقدير جيد!",
         "start": 61.24,
         "end": 63.06
       },

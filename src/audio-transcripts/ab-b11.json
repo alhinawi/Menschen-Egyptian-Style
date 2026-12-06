@@ -1,953 +1,2226 @@
 {
- "assets/ab-b11-pista04.mp3": {
-  "cd": 1,
-  "track": 4,
-  "aufgabe": "2",
-  "source": "printed",
-  "lines": [
-   {
-    "sp": "Mann",
-    "de": "Wie ist denn dein neuer Kollege so?",
-    "ar": "عامل إيه زميلك الجديد؟",
-    "start": 2.72,
-    "end": 5.24
-   },
-   {
-    "sp": "Frau",
-    "de": "Er wirkt nervös.",
-    "ar": "شكله متوتر.",
-    "start": 6.18,
-    "end": 7.78
-   },
-   {
-    "sp": "Mann",
-    "de": "Wie ist denn dein neuer Kollege so?",
-    "ar": "عامل إيه زميلك الجديد؟",
-    "start": 10.0,
-    "end": 12.05
-   },
-   {
-    "sp": "Frau",
-    "de": "Er wirkt ziemlich nervös.",
-    "ar": "شكله متوتر جداً.",
-    "start": 12.73,
-    "end": 14.63
-   }
-  ]
- },
- "assets/ab-b11-pista05.mp3": {
-  "cd": 1,
-  "track": 5,
-  "aufgabe": "8a",
-  "source": "printed",
-  "lines": [
-   {
-    "sp": "Moderator",
-    "de": "Und nun kommen wir wieder zu unserer Hörerumfrage am Freitagnachmittag. Heute geht es um das Thema: Praktikanten in Deutschland.",
-    "ar": "ونرجع تاني لاستطلاع المستمعين بتاعنا يوم الجمعة بعد الضهر. النهاردة موضوعنا: المتدربين في ألمانيا.",
-    "start": 11.92,
-    "end": 22.88
-   },
-   {
-    "sp": "Moderator",
-    "de": "Eine neue Studie sagt, dass nur wenige Praktika in Deutschland gut bezahlt sind. Die meisten sind eher schlecht bezahlt und in vielen Betrieben bekommen die Praktikanten gar kein Geld: So verdienen 40 % von den Praktikanten nichts.",
-    "ar": "دراسة جديدة بتقول إن قليل قوي من فترات التدريب في ألمانيا مرتبها كويس. أغلبها مرتبها وحش وفي شركات كتير المتدربين مش بياخدوا فلوس خالص: يعني 40٪ من المتدربين مش بيكسبوا أي حاجة.",
-    "start": 23.76,
-    "end": 42.56
-   },
-   {
-    "sp": "Moderator",
-    "de": "Noch schlechter sieht es bei den Karrierechancen aus. Viele Praktikanten hoffen, nach dem Praktikum auch einen Job im Praktikumsbetrieb zu bekommen. Aber das bekommen nur wenige. Daher sind sogar über 60 % unzufrieden mit ihren Jobchancen.",
-    "ar": "والوضع أسوأ في فرص الشغل. متدربين كتير بيتمنوا ياخدوا وظيفة في الشركة بعد التدريب. بس ده بيحصل لناس قليلة. عشان كده أكتر من 60٪ مش راضيين عن فرص شغلهم.",
-    "start": 43.52,
-    "end": 62.22
-   },
-   {
-    "sp": "Moderator",
-    "de": "Trotzdem ist die allgemeine Zufriedenheit nicht schlecht. Denn mehr als die Hälfte der Praktikanten ist nicht unzufrieden: So geben 65 % von allen Praktikanten an, dass sie insgesamt zufrieden mit ihrem Praktikum sind.",
-    "ar": "ومع ذلك الرضا العام مش وحش. لأن أكتر من نص المتدربين مش زعلانين: 65٪ من كل المتدربين بيقولوا إنهم بشكل عام راضيين عن تدريبهم.",
-    "start": 63.28,
-    "end": 80.38
-   },
-   {
-    "sp": "Moderator",
-    "de": "Deshalb fragen wir unsere Hörer heute: Welche Praktikumserfahrungen haben Sie? Waren Sie zufrieden oder unzufrieden? Rufen Sie uns an oder schicken Sie uns eine E-Mail.",
-    "ar": "عشان كده بنسأل مستمعينا النهاردة: إيه خبرتكم مع التدريب؟ كنتوا راضيين ولا لأ؟ كلمونا أو ابعتولنا إيميل.",
-    "start": 81.32,
-    "end": 94.16
-   }
-  ]
- },
- "assets/ab-b11-pista06.mp3": {
-  "cd": 1,
-  "track": 6,
-  "aufgabe": "8b und c",
-  "source": "printed",
-  "lines": [
-   {
-    "sp": "Moderator",
-    "de": "Und hier ist schon unser erster Anrufer aus Thüringen. Herr Wenzel, welche Erfahrungen haben Sie gemacht?",
-    "ar": "وده أول متصل معانا من تورينجن. أستاذ فينتسل، إيه الخبرات اللي عدّت عليك؟",
-    "start": 4.02,
-    "end": 11.64
-   },
-   {
-    "sp": "Herr Wenzel",
-    "de": "Also, ich mache gerade ein Praktikum und es ist nicht das erste nach meinem Architekturstudium. Leider habe ich nicht besonders gute Erfahrungen gesammelt. Die Aufgaben sind zwar oft interessant und ich habe auch viel gelernt, aber die Stellen sind einfach zu schlecht bezahlt. Da bleibt netto kaum etwas übrig.",
-    "ar": "أنا بعمل تدريب حالياً ومش ده أول تدريب بعد دراستي للهندسة المعمارية. للأسف مش بقول إن خبرتي كويسة. المهام في الغالب مثيرة للاهتمام واتعلمت كتير، بس الوظايف مرتباتها قليلة جداً ببساطة. في الآخر مش بيفضل منها حاجة تذكر.",
-    "start": 12.56,
-    "end": 31.6
-   },
-   {
-    "sp": "Moderator",
-    "de": "Und warum machen Sie dann trotzdem noch ein Praktikum?",
-    "ar": "وليه بتعمل تدريب تاني برضه؟",
-    "start": 32.68,
-    "end": 35.52
-   },
-   {
-    "sp": "Herr Wenzel",
-    "de": "Es gibt zurzeit einfach zu wenig feste Stellen. Ich hoffe natürlich jedes Mal, dass ich nach dem Praktikum eine feste Stelle bekomme. Bisher hat das leider nicht geklappt. Aber vielleicht klappt es ja dieses Mal.",
-    "ar": "حالياً مفيش وظايف ثابتة كفاية. وأنا طبعاً كل مرة بتمنى إني أاخد وظيفة ثابتة بعد التدريب. لحد دلوقتي للأسف محصلش. بس يمكن المرة دي تظبط.",
-    "start": 36.56,
-    "end": 49.64
-   },
-   {
-    "sp": "Moderator",
-    "de": "Da drücke ich Ihnen die Daumen. Vielen Dank für Ihren Anruf, Herr Wenzel! Und nun haben wir Herrn Kräft aus Kiel in der Leitung. Herr Kräft, haben Sie auch so schlechte Praktikumserfahrungen gemacht?",
-    "ar": "ربنا يوفقك. شكراً جداً لمكالمتك يا أستاذ فينتسل! ودلوقتي معانا الأستاذ كريفت من كيل على الخط. أستاذ كريفت، حضرتك برضه خدت خبرات تدريب وحشة كده؟",
-    "start": 50.32,
-    "end": 70.54
-   },
-   {
-    "sp": "Herr Kräft",
-    "de": "Nein, überhaupt nicht. Als ich noch an der Uni war, habe ich manchmal sogar zwei Praktika in den Semesterferien gemacht. Die waren nicht so gut bezahlt, aber ich war mit den meisten zufrieden, weil ich viele Erfahrungen sammeln konnte und an interessanten Projekten gearbeitet habe. Am besten hat mir mein Auslandspraktikum gefallen.",
-    "ar": "لأ، خالص. لما كنت في الجامعة، كنت أحياناً أعمل تدريبين في أجازة الترم. مكانوش مرتبهم كويس، بس كنت راضي عن أغلبهم عشان قدرت أجمع خبرات كتير واشتغلت على مشاريع حلوة. وأكتر واحد عجبني كان التدريب بتاعي برة البلد.",
-    "start": 71.2,
-    "end": 92.8
-   },
-   {
-    "sp": "Moderator",
-    "de": "Und haben Sie auch nach der Universität noch Praktika gemacht?",
-    "ar": "وعملت تدريبات بعد الجامعة كمان؟",
-    "start": 93.56,
-    "end": 97.12
-   },
-   {
-    "sp": "Herr Kräft",
-    "de": "Nein, nach der Uni habe ich sofort einen festen Job bekommen. Ich bin Ingenieur, da gibt es viele freie Stellen.",
-    "ar": "لأ، بعد الجامعة لقيت وظيفة ثابتة على طول. أنا مهندس، وعندنا في وظايف فاضية كتير.",
-    "start": 97.68,
-    "end": 104.66
-   },
-   {
-    "sp": "Moderator",
-    "de": "Ok, dann danke ich Ihnen für Ihren Anruf, Herr Kräft. Dann kommen wir zu Frau Vogel aus Bielefeld. Hallo, Frau Vogel!",
-    "ar": "تمام، شكراً لمكالمتك يا أستاذ كريفت. ونروح للمدام فوجل من بيلفيلد. أهلاً يا مدام فوجل!",
-    "start": 106.38,
-    "end": 119.48
-   },
-   {
-    "sp": "Frau Vogel",
-    "de": "Hallo! Also, ich habe in meiner Schulzeit zwei Schülerpraktika gemacht. Die haben mir super gefallen.",
-    "ar": "أهلاً! أنا في أيام المدرسة عملت تدريبين كطالبة. عجبوني جداً.",
-    "start": 119.82,
-    "end": 126.9
-   },
-   {
-    "sp": "Moderator",
-    "de": "Und woran lag das?",
-    "ar": "وده كان ليه؟",
-    "start": 127.82,
-    "end": 129.08
-   },
-   {
-    "sp": "Frau Vogel",
-    "de": "Ich bin nicht gern zu Schule gegangen und habe mich gefreut, dass ich endlich mal praktisch arbeiten konnte. Ich habe natürlich kein Geld verdient, aber das zweite Praktikum habe ich bei einem Fotografen gemacht. Das war großartig. Ohne das Praktikum hätte ich meinen Traumberuf sicherlich nicht gefunden.",
-    "ar": "أنا مكنتش بحب أروح المدرسة وفرحت إني أخيراً اشتغلت شغل عملي. طبعاً مكسبتش فلوس، بس التدريب التاني كان عند مصور فوتوغرافي. وده كان رائع. من غير التدريب ده أكيد مكنتش هلاقي مهنة أحلامي.",
-    "start": 129.74,
-    "end": 148.98
-   },
-   {
-    "sp": "Moderator",
-    "de": "Na, dann war das Praktikum ja auf jeden Fall eine gute Idee! Vielen Dank, Frau Vogel. Auch unsere Hörerinnen und Hörer haben also sehr unterschiedliche Erfahrungen gemacht. Doch nun erst einmal Musik.",
-    "ar": "يبقى التدريب كان فكرة كويسة على كل حال! شكراً جداً يا مدام فوجل. يبقى مستمعينا برضه عدّت عليهم خبرات مختلفة جداً. ودلوقتي نسمع شوية مزيكا الأول.",
-    "start": 149.96,
-    "end": 165.08
-   }
-  ]
- },
- "assets/ab-b11-pista07.mp3": {
-  "cd": 1,
-  "track": 7,
-  "aufgabe": "1",
-  "source": "printed",
-  "lines": [
-   {
-    "de": "führen",
-    "ar": "يقود",
-    "start": 7.7,
-    "end": 8.54
-   },
-   {
-    "de": "übrig",
-    "ar": "باقي",
-    "start": 12.1,
-    "end": 13.0
-   },
-   {
-    "de": "wollte",
-    "ar": "كان عايز",
-    "start": 16.8,
-    "end": 17.28
-   },
-   {
-    "de": "Held",
-    "ar": "بطل",
-    "start": 20.96,
-    "end": 21.22
-   },
-   {
-    "de": "Betrieb",
-    "ar": "شركة",
-    "start": 25.22,
-    "end": 25.48
-   },
-   {
-    "de": "Leiterin",
-    "ar": "مديرة",
-    "start": 28.02,
-    "end": 29.82
-   },
-   {
-    "de": "Arbeit",
-    "ar": "شغل",
-    "start": 32.36,
-    "end": 34.2
-   },
-   {
-    "de": "Herr",
-    "ar": "أستاذ",
-    "start": 36.78,
-    "end": 38.36
-   }
-  ]
- },
- "assets/ab-b11-pista08.mp3": {
-  "cd": 1,
-  "track": 8,
-  "aufgabe": "2a",
-  "source": "printed",
-  "lines": [
-   {
-    "de": "Die Arbeit im Kindergarten macht Albert Spaß.",
-    "ar": "الشغل في الحضانة بيبسط ألبرت.",
-    "start": 4.34,
-    "end": 7.72
-   },
-   {
-    "de": "Ein niedriges Gehalt ist hier üblich, es bleibt netto kaum etwas übrig.",
-    "ar": "المرتب القليل حاجة عادية هنا، في الآخر مش بيفضل حاجة تذكر.",
-    "start": 12.88,
-    "end": 17.64
-   },
-   {
-    "de": "Ich wollte ein Praktikum im Kindergarten machen.",
-    "ar": "أنا كنت عايز أعمل تدريب في حضانة.",
-    "start": 23.22,
-    "end": 25.8
-   },
-   {
-    "de": "Ich fühlte mich wohl, denn ich war bei den Kollegen sehr beliebt.",
-    "ar": "أنا كنت مرتاح، عشان كنت محبوب جداً عند الزمايل.",
-    "start": 30.96,
-    "end": 34.78
-   },
-   {
-    "de": "Die Leiterin führte Herrn Böhle durch den Betrieb.",
-    "ar": "المديرة خدت الأستاذ بوله في جولة في الشركة.",
-    "start": 39.9,
-    "end": 43.6
-   }
-  ]
- },
- "assets/ab-b11-pista09.mp3": {
-  "cd": 1,
-  "track": 9,
-  "aufgabe": "2b",
-  "source": "printed",
-  "lines": [
-   {
-    "de": "Die Arbeit im Kindergarten macht Albert Spaß.",
-    "ar": "الشغل في الحضانة بيبسط ألبرت.",
-    "start": 4.44,
-    "end": 7.78
-   },
-   {
-    "de": "Ein niedriges Gehalt ist hier üblich, es bleibt netto kaum etwas übrig.",
-    "ar": "المرتب القليل حاجة عادية هنا، في الآخر مش بيفضل حاجة تذكر.",
-    "start": 18.12,
-    "end": 22.88
-   },
-   {
-    "de": "Ich wollte ein Praktikum im Kindergarten machen.",
-    "ar": "أنا كنت عايز أعمل تدريب في حضانة.",
-    "start": 34.02,
-    "end": 38.94
-   },
-   {
-    "de": "Ich fühlte mich wohl, denn ich war bei den Kollegen sehr beliebt.",
-    "ar": "أنا كنت مرتاح، عشان كنت محبوب جداً عند الزمايل.",
-    "start": 46.58,
-    "end": 51.36
-   },
-   {
-    "de": "Die Leiterin führte Herrn Böhle durch den Betrieb.",
-    "ar": "المديرة خدت الأستاذ بوله في جولة في الشركة.",
-    "start": 61.94,
-    "end": 65.7
-   }
-  ]
- },
- "assets/ab-b11-pista12.mp3": {
-  "cd": 1,
-  "track": 12,
-  "aufgabe": "2",
-  "source": "printed",
-  "lines": [
-   {
-    "sp": "Jens",
-    "de": "Hallo, Annika. Hier spricht Jens. Sag mal, dich kann man ja gar nicht erreichen. Gestern Abend war bei dir zu Hause die ganze Zeit besetzt und jetzt bist du nicht da. Ruf mich doch mal an. Ich bin im Büro. Du weißt ja, meine Durchwahl ist die 18.",
-    "ar": "أهلاً أنيكا. معاك جينس. مستحيل الواحد يلاقيكي خالص. إمبارح بالليل التليفون عندك في البيت كان مشغول طول الوقت ودلوقتي مش موجودة. كلميني بقى. أنا في المكتب. إنتي عارفة، الرقم الداخلي بتاعي 18.",
-    "start": 11.08,
-    "end": 27.44
-   },
-   {
-    "sp": "Bandansage",
-    "de": "Wenn Sie direkt mit dem Absender der Nachricht verbunden werden wollen, wählen Sie die Eins. Zum Speichern der Nachricht wählen Sie die Zwei. Wenn Sie die Nachricht noch einmal hören möchten, drücken Sie die Drei. Zum Löschen drücken Sie die Vier.",
-    "ar": "لو عايز تتصل باللي بعت الرسالة على طول، دوس على واحد. عشان تحفظ الرسالة دوس على اتنين. لو عايز تسمع الرسالة تاني، دوس على تلاتة. عشان تمسحها دوس على أربعة.",
-    "start": 29.08,
-    "end": 92.3
-   },
-   {
-    "sp": "Bandansage",
-    "de": "Herzlich Willkommen beim Service-Team der JB-Bank. Unser Telefonservice ist im Moment nicht erreichbar. Wir sind von Montag bis Freitag von 8.00 bis 20.00 Uhr für Sie da.",
-    "ar": "أهلاً بيك في فريق خدمة بنك JB. خدمة التليفون مش متاحة دلوقتي. إحنا موجودين عشانك من الاتنين للجمعة من الساعة 8 الصبح لحد 8 بالليل.",
-    "start": 98.7,
-    "end": 186.94
-   },
-   {
-    "sp": "Bandansage",
-    "de": "Wenn Ihre Kreditkarte oder EC-Karte verloren haben, wählen Sie bitte die Notfall-Rufnummer 116 116.",
-    "ar": "لو كارتك الائتماني أو كارت البنك ضاع منك، ممكن تتصل برقم الطوارئ 116 116.",
-    "start": 188.12,
-    "end": 198.74
-   },
-   {
-    "sp": "Bandansage",
-    "de": "Unsere Geschäftsstellen sind Montag bis Freitag von 8.45 bis 12.30 Uhr und von 13.30 bis 16.00 Uhr und donnerstags bis 18.00 Uhr geöffnet. Sie können uns auch eine E-Mail an kontakt@JB-Bank schreiben. Mehr Informationen finden Sie auch auf unserer Homepage im Internet unter www.jb-bank.de.",
-    "ar": "فروعنا مفتوحة من الاتنين للجمعة من 8.45 لحد 12.30 الضهر ومن 1.30 لحد 4 بعد الضهر ويوم الخميس لحد 6 بالليل. وممكن كمان تبعتنا إيميل على kontakt@JB-Bank. ومعلومات أكتر هتلاقيها على موقعنا على الإنترنت www.jb-bank.de.",
-    "start": 198.74,
-    "end": 229.46
-   },
-   {
-    "sp": "Bandansage",
-    "de": "Guten Tag. Sie sind mit dem Anschluss von Praxis Dr. Schüttler verbunden. Leider rufen Sie außerhalb der Sprechzeiten an. Sie können uns von Montag bis Freitag von 9.00 bis 12.00 Uhr erreichen. Am Montagnachmittag haben wir von 15.00 bis 19.00 Uhr geöffnet und am Dienstag und Donnerstag von 15.00 bis 17.00 Uhr. Am Mittwochnachmittag haben wir geschlossen. Ab nächsten Montag sind wir zwei Wochen in Urlaub. In dringenden Notfällen wenden Sie sich bitte an den ärztlichen Notdienst unter der Nummer 116 117.",
-    "ar": "نهارك سعيد. إنت متصل بعيادة دكتور شوتلر. للأسف إنت بتتصل برة مواعيد العيادة. تقدر تلاقينا من الاتنين للجمعة من 9 لحد 12 الضهر. ويوم الاتنين بعد الضهر مفتوحين من 3 لحد 7 بالليل ويوم الثلاثاء والخميس من 3 لحد 5. ويوم الأربعاء بعد الضهر مقفولين. ومن الاتنين الجاي هنكون في أجازة أسبوعين. في الحالات الطارئة الملحة كلم خدمة الطوارئ الطبية على رقم 116 117.",
-    "start": 242.96,
-    "end": 282.5
-   },
-   {
-    "sp": "Bandansage",
-    "de": "Herzlich willkommen beim Abonnenten-Service des B&O-Verlags. Bitte wählen Sie eine Nummer, damit ich Sie mit dem zuständigen Mitarbeiter verbinden kann. Wenn Sie eine Zeitschrift aus unserem Programm abonnieren möchten, drücken Sie bitte die Eins. Bei Fragen zur Kündigung drücken Sie bitte die Zwei. Bei Reklamationen drücken Sie bitte die Drei. Für alle anderen Fragen wählen Sie die Vier.",
-    "ar": "أهلاً بيك في خدمة المشتركين بتاعة دار نشر B&O. اختار رقم عشان أحوّلك للموظف المختص. لو عايز تشترك في مجلة من مجلاتنا، دوس على واحد. لو عندك سؤال عن إلغاء الاشتراك دوس على اتنين. للشكاوى دوس على تلاتة. ولأي سؤال تاني دوس على أربعة.",
-    "start": 336.36,
-    "end": 429.06
-   },
-   {
-    "sp": "Anrufer",
-    "de": "Aha, also die Zwei drücken.",
-    "ar": "آه، يعني أدوس على اتنين.",
-    "start": 430.24,
-    "end": 432.6
-   },
-   {
-    "sp": "Bandansage",
-    "de": "Schade, dass Sie Ihr Zeitschriften-Abonnement kündigen möchten. Eine Kündigung kann nicht telefonisch erfolgen. Bitte beachten Sie auch, dass Sie Ihr Abo sechs Wochen vor Laufzeitende kündigen müssen. Senden Sie uns Ihr Kündigungsschreiben per Post oder E-Mail. Vergessen Sie nicht, Ihre Kundennummer anzugeben. Unsere Adresse ist Bromstraße 17, 60643 Frankfurt.",
-    "ar": "مؤسف إنك عايز تلغي اشتراكك في المجلة. الإلغاء مش ممكن يتم عن طريق التليفون. وخد بالك كمان إن لازم تلغي اشتراكك قبل ما يخلص بست أسابيع. ابعتنا خطاب الإلغاء بالبريد أو بالإيميل. ومتنساش تكتب رقم العميل بتاعك. عنواننا هو شارع بروم 17، 60643 فرانكفورت.",
-    "start": 434.32,
-    "end": 461.36
-   }
-  ]
- },
- "assets/ab-b11-pista18.mp3": {
-  "cd": 1,
-  "track": 18,
-  "aufgabe": "8",
-  "source": "printed",
-  "lines": [
-   {
-    "sp": "Verkäufer",
-    "de": "Kann ich etwas für Sie tun?",
-    "ar": "أقدر أعملك حاجة؟",
-    "start": 14.08,
-    "end": 15.68
-   },
-   {
-    "sp": "Kundin",
-    "de": "Ähm ja, ich möchte mich mal bei Ihnen umschauen, weil ich mir einen neuen Rucksack anschaffen möchte.",
-    "ar": "آه أيوه، حابة أتفرج عندك، عشان نفسي أشتري شنطة ضهر جديدة.",
-    "start": 16.28,
-    "end": 22.44
-   },
-   {
-    "sp": "Verkäufer",
-    "de": "Was haben Sie sich denn vorgestellt?",
-    "ar": "إيه اللي في بالك؟",
-    "start": 22.84,
-    "end": 24.36
-   },
-   {
-    "sp": "Kundin",
-    "de": "Hm, ich weiß nicht so genau. Also, muss nicht so groß sein. Der blaue gefällt mir ganz gut.",
-    "ar": "همم، مش عارفة أوي. يعني، مش لازم تكون كبيرة قوي. الزرقا دي عاجباني كويس.",
-    "start": 25.66,
-    "end": 33.42
-   },
-   {
-    "sp": "Verkäufer",
-    "de": "Das ist ein sehr guter Fahrradrucksack mit Trinksystem. Fahren Sie denn Mountainbike?",
-    "ar": "دي شنطة دراجات كويسة جداً وفيها نظام شرب. إنت بتركب دراجة جبلية؟",
-    "start": 35.28,
-    "end": 40.44
-   },
-   {
-    "sp": "Kundin",
-    "de": "Nein, eigentlich nicht.",
-    "ar": "لأ، مش بالظبط.",
-    "start": 40.96,
-    "end": 42.26
-   },
-   {
-    "sp": "Verkäufer",
-    "de": "Na, dann kommt der für Sie nicht infrage. Wofür brauchen Sie denn den Rucksack?",
-    "ar": "يبقى دي مش مناسبة ليك. محتاج الشنطة لإيه؟",
-    "start": 42.86,
-    "end": 47.48
-   },
-   {
-    "sp": "Kundin",
-    "de": "Na ja, also eigentlich wollte ich einen Rucksack zum Wandern.",
-    "ar": "يعني، أنا كنت عايزة شنطة للمشي في الجبال.",
-    "start": 47.48,
-    "end": 52.02
-   },
-   {
-    "sp": "Verkäufer",
-    "de": "Aha, die Wanderrucksäcke sind gleich da vorne.",
-    "ar": "آه، شنط المشي في الجبال هناك قدام على طول.",
-    "start": 52.46,
-    "end": 56.58
-   },
-   {
-    "sp": "Kundin",
-    "de": "Ah ja. Der blaue da für 49,90 Euro – den finde ich gut.",
-    "ar": "آه أيوه. الزرقا دي بـ49.90 يورو – عاجباني.",
-    "start": 57.34,
-    "end": 63.32
-   },
-   {
-    "sp": "Verkäufer",
-    "de": "Machen Sie nur Tagestouren oder sind Sie mehrere Tage unterwegs?",
-    "ar": "بتعملي رحلات يوم واحد ولا بتمشي كذا يوم؟",
-    "start": 64.02,
-    "end": 67.48
-   },
-   {
-    "sp": "Kundin",
-    "de": "Eigentlich mache ich nur Tagestouren.",
-    "ar": "في الغالب بعمل رحلات يوم واحد بس.",
-    "start": 68.16,
-    "end": 70.28
-   },
-   {
-    "sp": "Verkäufer",
-    "de": "Na dann würde ich Ihnen einen kleineren empfehlen. Der blaue hat 35 Liter. Das ist ein bisschen groß. Für Tagestouren sind 20 bis 25 Liter ideal.",
-    "ar": "يبقى أنصحك بواحدة أصغر. الزرقا دي 35 لتر. وده كبير شوية. لرحلات اليوم الواحد 20 لحد 25 لتر مثالي.",
-    "start": 70.76,
-    "end": 81.18
-   },
-   {
-    "sp": "Kundin",
-    "de": "Ah! Das ist ein guter Hinweis. Dann kommen die hier infrage, oder?",
-    "ar": "آه! دي معلومة كويسة. يبقى دول ينفعوا، صح؟",
-    "start": 81.58,
-    "end": 86.32
-   },
-   {
-    "sp": "Verkäufer",
-    "de": "Ja, schon. Aber da gibt es große Unterschiede in Qualität und Preis.",
-    "ar": "أيوه، بس في فرق كبير في الجودة والسعر.",
-    "start": 86.9,
-    "end": 91.36
-   },
-   {
-    "sp": "Kundin",
-    "de": "Können Sie mir denn einen guten empfehlen?",
-    "ar": "تقدر ترشحلي واحدة كويسة؟",
-    "start": 91.8,
-    "end": 94.06
-   },
-   {
-    "sp": "Verkäufer",
-    "de": "Ja, den grünen hier. Das ist ein ganz tolles Modell. Mit 25 Litern ist die Größe genau richtig. Außerdem ist er sehr leicht. Und Sie sollten auch bedenken, dass Sie zum Wandern eine Trinkflasche brauchen und dafür haben Sie bei diesem Modell praktische Taschen an der Seite. Die sind auch für die Sonnenbrille oder den Fotoapparat praktisch.",
-    "ar": "أيوه، الخضرا دي. موديل تحفة بجد. 25 لتر يعني الحجم مظبوط. وكمان خفيفة جداً. وخد بالك إنك في المشي في الجبال محتاجة ازازة مية، وفي الموديل ده في جيوب عملية على الجنب ليها. وهتنفع كمان للنضارة الشمس أو الكاميرا.",
-    "start": 94.94,
-    "end": 118.38
-   },
-   {
-    "sp": "Kundin",
-    "de": "Da muss man ja wirklich einiges beachten.",
-    "ar": "فعلاً في حاجات كتير لازم الواحد ياخد باله منها.",
-    "start": 118.74,
-    "end": 121.2
-   },
-   {
-    "sp": "Verkäufer",
-    "de": "Ja, da haben Sie recht. Sie dürfen auch nicht vergessen, dass es auch mal regnen kann. Und dieser Rucksack ist wasserdicht.",
-    "ar": "أيوه، معاك حق. ولازم كمان متنساش إن الدنيا ممكن تمطر. والشنطة دي ضد المية.",
-    "start": 122.0,
-    "end": 129.86
-   },
-   {
-    "sp": "Kundin",
-    "de": "Und wie viel kostet der?",
-    "ar": "وبكام دي؟",
-    "start": 130.4,
-    "end": 131.8
-   },
-   {
-    "sp": "Verkäufer",
-    "de": "Den bekommen Sie für 69,90 Euro. Das sind auch nur 20 Euro mehr als bei dem blauen und die Qualität ist wirklich gut. Soll ich Ihnen noch ein paar andere zeigen?",
-    "ar": "هتاخدها بـ69.90 يورو. يعني بس 20 يورو زيادة عن الزرقا والجودة كويسة جداً. أوريك كمان شوية موديلات تانية؟",
-    "start": 132.32,
-    "end": 143.64
-   },
-   {
-    "sp": "Kundin",
-    "de": "Nein, danke. Ich habe mich schon entschieden. Ich nehme den grünen.",
-    "ar": "لأ، شكراً. أنا خلاص قررت. هاخد الخضرا.",
-    "start": 144.18,
-    "end": 148.04
-   },
-   {
-    "sp": "Verkäufer",
-    "de": "Ah, eine gute Entscheidung! An dem werden Sie sicher sehr lange Freude haben. Soll ich ihn zu Kasse bringen?",
-    "ar": "آه، قرار كويس! أكيد هتبسطي بيها سنين طويلة. أودّيها لحضرتك على الكاشير؟",
-    "start": 149.62,
-    "end": 155.64
-   },
-   {
-    "sp": "Kundin",
-    "de": "Ja, gern …",
-    "ar": "أيوه، اتفضل …"
-   }
-  ]
- },
- "assets/ab-b11-pista19.mp3": {
-  "cd": 1,
-  "track": 19,
-  "aufgabe": "1a",
-  "source": "printed",
-  "lines": [
-   {
-    "de": "das Fell pflegen",
-    "ar": "يهتم بشعر القطة/الكلب",
-    "start": 7.78,
-    "end": 9.18
-   },
-   {
-    "de": "aus dem Napf fressen",
-    "ar": "ياكل من الطبق",
-    "start": 13.04,
-    "end": 14.92
-   },
-   {
-    "de": "Fische füttern",
-    "ar": "يطعم السمك",
-    "start": 18.72,
-    "end": 19.82
-   },
-   {
-    "de": "es ist Pflicht",
-    "ar": "ده واجب",
-    "start": 23.56,
-    "end": 24.94
-   },
-   {
-    "de": "die Fenster putzen",
-    "ar": "ينضف الشبابيك",
-    "start": 28.72,
-    "end": 30.22
-   },
-   {
-    "de": "ein Produkt empfehlen",
-    "ar": "يرشح منتج",
-    "start": 33.94,
-    "end": 35.88
-   }
-  ]
- },
- "assets/ab-b11-pista20.mp3": {
-  "cd": 1,
-  "track": 20,
-  "aufgabe": "1b",
-  "source": "printed",
-  "lines": [
-   {
-    "de": "das Fell pflegen",
-    "ar": "يهتم بشعر القطة/الكلب",
-    "start": 4.74,
-    "end": 6.22
-   },
-   {
-    "de": "aus dem Napf fressen",
-    "ar": "ياكل من الطبق",
-    "start": 13.44,
-    "end": 15.68
-   },
-   {
-    "de": "Fische füttern",
-    "ar": "يطعم السمك",
-    "start": 22.22,
-    "end": 23.34
-   },
-   {
-    "de": "es ist Pflicht",
-    "ar": "ده واجب",
-    "start": 30.38,
-    "end": 31.86
-   },
-   {
-    "de": "die Fenster putzen",
-    "ar": "ينضف الشبابيك",
-    "start": 38.86,
-    "end": 40.36
-   },
-   {
-    "de": "ein Produkt empfehlen",
-    "ar": "يرشح منتج",
-    "start": 47.46,
-    "end": 49.32
-   }
-  ]
- },
- "assets/ab-b11-pista21.mp3": {
-  "cd": 1,
-  "track": 21,
-  "aufgabe": "10",
-  "source": "printed",
-  "lines": [
-   {
-    "sp": "Moderator",
-    "de": "Nach dem Abitur sind viele junge Menschen ratlos: Soll ich studieren oder soll ich lieber einen Beruf erlernen? Lohnt sich ein Studium an einer Universität? Oder hat eine Berufsausbildung mehr Vorteile? – Diese Fragen stellen sich viele.",
-    "ar": "بعد الثانوية العامة شباب كتير بيبقى تايه: أدخل الجامعة ولا أتعلم مهنة أحسن؟ هل الدراسة الجامعية تستاهل؟ ولا التعليم المهني ليه مميزات أكتر؟ – الأسئلة دي بتدور في دماغ ناس كتير.",
-    "start": 9.66,
-    "end": 26.36
-   },
-   {
-    "sp": "Moderator",
-    "de": "Wir haben heute Herrn Jensen von der Agentur für Arbeit zu uns ins Studio eingeladen. Herr Jensen, was raten Sie jungen Leuten, die das Abitur machen: Ist ein Studium immer das Richtige?",
-    "ar": "إحنا النهاردة داعين الأستاذ ينسن من وكالة العمل معانا في الاستوديو. أستاذ ينسن، بتنصح الشباب اللي بياخد الثانوية العامة بإيه: هل الجامعة دايماً هي الاختيار الصح؟",
-    "start": 26.36,
-    "end": 40.42
-   },
-   {
-    "sp": "Herr Jensen",
-    "de": "Ganz generell kann man sagen, dass man mit einem Studium gute Chancen im späteren Berufsleben hat. Zurzeit sind in Deutschland nur vier Prozent mit Hochschuldiplom arbeitslos. Also wirklich wenige.",
-    "ar": "بشكل عام ممكن نقول إن اللي معاه شهادة جامعية عنده فرص كويسة في حياته المهنية بعدين. حالياً في ألمانيا 4٪ بس من حملة الشهادات الجامعية عاطلين. يعني قليل جداً بجد.",
-    "start": 41.18,
-    "end": 56.68
-   },
-   {
-    "sp": "Herr Jensen",
-    "de": "Allerdings bedeutet ein Hochschulabschluss nicht immer, dass man einen sicheren Arbeitsplatz hat. Wenn man z.B. Kunst oder Architektur studiert, ist es sogar ziemlich schwierig, später einen Arbeitsplatz zu finden. Aber ein Studium hat natürlich schon viele Vorteile, z.B. finanziell: Mit einem Universitätsdiplom verdient man meistens mehr als mit einer abgeschlossenen Berufsausbildung.",
-    "ar": "بس الشهادة الجامعية مش دايماً معناها وظيفة مضمونة. لو واحد درس مثلاً فنون أو هندسة معمارية، يبقى صعب جداً يلاقي شغل بعد كده. بس طبعاً للجامعة مميزات كتير، مثلاً من ناحية الفلوس: اللي معاه شهادة جامعية بيكسب في الغالب أكتر من اللي معاه تعليم مهني متكامل.",
-    "start": 58.0,
-    "end": 89.94
-   },
-   {
-    "sp": "Moderator",
-    "de": "Für wen wäre dann eine Berufsausbildung in einer Firma die bessere Alternative?",
-    "ar": "يبقى التعليم المهني في شركة يبقى الاختيار الأحسن لمين؟",
-    "start": 91.08,
-    "end": 95.6
-   },
-   {
-    "sp": "Herr Jensen",
-    "de": "Wer lieber praktisch arbeitet, der sollte besser eine Berufsausbildung machen. Nach zwölf Jahren Schule haben viele erst mal genug vom Lernen. Bei einer Ausbildung sammelt man sofort praktische Erfahrungen in einer Firma und lernt genau das, was man im zukünftigen Beruf braucht. Im Studium wird man nicht so gut auf den Berufsalltag vorbereitet. Außerdem dauert eine Ausbildung meistens nur drei Jahre, also nicht so lange wie ein Studium. Ein sehr großer Vorteil ist natürlich auch, dass man von Anfang an sein eigenes Gehalt verdient und nicht erst fünf Jahre später ein eigenes Einkommen hat.",
-    "ar": "اللي بيحب الشغل العملي، الأحسنله يعمل تعليم مهني. بعد 12 سنة مدرسة ناس كتير بتكون زهقت من المذاكرة. في التعليم المهني بتجمع خبرة عملية في شركة من أول يوم وبتتعلم بالظبط اللي هتحتاجه في شغلك بعدين. في الجامعة مش بتتجهز كويس ليوميات الشغل. وكمان التعليم المهني بياخد في الغالب 3 سنين بس، يعني مش طويل زي الجامعة. وميزة كبيرة جداً كمان إنك بتكسب مرتبك بنفسك من أول يوم، مش لازم تستنى 5 سنين عشان يبقى ليك دخل.",
-    "start": 96.78,
-    "end": 144.96
-   }
-  ]
- },
- "assets/ab-b11-pista23.mp3": {
-  "cd": 1,
-  "track": 23,
-  "aufgabe": "1",
-  "source": "printed",
-  "lines": [
-   {
-    "de": "In meiner Präsentation geht es um das Thema Passivrauchen.",
-    "ar": "في العرض بتاعي هتكلم عن موضوع التدخين السلبي.",
-    "start": 10.0,
-    "end": 15.4
-   },
-   {
-    "de": "Zunächst möchte ich Ihnen die Definition nennen.",
-    "ar": "الأول حابة أقولكم التعريف.",
-    "start": 25.22,
-    "end": 29.72
-   },
-   {
-    "de": "Anschließend möchte ich auf einige Studien eingehen.",
-    "ar": "وبعد كده حابة أتكلم عن شوية دراسات.",
-    "start": 39.64,
-    "end": 43.12
-   },
-   {
-    "de": "Dazu zeige ich Ihnen Beispiele aus meiner praktischen Arbeit als Ärztin.",
-    "ar": "وعشان كده هعرضلكم أمثلة من شغلي العملي كدكتورة.",
-    "start": 51.08,
-    "end": 57.4
-   },
-   {
-    "de": "Mein letzter Punkt ist der Nichtraucherschutz.",
-    "ar": "وآخر نقطة عندي هي حماية غير المدخنين.",
-    "start": 67.08,
-    "end": 70.84
-   },
-   {
-    "de": "Zum Schluss können Sie gern Fragen stellen.",
-    "ar": "وفي الآخر تقدروا تسألوا أسئلة براحتكم.",
-    "start": 78.04,
-    "end": 81.92
-   }
-  ]
- },
- "assets/ab-b11-pista24.mp3": {
-  "cd": 1,
-  "track": 24,
-  "aufgabe": "3",
-  "source": "printed",
-  "lines": [
-   {
-    "sp": "Sprecher",
-    "de": "Für eine Zigarette braucht man circa 5-7 Minuten. Raucher machen also mehr Pausen am Arbeitsplatz. Wie löst man das Problem?",
-    "ar": "السيجارة الواحدة بتاخد حوالي 5-7 دقايق. يعني المدخنين بيعملوا بريكات أكتر في الشغل. نحل المشكلة دي إزاي؟",
-    "start": 2.58,
-    "end": 18.28
-   },
-   {
-    "sp": "Sprecher",
-    "de": "Als Beispiel möchte ich Ihnen von der Situation in meinem Betrieb erzählen: Nichtraucherschutz spielt dort eine große Rolle. Die Raucher müssen draußen rauchen. Die Nichtraucher bekommen eine Apfel-Pause. Während die Raucher rauchen, können die Nichtraucher einen Apfel essen. Interessantes Konzept, oder?",
-    "ar": "كمثال هحكيلك عن الوضع في الشركة بتاعتي: حماية غير المدخنين ليها دور كبير هناك. المدخنين لازم يدخنوا برة. وغير المدخنين ليهم بريك التفاحة. وفي الوقت اللي المدخنين بيدخنوا فيه، غير المدخنين يقدروا ياكلوا تفاحة. فكرة جامدة، مش كده؟",
-    "start": 21.02,
-    "end": 56.16
-   }
-  ]
- },
- "assets/ab-b11-pista26.mp3": {
-  "cd": 1,
-  "track": 26,
-  "aufgabe": "2",
-  "source": "printed",
-  "lines": [
-   {
-    "de": "Hätte ich nur meinen Wecker gestellt! Dann wäre das alles nicht passiert!",
-    "ar": "يا ريتني كنت زبطت المنبه! ساعتها مكنش ده كله حصل!",
-    "start": 4.5,
-    "end": 13.34
-   },
-   {
-    "de": "Das war vielleicht blöd! Ich habe mich so geärgert.",
-    "ar": "ده كان غباء بجد! أنا كنت متضايق جداً.",
-    "start": 21.02,
-    "end": 29.02
-   },
-   {
-    "de": "Hätte ich bloß das Fahrrad genommen!",
-    "ar": "يا ريتني كنت خدت العجلة!",
-    "start": 35.56,
-    "end": 38.24
-   },
-   {
-    "de": "Wäre ich wenigstens eine andere Strecke gefahren!",
-    "ar": "يا ريتني على الأقل كنت مشيت طريق تاني!",
-    "start": 46.3,
-    "end": 49.32
-   },
-   {
-    "de": "Wäre ich nur langsamer gefahren!",
-    "ar": "يا ريتني كنت سايقة أهدى!",
-    "start": 57.68,
-    "end": 60.02
-   },
-   {
-    "de": "Hätte ich nur an den Autoschlüssel gedacht!",
-    "ar": "يا ريتني كنت فكرت في مفتاح العربية!",
-    "start": 68.1,
-    "end": 70.42
-   },
-   {
-    "de": "Muss denn wirklich alles schiefgehen?",
-    "ar": "لازم كل حاجة تبوظ كده؟",
-    "start": 78.38,
-    "end": 80.9
-   },
-   {
-    "de": "Also, das nächste Mal würde ich es ganz anders machen.",
-    "ar": "يعني، المرة الجاية هعملها بطريقة تانية خالص.",
-    "start": 88.86,
-    "end": 92.66
-   }
-  ]
- },
- "assets/ab-b11-pista27.mp3": {
-  "cd": 1,
-  "track": 27,
-  "aufgabe": "3",
-  "source": "printed",
-  "lines": [
-   {
-    "sp": "Mann",
-    "de": "Ich habe mich so geärgert!",
-    "ar": "أنا كنت متضايق جداً!",
-    "start": 4.0,
-    "end": 6.36
-   },
-   {
-    "sp": "Frau",
-    "de": "Das verstehe ich.",
-    "ar": "أنا فاهماك.",
-    "start": 6.8,
-    "end": 8.44
-   },
-   {
-    "sp": "Mann",
-    "de": "Ich bin geblitzt worden.",
-    "ar": "الرادار صوّرني.",
-    "start": 14.64,
-    "end": 16.7
-   },
-   {
-    "sp": "Frau",
-    "de": "Oh je, das ist ja wirklich sehr ärgerlich.",
-    "ar": "يا لهوي، ده فعلاً مضايق جداً.",
-    "start": 17.98,
-    "end": 21.36
-   },
-   {
-    "sp": "Mann",
-    "de": "Als ich wieder zu meinem Auto kam, war es weg!",
-    "ar": "لما رجعت للعربية بتاعتي، لقيتها مش موجودة!",
-    "start": 29.72,
-    "end": 33.46
-   },
-   {
-    "sp": "Frau",
-    "de": "Nicht zu glauben.",
-    "ar": "مش معقول.",
-    "start": 34.46,
-    "end": 35.9
-   },
-   {
-    "sp": "Mann",
-    "de": "Also, das nächste Mal würde ich es ganz anders machen.",
-    "ar": "يعني، المرة الجاية هعملها بطريقة تانية خالص.",
-    "start": 43.52,
-    "end": 47.84
-   },
-   {
-    "sp": "Frau",
-    "de": "Ärgere dich nicht! Alles im Leben hat einen Sinn.",
-    "ar": "متتضايقش! كل حاجة في الدنيا ليها معنى.",
-    "start": 48.62,
-    "end": 52.68
-   }
-  ]
- },
- "assets/ab-b11-pista28.mp3": {
-  "cd": 1,
-  "track": 28,
-  "aufgabe": "1",
-  "source": "printed",
-  "lines": [
-   {
-    "sp": "Radiomoderatorin",
-    "de": "Guten Tag, liebe Hörerinnen und Hörer. Herzlich willkommen zu unserer Sendung „Unterwegs“.",
-    "ar": "نهاركم سعيد يا مستمعينا الأعزاء. أهلاً بيكم في برنامجنا “على الطريق“.",
-    "start": 15.6,
-    "end": 22.82
-   },
-   {
-    "sp": "Radiomoderatorin",
-    "de": "Haben Sie sich heute schon über etwas gefreut? Wann waren Sie eigentlich zuletzt so richtig glücklich? Und was bedeutet Glück überhaupt?",
-    "ar": "اتبسطوا بحاجة النهاردة؟ إمتى آخر مرة كنتوا مبسوطين بجد؟ وإيه أصلاً معنى السعادة؟",
-    "start": 23.7,
-    "end": 34.28
-   },
-   {
-    "sp": "Radiomoderatorin",
-    "de": "Unser Reporter von „Unterwegs“ hat sich auf die Suche nach dem Glück gemacht. Er hat Menschen, die er zufällig in der Stadt getroffen hat, über ihre Glücksmomente gefragt.",
-    "ar": "مراسلنا بتاع “على الطريق“ راح يدوّر على السعادة. سأل ناس قابلهم بالصدفة في المدينة عن أسعد لحظاتهم.",
-    "start": 35.26,
-    "end": 45.28
-   }
-  ]
- },
- "assets/ab-b11-pista29.mp3": {
-  "cd": 1,
-  "track": 29,
-  "aufgabe": "2 und 3",
-  "source": "printed",
-  "lines": [
-   {
-    "sp": "Mann 1",
-    "de": "Ach ja. Ich habe monatelang hier in Berlin ein Zimmer in einer WG gesucht. Ich hatte mir schon mindestens 20 Zimmer angeschaut – aber ohne Erfolg. Es war wirklich hoffnungslos. Als ich eines Tages mal wieder mit der U-Bahn fuhr, fand ich auf dem Platz neben mir eine Zeitung mit Wohnungsanzeigen. Die habe ich mir angeschaut. Da lächelte mich eine sympathische junge Frau an und fragte mich, ob ich ein Zimmer suche. Sie erzählte mir, dass in ihrer WG ein Zimmer frei ist. Ich habe das Zimmer gleich besichtigt und jetzt wohne ich schon ein halbes Jahr dort. Mein Zimmer ist total schön und meine Mitbewohnerin und ich verstehen uns super.",
-    "ar": "آه أيوه. أنا كنت بدور على أوضة في سكن مشترك هنا في برلين شهور. شفت على الأقل 20 أوضة – بس من غير فايدة. كان الوضع ميئوس منه فعلاً. وفي يوم وأنا راكب المترو زي كل مرة، لقيت جرنال فيه إعلانات سكن على الكرسي اللي جنبي. بصيت فيه. وساعتها بنت شابة لطيفة بصتلي وابتسمت وسألتني لو كنت بدور على أوضة. قالتلي إن في أوضة فاضية في السكن المشترك بتاعها. روحت شفت الأوضة على طول ودلوقتي أنا ساكن هناك من نص سنة. أوضتي جميلة جداً وأنا وساكنتي متفاهمين أوي.",
-    "start": 6.26,
-    "end": 48.38
-   },
-   {
-    "sp": "Mann 2",
-    "de": "Mein schönster Glücksmoment war im letzten Urlaub. Wir wollten am Meer campen und weil es keinen Campingplatz in der Nähe gab, haben wir einfach an einem einsamen Strand geschlafen. Das Zelt haben wir gar nicht aufgebaut. In der Nacht konnte ich den Sternenhimmel sehen und das Rauschen vom Meer hören. Am Morgen wurden wir von der Sonne geweckt. Das war wunderschön.",
-    "ar": "أحلى لحظة سعادة في حياتي كانت في أخر أجازة. كنا عايزين نخيم على البحر وعشان مكنش في مكان تخييم قريب، نمنا ببساطة على شاطئ فاضي. والخيمة أصلاً مركبناهاش. بالليل كنت شايف سما مليانة نجوم وسامع صوت البحر. والصبح صحينا على الشمس. كان منظر رااائع.",
-    "start": 52.94,
-    "end": 77.94
-   },
-   {
-    "sp": "Frau",
-    "de": "Ich weiß nicht, also Glück, das sind für mich die einfachen Dinge im Alltag. Wenn ich aufwache und die Sonne mir ins Gesicht scheint. Wenn mich ein lieber Mensch anlächelt oder wenn meine Kinder ein Bild malen und es mir dann ganz stolz zeigen. Solche Momente finde ich sehr schön. Das ist für mich Glück. Es muss nicht der Lottogewinn oder irgendetwas Großes sein.",
-    "ar": "مش عارفة، يعني السعادة بالنسبالي هي الحاجات البسيطة في اليوم العادي. لما أصحى والشمس داخلة في وشي. لما حد حبيب يبتسملي، أو لما عيالي يرسموا رسمة ويفتخروا يوروهالي. اللحظات دي بشوفها جميلة جداً. دي السعادة بالنسبالي. مش لازم تكون كسب في اللوتو أو حاجة كبيرة.",
-    "start": 83.84,
-    "end": 108.34
-   },
-   {
-    "sp": "Mann 3",
-    "de": "Ich arbeite in einem Supermarkt. Die meisten von unseren Kunden sind sehr nett, sie grüßen und sind höflich. Eine hübsche, junge Frau fand ich aber immer besonders sympathisch. An einem Samstagabend, kurz vor Ladenschluss, stand sie mal wieder bei mir an der Kasse. Nachdem ich schon alles in die Kasse getippt hatte, bemerkte sie, dass sie ihre Geldbörse vergessen hatte. Die Situation war ziemlich unangenehm. Da hab' ich angeboten, ihren Einkauf von meinem eigenen Geld zu zahlen. Sie sollte mir das Geld dann am Montag bringen. Aus irgendeinem Grund habe ich ihr vertraut. Und tatsächlich brachte sie mir das Geld gleich am nächsten Montag. Sie hat mich dann zum Essen eingeladen. Und heute sind wir ein Paar.",
-    "ar": "أنا شغال في سوبرماركت. أغلب زباينا لطاف جداً، بيسلموا ومحترمين. بس كانت في بنت شابة جميلة كانت عاجباني بشكل خاص. وفي يوم سبت بالليل، قبل ما نقفل بشوية، وقفت عندي على الكاشير تاني. وبعد ما خلاص سجلت كل حاجة، اكتشفت إنها ناسية محفظتها. الموقف كان محرج جداً. ساعتها اقترحت إني أدفع حساب مشترياتها من فلوسي أنا. وقلتلها تجيب الفلوس يوم الاتنين. ولسبب مش عارفه، أنا وثقت فيها. وفعلاً جابت الفلوس يوم الاتنين اللي بعده على طول. وبعدين عزمتني على الأكل. والنهاردة إحنا مع بعض.",
-    "start": 114.94,
-    "end": 161.04
-   },
-   {
-    "sp": "Mann 4",
-    "de": "Also, ich bin Fußballfan und Glück, das ist für mich, wenn Borussia Dortmund gewinnt. Ich schaue mir die Spiele meistens in einer Kneipe an. Das ist lustiger, als alleine zu Hause vor dem Fernseher zu sitzen. Und wenn Dortmund gewinnt, dann feiern alle zusammen auf der Straße. So wie letztes Jahr, als Borussia Deutscher Meister geworden ist. Wir haben die ganze Nacht gefeiert. Das war toll!",
-    "ar": "يعني، أنا مشجع كورة والسعادة بالنسبالي هي إن بروسيا دورتموند يكسب. بتفرج على الماتشات في الغالب في قهوة. أحلى من إني أقعد لوحدي في البيت قدام التلفزيون. ولما دورتموند يكسب، كل الناس بتحتفل مع بعض في الشارع. زي السنة اللي فاتت لما بروسيا خد الدوري الألماني. فضلنا نحتفل طول الليل. كان رائع!",
-    "start": 165.28,
-    "end": 195.78
-   }
-  ]
- }
+  "assets/ab-b11-pista01.mp3": {
+    "cd": 1,
+    "track": 1,
+    "aufgabe": "",
+    "source": "audio",
+    "lines": [
+      {
+        "de": "Menschen B1. Ein Lehrwerk für Deutsch als Fremdsprache.",
+        "ar": "Menschen B1. كتاب لتعليم الألماني كلغة أجنبية.",
+        "start": 0.0,
+        "end": 5.32
+      },
+      {
+        "de": "Arbeitsbuch.",
+        "ar": "كتاب التمارين.",
+        "start": 6.0,
+        "end": 7.2
+      },
+      {
+        "de": "Hueber Verlag.",
+        "ar": "دار نشر Hueber.",
+        "start": 8.0,
+        "end": 8.98
+      }
+    ]
+  },
+  "assets/ab-b11-pista02.mp3": {
+    "cd": 1,
+    "track": 2,
+    "aufgabe": "1",
+    "source": "audio",
+    "lines": [
+      {
+        "de": "Lektion 1. Training Aussprache. Übung 1.",
+        "ar": "الدرس 1. تدريب النطق. تمرين 1.",
+        "start": 0.0,
+        "end": 6.64
+      },
+      {
+        "de": "Nervös.",
+        "ar": "متوتر.",
+        "sp": "A",
+        "start": 9.34,
+        "end": 10.32
+      },
+      {
+        "de": "Ziemlich nervös.",
+        "ar": "متوتر أوي.",
+        "sp": "A",
+        "start": 11.18,
+        "end": 13.76
+      },
+      {
+        "de": "Intelligent.",
+        "ar": "ذكي.",
+        "sp": "B",
+        "start": 15.48,
+        "end": 16.54
+      },
+      {
+        "de": "Total intelligent.",
+        "ar": "ذكي خالص.",
+        "sp": "B",
+        "start": 17.62,
+        "end": 19.24
+      },
+      {
+        "de": "Ordentlich.",
+        "ar": "منظم.",
+        "sp": "C",
+        "start": 22.38,
+        "end": 23.34
+      },
+      {
+        "de": "Gar nicht ordentlich.",
+        "ar": "مش منظم خالص.",
+        "sp": "C",
+        "start": 24.58,
+        "end": 25.96
+      },
+      {
+        "de": "Kritisch.",
+        "ar": "بيحب ينتقد.",
+        "sp": "D",
+        "start": 27.98,
+        "end": 29.86
+      },
+      {
+        "de": "Wahnsinnig kritisch.",
+        "ar": "بينتقد في كل حاجة.",
+        "sp": "D",
+        "start": 31.26,
+        "end": 34.12
+      },
+      {
+        "de": "Kreativ.",
+        "ar": "مبدع.",
+        "sp": "E",
+        "start": 35.76,
+        "end": 36.66
+      },
+      {
+        "de": "Wirklich kreativ.",
+        "ar": "مبدع بجد.",
+        "sp": "E",
+        "start": 37.96,
+        "end": 39.6
+      }
+    ]
+  },
+  "assets/ab-b11-pista03.mp3": {
+    "cd": 1,
+    "track": 3,
+    "aufgabe": "1",
+    "source": "audio",
+    "lines": [
+      {
+        "de": "Übung 1",
+        "ar": "تمرين 1",
+        "start": 0.0,
+        "end": 0.9
+      },
+      {
+        "de": "Nervös.",
+        "ar": "متوتر.",
+        "sp": "A",
+        "start": 3.8,
+        "end": 4.72
+      },
+      {
+        "de": "Ziemlich nervös.",
+        "ar": "متوتر أوي.",
+        "sp": "A",
+        "start": 5.6,
+        "end": 7.6
+      },
+      {
+        "de": "Intelligent.",
+        "ar": "ذكي.",
+        "sp": "B",
+        "start": 15.4,
+        "end": 16.18
+      },
+      {
+        "de": "Total intelligent.",
+        "ar": "ذكي خالص.",
+        "sp": "B",
+        "start": 17.5,
+        "end": 19.34
+      },
+      {
+        "de": "Ordentlich.",
+        "ar": "منظم.",
+        "sp": "C",
+        "start": 28.2,
+        "end": 28.96
+      },
+      {
+        "de": "Gar nicht ordentlich.",
+        "ar": "مش منظم خالص.",
+        "sp": "C",
+        "start": 37.68,
+        "end": 39.08
+      },
+      {
+        "de": "Kritisch.",
+        "ar": "بيحب ينتقد.",
+        "sp": "D",
+        "start": 40.96,
+        "end": 41.9
+      },
+      {
+        "de": "Wahnsinnig kritisch.",
+        "ar": "بينتقد في كل حاجة.",
+        "sp": "D",
+        "start": 42.96,
+        "end": 45.96
+      },
+      {
+        "de": "Kreativ.",
+        "ar": "مبدع.",
+        "sp": "E",
+        "start": 52.96,
+        "end": 54.38
+      },
+      {
+        "de": "Wirklich kreativ.",
+        "ar": "مبدع بجد.",
+        "sp": "E",
+        "start": 54.96,
+        "end": 57.34
+      }
+    ]
+  },
+  "assets/ab-b11-pista04.mp3": {
+    "cd": 1,
+    "track": 4,
+    "aufgabe": "2",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Mann",
+        "de": "Wie ist denn dein neuer Kollege so?",
+        "ar": "عامل إيه زميلك الجديد؟",
+        "start": 2.72,
+        "end": 5.24
+      },
+      {
+        "sp": "Frau",
+        "de": "Er wirkt nervös.",
+        "ar": "شكله متوتر.",
+        "start": 6.18,
+        "end": 7.78
+      },
+      {
+        "sp": "Mann",
+        "de": "Wie ist denn dein neuer Kollege so?",
+        "ar": "عامل إيه زميلك الجديد؟",
+        "start": 10.0,
+        "end": 12.05
+      },
+      {
+        "sp": "Frau",
+        "de": "Er wirkt ziemlich nervös.",
+        "ar": "شكله متوتر جداً.",
+        "start": 12.73,
+        "end": 14.63
+      }
+    ]
+  },
+  "assets/ab-b11-pista05.mp3": {
+    "cd": 1,
+    "track": 5,
+    "aufgabe": "8a",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Moderator",
+        "de": "Und nun kommen wir wieder zu unserer Hörerumfrage am Freitagnachmittag. Heute geht es um das Thema: Praktikanten in Deutschland.",
+        "ar": "ونرجع تاني لاستطلاع المستمعين بتاعنا يوم الجمعة بعد الضهر. النهاردة موضوعنا: المتدربين في ألمانيا.",
+        "start": 11.92,
+        "end": 22.88
+      },
+      {
+        "sp": "Moderator",
+        "de": "Eine neue Studie sagt, dass nur wenige Praktika in Deutschland gut bezahlt sind. Die meisten sind eher schlecht bezahlt und in vielen Betrieben bekommen die Praktikanten gar kein Geld: So verdienen 40 % von den Praktikanten nichts.",
+        "ar": "دراسة جديدة بتقول إن قليل قوي من فترات التدريب في ألمانيا مرتبها كويس. أغلبها مرتبها وحش وفي شركات كتير المتدربين مش بياخدوا فلوس خالص: يعني 40٪ من المتدربين مش بيكسبوا أي حاجة.",
+        "start": 23.76,
+        "end": 42.56
+      },
+      {
+        "sp": "Moderator",
+        "de": "Noch schlechter sieht es bei den Karrierechancen aus. Viele Praktikanten hoffen, nach dem Praktikum auch einen Job im Praktikumsbetrieb zu bekommen. Aber das bekommen nur wenige. Daher sind sogar über 60 % unzufrieden mit ihren Jobchancen.",
+        "ar": "والوضع أسوأ في فرص الشغل. متدربين كتير بيتمنوا ياخدوا وظيفة في الشركة بعد التدريب. بس ده بيحصل لناس قليلة. عشان كده أكتر من 60٪ مش راضيين عن فرص شغلهم.",
+        "start": 43.52,
+        "end": 62.22
+      },
+      {
+        "sp": "Moderator",
+        "de": "Trotzdem ist die allgemeine Zufriedenheit nicht schlecht. Denn mehr als die Hälfte der Praktikanten ist nicht unzufrieden: So geben 65 % von allen Praktikanten an, dass sie insgesamt zufrieden mit ihrem Praktikum sind.",
+        "ar": "ومع ذلك الرضا العام مش وحش. لأن أكتر من نص المتدربين مش زعلانين: 65٪ من كل المتدربين بيقولوا إنهم بشكل عام راضيين عن تدريبهم.",
+        "start": 63.28,
+        "end": 80.38
+      },
+      {
+        "sp": "Moderator",
+        "de": "Deshalb fragen wir unsere Hörer heute: Welche Praktikumserfahrungen haben Sie? Waren Sie zufrieden oder unzufrieden? Rufen Sie uns an oder schicken Sie uns eine E-Mail.",
+        "ar": "عشان كده بنسأل مستمعينا النهاردة: إيه خبرتكم مع التدريب؟ كنتوا راضيين ولا لأ؟ كلمونا أو ابعتولنا إيميل.",
+        "start": 81.32,
+        "end": 94.16
+      }
+    ]
+  },
+  "assets/ab-b11-pista06.mp3": {
+    "cd": 1,
+    "track": 6,
+    "aufgabe": "8b und c",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Moderator",
+        "de": "Und hier ist schon unser erster Anrufer aus Thüringen. Herr Wenzel, welche Erfahrungen haben Sie gemacht?",
+        "ar": "وده أول متصل معانا من تورينجن. أستاذ فينتسل، إيه الخبرات اللي عدّت عليك؟",
+        "start": 4.02,
+        "end": 11.64
+      },
+      {
+        "sp": "Herr Wenzel",
+        "de": "Also, ich mache gerade ein Praktikum und es ist nicht das erste nach meinem Architekturstudium. Leider habe ich nicht besonders gute Erfahrungen gesammelt. Die Aufgaben sind zwar oft interessant und ich habe auch viel gelernt, aber die Stellen sind einfach zu schlecht bezahlt. Da bleibt netto kaum etwas übrig.",
+        "ar": "أنا بعمل تدريب حالياً ومش ده أول تدريب بعد دراستي للهندسة المعمارية. للأسف خبرتي مش كويسة أوي. المهام في الغالب مشوّقة واتعلمت كتير، بس الوظايف مرتباتها قليلة جداً ببساطة. في الآخر مش بيفضل منها حاجة تذكر.",
+        "start": 12.56,
+        "end": 31.6
+      },
+      {
+        "sp": "Moderator",
+        "de": "Und warum machen Sie dann trotzdem noch ein Praktikum?",
+        "ar": "وليه بتعمل تدريب تاني برضه؟",
+        "start": 32.68,
+        "end": 35.52
+      },
+      {
+        "sp": "Herr Wenzel",
+        "de": "Es gibt zurzeit einfach zu wenig feste Stellen. Ich hoffe natürlich jedes Mal, dass ich nach dem Praktikum eine feste Stelle bekomme. Bisher hat das leider nicht geklappt. Aber vielleicht klappt es ja dieses Mal.",
+        "ar": "حالياً مفيش وظايف ثابتة كفاية. وأنا طبعاً كل مرة بتمنى إني أاخد وظيفة ثابتة بعد التدريب. لحد دلوقتي للأسف محصلش. بس يمكن المرة دي تظبط.",
+        "start": 36.56,
+        "end": 49.64
+      },
+      {
+        "sp": "Moderator",
+        "de": "Da drücke ich Ihnen die Daumen. Vielen Dank für Ihren Anruf, Herr Wenzel! Und nun haben wir Herrn Kräft aus Kiel in der Leitung. Herr Kräft, haben Sie auch so schlechte Praktikumserfahrungen gemacht?",
+        "ar": "ربنا يوفقك. شكراً جداً لمكالمتك يا أستاذ فينتسل! ودلوقتي معانا الأستاذ كريفت من كيل على الخط. أستاذ كريفت، حضرتك برضه خدت خبرات تدريب وحشة كده؟",
+        "start": 50.32,
+        "end": 70.54
+      },
+      {
+        "sp": "Herr Kräft",
+        "de": "Nein, überhaupt nicht. Als ich noch an der Uni war, habe ich manchmal sogar zwei Praktika in den Semesterferien gemacht. Die waren nicht so gut bezahlt, aber ich war mit den meisten zufrieden, weil ich viele Erfahrungen sammeln konnte und an interessanten Projekten gearbeitet habe. Am besten hat mir mein Auslandspraktikum gefallen.",
+        "ar": "لأ، خالص. لما كنت في الجامعة، كنت أحياناً أعمل تدريبين في أجازة الترم. مكانوش مرتبهم كويس، بس كنت راضي عن أغلبهم عشان قدرت أجمع خبرات كتير واشتغلت على مشاريع حلوة. وأكتر واحد عجبني كان التدريب بتاعي برة البلد.",
+        "start": 71.2,
+        "end": 92.8
+      },
+      {
+        "sp": "Moderator",
+        "de": "Und haben Sie auch nach der Universität noch Praktika gemacht?",
+        "ar": "وعملت تدريبات بعد الجامعة كمان؟",
+        "start": 93.56,
+        "end": 97.12
+      },
+      {
+        "sp": "Herr Kräft",
+        "de": "Nein, nach der Uni habe ich sofort einen festen Job bekommen. Ich bin Ingenieur, da gibt es viele freie Stellen.",
+        "ar": "لأ، بعد الجامعة لقيت وظيفة ثابتة على طول. أنا مهندس، وعندنا في وظايف فاضية كتير.",
+        "start": 97.68,
+        "end": 104.66
+      },
+      {
+        "sp": "Moderator",
+        "de": "Ok, dann danke ich Ihnen für Ihren Anruf, Herr Kräft. Dann kommen wir zu Frau Vogel aus Bielefeld. Hallo, Frau Vogel!",
+        "ar": "تمام، شكراً لمكالمتك يا أستاذ كريفت. ونروح للمدام فوجل من بيلفيلد. أهلاً يا مدام فوجل!",
+        "start": 106.38,
+        "end": 119.48
+      },
+      {
+        "sp": "Frau Vogel",
+        "de": "Hallo! Also, ich habe in meiner Schulzeit zwei Schülerpraktika gemacht. Die haben mir super gefallen.",
+        "ar": "أهلاً! أنا في أيام المدرسة عملت تدريبين كطالبة. عجبوني جداً.",
+        "start": 119.82,
+        "end": 126.9
+      },
+      {
+        "sp": "Moderator",
+        "de": "Und woran lag das?",
+        "ar": "وده كان ليه؟",
+        "start": 127.82,
+        "end": 129.08
+      },
+      {
+        "sp": "Frau Vogel",
+        "de": "Ich bin nicht gern zur Schule gegangen und habe mich gefreut, dass ich endlich mal praktisch arbeiten konnte. Ich habe natürlich kein Geld verdient, aber das zweite Praktikum habe ich bei einem Fotografen gemacht. Das war großartig. Ohne das Praktikum hätte ich meinen Traumberuf sicherlich nicht gefunden.",
+        "ar": "أنا مكنتش بحب أروح المدرسة وفرحت إني أخيراً اشتغلت شغل عملي. طبعاً مكسبتش فلوس، بس التدريب التاني كان عند مصور فوتوغرافي. وده كان رائع. من غير التدريب ده أكيد مكنتش هلاقي مهنة أحلامي.",
+        "start": 129.74,
+        "end": 148.98
+      },
+      {
+        "sp": "Moderator",
+        "de": "Na, dann war das Praktikum ja auf jeden Fall eine gute Idee! Vielen Dank, Frau Vogel. Auch unsere Hörerinnen und Hörer haben also sehr unterschiedliche Erfahrungen gemacht. Doch nun erst einmal Musik.",
+        "ar": "يبقى التدريب كان فكرة كويسة على كل حال! شكراً جداً يا مدام فوجل. يبقى مستمعينا برضه عدّت عليهم خبرات مختلفة جداً. ودلوقتي نسمع شوية مزيكا الأول.",
+        "start": 149.96,
+        "end": 165.08
+      }
+    ]
+  },
+  "assets/ab-b11-pista07.mp3": {
+    "cd": 1,
+    "track": 7,
+    "aufgabe": "1",
+    "source": "printed",
+    "lines": [
+      {
+        "de": "führen",
+        "ar": "يقود",
+        "start": 7.7,
+        "end": 8.54
+      },
+      {
+        "de": "übrig",
+        "ar": "باقي",
+        "start": 12.1,
+        "end": 13.0
+      },
+      {
+        "de": "wollte",
+        "ar": "كان عايز",
+        "start": 16.8,
+        "end": 17.28
+      },
+      {
+        "de": "Held",
+        "ar": "بطل",
+        "start": 20.96,
+        "end": 21.22
+      },
+      {
+        "de": "Betrieb",
+        "ar": "شركة",
+        "start": 25.22,
+        "end": 25.48
+      },
+      {
+        "de": "Leiterin",
+        "ar": "مديرة",
+        "start": 28.02,
+        "end": 29.82
+      },
+      {
+        "de": "Arbeit",
+        "ar": "شغل",
+        "start": 32.36,
+        "end": 34.2
+      },
+      {
+        "de": "Herr",
+        "ar": "أستاذ",
+        "start": 36.78,
+        "end": 38.36
+      }
+    ]
+  },
+  "assets/ab-b11-pista08.mp3": {
+    "cd": 1,
+    "track": 8,
+    "aufgabe": "2a",
+    "source": "printed",
+    "lines": [
+      {
+        "de": "Die Arbeit im Kindergarten macht Albert Spaß.",
+        "ar": "الشغل في الحضانة بيبسط ألبرت.",
+        "start": 4.34,
+        "end": 7.72
+      },
+      {
+        "de": "Ein niedriges Gehalt ist hier üblich, es bleibt netto kaum etwas übrig.",
+        "ar": "المرتب القليل حاجة عادية هنا، في الآخر مش بيفضل حاجة تذكر.",
+        "start": 12.88,
+        "end": 17.64
+      },
+      {
+        "de": "Ich wollte ein Praktikum im Kindergarten machen.",
+        "ar": "أنا كنت عايز أعمل تدريب في حضانة.",
+        "start": 23.22,
+        "end": 25.8
+      },
+      {
+        "de": "Ich fühlte mich wohl, denn ich war bei den Kollegen sehr beliebt.",
+        "ar": "أنا كنت مرتاح، عشان كنت محبوب جداً عند الزمايل.",
+        "start": 30.96,
+        "end": 34.78
+      },
+      {
+        "de": "Die Leiterin führte Herrn Böhle durch den Betrieb.",
+        "ar": "المديرة خدت الأستاذ بوله في جولة في الشركة.",
+        "start": 39.9,
+        "end": 43.6
+      }
+    ]
+  },
+  "assets/ab-b11-pista09.mp3": {
+    "cd": 1,
+    "track": 9,
+    "aufgabe": "2b",
+    "source": "printed",
+    "lines": [
+      {
+        "de": "Die Arbeit im Kindergarten macht Albert Spaß.",
+        "ar": "الشغل في الحضانة بيبسط ألبرت.",
+        "start": 4.44,
+        "end": 7.78
+      },
+      {
+        "de": "Ein niedriges Gehalt ist hier üblich, es bleibt netto kaum etwas übrig.",
+        "ar": "المرتب القليل حاجة عادية هنا، في الآخر مش بيفضل حاجة تذكر.",
+        "start": 18.12,
+        "end": 22.88
+      },
+      {
+        "de": "Ich wollte ein Praktikum im Kindergarten machen.",
+        "ar": "أنا كنت عايز أعمل تدريب في حضانة.",
+        "start": 34.02,
+        "end": 38.94
+      },
+      {
+        "de": "Ich fühlte mich wohl, denn ich war bei den Kollegen sehr beliebt.",
+        "ar": "أنا كنت مرتاح، عشان كنت محبوب جداً عند الزمايل.",
+        "start": 46.58,
+        "end": 51.36
+      },
+      {
+        "de": "Die Leiterin führte Herrn Böhle durch den Betrieb.",
+        "ar": "المديرة خدت الأستاذ بوله في جولة في الشركة.",
+        "start": 61.94,
+        "end": 65.7
+      }
+    ]
+  },
+  "assets/ab-b11-pista10.mp3": {
+    "cd": 1,
+    "track": 10,
+    "aufgabe": "1",
+    "source": "audio",
+    "lines": [
+      {
+        "de": "Lektion 3. Training Aussprache. Übung 1.",
+        "ar": "الدرس 3. تدريب النطق. تمرين 1.",
+        "start": 0.0,
+        "end": 7.06
+      },
+      {
+        "de": "Innenstadt.",
+        "ar": "وسط البلد.",
+        "start": 8.54,
+        "end": 9.68
+      },
+      {
+        "de": "Ofen.",
+        "ar": "فرن.",
+        "start": 13.74,
+        "end": 15.14
+      },
+      {
+        "de": "Fläche.",
+        "ar": "مساحة.",
+        "start": 18.7,
+        "end": 20.1
+      },
+      {
+        "de": "Bewohner.",
+        "ar": "السكان.",
+        "start": 24.08,
+        "end": 25.48
+      },
+      {
+        "de": "Mangel.",
+        "ar": "نقص.",
+        "start": 29.24,
+        "end": 30.64
+      },
+      {
+        "de": "Bürste.",
+        "ar": "فرشة.",
+        "start": 34.48,
+        "end": 35.88
+      },
+      {
+        "de": "Kosten.",
+        "ar": "التكاليف.",
+        "start": 41.2,
+        "end": 42.6
+      },
+      {
+        "de": "Lage.",
+        "ar": "الموقع.",
+        "start": 44.56,
+        "end": 45.96
+      },
+      {
+        "de": "Suche.",
+        "ar": "بحث.",
+        "start": 49.5,
+        "end": 50.9
+      },
+      {
+        "de": "Bevölkerung.",
+        "ar": "عدد السكان.",
+        "start": 54.96,
+        "end": 56.36
+      },
+      {
+        "de": "Gebiet.",
+        "ar": "منطقة.",
+        "start": 60.08,
+        "end": 61.48
+      },
+      {
+        "de": "Drittel.",
+        "ar": "ثلث.",
+        "start": 65.12,
+        "end": 66.52
+      },
+      {
+        "de": "Beruf.",
+        "ar": "مهنة.",
+        "start": 69.96,
+        "end": 71.36
+      },
+      {
+        "de": "Geburtstag.",
+        "ar": "عيد ميلاد.",
+        "start": 75.54,
+        "end": 76.94
+      },
+      {
+        "de": "Terrasse.",
+        "ar": "تراس.",
+        "start": 80.5,
+        "end": 81.9
+      },
+      {
+        "de": "Wagen.",
+        "ar": "عربية.",
+        "start": 85.94,
+        "end": 86.6
+      }
+    ]
+  },
+  "assets/ab-b11-pista11.mp3": {
+    "cd": 1,
+    "track": 11,
+    "aufgabe": "3",
+    "source": "audio",
+    "lines": [
+      {
+        "de": "Übung 3.",
+        "ar": "تمرين 3.",
+        "start": 0.0,
+        "end": 1.3
+      },
+      {
+        "de": "Auch, wenn ich bald 70. Geburtstag habe, möchte ich noch lange arbeiten.",
+        "ar": "حتى لو عيد ميلادي السبعين قرب، عايز أشتغل كتير لسه.",
+        "sp": "A",
+        "start": 1.3,
+        "end": 10.9
+      },
+      {
+        "de": "Mein Beruf ist meine Leidenschaft.",
+        "ar": "مهنتي هي شغفي.",
+        "sp": "A",
+        "start": 12.16,
+        "end": 14.4
+      },
+      {
+        "de": "Der Sohn von Freunden war mein erster Kunde.",
+        "ar": "ابن أصحابي كان أول عميل ليا.",
+        "sp": "B",
+        "start": 16.48,
+        "end": 21.76
+      },
+      {
+        "de": "Damals herrschte Wohnungsmangel für Studenten.",
+        "ar": "وقتها كان في نقص كبير في سكن الطلبة.",
+        "sp": "B",
+        "start": 22.8,
+        "end": 26.34
+      },
+      {
+        "de": "Die Kosten für ein Zimmer waren sehr hoch.",
+        "ar": "تكلفة الأوضة كانت عالية أوي.",
+        "sp": "B",
+        "start": 26.34,
+        "end": 30.98
+      },
+      {
+        "de": "Nach langer Suche fanden wir einen Circuswagen.",
+        "ar": "بعد بحث طويل لقينا عربية سيرك.",
+        "sp": "B",
+        "start": 32.34,
+        "end": 35.94
+      },
+      {
+        "de": "Für die Ettenhubers fand ich ein Haus mit über 200 Quadratmetern Wohnfläche.",
+        "ar": "للعيلة إيتن هوبر لقيت بيت مساحته أكتر من 200 متر.",
+        "sp": "C",
+        "start": 38.14,
+        "end": 45.98
+      },
+      {
+        "de": "Die Bewohner zogen zu ihren Kindern und so übernahmen die Ettenhubers die ganze Einrichtung.",
+        "ar": "السكان نقلوا عند ولادهم، فإيتن هوبر خدوا العفش كله.",
+        "sp": "C",
+        "start": 46.72,
+        "end": 54.28
+      },
+      {
+        "de": "Auch den schönen Ofen und sogar die Klobürste.",
+        "ar": "وكمان الفرن الحلو، وحتى فرشة الحمام.",
+        "sp": "C",
+        "start": 54.28,
+        "end": 59.96
+      },
+      {
+        "de": "Am schönsten war die Begegnung mit einer Dame.",
+        "ar": "أحلى حاجة كانت مقابلة ست.",
+        "sp": "D",
+        "start": 61.88,
+        "end": 66.44
+      },
+      {
+        "de": "Sie suchte nur in der besten Lage.",
+        "ar": "كانت بتدور بس في أحسن موقع.",
+        "sp": "D",
+        "start": 67.54,
+        "end": 70.2
+      },
+      {
+        "de": "Eine Wohnung mit Dachterrasse und Lift in der Innenstadt von Frankfurt.",
+        "ar": "شقة بتراس على السطوح وأسانسير في وسط فرانكفورت.",
+        "sp": "D",
+        "start": 71.42,
+        "end": 76.72
+      },
+      {
+        "de": "Fast ein Drittel der deutschen Bevölkerung lebt heute auf 4% der Fläche in den Großstädten.",
+        "ar": "تقريباً تلث سكان ألمانيا عايشين دلوقتي على 4% من المساحة في المدن الكبيرة.",
+        "sp": "E",
+        "start": 78.34,
+        "end": 87.48
+      },
+      {
+        "de": "In wenig besiedelten Gebieten geht die Bevölkerung zurück.",
+        "ar": "وفي المناطق اللي سكانها قليلين عدد السكان بيقل.",
+        "sp": "E",
+        "start": 87.48,
+        "end": 93.0
+      }
+    ]
+  },
+  "assets/ab-b11-pista12.mp3": {
+    "cd": 1,
+    "track": 12,
+    "aufgabe": "2",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Jens",
+        "de": "Hallo, Annika. Hier spricht Jens. Sag mal, dich kann man ja gar nicht erreichen. Gestern Abend war bei dir zu Hause die ganze Zeit besetzt und jetzt bist du nicht da. Ruf mich doch mal an. Ich bin im Büro. Du weißt ja, meine Durchwahl ist die 18.",
+        "ar": "أهلاً أنيكا. معاك جينس. مستحيل الواحد يلاقيكي خالص. إمبارح بالليل التليفون عندك في البيت كان مشغول طول الوقت ودلوقتي مش موجودة. كلميني بقى. أنا في المكتب. إنتي عارفة، الرقم الداخلي بتاعي 18.",
+        "start": 11.08,
+        "end": 27.44
+      },
+      {
+        "sp": "Bandansage",
+        "de": "Wenn Sie direkt mit dem Absender der Nachricht verbunden werden wollen, wählen Sie die Eins. Zum Speichern der Nachricht wählen Sie die Zwei. Wenn Sie die Nachricht noch einmal hören möchten, drücken Sie die Drei. Zum Löschen drücken Sie die Vier.",
+        "ar": "لو عايز تتصل باللي بعت الرسالة على طول، دوس على واحد. عشان تحفظ الرسالة دوس على اتنين. لو عايز تسمع الرسالة تاني، دوس على تلاتة. عشان تمسحها دوس على أربعة.",
+        "start": 29.08,
+        "end": 92.3
+      },
+      {
+        "sp": "Bandansage",
+        "de": "Herzlich Willkommen beim Service-Team der JB-Bank. Unser Telefonservice ist im Moment nicht erreichbar. Wir sind von Montag bis Freitag von 8.00 bis 20.00 Uhr für Sie da.",
+        "ar": "أهلاً بيك في فريق خدمة بنك JB. خدمة التليفون مش متاحة دلوقتي. إحنا موجودين عشانك من الاتنين للجمعة من الساعة 8 الصبح لحد 8 بالليل.",
+        "start": 98.7,
+        "end": 186.94
+      },
+      {
+        "sp": "Bandansage",
+        "de": "Wenn Sie Ihre Kreditkarte oder EC-Karte verloren haben, wählen Sie bitte die Notfall-Rufnummer 116 116.",
+        "ar": "لو كارتك الائتماني أو كارت البنك ضاع منك، ممكن تتصل برقم الطوارئ 116 116.",
+        "start": 188.12,
+        "end": 198.74
+      },
+      {
+        "sp": "Bandansage",
+        "de": "Unsere Geschäftsstellen sind Montag bis Freitag von 8.45 bis 12.30 Uhr und von 13.30 bis 16.00 Uhr und donnerstags bis 18.00 Uhr geöffnet. Sie können uns auch eine E-Mail an kontakt@JB-Bank schreiben. Mehr Informationen finden Sie auch auf unserer Homepage im Internet unter www.jb-bank.de.",
+        "ar": "فروعنا مفتوحة من الاتنين للجمعة من 8.45 لحد 12.30 الضهر ومن 1.30 لحد 4 بعد الضهر ويوم الخميس لحد 6 بالليل. وممكن كمان تبعتنا إيميل على kontakt@JB-Bank. ومعلومات أكتر هتلاقيها على موقعنا على الإنترنت www.jb-bank.de.",
+        "start": 198.74,
+        "end": 229.46
+      },
+      {
+        "sp": "Bandansage",
+        "de": "Guten Tag. Sie sind mit dem Anschluss von Praxis Dr. Schüttler verbunden. Leider rufen Sie außerhalb der Sprechzeiten an. Sie können uns von Montag bis Freitag von 9.00 bis 12.00 Uhr erreichen. Am Montagnachmittag haben wir von 15.00 bis 19.00 Uhr geöffnet und am Dienstag und Donnerstag von 15.00 bis 17.00 Uhr. Am Mittwochnachmittag haben wir geschlossen. Ab nächsten Montag sind wir zwei Wochen in Urlaub. In dringenden Notfällen wenden Sie sich bitte an den ärztlichen Notdienst unter der Nummer 116 117.",
+        "ar": "السلام عليكم. إنت متصل بعيادة دكتور شوتلر. للأسف إنت بتتصل برة مواعيد العيادة. تقدر تلاقينا من الاتنين للجمعة من 9 لحد 12 الضهر. ويوم الاتنين بعد الضهر مفتوحين من 3 لحد 7 بالليل ويوم الثلاثاء والخميس من 3 لحد 5. ويوم الأربعاء بعد الضهر مقفولين. ومن الاتنين الجاي هنكون في أجازة أسبوعين. في الحالات الطارئة الملحة كلم خدمة الطوارئ الطبية على رقم 116 117.",
+        "start": 242.96,
+        "end": 282.5
+      },
+      {
+        "sp": "Bandansage",
+        "de": "Herzlich willkommen beim Abonnenten-Service des B&O-Verlags. Bitte wählen Sie eine Nummer, damit ich Sie mit dem zuständigen Mitarbeiter verbinden kann. Wenn Sie eine Zeitschrift aus unserem Programm abonnieren möchten, drücken Sie bitte die Eins. Bei Fragen zur Kündigung drücken Sie bitte die Zwei. Bei Reklamationen drücken Sie bitte die Drei. Für alle anderen Fragen wählen Sie die Vier.",
+        "ar": "أهلاً بيك في خدمة المشتركين بتاعة دار نشر B&O. اختار رقم عشان أحوّلك للموظف المختص. لو عايز تشترك في مجلة من مجلاتنا، دوس على واحد. لو عندك سؤال عن إلغاء الاشتراك دوس على اتنين. للشكاوى دوس على تلاتة. ولأي سؤال تاني دوس على أربعة.",
+        "start": 336.36,
+        "end": 429.06
+      },
+      {
+        "sp": "Anrufer",
+        "de": "Aha, also die Zwei drücken.",
+        "ar": "آه، يعني أدوس على اتنين.",
+        "start": 430.24,
+        "end": 432.6
+      },
+      {
+        "sp": "Bandansage",
+        "de": "Schade, dass Sie Ihr Zeitschriften-Abonnement kündigen möchten. Eine Kündigung kann nicht telefonisch erfolgen. Bitte beachten Sie auch, dass Sie Ihr Abo sechs Wochen vor Laufzeitende kündigen müssen. Senden Sie uns Ihr Kündigungsschreiben per Post oder E-Mail. Vergessen Sie nicht, Ihre Kundennummer anzugeben. Unsere Adresse ist Bromstraße 17, 60643 Frankfurt.",
+        "ar": "مؤسف إنك عايز تلغي اشتراكك في المجلة. الإلغاء مش ممكن يتم عن طريق التليفون. وخد بالك كمان إن لازم تلغي اشتراكك قبل ما يخلص بست أسابيع. ابعتنا خطاب الإلغاء بالبريد أو بالإيميل. ومتنساش تكتب رقم العميل بتاعك. عنواننا هو شارع بروم 17، 60643 فرانكفورت.",
+        "start": 434.32,
+        "end": 461.36
+      }
+    ]
+  },
+  "assets/ab-b11-pista14.mp3": {
+    "cd": 1,
+    "track": 14,
+    "aufgabe": "1",
+    "source": "audio",
+    "lines": [
+      {
+        "de": "Lektion 5. Training Aussprache. Übung 1.",
+        "ar": "الدرس 5. تدريب النطق. تمرين 1.",
+        "start": 0.0,
+        "end": 7.62
+      },
+      {
+        "de": "Das Laufwerk.",
+        "ar": "محرك الأقراص.",
+        "start": 9.04,
+        "end": 10.82
+      },
+      {
+        "de": "Die Tastatur.",
+        "ar": "الكيبورد.",
+        "start": 12.28,
+        "end": 13.74
+      },
+      {
+        "de": "Die Festplatte.",
+        "ar": "الهارد ديسك.",
+        "start": 15.64,
+        "end": 17.4
+      },
+      {
+        "de": "Die Kommunikation.",
+        "ar": "التواصل.",
+        "start": 19.02,
+        "end": 20.82
+      },
+      {
+        "de": "Das Diplom.",
+        "ar": "الدبلومة.",
+        "start": 22.78,
+        "end": 24.22
+      },
+      {
+        "de": "Der Computer.",
+        "ar": "الكمبيوتر.",
+        "start": 25.98,
+        "end": 27.32
+      },
+      {
+        "de": "Das System.",
+        "ar": "السيستم.",
+        "start": 27.32,
+        "end": 30.72
+      },
+      {
+        "de": "Der Assistent.",
+        "ar": "المساعد.",
+        "start": 30.72,
+        "end": 34.18
+      },
+      {
+        "de": "Der Roboter.",
+        "ar": "الروبوت.",
+        "start": 34.18,
+        "end": 37.12
+      }
+    ]
+  },
+  "assets/ab-b11-pista15.mp3": {
+    "cd": 1,
+    "track": 15,
+    "aufgabe": "1",
+    "source": "audio",
+    "lines": [
+      {
+        "de": "Übung 1.",
+        "ar": "تمرين 1.",
+        "start": 0.0,
+        "end": 1.32
+      },
+      {
+        "de": "Das Laufwerk.",
+        "ar": "محرك الأقراص.",
+        "start": 3.0,
+        "end": 4.62
+      },
+      {
+        "de": "Die Tastatur.",
+        "ar": "الكيبورد.",
+        "start": 9.0,
+        "end": 10.56
+      },
+      {
+        "de": "Die Festplatte.",
+        "ar": "الهارد ديسك.",
+        "start": 15.0,
+        "end": 17.12
+      },
+      {
+        "de": "Die Kommunikation.",
+        "ar": "التواصل.",
+        "start": 17.12,
+        "end": 23.32
+      },
+      {
+        "de": "Das Diplom.",
+        "ar": "الدبلومة.",
+        "start": 26.84,
+        "end": 29.24
+      },
+      {
+        "de": "Der Computer.",
+        "ar": "الكمبيوتر.",
+        "start": 29.24,
+        "end": 36.86
+      },
+      {
+        "de": "Das System.",
+        "ar": "السيستم.",
+        "start": 38.56,
+        "end": 40.88
+      },
+      {
+        "de": "Der Assistent.",
+        "ar": "المساعد.",
+        "start": 44.5,
+        "end": 46.92
+      },
+      {
+        "de": "Der Roboter.",
+        "ar": "الروبوت.",
+        "start": 50.52,
+        "end": 52.64
+      }
+    ]
+  },
+  "assets/ab-b11-pista16.mp3": {
+    "cd": 1,
+    "track": 16,
+    "aufgabe": "1",
+    "source": "audio",
+    "lines": [
+      {
+        "de": "Lektion 6. Training Aussprache. Übung 1.",
+        "ar": "الدرس 6. تدريب النطق. تمرين 1.",
+        "start": 0.0,
+        "end": 8.02
+      },
+      {
+        "de": "Der Braten.",
+        "ar": "اللحمة المشوية.",
+        "start": 9.28,
+        "end": 10.46
+      },
+      {
+        "de": "Die Freundschaft.",
+        "ar": "الصداقة.",
+        "start": 14.52,
+        "end": 16.04
+      },
+      {
+        "de": "Der Hemdkragen.",
+        "ar": "ياقة القميص.",
+        "start": 19.92,
+        "end": 21.86
+      },
+      {
+        "de": "Der Blumenstrauß.",
+        "ar": "باقة ورد.",
+        "start": 24.46,
+        "end": 27.02
+      },
+      {
+        "de": "Die Begrüßung.",
+        "ar": "الترحيب.",
+        "start": 29.94,
+        "end": 32.64
+      },
+      {
+        "de": "Trinken.",
+        "ar": "يشرب.",
+        "start": 35.6,
+        "end": 37.0
+      },
+      {
+        "de": "Sich freuen.",
+        "ar": "يتبسط.",
+        "start": 39.96,
+        "end": 41.94
+      },
+      {
+        "de": "Streiten.",
+        "ar": "يتخانق.",
+        "start": 45.62,
+        "end": 47.02
+      },
+      {
+        "de": "Verbringen.",
+        "ar": "يقضي.",
+        "start": 50.6,
+        "end": 52.0
+      },
+      {
+        "de": "Probieren.",
+        "ar": "يدوق.",
+        "start": 55.88,
+        "end": 57.28
+      },
+      {
+        "de": "Gruß.",
+        "ar": "سلام.",
+        "start": 60.76,
+        "end": 62.16
+      },
+      {
+        "de": "Betrunken.",
+        "ar": "سكران.",
+        "start": 65.86,
+        "end": 67.26
+      }
+    ]
+  },
+  "assets/ab-b11-pista17.mp3": {
+    "cd": 1,
+    "track": 17,
+    "aufgabe": "2",
+    "source": "audio",
+    "lines": [
+      {
+        "de": "Übung 2.",
+        "ar": "تمرين 2.",
+        "start": 0.0,
+        "end": 1.5
+      },
+      {
+        "de": "Zur Begrüßung einen Blumenstrauß.",
+        "ar": "للترحيب باقة ورد.",
+        "start": 2.8,
+        "end": 5.66
+      },
+      {
+        "de": "Ich freue mich.",
+        "ar": "أنا مبسوط.",
+        "start": 6.58,
+        "end": 7.88
+      },
+      {
+        "de": "Serviette im Hemdkragen, großer Fehler.",
+        "ar": "فوطة في ياقة القميص، غلطة كبيرة.",
+        "start": 9.8,
+        "end": 13.32
+      },
+      {
+        "de": "Den Braten probieren.",
+        "ar": "تدوق اللحمة المشوية.",
+        "start": 15.34,
+        "end": 16.8
+      },
+      {
+        "de": "Oh, wie lecker!",
+        "ar": "أوه، إيه الحلاوة دي!",
+        "start": 17.94,
+        "end": 19.16
+      },
+      {
+        "de": "Streiten vor Gästen, keine Gastfreundschaft.",
+        "ar": "تخانق قدام الضيوف، ده مش كرم ضيافة.",
+        "start": 21.16,
+        "end": 25.22
+      },
+      {
+        "de": "Zu viel Rotwein getrunken.",
+        "ar": "شربت نبيت أحمر كتير.",
+        "start": 26.22,
+        "end": 29.14
+      },
+      {
+        "de": "Total betrunken.",
+        "ar": "سكران خالص.",
+        "start": 29.6,
+        "end": 31.82
+      },
+      {
+        "de": "Einen schönen Abend verbracht.",
+        "ar": "قضيت ليلة حلوة.",
+        "start": 32.82,
+        "end": 35.6
+      },
+      {
+        "de": "Oh ja!",
+        "ar": "أيوه بجد!",
+        "start": 36.82,
+        "end": 37.34
+      }
+    ]
+  },
+  "assets/ab-b11-pista18.mp3": {
+    "cd": 1,
+    "track": 18,
+    "aufgabe": "8",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Verkäufer",
+        "de": "Kann ich etwas für Sie tun?",
+        "ar": "أقدر أعملك حاجة؟",
+        "start": 14.08,
+        "end": 15.68
+      },
+      {
+        "sp": "Kundin",
+        "de": "Ähm ja, ich möchte mich mal bei Ihnen umschauen, weil ich mir einen neuen Rucksack anschaffen möchte.",
+        "ar": "آه أيوه، حابة أتفرج عندك، عشان نفسي أشتري شنطة ضهر جديدة.",
+        "start": 16.28,
+        "end": 22.44
+      },
+      {
+        "sp": "Verkäufer",
+        "de": "Was haben Sie sich denn vorgestellt?",
+        "ar": "إيه اللي في بالك؟",
+        "start": 22.84,
+        "end": 24.36
+      },
+      {
+        "sp": "Kundin",
+        "de": "Hm, ich weiß nicht so genau. Also, muss nicht so groß sein. Der blaue gefällt mir ganz gut.",
+        "ar": "همم، مش عارفة أوي. يعني، مش لازم تكون كبيرة قوي. الزرقا دي عاجباني كويس.",
+        "start": 25.66,
+        "end": 33.42
+      },
+      {
+        "sp": "Verkäufer",
+        "de": "Das ist ein sehr guter Fahrradrucksack mit Trinksystem. Fahren Sie denn Mountainbike?",
+        "ar": "دي شنطة دراجات كويسة جداً وفيها نظام شرب. إنت بتركب دراجة جبلية؟",
+        "start": 35.28,
+        "end": 40.44
+      },
+      {
+        "sp": "Kundin",
+        "de": "Nein, eigentlich nicht.",
+        "ar": "لأ، مش بالظبط.",
+        "start": 40.96,
+        "end": 42.26
+      },
+      {
+        "sp": "Verkäufer",
+        "de": "Na, dann kommt der für Sie nicht infrage. Wofür brauchen Sie denn den Rucksack?",
+        "ar": "يبقى دي مش مناسبة ليك. محتاج الشنطة لإيه؟",
+        "start": 42.86,
+        "end": 47.48
+      },
+      {
+        "sp": "Kundin",
+        "de": "Na ja, also eigentlich wollte ich einen Rucksack zum Wandern.",
+        "ar": "يعني، أنا كنت عايزة شنطة للمشي في الجبال.",
+        "start": 47.48,
+        "end": 52.02
+      },
+      {
+        "sp": "Verkäufer",
+        "de": "Aha, die Wanderrucksäcke sind gleich da vorne.",
+        "ar": "آه، شنط المشي في الجبال هناك قدام على طول.",
+        "start": 52.46,
+        "end": 56.58
+      },
+      {
+        "sp": "Kundin",
+        "de": "Ah ja. Der blaue da für 49,90 Euro – den finde ich gut.",
+        "ar": "آه أيوه. الزرقا دي بـ49.90 يورو – عاجباني.",
+        "start": 57.34,
+        "end": 63.32
+      },
+      {
+        "sp": "Verkäufer",
+        "de": "Machen Sie nur Tagestouren oder sind Sie mehrere Tage unterwegs?",
+        "ar": "بتعملي رحلات يوم واحد ولا بتمشي كذا يوم؟",
+        "start": 64.02,
+        "end": 67.48
+      },
+      {
+        "sp": "Kundin",
+        "de": "Eigentlich mache ich nur Tagestouren.",
+        "ar": "في الغالب بعمل رحلات يوم واحد بس.",
+        "start": 68.16,
+        "end": 70.28
+      },
+      {
+        "sp": "Verkäufer",
+        "de": "Na dann würde ich Ihnen einen kleineren empfehlen. Der blaue hat 35 Liter. Das ist ein bisschen groß. Für Tagestouren sind 20 bis 25 Liter ideal.",
+        "ar": "يبقى أنصحك بواحدة أصغر. الزرقا دي 35 لتر. وده كبير شوية. لرحلات اليوم الواحد 20 لحد 25 لتر مثالي.",
+        "start": 70.76,
+        "end": 81.18
+      },
+      {
+        "sp": "Kundin",
+        "de": "Ah! Das ist ein guter Hinweis. Dann kommen die hier infrage, oder?",
+        "ar": "آه! دي معلومة كويسة. يبقى دول ينفعوا، صح؟",
+        "start": 81.58,
+        "end": 86.32
+      },
+      {
+        "sp": "Verkäufer",
+        "de": "Ja, schon. Aber da gibt es große Unterschiede in Qualität und Preis.",
+        "ar": "أيوه، بس في فرق كبير في الجودة والسعر.",
+        "start": 86.9,
+        "end": 91.36
+      },
+      {
+        "sp": "Kundin",
+        "de": "Können Sie mir denn einen guten empfehlen?",
+        "ar": "تقدر ترشحلي واحدة كويسة؟",
+        "start": 91.8,
+        "end": 94.06
+      },
+      {
+        "sp": "Verkäufer",
+        "de": "Ja, den grünen hier. Das ist ein ganz tolles Modell. Mit 25 Litern ist die Größe genau richtig. Außerdem ist er sehr leicht. Und Sie sollten auch bedenken, dass Sie zum Wandern eine Trinkflasche brauchen und dafür haben Sie bei diesem Modell praktische Taschen an der Seite. Die sind auch für die Sonnenbrille oder den Fotoapparat praktisch.",
+        "ar": "أيوه، الخضرا دي. موديل تحفة بجد. 25 لتر يعني الحجم مظبوط. وكمان خفيفة جداً. وخد بالك إنك في المشي في الجبال محتاجة ازازة مية، وفي الموديل ده في جيوب عملية على الجنب ليها. وهتنفع كمان للنضارة الشمس أو الكاميرا.",
+        "start": 94.94,
+        "end": 118.38
+      },
+      {
+        "sp": "Kundin",
+        "de": "Da muss man ja wirklich einiges beachten.",
+        "ar": "فعلاً في حاجات كتير لازم الواحد ياخد باله منها.",
+        "start": 118.74,
+        "end": 121.2
+      },
+      {
+        "sp": "Verkäufer",
+        "de": "Ja, da haben Sie recht. Sie dürfen auch nicht vergessen, dass es auch mal regnen kann. Und dieser Rucksack ist wasserdicht.",
+        "ar": "أيوه، معاك حق. ولازم كمان متنساش إن الدنيا ممكن تمطر. والشنطة دي ضد المية.",
+        "start": 122.0,
+        "end": 129.86
+      },
+      {
+        "sp": "Kundin",
+        "de": "Und wie viel kostet der?",
+        "ar": "وبكام دي؟",
+        "start": 130.4,
+        "end": 131.8
+      },
+      {
+        "sp": "Verkäufer",
+        "de": "Den bekommen Sie für 69,90 Euro. Das sind auch nur 20 Euro mehr als bei dem blauen und die Qualität ist wirklich gut. Soll ich Ihnen noch ein paar andere zeigen?",
+        "ar": "هتاخدها بـ69.90 يورو. يعني بس 20 يورو زيادة عن الزرقا والجودة كويسة جداً. أوريك كمان شوية موديلات تانية؟",
+        "start": 132.32,
+        "end": 143.64
+      },
+      {
+        "sp": "Kundin",
+        "de": "Nein, danke. Ich habe mich schon entschieden. Ich nehme den grünen.",
+        "ar": "لأ، شكراً. أنا خلاص قررت. هاخد الخضرا.",
+        "start": 144.18,
+        "end": 148.04
+      },
+      {
+        "sp": "Verkäufer",
+        "de": "Ah, eine gute Entscheidung! An dem werden Sie sicher sehr lange Freude haben. Soll ich ihn zur Kasse bringen?",
+        "ar": "آه، قرار كويس! أكيد هتبسطي بيها سنين طويلة. أوديهالك على الكاشير؟",
+        "start": 149.62,
+        "end": 155.64
+      },
+      {
+        "sp": "Kundin",
+        "de": "Ja, gern …",
+        "ar": "أيوه، اتفضل …"
+      }
+    ]
+  },
+  "assets/ab-b11-pista19.mp3": {
+    "cd": 1,
+    "track": 19,
+    "aufgabe": "1a",
+    "source": "printed",
+    "lines": [
+      {
+        "de": "das Fell pflegen",
+        "ar": "يهتم بشعر القطة/الكلب",
+        "start": 7.78,
+        "end": 9.18
+      },
+      {
+        "de": "aus dem Napf fressen",
+        "ar": "ياكل من الطبق",
+        "start": 13.04,
+        "end": 14.92
+      },
+      {
+        "de": "Fische füttern",
+        "ar": "يطعم السمك",
+        "start": 18.72,
+        "end": 19.82
+      },
+      {
+        "de": "es ist Pflicht",
+        "ar": "ده واجب",
+        "start": 23.56,
+        "end": 24.94
+      },
+      {
+        "de": "die Fenster putzen",
+        "ar": "ينضف الشبابيك",
+        "start": 28.72,
+        "end": 30.22
+      },
+      {
+        "de": "ein Produkt empfehlen",
+        "ar": "يرشح منتج",
+        "start": 33.94,
+        "end": 35.88
+      }
+    ]
+  },
+  "assets/ab-b11-pista20.mp3": {
+    "cd": 1,
+    "track": 20,
+    "aufgabe": "1b",
+    "source": "printed",
+    "lines": [
+      {
+        "de": "das Fell pflegen",
+        "ar": "يهتم بشعر القطة/الكلب",
+        "start": 4.74,
+        "end": 6.22
+      },
+      {
+        "de": "aus dem Napf fressen",
+        "ar": "ياكل من الطبق",
+        "start": 13.44,
+        "end": 15.68
+      },
+      {
+        "de": "Fische füttern",
+        "ar": "يطعم السمك",
+        "start": 22.22,
+        "end": 23.34
+      },
+      {
+        "de": "es ist Pflicht",
+        "ar": "ده واجب",
+        "start": 30.38,
+        "end": 31.86
+      },
+      {
+        "de": "die Fenster putzen",
+        "ar": "ينضف الشبابيك",
+        "start": 38.86,
+        "end": 40.36
+      },
+      {
+        "de": "ein Produkt empfehlen",
+        "ar": "يرشح منتج",
+        "start": 47.46,
+        "end": 49.32
+      }
+    ]
+  },
+  "assets/ab-b11-pista21.mp3": {
+    "cd": 1,
+    "track": 21,
+    "aufgabe": "10",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Moderator",
+        "de": "Nach dem Abitur sind viele junge Menschen ratlos: Soll ich studieren oder soll ich lieber einen Beruf erlernen? Lohnt sich ein Studium an einer Universität? Oder hat eine Berufsausbildung mehr Vorteile? – Diese Fragen stellen sich viele.",
+        "ar": "بعد الثانوية العامة شباب كتير بيبقى تايه: أدخل الجامعة ولا أتعلم مهنة أحسن؟ هل الدراسة الجامعية تستاهل؟ ولا التعليم المهني ليه مميزات أكتر؟ – الأسئلة دي بتدور في دماغ ناس كتير.",
+        "start": 9.66,
+        "end": 26.36
+      },
+      {
+        "sp": "Moderator",
+        "de": "Wir haben heute Herrn Jensen von der Agentur für Arbeit zu uns ins Studio eingeladen. Herr Jensen, was raten Sie jungen Leuten, die das Abitur machen: Ist ein Studium immer das Richtige?",
+        "ar": "إحنا النهاردة داعين الأستاذ ينسن من وكالة العمل معانا في الاستوديو. أستاذ ينسن، بتنصح الشباب اللي بياخد الثانوية العامة بإيه: هل الجامعة دايماً هي الاختيار الصح؟",
+        "start": 26.36,
+        "end": 40.42
+      },
+      {
+        "sp": "Herr Jensen",
+        "de": "Ganz generell kann man sagen, dass man mit einem Studium gute Chancen im späteren Berufsleben hat. Zurzeit sind in Deutschland nur vier Prozent mit Hochschuldiplom arbeitslos. Also wirklich wenige.",
+        "ar": "بشكل عام ممكن نقول إن اللي معاه شهادة جامعية عنده فرص كويسة في حياته المهنية بعدين. حالياً في ألمانيا 4٪ بس من حملة الشهادات الجامعية عاطلين. يعني قليل جداً بجد.",
+        "start": 41.18,
+        "end": 56.68
+      },
+      {
+        "sp": "Herr Jensen",
+        "de": "Allerdings bedeutet ein Hochschulabschluss nicht immer, dass man einen sicheren Arbeitsplatz hat. Wenn man z.B. Kunst oder Architektur studiert, ist es sogar ziemlich schwierig, später einen Arbeitsplatz zu finden. Aber ein Studium hat natürlich schon viele Vorteile, z.B. finanziell: Mit einem Universitätsdiplom verdient man meistens mehr als mit einer abgeschlossenen Berufsausbildung.",
+        "ar": "بس الشهادة الجامعية مش دايماً معناها وظيفة مضمونة. لو واحد درس مثلاً فنون أو هندسة معمارية، يبقى صعب جداً يلاقي شغل بعد كده. بس طبعاً للجامعة مميزات كتير، مثلاً من ناحية الفلوس: اللي معاه شهادة جامعية بيكسب في الغالب أكتر من اللي معاه تعليم مهني متكامل.",
+        "start": 58.0,
+        "end": 89.94
+      },
+      {
+        "sp": "Moderator",
+        "de": "Für wen wäre dann eine Berufsausbildung in einer Firma die bessere Alternative?",
+        "ar": "يبقى التعليم المهني في شركة يبقى الاختيار الأحسن لمين؟",
+        "start": 91.08,
+        "end": 95.6
+      },
+      {
+        "sp": "Herr Jensen",
+        "de": "Wer lieber praktisch arbeitet, der sollte besser eine Berufsausbildung machen. Nach zwölf Jahren Schule haben viele erst mal genug vom Lernen. Bei einer Ausbildung sammelt man sofort praktische Erfahrungen in einer Firma und lernt genau das, was man im zukünftigen Beruf braucht. Im Studium wird man nicht so gut auf den Berufsalltag vorbereitet. Außerdem dauert eine Ausbildung meistens nur drei Jahre, also nicht so lange wie ein Studium. Ein sehr großer Vorteil ist natürlich auch, dass man von Anfang an sein eigenes Gehalt verdient und nicht erst fünf Jahre später ein eigenes Einkommen hat.",
+        "ar": "اللي بيحب الشغل العملي، الأفضل له يعمل تعليم مهني. بعد 12 سنة مدرسة ناس كتير بتكون زهقت من المذاكرة. في التعليم المهني بتجمع خبرة عملية في شركة من أول يوم وبتتعلم بالظبط اللي هتحتاجه في شغلك بعدين. في الجامعة مش بتتجهز كويس ليوميات الشغل. وكمان التعليم المهني بياخد في الغالب 3 سنين بس، يعني مش طويل زي الجامعة. وميزة كبيرة جداً كمان إنك بتكسب مرتبك بنفسك من أول يوم، مش لازم تستنى 5 سنين عشان يبقى ليك دخل.",
+        "start": 96.78,
+        "end": 144.96
+      }
+    ]
+  },
+  "assets/ab-b11-pista22.mp3": {
+    "cd": 1,
+    "track": 22,
+    "aufgabe": "1",
+    "source": "audio",
+    "lines": [
+      {
+        "de": "Training, Aussprache, Übung eins.",
+        "ar": "تدريب النطق. تمرين 1.",
+        "start": 0.0,
+        "end": 4.86
+      },
+      {
+        "de": "Am Morgen hole ich mir die Aufträge im Büro und fahre direkt zum ersten Kunden.",
+        "ar": "الصبح باخد الطلبات من المكتب وبسوق على طول لأول عميل.",
+        "start": 6.42,
+        "end": 13.6
+      },
+      {
+        "de": "Den ganzen Tag bin ich unterwegs, hole, transportiere und liefere Waren.",
+        "ar": "طول اليوم أنا بره، باستلم وأنقل واسلّم بضايع.",
+        "start": 15.32,
+        "end": 23.62
+      },
+      {
+        "de": "Ich fahre gern LKW, auch wenn ich oft lange sitzen muss.",
+        "ar": "بحب أسوق تريلا، حتى لو لازم أقعد كتير.",
+        "start": 25.18,
+        "end": 30.62
+      },
+      {
+        "de": "Da es oft Staus gibt, komme ich nicht immer pünktlich zu den Kunden.",
+        "ar": "وبما إن الزحمة كتير، مش دايماً بوصل للعميل في الميعاد.",
+        "start": 32.46,
+        "end": 37.3
+      },
+      {
+        "de": "Die meisten haben zum Glück Verständnis.",
+        "ar": "الحمد لله أغلبهم بيتفهموا.",
+        "start": 39.06,
+        "end": 41.66
+      },
+      {
+        "de": "Bevor ich nach Hause gehe, stelle ich den LKW in der Firma ab.",
+        "ar": "قبل ما أروح البيت، باركن التريلا في الشركة.",
+        "start": 43.24,
+        "end": 48.54
+      },
+      {
+        "de": "Am Abend faulenze ich, sehe ich fern und esse Chips.",
+        "ar": "بالليل بكسّل وأتفرج على التلفزيون وأكل شيبسي.",
+        "start": 49.64,
+        "end": 55.5
+      }
+    ]
+  },
+  "assets/ab-b11-pista23.mp3": {
+    "cd": 1,
+    "track": 23,
+    "aufgabe": "1",
+    "source": "printed",
+    "lines": [
+      {
+        "de": "In meiner Präsentation geht es um das Thema Passivrauchen.",
+        "ar": "في العرض بتاعي هتكلم عن موضوع التدخين السلبي.",
+        "start": 10.0,
+        "end": 15.4
+      },
+      {
+        "de": "Zunächst möchte ich Ihnen die Definition nennen.",
+        "ar": "الأول حابة أقولكم التعريف.",
+        "start": 25.22,
+        "end": 29.72
+      },
+      {
+        "de": "Anschließend möchte ich auf einige Studien eingehen.",
+        "ar": "وبعد كده حابة أتكلم عن شوية دراسات.",
+        "start": 39.64,
+        "end": 43.12
+      },
+      {
+        "de": "Dazu zeige ich Ihnen Beispiele aus meiner praktischen Arbeit als Ärztin.",
+        "ar": "وعشان كده هعرضلكم أمثلة من شغلي العملي كدكتورة.",
+        "start": 51.08,
+        "end": 57.4
+      },
+      {
+        "de": "Mein letzter Punkt ist der Nichtraucherschutz.",
+        "ar": "وآخر نقطة عندي هي حماية غير المدخنين.",
+        "start": 67.08,
+        "end": 70.84
+      },
+      {
+        "de": "Zum Schluss können Sie gern Fragen stellen.",
+        "ar": "وفي الآخر تقدروا تسألوا أسئلة براحتكم.",
+        "start": 78.04,
+        "end": 81.92
+      }
+    ]
+  },
+  "assets/ab-b11-pista24.mp3": {
+    "cd": 1,
+    "track": 24,
+    "aufgabe": "3",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Sprecher",
+        "de": "Für eine Zigarette braucht man circa 5-7 Minuten. Raucher machen also mehr Pausen am Arbeitsplatz. Wie löst man das Problem?",
+        "ar": "السيجارة الواحدة بتاخد حوالي 5-7 دقايق. يعني المدخنين بيعملوا بريكات أكتر في الشغل. نحل المشكلة دي إزاي؟",
+        "start": 2.58,
+        "end": 18.28
+      },
+      {
+        "sp": "Sprecher",
+        "de": "Als Beispiel möchte ich Ihnen von der Situation in meinem Betrieb erzählen: Nichtraucherschutz spielt dort eine große Rolle. Die Raucher müssen draußen rauchen. Die Nichtraucher bekommen eine Apfel-Pause. Während die Raucher rauchen, können die Nichtraucher einen Apfel essen. Interessantes Konzept, oder?",
+        "ar": "كمثال هحكيلك عن الوضع في الشركة بتاعتي: حماية غير المدخنين ليها دور كبير هناك. المدخنين لازم يدخنوا برة. وغير المدخنين ليهم بريك التفاحة. وفي الوقت اللي المدخنين بيدخنوا فيه، غير المدخنين يقدروا ياكلوا تفاحة. فكرة جامدة، مش كده؟",
+        "start": 21.02,
+        "end": 56.16
+      }
+    ]
+  },
+  "assets/ab-b11-pista25.mp3": {
+    "cd": 1,
+    "track": 25,
+    "aufgabe": "1",
+    "source": "audio",
+    "lines": [
+      {
+        "de": "Lektion 8. Training Aussprache. Übung 1.",
+        "ar": "الدرس 8. تدريب النطق. تمرين 1.",
+        "start": 0.0,
+        "end": 6.7
+      },
+      {
+        "de": "Gestern bin ich zu spät aufgewacht und habe deshalb den Bus verpasst.",
+        "ar": "امبارح صحيت متأخر، وعشان كده فاتني الباص.",
+        "sp": "A",
+        "start": 7.9,
+        "end": 14.84
+      },
+      {
+        "de": "Hätte ich nur meinen Wecker gestellt, dann wäre das alles nicht passiert.",
+        "ar": "لو كنت ظبّطت المنبه، كان ده كله ماحصلش.",
+        "sp": "A",
+        "start": 15.76,
+        "end": 20.28
+      },
+      {
+        "de": "Ich wollte das Auto nehmen, aber die Batterie war leer.",
+        "ar": "كنت عايز آخد العربية، بس البطارية كانت فاضية.",
+        "sp": "B",
+        "start": 22.3,
+        "end": 27.48
+      },
+      {
+        "de": "Das war vielleicht blöd. Ich habe mich so geärgert.",
+        "ar": "كانت حاجة تضايق بجد. اتضايقت أوي.",
+        "sp": "B",
+        "start": 27.48,
+        "end": 32.84
+      },
+      {
+        "de": "Dann habe ich das Auto von meiner Freundin genommen.",
+        "ar": "بعدها خدت عربية صاحبتي.",
+        "sp": "C",
+        "start": 34.48,
+        "end": 39.02
+      },
+      {
+        "de": "Hätte ich bloß das Fahrrad genommen.",
+        "ar": "لو كنت خدت العجلة بس.",
+        "sp": "C",
+        "start": 39.96,
+        "end": 42.24
+      },
+      {
+        "de": "Denn auf der Autobahn war Stau.",
+        "ar": "لأن الأوتوستراد كان زحمة.",
+        "sp": "D",
+        "start": 44.02,
+        "end": 48.08
+      },
+      {
+        "de": "Wäre ich wenigstens eine andere Strecke gefahren.",
+        "ar": "لو كنت مشيت طريق تاني على الأقل.",
+        "sp": "D",
+        "start": 49.08,
+        "end": 51.88
+      },
+      {
+        "de": "Ich wollte unbedingt noch pünktlich kommen und bin so schnell wie möglich gefahren.",
+        "ar": "كنت مصمم أوصل في الميعاد، وسوقت بأسرع ما يمكن.",
+        "sp": "E",
+        "start": 53.66,
+        "end": 60.42
+      },
+      {
+        "de": "Leider bin ich geblitzt worden.",
+        "ar": "للأسف الرادار صوّرني.",
+        "sp": "E",
+        "start": 61.46,
+        "end": 63.24
+      },
+      {
+        "de": "Wäre ich nur langsamer gefahren.",
+        "ar": "لو كنت سوقت أهدى بس.",
+        "sp": "E",
+        "start": 64.16,
+        "end": 66.08
+      },
+      {
+        "de": "Als ich in der Firma ankam, war ich so in Eile, dass ich den Schlüssel stecken ließ.",
+        "ar": "لما وصلت الشركة، كنت مستعجل لدرجة إني سبت المفتاح في الكونتاكت.",
+        "sp": "F",
+        "start": 68.02,
+        "end": 75.52
+      },
+      {
+        "de": "Hätte ich nur an den Autoschlüssel gedacht.",
+        "ar": "لو كنت افتكرت مفتاح العربية بس.",
+        "sp": "F",
+        "start": 76.28,
+        "end": 78.52
+      },
+      {
+        "de": "Denn als ich nach meinem Termin wieder zum Auto kam, war es weg.",
+        "ar": "لأني لما رجعت للعربية بعد المشوار، كانت مش موجودة.",
+        "sp": "G",
+        "start": 81.46,
+        "end": 87.0
+      },
+      {
+        "de": "Gestohlen. Muss denn wirklich alles schief gehen?",
+        "ar": "اتسرقت. يعني لازم كل حاجة تبوظ؟",
+        "sp": "G",
+        "start": 87.88,
+        "end": 92.3
+      },
+      {
+        "de": "Also das nächste Mal würde ich es ganz anders machen.",
+        "ar": "يعني المرة الجاية هعمل كل حاجة غير كده خالص.",
+        "sp": "H",
+        "start": 94.66,
+        "end": 99.96
+      }
+    ]
+  },
+  "assets/ab-b11-pista26.mp3": {
+    "cd": 1,
+    "track": 26,
+    "aufgabe": "2",
+    "source": "printed",
+    "lines": [
+      {
+        "de": "Hätte ich nur meinen Wecker gestellt! Dann wäre das alles nicht passiert!",
+        "ar": "يا ريتني كنت زبطت المنبه! ساعتها مكنش ده كله حصل!",
+        "start": 4.5,
+        "end": 13.34
+      },
+      {
+        "de": "Das war vielleicht blöd! Ich habe mich so geärgert.",
+        "ar": "ده كان غباء بجد! أنا كنت متضايق جداً.",
+        "start": 21.02,
+        "end": 29.02
+      },
+      {
+        "de": "Hätte ich bloß das Fahrrad genommen!",
+        "ar": "يا ريتني كنت خدت العجلة!",
+        "start": 35.56,
+        "end": 38.24
+      },
+      {
+        "de": "Wäre ich wenigstens eine andere Strecke gefahren!",
+        "ar": "يا ريتني على الأقل كنت مشيت طريق تاني!",
+        "start": 46.3,
+        "end": 49.32
+      },
+      {
+        "de": "Wäre ich nur langsamer gefahren!",
+        "ar": "يا ريتني كنت ماشي أهدى!",
+        "start": 57.68,
+        "end": 60.02
+      },
+      {
+        "de": "Hätte ich nur an den Autoschlüssel gedacht!",
+        "ar": "يا ريتني كنت فكرت في مفتاح العربية!",
+        "start": 68.1,
+        "end": 70.42
+      },
+      {
+        "de": "Muss denn wirklich alles schiefgehen?",
+        "ar": "لازم كل حاجة تبوظ كده؟",
+        "start": 78.38,
+        "end": 80.9
+      },
+      {
+        "de": "Also, das nächste Mal würde ich es ganz anders machen.",
+        "ar": "يعني، المرة الجاية هعملها بطريقة تانية خالص.",
+        "start": 88.86,
+        "end": 92.66
+      }
+    ]
+  },
+  "assets/ab-b11-pista27.mp3": {
+    "cd": 1,
+    "track": 27,
+    "aufgabe": "3",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Mann",
+        "de": "Ich habe mich so geärgert!",
+        "ar": "أنا كنت متضايق جداً!",
+        "start": 4.0,
+        "end": 6.36
+      },
+      {
+        "sp": "Frau",
+        "de": "Das verstehe ich.",
+        "ar": "أنا فاهماك.",
+        "start": 6.8,
+        "end": 8.44
+      },
+      {
+        "sp": "Mann",
+        "de": "Ich bin geblitzt worden.",
+        "ar": "الرادار صوّرني.",
+        "start": 14.64,
+        "end": 16.7
+      },
+      {
+        "sp": "Frau",
+        "de": "Oh je, das ist ja wirklich sehr ärgerlich.",
+        "ar": "يا لهوي، ده فعلاً مضايق جداً.",
+        "start": 17.98,
+        "end": 21.36
+      },
+      {
+        "sp": "Mann",
+        "de": "Als ich wieder zu meinem Auto kam, war es weg!",
+        "ar": "لما رجعت للعربية بتاعتي، لقيتها مش موجودة!",
+        "start": 29.72,
+        "end": 33.46
+      },
+      {
+        "sp": "Frau",
+        "de": "Nicht zu glauben.",
+        "ar": "مش معقول.",
+        "start": 34.46,
+        "end": 35.9
+      },
+      {
+        "sp": "Mann",
+        "de": "Also, das nächste Mal würde ich es ganz anders machen.",
+        "ar": "يعني، المرة الجاية هعملها بطريقة تانية خالص.",
+        "start": 43.52,
+        "end": 47.84
+      },
+      {
+        "sp": "Frau",
+        "de": "Ärgere dich nicht! Alles im Leben hat einen Sinn.",
+        "ar": "متتضايقش! كل حاجة في الدنيا ليها معنى.",
+        "start": 48.62,
+        "end": 52.68
+      }
+    ]
+  },
+  "assets/ab-b11-pista28.mp3": {
+    "cd": 1,
+    "track": 28,
+    "aufgabe": "1",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Radiomoderatorin",
+        "de": "Guten Tag, liebe Hörerinnen und Hörer. Herzlich willkommen zu unserer Sendung „Unterwegs“.",
+        "ar": "نهاركم سعيد يا مستمعينا الأعزاء. أهلاً بيكم في برنامجنا “على الطريق“.",
+        "start": 15.6,
+        "end": 22.82
+      },
+      {
+        "sp": "Radiomoderatorin",
+        "de": "Haben Sie sich heute schon über etwas gefreut? Wann waren Sie eigentlich zuletzt so richtig glücklich? Und was bedeutet Glück überhaupt?",
+        "ar": "اتبسطتوا بحاجة النهاردة؟ إمتى آخر مرة كنتوا مبسوطين بجد؟ وإيه أصلاً معنى السعادة؟",
+        "start": 23.7,
+        "end": 34.28
+      },
+      {
+        "sp": "Radiomoderatorin",
+        "de": "Unser Reporter von „Unterwegs“ hat sich auf die Suche nach dem Glück gemacht. Er hat Menschen, die er zufällig in der Stadt getroffen hat, über ihre Glücksmomente gefragt.",
+        "ar": "مراسلنا بتاع “على الطريق“ راح يدوّر على السعادة. سأل ناس قابلهم بالصدفة في المدينة عن أسعد لحظاتهم.",
+        "start": 35.26,
+        "end": 45.28
+      }
+    ]
+  },
+  "assets/ab-b11-pista29.mp3": {
+    "cd": 1,
+    "track": 29,
+    "aufgabe": "2 und 3",
+    "source": "printed",
+    "lines": [
+      {
+        "sp": "Mann 1",
+        "de": "Ach ja. Ich habe monatelang hier in Berlin ein Zimmer in einer WG gesucht. Ich hatte mir schon mindestens 20 Zimmer angeschaut – aber ohne Erfolg. Es war wirklich hoffnungslos. Als ich eines Tages mal wieder mit der U-Bahn fuhr, fand ich auf dem Platz neben mir eine Zeitung mit Wohnungsanzeigen. Die habe ich mir angeschaut. Da lächelte mich eine sympathische junge Frau an und fragte mich, ob ich ein Zimmer suche. Sie erzählte mir, dass in ihrer WG ein Zimmer frei ist. Ich habe das Zimmer gleich besichtigt und jetzt wohne ich schon ein halbes Jahr dort. Mein Zimmer ist total schön und meine Mitbewohnerin und ich verstehen uns super.",
+        "ar": "آه أيوه. أنا كنت بدور على أوضة في سكن مشترك هنا في برلين شهور. شفت على الأقل 20 أوضة – بس من غير فايدة. كان الوضع ميئوس منه فعلاً. وفي يوم وأنا راكب المترو زي كل مرة، لقيت جرنال فيه إعلانات سكن على الكرسي اللي جنبي. بصيت فيه. وساعتها بنت شابة لطيفة بصتلي وابتسمت وسألتني لو كنت بدور على أوضة. قالتلي إن في أوضة فاضية في السكن المشترك بتاعها. روحت شفت الأوضة على طول ودلوقتي أنا ساكن هناك من نص سنة. أوضتي جميلة جداً وأنا وشريكتي في السكن متفاهمين أوي.",
+        "start": 6.26,
+        "end": 48.38
+      },
+      {
+        "sp": "Mann 2",
+        "de": "Mein schönster Glücksmoment war im letzten Urlaub. Wir wollten am Meer campen und weil es keinen Campingplatz in der Nähe gab, haben wir einfach an einem einsamen Strand geschlafen. Das Zelt haben wir gar nicht aufgebaut. In der Nacht konnte ich den Sternenhimmel sehen und das Rauschen vom Meer hören. Am Morgen wurden wir von der Sonne geweckt. Das war wunderschön.",
+        "ar": "أحلى لحظة سعادة في حياتي كانت في أخر أجازة. كنا عايزين نخيم على البحر وعشان مكنش في مكان تخييم قريب، نمنا ببساطة على شاطئ فاضي. والخيمة أصلاً مركبناهاش. بالليل كنت شايف سما مليانة نجوم وسامع صوت البحر. والصبح صحينا على الشمس. كان منظر رااائع.",
+        "start": 52.94,
+        "end": 77.94
+      },
+      {
+        "sp": "Frau",
+        "de": "Ich weiß nicht, also Glück, das sind für mich die einfachen Dinge im Alltag. Wenn ich aufwache und die Sonne mir ins Gesicht scheint. Wenn mich ein lieber Mensch anlächelt oder wenn meine Kinder ein Bild malen und es mir dann ganz stolz zeigen. Solche Momente finde ich sehr schön. Das ist für mich Glück. Es muss nicht der Lottogewinn oder irgendetwas Großes sein.",
+        "ar": "مش عارفة، يعني السعادة بالنسبالي هي الحاجات البسيطة في اليوم العادي. لما أصحى والشمس داخلة في وشي. لما حد حبيب يبتسملي، أو لما عيالي يرسموا رسمة ويفتخروا يوروهالي. اللحظات دي بشوفها جميلة جداً. دي السعادة بالنسبالي. مش لازم تكون كسب في اللوتو أو حاجة كبيرة.",
+        "start": 83.84,
+        "end": 108.34
+      },
+      {
+        "sp": "Mann 3",
+        "de": "Ich arbeite in einem Supermarkt. Die meisten von unseren Kunden sind sehr nett, sie grüßen und sind höflich. Eine hübsche, junge Frau fand ich aber immer besonders sympathisch. An einem Samstagabend, kurz vor Ladenschluss, stand sie mal wieder bei mir an der Kasse. Nachdem ich schon alles in die Kasse getippt hatte, bemerkte sie, dass sie ihre Geldbörse vergessen hatte. Die Situation war ziemlich unangenehm. Da hab' ich angeboten, ihren Einkauf von meinem eigenen Geld zu zahlen. Sie sollte mir das Geld dann am Montag bringen. Aus irgendeinem Grund habe ich ihr vertraut. Und tatsächlich brachte sie mir das Geld gleich am nächsten Montag. Sie hat mich dann zum Essen eingeladen. Und heute sind wir ein Paar.",
+        "ar": "أنا شغال في سوبرماركت. أغلب زباينا لطاف جداً، بيسلموا ومحترمين. بس كانت في بنت شابة جميلة كانت عاجباني بشكل خاص. وفي يوم سبت بالليل، قبل ما نقفل بشوية، وقفت عندي على الكاشير تاني. وبعد ما خلاص سجلت كل حاجة، اكتشفت إنها ناسية محفظتها. الموقف كان محرج جداً. ساعتها اقترحت إني أدفع حساب مشترياتها من فلوسي أنا. وقلتلها تجيب الفلوس يوم الاتنين. ولسبب مش عارف، أنا وثقت فيها. وفعلاً جابت الفلوس يوم الاتنين اللي بعده على طول. وبعدين عزمتني على الأكل. والنهاردة إحنا مع بعض.",
+        "start": 114.94,
+        "end": 161.04
+      },
+      {
+        "sp": "Mann 4",
+        "de": "Also, ich bin Fußballfan und Glück, das ist für mich, wenn Borussia Dortmund gewinnt. Ich schaue mir die Spiele meistens in einer Kneipe an. Das ist lustiger, als alleine zu Hause vor dem Fernseher zu sitzen. Und wenn Dortmund gewinnt, dann feiern alle zusammen auf der Straße. So wie letztes Jahr, als Borussia Deutscher Meister geworden ist. Wir haben die ganze Nacht gefeiert. Das war toll!",
+        "ar": "يعني، أنا مشجع كورة والسعادة بالنسبالي هي إن بروسيا دورتموند يكسب. بتفرج على الماتشات في الغالب في البار. أحلى من إني أقعد لوحدي في البيت قدام التلفزيون. ولما دورتموند يكسب، كل الناس بتحتفل مع بعض في الشارع. زي السنة اللي فاتت لما بروسيا خد الدوري الألماني. فضلنا نحتفل طول الليل. كان رائع!",
+        "start": 165.28,
+        "end": 195.78
+      }
+    ]
+  },
+  "assets/ab-b11-pista30.mp3": {
+    "cd": 1,
+    "track": 30,
+    "aufgabe": "1",
+    "source": "audio",
+    "lines": [
+      {
+        "de": "Training Aussprache. Übung 1.",
+        "ar": "تدريب النطق. تمرين 1.",
+        "start": 0.0,
+        "end": 4.9
+      },
+      {
+        "de": "bar.",
+        "ar": "بار.",
+        "start": 6.08,
+        "end": 6.8
+      },
+      {
+        "de": "Kasse.",
+        "ar": "الكاشير.",
+        "start": 8.68,
+        "end": 9.52
+      },
+      {
+        "de": "jahrelang.",
+        "ar": "سنين طويلة.",
+        "start": 10.92,
+        "end": 12.32
+      },
+      {
+        "de": "Lächeln.",
+        "ar": "ابتسامة.",
+        "start": 13.64,
+        "end": 14.72
+      },
+      {
+        "de": "erzählen.",
+        "ar": "يحكي.",
+        "start": 16.12,
+        "end": 17.44
+      },
+      {
+        "de": "Tee.",
+        "ar": "شاي.",
+        "start": 20.56,
+        "end": 21.96
+      },
+      {
+        "de": "rennen.",
+        "ar": "يجري.",
+        "start": 21.96,
+        "end": 22.74
+      },
+      {
+        "de": "bitter.",
+        "ar": "مرّ.",
+        "start": 24.48,
+        "end": 25.3
+      },
+      {
+        "de": "frieren.",
+        "ar": "يبردان.",
+        "start": 26.82,
+        "end": 28.22
+      },
+      {
+        "de": "genießen.",
+        "ar": "يستمتع.",
+        "start": 29.1,
+        "end": 30.44
+      },
+      {
+        "de": "Hoffnung.",
+        "ar": "أمل.",
+        "start": 31.86,
+        "end": 32.96
+      },
+      {
+        "de": "so.",
+        "ar": "كده.",
+        "start": 34.26,
+        "end": 34.98
+      },
+      {
+        "de": "plötzlich.",
+        "ar": "فجأة.",
+        "start": 36.58,
+        "end": 37.98
+      },
+      {
+        "de": "fröhlich.",
+        "ar": "مبسوط.",
+        "start": 39.4,
+        "end": 40.8
+      },
+      {
+        "de": "Jugend.",
+        "ar": "شباب.",
+        "start": 42.3,
+        "end": 43.0
+      },
+      {
+        "de": "Wunsch.",
+        "ar": "أمنية.",
+        "start": 44.94,
+        "end": 45.76
+      },
+      {
+        "de": "Gefühle.",
+        "ar": "مشاعر.",
+        "start": 47.26,
+        "end": 48.66
+      },
+      {
+        "de": "glücklich.",
+        "ar": "مبسوط أوي.",
+        "start": 48.66,
+        "end": 50.68
+      }
+    ]
+  },
+  "assets/ab-b11-pista31.mp3": {
+    "cd": 1,
+    "track": 31,
+    "aufgabe": "3",
+    "source": "audio",
+    "lines": [
+      {
+        "de": "Übung 3.",
+        "ar": "تمرين 3.",
+        "start": 0.0,
+        "end": 1.36
+      },
+      {
+        "de": "bar.",
+        "ar": "بار.",
+        "start": 2.8,
+        "end": 3.62
+      },
+      {
+        "de": "Kasse.",
+        "ar": "الكاشير.",
+        "start": 7.5,
+        "end": 8.22
+      },
+      {
+        "de": "jahrelang.",
+        "ar": "سنين طويلة.",
+        "start": 12.64,
+        "end": 14.04
+      },
+      {
+        "de": "Lächeln.",
+        "ar": "ابتسامة.",
+        "start": 18.14,
+        "end": 19.54
+      },
+      {
+        "de": "erzählen.",
+        "ar": "يحكي.",
+        "start": 22.92,
+        "end": 24.32
+      },
+      {
+        "de": "Tee.",
+        "ar": "شاي."
+      },
+      {
+        "de": "rennen.",
+        "ar": "يجري.",
+        "start": 26.92,
+        "end": 33.56
+      },
+      {
+        "de": "bitter.",
+        "ar": "مرّ.",
+        "start": 37.32,
+        "end": 38.08
+      },
+      {
+        "de": "frieren.",
+        "ar": "يبردان.",
+        "start": 42.32,
+        "end": 43.18
+      },
+      {
+        "de": "genießen.",
+        "ar": "يستمتع.",
+        "start": 47.32,
+        "end": 48.02
+      },
+      {
+        "de": "Hoffnung.",
+        "ar": "أمل.",
+        "start": 51.74,
+        "end": 52.44
+      },
+      {
+        "de": "so.",
+        "ar": "كده.",
+        "start": 55.42,
+        "end": 57.56
+      },
+      {
+        "de": "plötzlich.",
+        "ar": "فجأة.",
+        "start": 61.84,
+        "end": 62.54
+      },
+      {
+        "de": "fröhlich.",
+        "ar": "مبسوط.",
+        "start": 66.76,
+        "end": 68.16
+      },
+      {
+        "de": "Jugend.",
+        "ar": "شباب.",
+        "start": 71.92,
+        "end": 73.32
+      },
+      {
+        "de": "Wunsch.",
+        "ar": "أمنية."
+      },
+      {
+        "de": "Gefühle.",
+        "ar": "مشاعر.",
+        "start": 76.56,
+        "end": 82.88
+      },
+      {
+        "de": "glücklich.",
+        "ar": "مبسوط أوي.",
+        "start": 86.58,
+        "end": 87.98
+      }
+    ]
+  },
+  "assets/ab-b11-pista32.mp3": {
+    "cd": 1,
+    "track": 32,
+    "aufgabe": "1",
+    "source": "audio",
+    "note": "The word at 27.94-29.34 comes out as 'Geehrte' on three separate speech-to-text passes and cannot be checked against a printed list here. It may be a form of geehrte from a letter opening. Worth one listen before this track is called done.",
+    "lines": [
+      {
+        "de": "Lektion 12. Training Aussprache. Übung 1.",
+        "ar": "الدرس 12. تدريب النطق. تمرين 1.",
+        "start": 0.0,
+        "end": 6.76
+      },
+      {
+        "de": "Tagesordnung.",
+        "ar": "جدول الأعمال.",
+        "start": 6.76,
+        "end": 10.56
+      },
+      {
+        "de": "Mitarbeiter.",
+        "ar": "الزمايل.",
+        "start": 15.5,
+        "end": 16.9
+      },
+      {
+        "de": "Vereinbarung.",
+        "ar": "اتفاق.",
+        "start": 22.3,
+        "end": 23.7
+      },
+      {
+        "de": "Geehrte.",
+        "ar": "المحترمة.",
+        "start": 27.98,
+        "end": 29.38
+      },
+      {
+        "de": "Betriebsausflug.",
+        "ar": "رحلة الشركة.",
+        "start": 34.54,
+        "end": 35.94
+      },
+      {
+        "de": "geeignet.",
+        "ar": "مناسب.",
+        "start": 40.5,
+        "end": 41.2
+      },
+      {
+        "de": "verabschieden.",
+        "ar": "يودّع.",
+        "start": 47.4,
+        "end": 48.8
+      },
+      {
+        "de": "beachten.",
+        "ar": "ياخد باله.",
+        "start": 52.06,
+        "end": 52.76
+      },
+      {
+        "de": "unermüdlich.",
+        "ar": "ما بيكلّش.",
+        "start": 58.32,
+        "end": 59.72
+      }
+    ]
+  },
+  "assets/ab-b11-pista33.mp3": {
+    "cd": 1,
+    "track": 33,
+    "aufgabe": "2",
+    "source": "audio",
+    "lines": [
+      {
+        "de": "Übung 2.",
+        "ar": "تمرين 2.",
+        "start": 0.0,
+        "end": 1.48
+      },
+      {
+        "de": "Sehr geehrte Frau Altmann.",
+        "ar": "حضرة الأستاذة ألتمان المحترمة.",
+        "sp": "A",
+        "start": 2.9,
+        "end": 7.38
+      },
+      {
+        "de": "Ich schicke Ihnen die Tagesordnung noch einmal im Anhang.",
+        "ar": "هبعتلك جدول الأعمال تاني في المرفقات.",
+        "sp": "A",
+        "start": 8.16,
+        "end": 12.18
+      },
+      {
+        "de": "Mein Praktikum ist zu Ende.",
+        "ar": "تدريبي خلص.",
+        "sp": "B",
+        "start": 23.46,
+        "end": 27.12
+      },
+      {
+        "de": "Ich bedanke mich für die herzliche Aufnahme und die kollegiale Unterstützung und verabschiede mich von Ihnen.",
+        "ar": "بشكركم على الاستقبال الحلو والدعم من الزمايل، وبودعكم.",
+        "sp": "B",
+        "start": 27.12,
+        "end": 35.16
+      },
+      {
+        "de": "Liebe Mitarbeiterinnen und Mitarbeiter",
+        "ar": "أعزائي الزملاء والزميلات",
+        "sp": "C",
+        "start": 50.0,
+        "end": 54.18
+      },
+      {
+        "de": "Vielen Dank für Ihren unermüdlichen Einsatz.",
+        "ar": "شكراً جزيلاً على مجهودكم اللي مبيوقفش.",
+        "sp": "C",
+        "start": 54.18,
+        "end": 58.28
+      },
+      {
+        "de": "Bitte beachten Sie, nicht alle Themen sind für Small Talk geeignet.",
+        "ar": "خدوا بالكم، مش كل المواضيع تنفع للكلام العابر.",
+        "sp": "D",
+        "start": 69.94,
+        "end": 77.12
+      },
+      {
+        "de": "Ich schicke Ihnen, nicht alle Themen sind für Small Talk geeignet.",
+        "ar": "خدوا بالكم، مش كل المواضيع تنفع للكلام العابر.",
+        "sp": "D",
+        "start": 84.94,
+        "end": 86.34
+      }
+    ]
+  }
 }

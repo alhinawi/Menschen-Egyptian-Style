@@ -64,7 +64,7 @@
       {
         "sp": "Paul",
         "de": "Es geht aber nicht. Kannst du mir bitte mal helfen, Opa?",
-        "ar": "بس مش عارف. ممكن تساعدني يا جدو؟",
+        "ar": "بس مش ماشية معايا. ممكن تساعدني يا جدو؟",
         "start": 49.12,
         "end": 53.24
       },
@@ -107,7 +107,7 @@
       {
         "sp": "Opa",
         "de": "Einmal war sein Vater sehr krank. Er konnte nicht in die Bäckerei gehen und backen. Also hat er Onkel Willi darum gebeten. Aber Onkel Willi ist zu spät aus dem Bett gekommen.",
-        "ar": "مرة أبوه كان تعبان جداً. ما قدرش يروح المخبز يعجن. فطلب من عم ويللي يعمله الشغل. بس عم ويللي صحى متأخر.",
+        "ar": "مرة أبوه كان تعبان جداً. ما قدرش يروح المخبز يخبز. فطلب من عم ويللي يعمله الشغل. بس عم ويللي صحى متأخر.",
         "start": 21.36,
         "end": 35.64
       },
@@ -121,14 +121,14 @@
       {
         "sp": "Opa",
         "de": "Sie haben gestritten. Großvater hat gerufen: „Nie machst du, was ich sage. Geh doch dahin, wo der Pfeffer wächst“.",
-        "ar": "اتخانقوا. الجد صرخ: «عمرك ما هتعمل اللي أقوله. روح بقى عند اللي بيطلع فيه الفلفل».",
+        "ar": "اتخانقوا. الجد صرخ: «عمرك ما هتعمل اللي أقوله. روح في داهية».",
         "start": 49.58,
         "end": 59.0
       },
       {
         "sp": "Opa",
         "de": "Und wisst ihr, was dann passiert ist? Am nächsten Tag hat Onkel Willi sich ein Motorrad gekauft und ist dorthin gefahren, wo der Pfeffer wächst. Nach Indien! Er war schon verrückt, mein Onkel Willi!",
-        "ar": "وتعرفوا إيه اللي حصل بعد كده؟ تاني يوم عم ويللي اشترى موتوسيكل وراح عند اللي بيطلع فيه الفلفل. الهند! كان مجنون فعلاً، عم ويللي بتاعي!",
+        "ar": "وتعرفوا إيه اللي حصل بعد كده؟ تاني يوم عم ويللي اشترى موتوسيكل وراح للمكان اللي بيطلع فيه الفلفل. الهند! كان مجنون فعلاً، عم ويللي بتاعي!",
         "start": 60.36,
         "end": 78.52
       }
@@ -200,7 +200,7 @@
       {
         "sp": "1 Stefan",
         "de": "Wenn ich in eine Wohnung einziehe, stelle ich zuerst das Sofa in das Wohnzimmer. Dann stelle ich das Fernsehgerät vor das Sofa. Das Fernsehgerät muss vor dem Sofa stehen. Sonst ist es nicht gemütlich.",
-        "ar": "لما أدخل شقة جديدة، أول حاجة أحط الكنبة في الصالة. بعدين أحط التلفزيون قدام الكنبة. التلفزيون لازم يبقى قدام الكنبة، وإلا مش هيبقى فيه دفا.",
+        "ar": "لما أدخل شقة جديدة، أول حاجة أحط الكنبة في الصالة. بعدين أحط التلفزيون قدام الكنبة. التلفزيون لازم يبقى قدام الكنبة، وإلا مش هيبقى مريح.",
         "start": 4.52,
         "end": 17.0
       },
@@ -286,7 +286,7 @@
       {
         "sp": "Luisa Bauer",
         "de": "Ich freue mich so über unsere tolle Arbeit in den letzten 10 Jahren … und ich bin auch restlos glücklich … mit Euch!",
-        "ar": "أنا مبسوطة جداً بالشغل الحلو اللي عملناه في العشر سنين اللي فاتوا... وأنا مبسوطة تماماً... معاكم!",
+        "ar": "أنا مبسوطة جداً بالشغل الحلو اللي عملناه في الـ10 سنين اللي فاتوا... وأنا مبسوطة تماماً... معاكم!",
         "start": 41.26,
         "end": 50.54
       },
@@ -468,7 +468,7 @@
       {
         "sp": "Olli",
         "de": "Hallo? Wir würden gern bestellen. Kann es sein, dass er uns nicht sehen will?",
-        "ar": "هالو؟ إحنا عايزين نطلب. معقولة إنه مش شايفنا؟",
+        "ar": "لو سمحت! إحنا عايزين نطلب. معقولة إنه مش شايفنا؟",
         "start": 38.42,
         "end": 44.58
       },
@@ -723,7 +723,7 @@
       {
         "sp": "Herr Peters",
         "de": "Ich...ich hätte schon früher anfangen sollen. Ich will endlich ... ein paar Pfunde verlieren. Aber mein innerer Schweinehund...",
-        "ar": "أنا... كان لازم أبدأ من بدري. أنا عايز على الآخر... أخس شوية كيلو. بس الكسل اللي جوايا...",
+        "ar": "أنا... كان لازم أبدأ من بدري. أنا عايز أخيراً... أخس شوية كيلو. بس الكسل اللي جوايا...",
         "start": 30.78,
         "end": 39.34
       },
@@ -935,7 +935,7 @@
       {
         "sp": "Dr. Watzeck",
         "de": "Frau … ähh … ähh … Frau Charlotte Brudler, bitte ins Sprechzimmer. Guten Tag Frau Brudler! … Bitte, nehmen Sie Platz!",
-        "ar": "مدام... إحم... إحم... مدام شارلوت برودلر، تفضلي في غرفة الكشف. أهلاً يا مدام برودلر! ... اتفضلي حضرتك اقعدي!",
+        "ar": "مدام... إحم... إحم... مدام شارلوت برودلر، تفضلي في غرفة الكشف. أهلاً يا مدام برودلر! ... اتفضلي اقعدي!",
         "start": 24.68,
         "end": 39.56
       },
@@ -1393,7 +1393,7 @@
       {
         "sp": "Supermarkt-Lautsprecherstimme",
         "de": "Sie suchen ein stilles Mineralwasser? … Probieren Sie doch mal „Pur-A-Quell“. … Heute im Sonderangebot: Nehmen Sie drei Flaschen mit und bezahlen Sie nur für zwei! … „Pur-A-Quell“ … direkt aus der Natur!",
-        "ar": "لو حضرتك بتدور على مياه معدنية من غير كربونات؟ ... حضرتك تجرب «بور-أ-كويل». ... النهاردة في عرض خاص: تلات إزاز وتدفع اتنين بس! ... «بور-أ-كويل»... طبيعية على طول!",
+        "ar": "لو حضرتك بتدور على مياه معدنية من غير كربونات؟ ... حضرتك تجرب «بور-أ-كويل». ... النهاردة في عرض خاص: تلات إزاز وتدفع اتنين بس! ... «بور-أ-كويل»... طالعة من الطبيعة على طول!",
         "start": 61.68,
         "end": 74.32
       }
@@ -1605,7 +1605,7 @@
       {
         "sp": "Otto",
         "de": "Ach Ja!? … Und woher soll ICH das wissen, lieber Bruno? … Ich wohne seit gestern Abend hier … Seit genau … Moment!… seit genau 18 Stunden.",
-        "ar": "آها بجد؟! ... وأنا أعرف منين يا برونو العزيز؟ ... أنا ساكن هنا من امبارح بالليل... من بالظبط... لحظة!... من 18 ساعة بالظبط.",
+        "ar": "آها بجد؟! ... وأنا أعرف منين يا برونو العزيز؟ ... أنا ساكن هنا من امبارح بالليل... من بالظبط... لحظة!... بقالي 18 ساعة بالظبط.",
         "start": 42.5,
         "end": 53.7
       },

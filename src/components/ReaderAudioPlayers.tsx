@@ -63,7 +63,17 @@ function Player({audio}:{audio:HTMLAudioElement}){
   const top=el.offsetTop-(list.clientHeight-el.offsetHeight)/2;
   list.scrollTo({top:Math.max(0,top),left:0,behavior:'smooth'});
  },[activeLine,showTranscript]);
- const seekTo=(t:number)=>{audio.currentTime=t;void audio.play().catch(()=>{})};
+ // A row tap has to land on that row even when the track was only just switched to:
+ // on a host without range support the element is still the plain file until the
+ // blob swap lands, and a currentTime set before that is dropped, which restarted
+ // the track from 0. Remember the target on the element so the swap can honour it,
+ // and apply it as soon as the media can take a seek.
+ const seekTo=(t:number)=>{
+  const apply=()=>{try{audio.currentTime=t}catch{/* not seekable yet */}void audio.play().catch(()=>{})};
+  audio.dataset.seekTarget=String(t);
+  if(audio.readyState>=1&&audio.seekable.length>0)apply();
+  else{const once=()=>{audio.removeEventListener('loadedmetadata',once);apply()};audio.addEventListener('loadedmetadata',once)}
+ };
  const hasTranscript=!!(transcript&&transcript.lines.length>0);
  return <section className="readerAudioPlayer" aria-label={label}>
   <div className="readerAudioHeading"><strong>{label}</strong>{hasTranscript&&<button type="button" className="readerAudioTranscriptToggle" aria-pressed={showTranscript} aria-label="Transkript anzeigen" onClick={()=>setShowTranscript(v=>!v)}>Transkript</button>}<output aria-label="Playback time">{time(state.time)} / {time(duration)}</output></div>
