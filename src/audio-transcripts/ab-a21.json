@@ -23,7 +23,7 @@
       {
         "sp": "Peter",
         "de": "Hier spricht Peter, jetzt bist du nicht da. Das ist echt blöd. Ähm... Ich glaube, ich habe mein Handy bei dir vergessen. Vielleicht liegt es im Flur auf dem Regal in der Ecke. Kannst du es bitte suchen und mich dann anrufen? Ich brauche mein Handy unbedingt ganz schnell wieder. Danke! Bis morgen!",
-        "ar": "هنا بيت. انت مش موجود دلوقتي. ده وحش بجد. أمم... أعتقد إني نسيت موبايلي عندك. يمكن يكون في الصالة على الرف في الركن. ممكن تدوّر عليه وتكلمني؟ أنا محتاج موبايلي ضروري وبسرعة. شكرًا! أشوفك بكره!",
+        "ar": "هنا بيت. انت مش موجود دلوقتي. ده وحش بجد. أمم... أعتقد إني نسيت موبايلي عندك. يمكن يكون في الطرقة على الرف في الركن. ممكن تدوّر عليه وتكلمني؟ أنا محتاج موبايلي ضروري وبسرعة. شكرًا! أشوفك بكره!",
         "start": 4.72,
         "end": 31.02
       }
@@ -101,8 +101,8 @@
       },
       {
         "sp": "Leo",
-        "de": "Nein, was denkst du denn. Ich bin morgens schon um halb sechs aufgestanden und habe bis abends gearbeitet. Dann bin ich hundemüde wieder in mein Bett Das Aufstehen war schlimm.",
-        "ar": "لأ، انت بتفكري في إيه. أنا كنت بصحى الصبح الساعة 5 ونص واشتغل لحد بالليل. وبعدين أرجع سريري ميت من التعب. الصحيان كان صعب.",
+        "de": "Nein, was denkst du denn. Ich bin morgens schon um halb sechs aufgestanden und habe bis abends gearbeitet. Dann bin ich hundemüde wieder in mein Bett gegangen. Das Aufstehen war schlimm.",
+        "ar": "لأ، انت بتفكري في إيه. أنا كنت بصحى الصبح الساعة 5 ونص واشتغل لحد بالليل. وبعدين رجعت سريري ميت من التعب. القومة من السرير كانت صعبة. الصحيان كان صعب.",
         "start": 54.74,
         "end": 67.82
       },
@@ -332,7 +332,7 @@
       {
         "sp": "Sandra",
         "de": "Aber am allermeisten freue ich mich auf das Sónar Festival. Das findet dann gerade statt und für einen Tag haben wir sogar schon Karten.",
-        "ar": "بس أكتر حاجة متحمسة ليها هي مهرجان سونار. هو بيبقى شغال وقتها، وكمان عندنا تذاكر ليوم كامل.",
+        "ar": "بس أكتر حاجة متحمسة ليها هي مهرجان سونار. هو بيبقى شغال وقتها، وكمان عندنا تذاكر ليوم واحد.",
         "start": 77.74,
         "end": 87.2
       },
@@ -683,7 +683,7 @@
       {
         "sp": "Frau",
         "de": "Ich hätte gern die Fischsuppe und das Steak. Aber nicht mit Reis bitte, sondern mit Pommes frites.",
-        "ar": "عايزة شوربة سمك وستيك. بس من غير رز لو سمحت، بدله بطاطس مقلية.",
+        "ar": "عايزة شوربة سمك وستيك. بس من غير رز لو سمحت، بدالها بطاطس مقلية.",
         "start": 23.34,
         "end": 28.54
       },
@@ -809,7 +809,7 @@
       {
         "sp": "Moderator",
         "de": "Sehr schön. Na dann viel Spaß und vielen Dank, Frau Bah … Unsere nächste Anruferin ist Frau Meißner. Frau Meißner, guten Tag. Was sagen Sie zu Kochsendungen?",
-        "ar": "حلو أوي. يبقى استمتعي، وشكراً جزيلاً يا مدام باه... المتصلة اللي بعدها مدام ماينر. أهلاً يا مدام ماينر. حضرتك تقولي إيه عن برامج الطبخ؟",
+        "ar": "حلو أوي. يبقى استمتعي، وشكراً جزيلاً يا مدام باه... المتصلة اللي بعدها مدام مايسنر. أهلاً يا مدام مايسنر. حضرتك تقولي إيه عن برامج الطبخ؟",
         "start": 40.48,
         "end": 52.26
       },
@@ -823,7 +823,7 @@
       {
         "sp": "Moderator",
         "de": "Gut, Frau Meißner, verstehe. Vielen Dank für Ihren Anruf. … Und nun Herr Bielenberg aus Gütersloh. Was ist Ihre Meinung, Herr Bielenberg?",
-        "ar": "تمام يا مدام ماينر، فاهم. شكراً على اتصال حضرتك... والآن معانا الأستاذ بيلينبرج من جوترسلو. رأي حضرتك إيه يا أستاذ بيلينبرج؟",
+        "ar": "تمام يا مدام مايسنر، فاهم. شكراً على اتصال حضرتك... والآن معانا الأستاذ بيلينبرج من جوترسلو. رأي حضرتك إيه يا أستاذ بيلينبرج؟",
         "start": 83.46,
         "end": 92.82
       },
@@ -1057,7 +1057,7 @@
       {
         "sp": "",
         "de": "Ach, Rita! Nimm du das in die Hand!",
-        "ar": "يا ريتا! خديها إنتي في إيدك!",
+        "ar": "يا ريتا! إنتي اللي تتولي الموضوع!",
         "start": 21.34,
         "end": 23.96
       }
@@ -1567,7 +1567,7 @@
       {
         "sp": "",
         "de": "Geschirr – Glas – Gabel",
-        "ar": "أطقم الأكل – كوباية زجاج – شوكة"
+        "ar": "المواعين – كوباية زجاج – شوكة"
       },
       {
         "sp": "",
@@ -1652,7 +1652,7 @@
       {
         "sp": "",
         "de": "Meine Mitarbeiter arbeiten gern hier, weil die Arbeit so interessant ist.",
-        "ar": "موظفيني بيحبوا يشتغلوا هنا لأن الشغل مثير للاهتمام.",
+        "ar": "موظفيني بيحبوا يشتغلوا هنا لأن الشغل مشوّق.",
         "start": 13.14,
         "end": 20.28
       },
@@ -1681,7 +1681,7 @@
       {
         "sp": "",
         "de": "Meine Mitarbeiter arbeiten gern hier, weil die Arbeit so interessant ist.",
-        "ar": "موظفيني بيحبوا يشتغلوا هنا لأن الشغل مثير للاهتمام.",
+        "ar": "موظفيني بيحبوا يشتغلوا هنا لأن الشغل مشوّق.",
         "start": 21.18,
         "end": 31.26
       },
