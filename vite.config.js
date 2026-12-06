@@ -192,10 +192,20 @@ export default defineConfig({define:{__MENSCHEN_TTS__:JSON.stringify(ON_CLOUDFLA
    else if(files.length-mp3s.length<=2)lines.push(`/assets/${dir.name}/* https://menscheny-audio.pages.dev/assets/${dir.name}/:splat 302`); // non-mp3 strays here are build-time docs, never fetched
    else for(const f of mp3s)lines.push(`/assets/${dir.name}/${f} https://menscheny-audio.pages.dev/assets/${dir.name}/${f} 302`);
   }
-  // Root-level recordings share a dozen families (ab-cd1-, kb-a21-cd1-, ...). One prefix rule
-  // per family replaces 362 exact rules: a splat inside the segment keeps the file small and
-  // still redirects only audio, because no image, bundle or directory starts with a family.
-  const ROOT_AUDIO_FAMILIES = ['ab-cd1-', 'ab-a21-cd1-', 'ab-a22-cd2-', 'kb-cd1-', 'kb-a21-cd1-', 'kb-a22-cd2-', 'kb-cd3-', 'kb-cd2-', 'ab-cd2-', 'ab-a12-cd2-', 'kb-a12-cd3-', 'ab-a12-track'];
+  // Root-level recordings share a handful of families (ab-cd1-track, kb-a21-cd1-track, ...). One
+  // prefix rule per family replaces hundreds of exact rules: a splat inside the segment keeps the
+  // file small and still redirects only audio, because no image, bundle or directory starts with a
+  // family name.
+  // The families are derived from src/audio-cdn-manifest.json, not from fs.readdirSync('assets'):
+  // the manifest is the record of what is published on the audio host, while a family that exists
+  // only there and was never committed here would get no rule and fall through to the SPA shell.
+  // Only root-level keys count (the directory splats above cover everything nested), and the
+  // trailing track number is dropped so the prefix stops at the family name and the splat carries
+  // the rest of the filename.
+  const AUDIO_MANIFEST = JSON.parse(fs.readFileSync('src/audio-cdn-manifest.json','utf8'));
+  const ROOT_AUDIO_FAMILIES = [...new Set(Object.keys(AUDIO_MANIFEST)
+    .filter(key => key.split('/').length === 2)
+    .map(key => path.basename(key).replace(AUDIO_FILE,'').replace(/\d+$/,'')))].sort();
   for(const family of ROOT_AUDIO_FAMILIES)lines.push(`/assets/${family}* https://menscheny-audio.pages.dev/assets/${family}:splat 302`);
   fs.writeFileSync(path.join('dist','_redirects'),lines.join('\n')+'\n');
   console.log(`[cf-audio] _redirects: ${lines.length} audio rules`);
