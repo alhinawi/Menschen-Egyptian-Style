@@ -179,7 +179,18 @@ export async function ensureSeekable(a: HTMLAudioElement, resumeAt?: number): Pr
     // A web page is not a recording: say so at once and leave the original source in place, so the
     // slow path still plays. Anything else stays quiet here; the element's own error event above
     // reports it if playback actually fails.
-    if (error instanceof NotAudio) showNotice('Aufnahme konnte nicht geladen werden.');
+    if (error instanceof NotAudio) {
+      // A web page where a recording should be is worth a retry too: the next response may be the
+      // recording, and the reader should not have to leave the page to find out.
+      showNotice('Aufnahme konnte nicht geladen werden.', {
+        label: 'Erneut versuchen',
+        run: () => {
+          void ensureSeekable(a)
+            .then(() => a.play())
+            .catch(() => {});
+        },
+      });
+    }
   } finally {
     busy.delete(a);
   }
