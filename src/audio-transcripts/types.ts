@@ -11,6 +11,8 @@ export interface AudioTranscript {
   aufgabe?:string;
   /** 'printed' = the book's own transcript; 'audio' = transcribed from the recording. */
   source:'printed'|'audio';
+  /** Source-side oddity worth knowing before anyone edits this record. Not shown in the reader. */
+  note?:string;
   lines:TranscriptLine[];
 }
 export type TranscriptBook = Record<string,AudioTranscript>;

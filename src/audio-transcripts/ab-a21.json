@@ -665,6 +665,7 @@
     "track": 33,
     "aufgabe": "12",
     "source": "printed",
+    "note": "Source oddity, do not 'correct' the numbers: the waiter says Fischsuppe 4,80 and Steak 14,50, then a total of 31,50. The total only works if the orange juice, the ice cream and the coffee ordered earlier are inside it, and the waiter never itemises them. The transcript follows the audio.",
     "lines": [
       {
         "sp": "Frau",
