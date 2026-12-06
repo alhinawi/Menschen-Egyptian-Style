@@ -24,7 +24,7 @@ export function NativeAB11P94(){
  if(it.k==='art'&&it.src.includes('example-x')&&(values['u2-a']!=='habe'||checked.u2))return null;
  if(it.k==='art')return <PageImage key={i} className="p94Art" src={it.src} alt="Gedrucktes Beispiel" style={pos}/>;
  if(it.k==='card'||it.k==='tip'||it.k==='bubble')return <div key={i} className={'p94'+it.k} style={pos}/>;
- if(it.k==='audio')return <button key={i} type="button" className="p94Audio" data-track={String(Number(it.t)-100)} aria-label={'Audio '+it.t} onClick={()=>{const a=document.querySelector<HTMLAudioElement>('#audio');if(a){a.src='/assets/ab-cd1-track'+String(Number(it.t)-100)+'.mp3';const d=document.querySelector<HTMLElement>('.audioDock');if(d)d.hidden=false;void a.play().catch(()=>{});}}} style={pos}>▶ 1 {String(Number(it.t)-100)}</button>;
+ if(it.k==='audio')return <button data-audio-src={'/assets/ab-cd1-track'+String(Number(it.t)-100)+'.mp3'} key={i} type="button" className="p94Audio" data-track={String(Number(it.t)-100)} aria-label={'Audio '+it.t} onClick={()=>{const a=document.querySelector<HTMLAudioElement>('#audio');if(a){a.src='/assets/ab-cd1-track'+String(Number(it.t)-100)+'.mp3';const d=document.querySelector<HTMLElement>('.audioDock');if(d)d.hidden=false;void a.play().catch(()=>{});}}} style={pos}>▶ 1 {String(Number(it.t)-100)}</button>;
  if(it.k==='line')return <div key={i} className="p94Line" style={{...pos,height:it.h||1,background:it.color}}/>;
  if(it.k==='highlight')return <div key={i} className="p94Highlight" style={pos}/>;
  if(it.k==='badge')return <div key={i} className="p94Badge" style={{...pos,...(it.large?{fontSize:60,lineHeight:'65px'}:{})}}>{it.t}</div>;
