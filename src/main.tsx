@@ -31,14 +31,7 @@ function installSentenceControlsSoon() {
     }, 250);
   };
   const root = document.getElementById('react-book-root');
-  // A page flip often only changes a class or a style on the stage, so those count as
-  // changes too: otherwise a page that becomes visible is never looked at again.
-  if (root) new MutationObserver(run).observe(root, {
-    childList: true,
-    subtree: true,
-    attributes: true,
-    attributeFilter: ['class', 'style', 'data-page'],
-  });
+  if (root) new MutationObserver(run).observe(root, {childList: true, subtree: true});
   run();
 }
 

@@ -42,7 +42,7 @@ async function markContainer(container: HTMLElement, attempt: number): Promise<v
   // Every page of the book is laid out at once, so every page can be marked now,
   // including the ones the reader has not flipped to yet. Only a book that has not
   // laid out at all (no offsets anywhere) is left unclaimed for a later pass.
-  if (!isMeasurable(spans)) {
+  if (!spans.some((span) => span.offsetParent && (span.offsetLeft || span.offsetTop))) {
     defer(container, attempt);
     return;
   }
@@ -121,14 +121,6 @@ async function markContainer(container: HTMLElement, attempt: number): Promise<v
  *  a re-render cannot produce a second set of marks. */
 const MAX_ATTEMPTS = 6;
 let retryTimer = 0;
-/** Whether each container could be measured on the previous pass. A page that gains a
- *  box (the book lays pages out as they are flipped to) gets a fresh budget: otherwise
- *  the attempts are spent before the page exists and the marks never appear. */
-const measurable = new WeakMap<HTMLElement, boolean>();
-
-function isMeasurable(spans: HTMLElement[]): boolean {
-  return spans.some((span) => span.offsetParent && (span.offsetLeft || span.offsetTop));
-}
 
 /** A container that could not be measured yet (its page was mid-flip, so the
  *  marker had no box) is tried again on the next pass, a few times, instead of
@@ -151,13 +143,6 @@ function attemptsSoFar(container: HTMLElement): number {
 
 export async function installSentenceControls(root: ParentNode = document): Promise<void> {
   const containers = [...root.querySelectorAll<HTMLElement>(CONTAINER_SELECTOR)];
-  // A page that just became measurable starts over, however many attempts it burned
-  // while it was still unlaid-out.
-  for (const container of containers) {
-    const now = isMeasurable([...container.querySelectorAll<HTMLElement>(WORD_SELECTOR)]);
-    if (now && measurable.get(container) === false) container.removeAttribute(MARK);
-    measurable.set(container, now);
-  }
   const fresh = containers.filter(claimable);
   // The attempt count is read before the container is claimed, otherwise the claim
   // itself hides how many tries it has already had.
