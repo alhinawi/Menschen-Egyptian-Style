@@ -12,6 +12,9 @@ import {MODULES} from './library-data';
 const DOWNLOADS = 'menschen-offline-lessons';
 const HTML = /^text\/html/i;
 const AUDIO = /^audio\//i;
+/* The same value the worker keeps: a recording answers on the static audio host, and this host
+   redirects to it. Which of the two a file was stored under says nothing about whether it is here. */
+const AUDIO_ORIGIN = 'https://menscheny-audio.pages.dev';
 
 type DownloadRecord = {urls: string[]; at: number; incomplete?: boolean};
 
@@ -168,6 +171,35 @@ async function cachedUrlSet(): Promise<Set<string>> {
   return present;
 }
 
+/* Every spelling a URL can be stored under: the URL itself, the plain path on either host, and for
+   a recording the twin on the audio host (or here). The worker stores a file under the URL it was
+   asked for and fetches it from whichever twin answers, so a file present under one spelling is
+   present, and a check that compares strings alone calls it missing while the bytes sit on the
+   device. A page answers at /lesson and /lesson.html too, which the plain-path entry covers. */
+function twinUrls(url: string): string[] {
+  const list = [url];
+  try {
+    const target = new URL(url, location.origin);
+    list.push(target.origin + target.pathname);
+    if (/\.mp3$/i.test(target.pathname)) {
+      list.push(AUDIO_ORIGIN + target.pathname);
+      list.push(location.origin + target.pathname);
+    }
+  } catch { /* a string that is not a URL is only itself */ }
+  return [...new Set(list)];
+}
+
+/* Is this URL in one of the caches, under any spelling it can be stored as? */
+function cacheHas(present: Set<string>, url: string) {
+  for (const candidate of twinUrls(url)) {
+    try {
+      const target = new URL(candidate, location.origin);
+      if (present.has(target.href) || present.has(target.origin + target.pathname)) return true;
+    } catch { /* not a URL, so not a cache key */ }
+  }
+  return false;
+}
+
 /* The worker reports what its activate() carried across from an older build. Records are judged
    only after that, so a migration still copying cannot look like a lesson whose files are gone. */
 let migrationWait: Promise<{migrated: number; dropped: number}> | null = null;
@@ -202,12 +234,7 @@ export async function reconcileDownloads(): Promise<string[]> {
   const keys = Object.keys(all);
   if (!keys.length) return [];
   const present = await cachedUrlSet();
-  const has = (url: string) => {
-    try {
-      const target = new URL(url, location.origin);
-      return present.has(target.href) || present.has(target.origin + target.pathname);
-    } catch { return false; }
-  };
+  const has = (url: string) => cacheHas(present, url);
   const dropped: string[] = [];
   let changed = false;
   for (const key of keys) {
@@ -471,16 +498,23 @@ export async function saveLesson(url: string, onProgress?: (pct: number) => void
   frame.remove();
   const answer = await send({type: 'CACHE_URLS', urls: withChunks}, 60000, (done, total) => onProgress?.(total ? Math.round((done / total) * 100) : 0));
   if (!answer || !Array.isArray(answer.stored)) throw new SaveFailed(['service worker']);
-  const stored = new Set(answer.stored);
   const pageUrl = location.origin + key;
   const required = [pageUrl, ...withChunks.filter(u => /\.mp3(\?|$)/i.test(u) || /\/assets\/[^/]+\.js(\?|$)/i.test(u))];
-  const missing = required.filter(u => !stored.has(u));
-  if (missing.length) console.warn('menschen: could not store ' + missing.length + ' files, first: ' + missing.slice(0, 5).join(' '));
   await warmTranscripts(key);
-  // The record is written whatever happened: it names what really stored, and a lesson with a
-  // missing file is marked incomplete so it offers a re-save instead of a false check mark.
+  // The record is judged against the caches, not against the worker's own answer. The worker
+  // reports a file it could not fetch as missing even when the same bytes are already stored under
+  // the other spelling of its URL (a recording lives on the audio host and on this one), and a
+  // record that keeps the incomplete mark leaves the row reading "Save for offline" for a lesson
+  // that is on the device until the next page load re-checks the caches. This is that same check,
+  // run when the save ends, so the row and the record agree in the session that saved. A file that
+  // really is absent still marks the lesson incomplete: the check mark is never drawn over a lesson
+  // that cannot run.
+  const present = await cachedUrlSet();
+  const unsettled = required.filter(u => !cacheHas(present, u));
+  // Every URL, not the first five: the next occurrence is diagnosable from the console alone.
+  if (unsettled.length) console.warn('menschen: could not store ' + unsettled.length + ' files: ' + unsettled.join(' '));
   const all = readDownloads();
-  all[key] = missing.length ? {urls: answer.stored, at: Date.now(), incomplete: true} : {urls: answer.stored, at: Date.now()};
+  all[key] = unsettled.length ? {urls: answer.stored, at: Date.now(), incomplete: true} : {urls: answer.stored, at: Date.now()};
   writeDownloads(all);
   notifyDownloads();
 }
