@@ -141,6 +141,17 @@ function resolveHyphen(el: HTMLElement){const word=el.dataset.word||'';if(!word)
  const prv=list[i-1];if(prv&&/-$/.test(prv.dataset.word||'')&&/^[a-zäöüß]/.test(word))return (prv.dataset.word||'').slice(0,-1)+word;
  return word}
 const stage=document.querySelector<HTMLElement>('#pageStage')!;stage.addEventListener('click',(e: any)=>{if(selecting)return;const word=e.target.closest('.tapWord'),sentence=e.target.closest('.tapSentence');if(!word&&!sentence)return;e.stopPropagation();if(tapMode==='sentence'||!word)open(word?.dataset.word,fullPhrase(word,sentence?.dataset.phrase||word?.dataset.phrase||''),'sentence');else open(resolveHyphen(word),fullPhrase(word,sentence?.dataset.phrase||word.dataset.phrase),'word')});stage.addEventListener('keydown',(e: any)=>{if((e.key==='Enter'||e.key===' ')&&e.target.matches('.tapWord,.tapSentence')){e.preventDefault();e.stopPropagation();e.target.click()}});for(const span of document.querySelectorAll<HTMLElement>('.tapWord,.tapSentence'))for(const type of ['mousedown','touchstart'])span.addEventListener(type,(e: any)=>e.stopPropagation());
+// Tap rule for the Arbeitsbuch shells and every other page that is not the Kursbuch canvas (NativeKb11 applies the same rule itself):
+// a word's hit area is its own box grown toward each side by half the gap to its nearest neighbour, never past ~2.8% of the page width
+// sideways or the 24 px band vertically. The word whose grown area holds the tap and whose centre is nearest the finger wins; a tap held by no area opens nothing.
+let tapRedirect=false;
+stage.addEventListener('click',(e: any)=>{if(selecting||tapRedirect||!(e.target instanceof Element))return;const tgt:Element=e.target;if(tgt.closest('.nkbCanvas,.tapSentence'))return;const tapped=tgt.closest('.tapWord') as HTMLElement|null;if(!tapped&&tgt.closest('input,select,textarea,button,a,audio,output,label,[contenteditable],[data-native-field],.mDrawing'))return;const pg=tgt.closest('.page') as HTMLElement|null;if(!pg)return;const pr=pg.getBoundingClientRect();if(!pr.width)return;const reachX=0.028*pr.width;const ws:{n:HTMLElement;l:number;t:number;r:number;b:number}[]=[];for(const n of pageTapWords(pg)){const q=n.getBoundingClientRect();if(q.width>0&&q.height>0)ws.push({n,l:q.left,t:q.top,r:q.right,b:q.bottom})}
+ let best:HTMLElement|null=null,bd=Infinity;const cx=e.clientX,cy=e.clientY;
+ for(const a of ws){let gl=Infinity,gr=Infinity,gt=Infinity,gb=Infinity;for(const o of ws){if(o===a)continue;const vOver=o.t<a.b&&o.b>a.t,hOver=o.l<a.r&&o.r>a.l;if(vOver){if(o.r<=a.l)gl=Math.min(gl,a.l-o.r);else if(o.l>=a.r)gr=Math.min(gr,o.l-a.r)}if(hOver){if(o.b<=a.t)gt=Math.min(gt,a.t-o.b);else if(o.t>=a.b)gb=Math.min(gb,o.t-a.b)}}
+  const capY=Math.max(0,(24-(a.b-a.t))/2),g=(v:number,cap:number)=>Math.max(0,Math.min(cap,v===Infinity?cap:v/2));
+  if(cx<a.l-g(gl,reachX)||cx>a.r+g(gr,reachX)||cy<a.t-g(gt,capY)||cy>a.b+g(gb,capY))continue;const d=Math.hypot(cx-(a.l+a.r)/2,cy-(a.t+a.b)/2);if(d<bd){bd=d;best=a.n}}
+ if(best===tapped)return;if(!best){if(tapped){e.preventDefault();e.stopPropagation()}return}
+ e.preventDefault();e.stopPropagation();tapRedirect=true;try{best.click()}finally{tapRedirect=false}},true);
 };
 return()=>{unsubscribeTranslationLanguage();translationVersion++;if(onArtResize)window.removeEventListener('resize',onArtResize);lifecycle.dispose();activeAudio.onended=null;activeAudio.pause();ttsStop();activeAudio.removeAttribute('src');meaningStore.connect({});selectionStore.connect({});delete window.openBookMeaning;delete window.initMeanings};
 })();
