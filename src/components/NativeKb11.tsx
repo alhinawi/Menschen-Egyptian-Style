@@ -79,7 +79,7 @@ function Inner({data}:{data:NativePage}){
  useLayoutEffect(()=>{const fit=()=>{const el0=root.current;if(!el0)return;const cw=el0.clientWidth||1;el0.querySelectorAll<HTMLElement>('.nkbLine').forEach(el=>{el.style.transform='';const t=parseFloat(el.dataset.tw||'0');const act=el.offsetWidth;if(el.dataset.nf){el.style.transformOrigin='0 50%';const rt=parseFloat(el.dataset.rot||'0');el.style.transform=rt?`rotate(${rt}deg)`:''}else if(t>0&&act>0){const k=t/W*cw/act;el.style.transformOrigin='0 50%';const rt=parseFloat(el.dataset.rot||'0');el.style.transform=(rt?`rotate(${rt}deg) `:'')+(Math.abs(k-1)>0.015?`scaleX(${k})`:'')}else if(el.dataset.rot){el.style.transformOrigin='0 50%';el.style.transform=`rotate(${el.dataset.rot}deg)`}})};fit();document.fonts?.ready.then(fit);const ro=new ResizeObserver(fit);ro.observe(root.current!);
  const el=root.current!;
  const onDown=(ev:PointerEvent)=>{if(ev.target instanceof HTMLElement&&sloppyHit(ev))ev.stopPropagation()};
- const onCap=(ev:MouseEvent)=>{if(!(ev.target instanceof HTMLElement)||redirecting.current)return;const b=sloppyHit(ev);if(b){ev.preventDefault();ev.stopPropagation();const cur=live.current;if(b.kind==='radio')cur.set(b.name||b.id,b.value!);else cur.set(b.id,cur.v[b.id]==='true'?'false':'true');return}const tapped=ev.target.closest('.tapWord') as HTMLElement|null;if(!tapped||!el.contains(tapped))return;const near=nearestTapWord(ev.clientX,ev.clientY);if(!near||near===tapped)return;ev.preventDefault();ev.stopPropagation();redirecting.current=true;try{near.click()}finally{redirecting.current=false}};
+ const onCap=(ev:MouseEvent)=>{if(!(ev.target instanceof HTMLElement)||redirecting.current)return;const b=sloppyHit(ev);if(b){ev.preventDefault();ev.stopPropagation();const cur=live.current;if(b.kind==='radio')cur.set(b.name||b.id,b.value!);else cur.set(b.id,cur.v[b.id]==='true'?'false':'true');return}const tgt=ev.target;if(tgt.closest('.nkbField,.nkbCheck,.nkbListen,button,a,input,select,textarea,audio'))return;const tapped=tgt.closest('.tapWord') as HTMLElement|null;if(tapped&&!el.contains(tapped))return;if(!tapped&&!el.contains(tgt))return;const near=resolveTapWord(ev.clientX,ev.clientY);if(near===tapped)return;if(!near){if(tapped){ev.preventDefault();ev.stopPropagation()}return}ev.preventDefault();ev.stopPropagation();redirecting.current=true;try{near.click()}finally{redirecting.current=false}};
  el.addEventListener('pointerdown',onDown,true);
  el.addEventListener('click',onCap,true);
  return ()=>{ro.disconnect();el.removeEventListener('pointerdown',onDown,true);el.removeEventListener('click',onCap,true)}},[data]);
@@ -90,6 +90,25 @@ function Inner({data}:{data:NativePage}){
  // boxes overlap. A tap inside a box belongs to the word whose centre is nearest the finger,
  // not to whichever box happens to paint last.
  const nearestTapWord=(cx:number,cy:number)=>{const el0=root.current;if(!el0)return null;let best:HTMLElement|null=null,bd=Infinity;for(const n of el0.querySelectorAll<HTMLElement>('.tapWord')){const q=n.getBoundingClientRect();if(!q.width)continue;const d=Math.hypot(cx-(q.left+q.width/2),cy-(q.top+q.height/2));if(d<bd){bd=d;best=n}}return best};
+ // The tap rule: a word's hit area is its own box grown toward each side by half the gap to its
+ // nearest neighbour on that side, never further (and never past the 24 px band / HIT_REACH it has
+ // always had). The tap belongs to the word whose grown area holds it; if several do, the one whose
+ // centre is nearest the finger wins. A tap held by no area opens nothing, so a far word is never
+ // picked for a tap that landed in empty space.
+ const resolveTapWord=(cx:number,cy:number)=>{const el0=root.current;if(!el0)return null;const cr=el0.getBoundingClientRect();if(!cr.width)return null;const reachX=HIT_REACH/W*cr.width;
+  const ws:{n:HTMLElement;l:number;t:number;r:number;b:number}[]=[];
+  for(const n of el0.querySelectorAll<HTMLElement>('.tapWord')){const q=n.getBoundingClientRect();if(q.width>0&&q.height>0)ws.push({n,l:q.left,t:q.top,r:q.right,b:q.bottom})}
+  let best:HTMLElement|null=null,bd=Infinity;
+  for(const a of ws){let gl=Infinity,gr=Infinity,gt=Infinity,gb=Infinity;
+   for(const o of ws){if(o===a)continue;
+    const vOver=o.t<a.b&&o.b>a.t,hOver=o.l<a.r&&o.r>a.l;
+    if(vOver){if(o.r<=a.l)gl=Math.min(gl,a.l-o.r);else if(o.l>=a.r)gr=Math.min(gr,o.l-a.r)}
+    if(hOver){if(o.b<=a.t)gt=Math.min(gt,a.t-o.b);else if(o.t>=a.b)gb=Math.min(gb,o.t-a.b)}}
+   const capY=Math.max(0,(24-(a.b-a.t))/2),g=(v:number,cap:number)=>Math.max(0,Math.min(cap,v===Infinity?cap:v/2));
+   const L=a.l-g(gl,reachX),R=a.r+g(gr,reachX),T=a.t-g(gt,capY),B=a.b+g(gb,capY);
+   if(cx<L||cx>R||cy<T||cy>B)continue;
+   const d=Math.hypot(cx-(a.l+a.r)/2,cy-(a.t+a.b)/2);if(d<bd){bd=d;best=a.n}}
+  return best};
  const nearRing=(cx:number,cy:number)=>{const el0=root.current;if(!el0)return null;const r=el0.getBoundingClientRect();if(!r.width)return null;const px=(cx-r.left)/r.width*W,py=(cy-r.top)/r.height*H;let best:(typeof data.fields)[number]|null=null,bd=1e9;for(const f of data.fields){if(f.kind!=='radio'&&f.kind!=='checkbox')continue;const d=Math.hypot(px-(f.x+f.w/2),py-(f.y+f.h/2));if(d<bd){bd=d;best=f}}if(best&&bd<=Math.max(27,Math.max(best.w,best.h)*0.8))return best;return null};
  // A tap on the printed word itself always belongs to the word. A tap in a word's enlarged
  // hit area still yields to a printed ring nearby, exactly as it did before the areas grew.
