@@ -1,8 +1,11 @@
 export default function mount(){
 /* KB A1.1 p46/p47 gap-fill: Egyptian Arabic for printed rows that had no curated entry. Reviewed text, no machine copy. */
 const W:Record<string,string>={
+ "konzert":"لحفلة موسيقية …",
 };
 const P:Record<string,string>={
+ "keine zeit wir":"للأسف معنديش وقت خلاص. بس هنشوف بعض قريب، تمام؟",
+ "uns aber bald okay":"للأسف معنديش وقت خلاص. بس هنشوف بعض قريب، تمام؟",
  "vielleicht können wir morgen abend ins theater gehen":"يمكن نقدر نروح المسرح بكره بالليل.",
  "hallo manuel":"أهلاً يا مانويل!",
  "leider habe ich doch keine zeit":"للأسف معنديش وقت خلاص.",
