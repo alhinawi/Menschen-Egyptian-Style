@@ -8,15 +8,12 @@ import type {AudioTranscript} from '../audio-transcripts';
 const time=(n:number)=>Number.isFinite(n)?`${Math.floor(n/60)}:${String(Math.floor(n%60)).padStart(2,'0')}`:'0:00';
 function Player({audio,onClose}:{audio:HTMLAudioElement;onClose?:()=>void}){
  const [state,setState]=useState({time:audio.currentTime,duration:audio.duration,paused:audio.paused});
- // The readout must never contradict the sound. With sound, it follows the sound. With no sound
- // and a press held for the swap, it shows the position the reader asked for. So the held position
- // is shown only while the element is paused and the record is still live: the reader presses play,
- // the plain URL plays from zero, the blob is still downloading, they drag to 57.8, and a frozen
- // readout would say 0:57 for about forty seconds while the sound is at 0:12. While the element is
- // playing, the readout follows playback and the held position is still applied when the blob
- // lands, so both arrive at the same number.
+ // A held number is a promise, not a lie. While a seek waits for the swap the reader has already
+ // named a position, so the thumb and the readout show that position for the whole wait, paused
+ // or playing; the lie would be the thumb sliding back under the finger to a position the reader
+ // did not ask for. When the blob lands the audio jumps to the same number and the two agree again.
  const syncRef=useRef<()=>void>(()=>{});
- useEffect(()=>{const sync=()=>{const held=heldSeek(audio);const showHeld=held!==undefined&&audio.paused;setState({time:showHeld?held:audio.currentTime,duration:audio.duration,paused:audio.paused})};syncRef.current=sync;const events=['timeupdate','durationchange','loadedmetadata','play','pause','ended','seeked'];events.forEach(e=>audio.addEventListener(e,sync));audio.preload='metadata';sync();return()=>events.forEach(e=>audio.removeEventListener(e,sync))},[audio]);
+ useEffect(()=>{const sync=()=>{const held=heldSeek(audio);const showHeld=held!==undefined;setState({time:showHeld?held:audio.currentTime,duration:audio.duration,paused:audio.paused})};syncRef.current=sync;const events=['timeupdate','durationchange','loadedmetadata','play','pause','ended','seeked'];events.forEach(e=>audio.addEventListener(e,sync));audio.preload='metadata';sync();return()=>events.forEach(e=>audio.removeEventListener(e,sync))},[audio]);
  // After the no-range host fix swaps in a blob: URL, the track label still
  // comes from the original file path kept on the element. A marker tap sets a
  // new plain src on the same element before that blob swap catches up, so the
