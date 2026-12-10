@@ -5,6 +5,8 @@ import './reader-audio-players.css';
 import {loadTranscript,transcriptFor} from '../audio-transcripts';
 import {cancelPendingSeek,heldSeek,requestSeek} from '../seekable-audio';
 import type {AudioTranscript} from '../audio-transcripts';
+import {durationKey,emptyDurationMemory,rememberDuration,rememberedDuration} from '../audio-duration-key';
+import type {DurationMemory} from '../audio-duration-key';
 const time=(n:number)=>Number.isFinite(n)?`${Math.floor(n/60)}:${String(Math.floor(n%60)).padStart(2,'0')}`:'0:00';
 function Player({audio,onClose}:{audio:HTMLAudioElement;onClose?:()=>void}){
  const [state,setState]=useState({time:audio.currentTime,duration:audio.duration,paused:audio.paused});
@@ -13,7 +15,8 @@ function Player({audio,onClose}:{audio:HTMLAudioElement;onClose?:()=>void}){
  // or playing; the lie would be the thumb sliding back under the finger to a position the reader
  // did not ask for. When the blob lands the audio jumps to the same number and the two agree again.
  const syncRef=useRef<()=>void>(()=>{});
- useEffect(()=>{const sync=()=>{const held=heldSeek(audio);const showHeld=held!==undefined;setState({time:showHeld?held:audio.currentTime,duration:audio.duration,paused:audio.paused})};syncRef.current=sync;const events=['timeupdate','durationchange','loadedmetadata','play','pause','ended','seeked'];events.forEach(e=>audio.addEventListener(e,sync));audio.preload='metadata';sync();return()=>events.forEach(e=>audio.removeEventListener(e,sync))},[audio]);
+ const lastDuration=useRef<DurationMemory>(emptyDurationMemory);
+ useEffect(()=>{const sync=()=>{const held=heldSeek(audio);const showHeld=held!==undefined;lastDuration.current=rememberDuration(lastDuration.current,audio.dataset.originalSrc||audio.getAttribute('src'),audio.duration);setState({time:showHeld?held:audio.currentTime,duration:audio.duration,paused:audio.paused})};syncRef.current=sync;const events=['timeupdate','durationchange','loadedmetadata','play','pause','ended','seeked'];events.forEach(e=>audio.addEventListener(e,sync));audio.preload='metadata';sync();return()=>events.forEach(e=>audio.removeEventListener(e,sync))},[audio]);
  // After the no-range host fix swaps in a blob: URL, the track label still
  // comes from the original file path kept on the element. A marker tap sets a
  // new plain src on the same element before that blob swap catches up, so the
@@ -52,7 +55,13 @@ function Player({audio,onClose}:{audio:HTMLAudioElement;onClose?:()=>void}){
  const aufgabe=audio.getAttribute('data-aufgabe')||transcript?.aufgabe||null;
  const exWord=/(?:^|\/)ab-/.test(src)?'Übung':'Aufgabe';
  const label=aufgabe?(cdLabel?`${exWord} ${aufgabe} · ${cdLabel}`:`${exWord} ${aufgabe}`):cdLabel||audio.getAttribute('aria-label')||'Audio player';
- const duration=Number.isFinite(state.duration)?state.duration:0;
+ const trackKey=durationKey(src);
+ const known=Number.isFinite(state.duration)&&state.duration>0?state.duration:0;
+ // A swap to the blob drops the element's duration for a frame. Showing 0:00 there and letting the
+ // slider max fall to 1 flickers the bar; the last duration this same track reported is the honest
+ // number to keep. The memory is keyed by the cd/track part of the file name, so a name without that
+ // part has no key: it stores nothing and reads nothing back.
+ const duration=known||rememberedDuration(lastDuration.current,trackKey);
  // The line being spoken: the last line whose start has passed. Lines without
  // a start are never marked.
  const activeLine=(()=>{
