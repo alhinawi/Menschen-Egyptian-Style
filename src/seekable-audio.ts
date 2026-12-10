@@ -33,6 +33,21 @@ const swapping = new WeakSet<HTMLAudioElement>();
 const pendingSeek = new WeakMap<HTMLAudioElement, number>();
 const isBlobSource = (a: HTMLAudioElement) => ((a.getAttribute('src') || a.querySelector('source')?.getAttribute('src') || '').startsWith('blob:'));
 
+// A seek can only be honoured once the element is playing the blob: on this host a Range request
+// gets the whole body, so the recording's own URL cannot seek and the browser clamps currentTime
+// before any event fires. The reader's value exists only at the moment of the press, so it is
+// recorded there and applied when the blob lands.
+export function requestSeek(a: HTMLAudioElement, t: number): boolean {
+  const canSeekNow = isBlobSource(a);
+  if (!canSeekNow) pendingSeek.set(a, t);
+  else pendingSeek.delete(a);
+  try {
+    a.currentTime = t;
+  } catch {}
+  void a.play().catch(() => {});
+  return canSeekNow;
+}
+
 type Action = { label: string; run: () => void };
 
 function showNotice(message: string, action?: Action) {
@@ -99,12 +114,10 @@ function watchFailure(a: HTMLAudioElement) {
     const asked = a.currentTime;
     if (swapping.has(a)) return;
     // Before the blob lands the element plays the recording's own URL, and this host answers a
-    // Range request with the whole body, so a seek there cannot land. Remember where the reader
-    // asked to go and apply it after loadedmetadata instead of losing it.
-    if (!isBlobSource(a)) {
-      pendingSeek.set(a, asked);
-      return;
-    }
+    // Range request with the whole body, so a seek there cannot land. The request itself is
+    // recorded in requestSeek, where the reader's own value still exists: here currentTime has
+    // already been clamped to the seekable end, so reading it would only ever store zero.
+    if (!isBlobSource(a)) return;
     const startedAt = Date.now();
     const check = () => {
       if (Date.now() - startedAt < 600 || a.seeking) return setTimeout(check, 200);
