@@ -4,11 +4,13 @@ const W:Record<string,string>={
  "konzert":"حفلة موسيقية",
 };
 const P:Record<string,string>={
- "keine zeit wir":"للأسف معنديش وقت خلاص. بس هنشوف بعض قريب، تمام؟",
- "uns aber bald okay":"للأسف معنديش وقت خلاص. بس هنشوف بعض قريب، تمام؟",
+ "vielleicht können wir morgen":"يمكن نقدر نروح المسرح بكره بالليل.",
+ "abend ins theater gehen":"يمكن نقدر نروح المسرح بكره بالليل.",
+ "keine zeit wir":"للأسف معنديش وقت خالص. بس هنشوف بعض قريب، تمام؟",
+ "uns aber bald okay":"للأسف معنديش وقت خالص. بس هنشوف بعض قريب، تمام؟",
  "vielleicht können wir morgen abend ins theater gehen":"يمكن نقدر نروح المسرح بكره بالليل.",
  "hallo manuel":"أهلاً يا مانويل!",
- "leider habe ich doch keine zeit":"للأسف معنديش وقت خلاص.",
+ "leider habe ich doch keine zeit":"للأسف معنديش وقت خالص.",
  "wir sehen uns aber bald, okay?":"بس هنشوف بعض قريب، تمام؟",
  "lg karina":"تحياتي، كارينا",
  "ins konzert":"لحفلة موسيقية …",
