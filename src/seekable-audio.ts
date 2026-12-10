@@ -28,6 +28,10 @@ const watched = new WeakSet<HTMLAudioElement>();
 // The swap this module performs itself resets the element to zero. That reset is not a seek the
 // reader made, so the failure watcher below must not report it as one.
 const swapping = new WeakSet<HTMLAudioElement>();
+// A seek the reader asked for while the recording was still downloading, held until the blob
+// lands so it is applied there instead of being dropped.
+const pendingSeek = new WeakMap<HTMLAudioElement, number>();
+const isBlobSource = (a: HTMLAudioElement) => ((a.getAttribute('src') || a.querySelector('source')?.getAttribute('src') || '').startsWith('blob:'));
 
 type Action = { label: string; run: () => void };
 
@@ -94,6 +98,13 @@ function watchFailure(a: HTMLAudioElement) {
   a.addEventListener('seeking', () => {
     const asked = a.currentTime;
     if (swapping.has(a)) return;
+    // Before the blob lands the element plays the recording's own URL, and this host answers a
+    // Range request with the whole body, so a seek there cannot land. Remember where the reader
+    // asked to go and apply it after loadedmetadata instead of losing it.
+    if (!isBlobSource(a)) {
+      pendingSeek.set(a, asked);
+      return;
+    }
     const startedAt = Date.now();
     const check = () => {
       if (Date.now() - startedAt < 600 || a.seeking) return setTimeout(check, 200);
@@ -189,7 +200,10 @@ export async function ensureSeekable(a: HTMLAudioElement, resumeAt?: number): Pr
       const url = await blobFor(want);
       if (wanted.get(a) !== want) continue; // superseded while downloading: fetch the newer source
       const wasPlaying = !a.paused && !a.ended;
-      const restore = (attempt === 0 ? resumeAt : undefined) ?? a.currentTime;
+      // A seek made while the recording was still downloading outranks the position the element
+      // happened to be at when the blob arrived: it is the one the reader asked for.
+      const askedBeforeSwap = pendingSeek.get(a);
+      const restore = (attempt === 0 ? resumeAt : undefined) ?? askedBeforeSwap ?? a.currentTime;
       a.dataset.originalSrc = want;
       const onMeta = () => {
         a.removeEventListener('loadedmetadata', onMeta);
@@ -197,6 +211,9 @@ export async function ensureSeekable(a: HTMLAudioElement, resumeAt?: number): Pr
           if (restore > 0 && restore <= (a.duration || restore)) a.currentTime = restore;
         } catch {}
         swapping.delete(a);
+        pendingSeek.delete(a);
+        // Resume from the restored position, never from the zero the swap left behind.
+        if (wasPlaying) void HTMLMediaElement.prototype.play.call(a);
       };
       a.addEventListener('loadedmetadata', onMeta);
       const child = a.querySelector('source');
@@ -207,7 +224,8 @@ export async function ensureSeekable(a: HTMLAudioElement, resumeAt?: number): Pr
       } else {
         a.src = url;
       }
-      if (wasPlaying) void HTMLMediaElement.prototype.play.call(a);
+      // With a position to restore, playback waits for loadedmetadata so it never starts at zero.
+      if (wasPlaying && !(restore > 0)) void HTMLMediaElement.prototype.play.call(a);
       return;
     }
   } catch (error) {
