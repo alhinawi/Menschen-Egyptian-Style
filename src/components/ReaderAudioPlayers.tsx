@@ -3,12 +3,20 @@ import {useEffect,useRef,useState} from 'react';
 import {createPortal} from 'react-dom';
 import './reader-audio-players.css';
 import {loadTranscript,transcriptFor} from '../audio-transcripts';
-import {cancelPendingSeek,requestSeek} from '../seekable-audio';
+import {cancelPendingSeek,heldSeek,requestSeek} from '../seekable-audio';
 import type {AudioTranscript} from '../audio-transcripts';
 const time=(n:number)=>Number.isFinite(n)?`${Math.floor(n/60)}:${String(Math.floor(n%60)).padStart(2,'0')}`:'0:00';
 function Player({audio,onClose}:{audio:HTMLAudioElement;onClose?:()=>void}){
  const [state,setState]=useState({time:audio.currentTime,duration:audio.duration,paused:audio.paused});
- useEffect(()=>{const sync=()=>setState({time:audio.currentTime,duration:audio.duration,paused:audio.paused});const events=['timeupdate','durationchange','loadedmetadata','play','pause','ended','seeked'];events.forEach(e=>audio.addEventListener(e,sync));audio.preload='metadata';sync();return()=>events.forEach(e=>audio.removeEventListener(e,sync))},[audio]);
+ // The readout must never contradict the sound. With sound, it follows the sound. With no sound
+ // and a press held for the swap, it shows the position the reader asked for. So the held position
+ // is shown only while the element is paused and the record is still live: the reader presses play,
+ // the plain URL plays from zero, the blob is still downloading, they drag to 57.8, and a frozen
+ // readout would say 0:57 for about forty seconds while the sound is at 0:12. While the element is
+ // playing, the readout follows playback and the held position is still applied when the blob
+ // lands, so both arrive at the same number.
+ const syncRef=useRef<()=>void>(()=>{});
+ useEffect(()=>{const sync=()=>{const held=heldSeek(audio);const showHeld=held!==undefined&&audio.paused;setState({time:showHeld?held:audio.currentTime,duration:audio.duration,paused:audio.paused})};syncRef.current=sync;const events=['timeupdate','durationchange','loadedmetadata','play','pause','ended','seeked'];events.forEach(e=>audio.addEventListener(e,sync));audio.preload='metadata';sync();return()=>events.forEach(e=>audio.removeEventListener(e,sync))},[audio]);
  // After the no-range host fix swaps in a blob: URL, the track label still
  // comes from the original file path kept on the element. A marker tap sets a
  // new plain src on the same element before that blob swap catches up, so the
@@ -65,11 +73,11 @@ function Player({audio,onClose}:{audio:HTMLAudioElement;onClose?:()=>void}){
   const top=el.offsetTop-(list.clientHeight-el.offsetHeight)/2;
   list.scrollTo({top:Math.max(0,top),left:0,behavior:'smooth'});
  },[activeLine,showTranscript]);
- const seekTo=(t:number)=>{requestSeek(audio,t,true)};
+ const seekTo=(t:number)=>{const landed=requestSeek(audio,t,true);if(!landed&&audio.paused)setState(s=>({...s,time:t}))};
  const hasTranscript=!!(transcript&&transcript.lines.length>0);
  return <section className="readerAudioPlayer" aria-label={label}>
   <div className="readerAudioHeading"><strong>{label}</strong>{onClose&&<button type="button" className="readerAudioPanelClose" aria-label="Player schließen" title="Player schließen" onClick={onClose}><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>}{hasTranscript&&<button type="button" className="readerAudioTranscriptToggle" aria-pressed={showTranscript} aria-label="Transkript anzeigen" onClick={()=>setShowTranscript(v=>!v)}>Transkript</button>}<output aria-label="Playback time">{time(state.time)} / {time(duration)}</output></div>
-  <div className="readerAudioTransport"><button type="button" disabled={!src} aria-label={state.paused?'Play '+label:'Pause '+label} onClick={()=>{cancelPendingSeek(audio);if(audio.paused){document.querySelectorAll('audio').forEach(a=>{if(a!==audio)a.pause()});void audio.play()}else audio.pause()}}>{state.paused?'▶':'Ⅱ'}</button><input type="range" aria-label={'Seek '+label} min={0} max={duration||1} step={0.1} value={Math.min(state.time,duration||1)} disabled={!duration} onChange={e=>{const v=Number(e.target.value);requestSeek(audio,v);setState(s=>({...s,time:v}))}}/></div>
+  <div className="readerAudioTransport"><button type="button" disabled={!src} aria-label={state.paused?'Play '+label:'Pause '+label} onClick={()=>{if(audio.paused){const held=heldSeek(audio);if(held!==undefined){requestSeek(audio,held,true);syncRef.current();return}document.querySelectorAll('audio').forEach(a=>{if(a!==audio)a.pause()});void audio.play()}else{cancelPendingSeek(audio);audio.pause()}syncRef.current()}}>{state.paused?'▶':'Ⅱ'}</button><input type="range" aria-label={'Seek '+label} min={0} max={duration||1} step={0.1} value={Math.min(state.time,duration||1)} disabled={!duration} onChange={e=>{const v=Number(e.target.value);requestSeek(audio,v);setState(s=>({...s,time:v}))}}/></div>
   {hasTranscript&&showTranscript&&<div className="readerAudioTranscript">
    <p className="readerAudioTranscriptHead">Transkript <span className="readerAudioTranscriptHeadAr" lang="ar" dir="rtl">النص</span><button type="button" className="readerAudioTranscriptClose" aria-label="Transkript schließen" onClick={()=>setShowTranscript(false)}>×</button></p>
    <ol className="readerAudioTranscriptLines" ref={listRef}>{transcript.lines.map((line,i)=>{

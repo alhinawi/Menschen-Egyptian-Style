@@ -69,6 +69,19 @@ export function cancelPendingSeek(a: HTMLAudioElement) {
   pendingSeek.delete(a);
 }
 
+// A play press while a request is still held is an instruction to hear the place the reader
+// already chose, not to throw that choice away: without this, pressing play after dragging would
+// start the track from zero and snap the thumb back with it.
+export function heldSeek(a: HTMLAudioElement): number | undefined {
+  const held = pendingSeek.get(a);
+  if (!held) return undefined;
+  if (Date.now() - held.at > PENDING_SEEK_TTL_MS) {
+    pendingSeek.delete(a);
+    return undefined;
+  }
+  return held.t;
+}
+
 type Action = { label: string; run: () => void };
 
 function showNotice(message: string, action?: Action) {
