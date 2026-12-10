@@ -144,7 +144,19 @@ let tapDown:[number,number]|null=null;
 // A press that moved is a drag or a text selection, not a tap. This is the handler that
 // opens a card, so the check belongs here and not only on the redirect below.
 const movedSincePress=(e:any)=>e.detail>0&&tapDown!==null&&Math.hypot(e.clientX-tapDown[0],e.clientY-tapDown[1])>8;
-const stage=document.querySelector<HTMLElement>('#pageStage')!;stage.addEventListener('click',(e: any)=>{if(selecting||movedSincePress(e))return;const word=e.target.closest('.tapWord'),sentence=e.target.closest('.tapSentence');if(!word&&!sentence)return;e.stopPropagation();if(tapMode==='sentence'||!word)open(word?.dataset.word,fullPhrase(word,sentence?.dataset.phrase||word?.dataset.phrase||''),'sentence');else open(resolveHyphen(word),fullPhrase(word,sentence?.dataset.phrase||word.dataset.phrase),'word')});stage.addEventListener('keydown',(e: any)=>{if((e.key==='Enter'||e.key===' ')&&e.target.matches('.tapWord,.tapSentence')){e.preventDefault();e.stopPropagation();e.target.click()}});for(const span of document.querySelectorAll<HTMLElement>('.tapWord,.tapSentence'))for(const type of ['mousedown','touchstart'])span.addEventListener(type,(e: any)=>e.stopPropagation());
+const stage=document.querySelector<HTMLElement>('#pageStage')!;
+// One way in: a tap and a keypress both resolve the same word and call open() themselves, so a card
+// never waits on a synthetic click reaching a listener that may not be there. Enter used to call
+// e.target.click(), which the native pages swallow (a keyboard click carries no coordinates, so no
+// hit area holds it) and which does nothing at all when no click listener is attached yet.
+const openFromTarget=(word: Element|null, sentence: Element|null)=>{
+ const w=word as HTMLElement|null, sn=sentence as HTMLElement|null;
+ if(!w&&!sn)return;
+ if(tapMode==='sentence'||!w)open(w?.dataset.word,fullPhrase(w,sn?.dataset.phrase||w?.dataset.phrase||''),'sentence');
+ else open(resolveHyphen(w),fullPhrase(w,sn?.dataset.phrase||w.dataset.phrase||''),'word');
+};
+stage.addEventListener('click',(e: any)=>{if(selecting||movedSincePress(e))return;const word=e.target.closest('.tapWord'),sentence=e.target.closest('.tapSentence');if(!word&&!sentence)return;e.stopPropagation();openFromTarget(word,sentence)});
+stage.addEventListener('keydown',(e: any)=>{if(e.key!=='Enter'&&e.key!==' ')return;const t=e.target instanceof Element?e.target:null;if(!t)return;const word=t.closest('.tapWord'),sentence=t.closest('.tapSentence');if(!word&&!sentence)return;e.preventDefault();e.stopPropagation();openFromTarget(word,sentence)});for(const span of document.querySelectorAll<HTMLElement>('.tapWord,.tapSentence'))for(const type of ['mousedown','touchstart'])span.addEventListener(type,(e: any)=>e.stopPropagation());
 // Tap rule for the Arbeitsbuch shells and every other page that is not the Kursbuch canvas (NativeKb11 applies the same rule itself):
 // a word's hit area is its own box grown toward each side by half the gap to its nearest neighbour, never past ~2.8% of the page width
 // sideways or the 24 px band vertically. The word whose grown area holds the tap and whose centre is nearest the finger wins; a tap held by no area opens nothing.
