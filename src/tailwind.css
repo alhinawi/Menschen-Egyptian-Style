@@ -400,7 +400,6 @@ body[data-translation-mode="sentence"] .tapSentence .tapWord:hover{text-decorati
 :where(html[data-bookcss]) body[data-text-selection="true"] .page,:where(html[data-bookcss]) body[data-text-selection="true"] .page *{user-select:text!important;-webkit-user-select:text!important}
 body[data-text-selection="true"] .tapWord{cursor:text}
 :where(html[data-bookcss]) body[data-text-selection="true"] #pageStage{touch-action:auto!important}
-.selectionModeToggle{font:11px Arial}
 .selectionMeaningAction{position:fixed;z-index:48;left:50%;transform:translateX(-50%);bottom:175px;background:#713c46;color:#fff;padding:13px 18px;box-shadow:0 4px 16px #0003;border-radius:8px;font:16px Arial}
 .selectionMeaningAction[hidden]{display:none!important}
 .meaningGerman,.meaningArabic{white-space:pre-line}
@@ -409,9 +408,6 @@ body[data-text-selection="true"] .tapWord{cursor:text}
 .artText .tapWord{color:transparent!important}
 .artText::selection{background:#b7d7fa;color:#111}
 body[data-text-selection="true"] .artText{cursor:text;user-select:text!important;-webkit-user-select:text!important}
-/* Off, the page belongs to the gestures: a drag must not start a text selection. */
-body[data-text-selection="false"] .page,body[data-text-selection="false"] .page *{user-select:none!important;-webkit-user-select:none!important}
-body[data-text-selection="false"] .page :is(input,textarea,select,[contenteditable],[contenteditable] *){user-select:text!important;-webkit-user-select:text!important}
 :where(html[data-bookcss]) .page.fidelityScan{padding:0!important}
 :where(html[data-bookcss]) .page.fidelityScan>.scanPage{width:100%;height:100%;padding:0}
 :where(html[data-bookcss]) .page.fidelityScan>.scanPage img{display:block;width:100%;height:100%;object-fit:contain;margin:0}
@@ -672,10 +668,6 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
 /* Keep the related translation controls together on narrow readers. */
 .controls .translationControls{display:inline-flex;align-items:center;justify-content:center;gap:8px;flex-wrap:nowrap}
 /* Selection mode: one small Arabic switch in the bottom bar, lit while it is on. */
-.controls .selectionModeToggle{font-size:12px;line-height:1;padding:8px 10px;border:1px solid #d3d4cd;border-radius:8px;background:#fffefa;color:#4a5348}
-.controls .selectionModeToggle[aria-pressed="true"]{background:var(--accent,#713c46);border-color:var(--accent,#713c46);color:#fffefa}
-html[data-theme="dark"] .controls .selectionModeToggle{background:var(--night-control,#29372f);color:var(--night-ink,#e9eee8);border-color:#718276}
-html[data-theme="dark"] .controls .selectionModeToggle[aria-pressed="true"]{background:var(--night-accent,#efb7c3);border-color:var(--night-accent,#efb7c3);color:#241c20}
 /* The old theme slot now holds the profile avatar; it must not leave a gap in the toolbar. */
 .controls [data-react-theme-slot]{display:contents}
 .profileAnchor{position:relative}
