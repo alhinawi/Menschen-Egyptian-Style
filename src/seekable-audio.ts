@@ -25,6 +25,9 @@ const busy = new WeakSet<HTMLAudioElement>();
 // reader gets the track they pressed last and never the one before it.
 const wanted = new WeakMap<HTMLAudioElement, string>();
 const watched = new WeakSet<HTMLAudioElement>();
+// The swap this module performs itself resets the element to zero. That reset is not a seek the
+// reader made, so the failure watcher below must not report it as one.
+const swapping = new WeakSet<HTMLAudioElement>();
 
 type Action = { label: string; run: () => void };
 
@@ -90,6 +93,7 @@ function watchFailure(a: HTMLAudioElement) {
   });
   a.addEventListener('seeking', () => {
     const asked = a.currentTime;
+    if (swapping.has(a)) return;
     const startedAt = Date.now();
     const check = () => {
       if (Date.now() - startedAt < 600 || a.seeking) return setTimeout(check, 200);
@@ -192,9 +196,11 @@ export async function ensureSeekable(a: HTMLAudioElement, resumeAt?: number): Pr
         try {
           if (restore > 0 && restore <= (a.duration || restore)) a.currentTime = restore;
         } catch {}
+        swapping.delete(a);
       };
       a.addEventListener('loadedmetadata', onMeta);
       const child = a.querySelector('source');
+      swapping.add(a);
       if (!a.getAttribute('src') && child) {
         child.setAttribute('src', url);
         a.load();
