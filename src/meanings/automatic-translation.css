@@ -1,5 +1,8 @@
 .machineRetry{min-height:44px;margin-bottom:12px;border:1px solid #c9bb97;border-radius:8px;background:#f5efdf;padding:8px 14px;color:#534a34;cursor:pointer}.meaningArabic{white-space:pre-line}
 
 /* A machine line says so, quietly: the same muted tone the popup uses for its small print,
-   sitting inline at the end of the line rather than over it. */
-.machineMark{margin-inline-start:.6em;font-size:12px;line-height:1.4;color:#717971;white-space:nowrap}
+   but on its own line under the Arabic, so it reads as a note about the line and not as the
+   end of the sentence. It is a sibling of the Arabic paragraph, never inside it, so the Arabic
+   copies and reads on its own. */
+.meaningArabicBlock{display:block}
+.machineMark{display:block;margin:-12px 0 18px;font:12px/1.4 'Cairo';color:#717971;white-space:nowrap;text-align:start}
