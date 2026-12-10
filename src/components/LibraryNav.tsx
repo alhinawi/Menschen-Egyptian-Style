@@ -9,6 +9,7 @@ import {
   levelExtras, levelLessons, modulePages, levelCover,
 } from '../library-data';
 import {navigateLesson, prefetchLesson, resolveHref, lessonUrl as spaLessonUrl} from '../navigate';
+import {bookEntry} from '../last-page';
 import {freeLesson, lessonSaved, onDownloadsChange, reconcileDownloads, saveLesson} from '../pwa';
 // Styles: Tailwind utilities (see classNames) + authored shell rules in ../tailwind.css
 
@@ -190,7 +191,8 @@ export function LibraryNav({slug}: {slug: string}) {
           <div className="lnv-label font-bold text-[10.5px] font-[Arial,sans-serif] tracking-[.16em] text-[#a08c5f] px-4 pt-0.5 pb-2.5">CHOOSE YOUR BOOK</div>
           <div className="lnv-bookgrid grid grid-cols-2 gap-2 mx-3.5 mb-3">
             {levels.flatMap(level => BOOKS.map(b => {
-              const target = levelCover(b.id, level);
+              // A book card opens the book where he left it, not on its cover.
+              const target = bookEntry(b.id, level);
               const selected = b.id === mod.book && level === mod.level;
               return <a key={b.id + level} className={'lnv-bookcard flex items-center gap-2 p-2 rounded-xl border bg-white text-inherit no-underline dark:bg-[#2c342f] dark:text-[#e8e2d4]' + (selected ? ' sel border-[#c9a45a] ring-1 ring-[#c9a45a]' : ' border-[#e4d9bd] dark:border-[#43504a]')}
                 aria-label={`${t(b.title)} ${level}`} aria-current={selected ? 'true' : undefined}
