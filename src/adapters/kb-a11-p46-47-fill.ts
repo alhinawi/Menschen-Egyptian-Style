@@ -3,6 +3,7 @@ export default function mount(){
 const W:Record<string,string>={
 };
 const P:Record<string,string>={
+ "vielleicht können wir morgen abend ins theater gehen":"يمكن نقدر نروح المسرح بكره بالليل.",
  "hallo manuel":"أهلاً يا مانويل!",
  "leider habe ich doch keine zeit":"للأسف معنديش وقت خلاص.",
  "wir sehen uns aber bald, okay?":"بس هنشوف بعض قريب، تمام؟",
