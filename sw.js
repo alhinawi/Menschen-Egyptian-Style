@@ -7,7 +7,10 @@
    - the recorded tracks are not files on this host. /assets/*.mp3 here is the SPA fallback, and
      the real recording lives on the audio host under the same path, so media always resolves
      through the audio host before anything is stored. */
-const VERSION = '2026-12-06.01';
+/* Stamped by vite.config.js closeBundle on every build: a hash of the built files.
+   The worker's own bytes have to change on every deploy, or the browser never installs a
+   new one and an installed app stays on the build it first received. */
+const VERSION = '__MENSCHEN_BUILD__';
 // Cache names carry no build id. A build id in the name meant every upgrade deleted the caches,
 // and a reader's saved lessons live in them, so each release silently threw them away. Names are
 // now stable and activate() carries an older build's entries across instead of deleting them.
