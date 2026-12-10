@@ -78,7 +78,16 @@ function refresh(autoplay=false){
 const unsubscribeTranslationLanguage=subscribeTranslationLanguage(()=>{if(current)refresh();});
 // Full printed sentence for a tapped word, else the clicked printed line, else the old phrase. Never throws.
 const slash=(t: string)=>t.replace(/\bPartnerin (Ihren|Mein|Dein|Seinen) Partner/g,'Partnerin / $1 Partner');
-function fullPhrase(word: HTMLElement|null|undefined,fallback: string){return slash(fullPhrase0(word,fallback)).replace(/(\s*\/\s*){2,}/g,' / ').replace(/(\s*[–—]\s*){2,}/g,' – ').replace(/(\s+[-–—]\s+){2,}/g,' – ').replace(/(\s*(\.{3}|…)\s*){2,}/g,' ... ').replace(/\.\.\.\?\s*(\.\.\.\?)+/g,'...?').replace(/\s*\/\s*$/,'').replace(/^\/\s*/,'').replace(/\s{2,}/g,' ').trim()}
+function fullPhrase(word: HTMLElement|null|undefined,fallback: string){return repairFragment(slash(fullPhrase0(word,fallback)).replace(/(\s*\/\s*){2,}/g,' / ').replace(/(\s*[–—]\s*){2,}/g,' – ').replace(/(\s+[-–—]\s+){2,}/g,' – ').replace(/(\s*(\.{3}|…)\s*){2,}/g,' ... ').replace(/\.\.\.\?\s*(\.\.\.\?)+/g,'...?').replace(/\s*\/\s*$/,'').replace(/^\/\s*/,'').replace(/\s{2,}/g,' ').trim(),word)}
+const repairFragment=(text: string, word: HTMLElement|null|undefined)=>{
+ if(!word||!text)return text;const toks=text.split(/\s+/);
+ if(!/^[a-zäöüß]/.test(toks[0]))return text;
+ const pg=word.closest('.page');const list=pg?Array.from(pg.querySelectorAll<HTMLElement>('.tapWord')):[];
+ // The fragment is the first token of the phrase, which need not be the tapped word: find its own word and the one before it.
+ const j=list.findIndex(el=>(el.textContent||'').trim()===toks[0]);const prv=j>0?list[j-1]:null;
+ const pw=prv?String(prv.dataset.word||''):'';
+ if(/-$/.test(pw)&&/^[a-zäöüß]/.test(pw)){toks[0]=pw.slice(0,-1)+toks[0];return toks.join(' ')}
+ return toks.length>1?toks.slice(1).join(' '):''};
 function fullPhrase0(word: HTMLElement|null|undefined,fallback: string){try{if(!word)return fallback;const res=resolveSentence(word);const r=res?.sentence;if(!r)return fallback;const n=r.split(/\s+/).length;const suspect=!!res.twin||(!/[.!?…]["“”)]*$/.test(r)&&n>6)||n>45||/\b(\S+) \1\b/.test(r)||(!/[.!?…]["“”)]*$/.test(r)&&/\s(Ich|Du|Er|Sie|Wir|Ihr|Der|Die|Das|Und|Wo|Was|Wer|Wann|Wie)(\s|$)/.test(r));if(!suspect)return r;const ln=res?.line;const lnBad=!!ln&&(/\b(\S+) \1\b/.test(ln)||(!/[.!?…]["“”)]*$/.test(ln)&&ln.split(/\s+/).length>6));return ln&&!lnBad&&ln.length>=word.textContent!.trim().length?ln:fallback}catch{return fallback}}
 function open(word: string|undefined, phrase: string, wanted: 'word'|'sentence'){activeAudio.pause();ttsStop();current={word:(word||'').replace(/^[.,:;!?…]+|[.,:;!?…]+$/g,''),phrase};mode=wanted;refresh();if(!dialog.open)dialog.showModal();play()}
 window.openBookMeaning=open;
@@ -156,6 +165,9 @@ function pageTapWords(pg: Element|null){if(!pg)return [] as HTMLElement[];const 
 function resolveHyphen(el: HTMLElement){const word=el.dataset.word||'';if(!word)return word;const list=pageTapWords(el.closest('.page'));const i=list.indexOf(el);if(i<0)return word;
  if(/-$/.test(word)&&list[i+1]){const nxt=(list[i+1].dataset.word||'').replace(/^[.,:;!?…]+/,'');if(/^[a-zäöüß]/.test(nxt))return word.slice(0,-1)+nxt}
  const prv=list[i-1];if(prv&&/-$/.test(prv.dataset.word||'')&&/^[a-zäöüß]/.test(word))return (prv.dataset.word||'').slice(0,-1)+word;
+ // The print broke a word across two lines and the scan kept only the tail as a word of its own:
+ // rebuild it from the fragment before rather than offer «nalpronomen» as German.
+ if(prv&&/^[a-zäöüß]/.test(word)){const stem=String(prv.dataset.word||'').replace(/-$/,'');if(stem&&/-$/.test(String(prv.dataset.word||'')))return stem+word}
  return word}
 let tapDown:[number,number]|null=null;
 // A press that moved is a drag or a text selection, not a tap. This is the handler that
