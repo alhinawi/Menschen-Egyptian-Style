@@ -3,7 +3,7 @@ import {useEffect,useRef,useState} from 'react';
 import {createPortal} from 'react-dom';
 import './reader-audio-players.css';
 import {loadTranscript,transcriptFor} from '../audio-transcripts';
-import {requestSeek} from '../seekable-audio';
+import {cancelPendingSeek,requestSeek} from '../seekable-audio';
 import type {AudioTranscript} from '../audio-transcripts';
 const time=(n:number)=>Number.isFinite(n)?`${Math.floor(n/60)}:${String(Math.floor(n%60)).padStart(2,'0')}`:'0:00';
 function Player({audio,onClose}:{audio:HTMLAudioElement;onClose?:()=>void}){
@@ -39,6 +39,7 @@ function Player({audio,onClose}:{audio:HTMLAudioElement;onClose?:()=>void}){
  // key matches the src derivation above, so the loader's blob swap of the SAME
  // track does not close the panel.
  const trackKeyRef=useRef(src);
+ useEffect(()=>()=>cancelPendingSeek(audio),[audio]);
  useEffect(()=>{const onLoad=()=>{const a=audio.getAttribute('src');const k=a&&!a.startsWith('blob:')?a:audio.dataset.originalSrc||a;if(k&&k!==trackKeyRef.current){trackKeyRef.current=k;setShowTranscript(false)}};audio.addEventListener('loadstart',onLoad);return()=>audio.removeEventListener('loadstart',onLoad)},[audio]);
  // The printed exercise id comes from the page marker; when a player is
  // started from the page's own audio element instead, the track's own spoken
@@ -64,11 +65,11 @@ function Player({audio,onClose}:{audio:HTMLAudioElement;onClose?:()=>void}){
   const top=el.offsetTop-(list.clientHeight-el.offsetHeight)/2;
   list.scrollTo({top:Math.max(0,top),left:0,behavior:'smooth'});
  },[activeLine,showTranscript]);
- const seekTo=(t:number)=>{requestSeek(audio,t)};
+ const seekTo=(t:number)=>{requestSeek(audio,t,true)};
  const hasTranscript=!!(transcript&&transcript.lines.length>0);
  return <section className="readerAudioPlayer" aria-label={label}>
   <div className="readerAudioHeading"><strong>{label}</strong>{onClose&&<button type="button" className="readerAudioPanelClose" aria-label="Player schließen" title="Player schließen" onClick={onClose}><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>}{hasTranscript&&<button type="button" className="readerAudioTranscriptToggle" aria-pressed={showTranscript} aria-label="Transkript anzeigen" onClick={()=>setShowTranscript(v=>!v)}>Transkript</button>}<output aria-label="Playback time">{time(state.time)} / {time(duration)}</output></div>
-  <div className="readerAudioTransport"><button type="button" disabled={!src} aria-label={state.paused?'Play '+label:'Pause '+label} onClick={()=>{if(audio.paused){document.querySelectorAll('audio').forEach(a=>{if(a!==audio)a.pause()});void audio.play()}else audio.pause()}}>{state.paused?'▶':'Ⅱ'}</button><input type="range" aria-label={'Seek '+label} min={0} max={duration||1} step={0.1} value={Math.min(state.time,duration||1)} disabled={!duration} onChange={e=>{requestSeek(audio,Number(e.target.value))}}/></div>
+  <div className="readerAudioTransport"><button type="button" disabled={!src} aria-label={state.paused?'Play '+label:'Pause '+label} onClick={()=>{cancelPendingSeek(audio);if(audio.paused){document.querySelectorAll('audio').forEach(a=>{if(a!==audio)a.pause()});void audio.play()}else audio.pause()}}>{state.paused?'▶':'Ⅱ'}</button><input type="range" aria-label={'Seek '+label} min={0} max={duration||1} step={0.1} value={Math.min(state.time,duration||1)} disabled={!duration} onChange={e=>{const v=Number(e.target.value);requestSeek(audio,v);setState(s=>({...s,time:v}))}}/></div>
   {hasTranscript&&showTranscript&&<div className="readerAudioTranscript">
    <p className="readerAudioTranscriptHead">Transkript <span className="readerAudioTranscriptHeadAr" lang="ar" dir="rtl">النص</span><button type="button" className="readerAudioTranscriptClose" aria-label="Transkript schließen" onClick={()=>setShowTranscript(false)}>×</button></p>
    <ol className="readerAudioTranscriptLines" ref={listRef}>{transcript.lines.map((line,i)=>{

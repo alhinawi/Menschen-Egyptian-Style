@@ -28,24 +28,45 @@ const watched = new WeakSet<HTMLAudioElement>();
 // The swap this module performs itself resets the element to zero. That reset is not a seek the
 // reader made, so the failure watcher below must not report it as one.
 const swapping = new WeakSet<HTMLAudioElement>();
+// Every seek gets a number, and only the newest one may report. A drag on the timeline fires a
+// seek per pixel, so without this the watcher judges an intermediate position the finger has
+// already left and paints a failure for a seek that landed exactly where it was asked to.
+const seekSeq = new WeakMap<HTMLAudioElement, number>();
 // A seek the reader asked for while the recording was still downloading, held until the blob
 // lands so it is applied there instead of being dropped.
-const pendingSeek = new WeakMap<HTMLAudioElement, number>();
+// The time asked for and whether that press should end in playback, recorded together so a pause
+// between the press and the swap cannot turn into sound from nowhere. Sixty seconds is the ceiling:
+// a load over a slow mobile connection took about 35 seconds in measurement, so a shorter bound
+// would drop the record and lose the press again. Interaction, not the clock, is what keeps it
+// from going stale: the play and pause buttons clear it, a new seek overwrites it, and unmounting
+// the player clears it.
+const pendingSeek = new WeakMap<HTMLAudioElement, { t: number; play: boolean; at: number }>();
+const PENDING_SEEK_TTL_MS = 60000;
 const isBlobSource = (a: HTMLAudioElement) => ((a.getAttribute('src') || a.querySelector('source')?.getAttribute('src') || '').startsWith('blob:'));
 
 // A seek can only be honoured once the element is playing the blob: on this host a Range request
 // gets the whole body, so the recording's own URL cannot seek and the browser clamps currentTime
 // before any event fires. The reader's value exists only at the moment of the press, so it is
 // recorded there and applied when the blob lands.
-export function requestSeek(a: HTMLAudioElement, t: number): boolean {
+export function requestSeek(a: HTMLAudioElement, t: number, play?: boolean): boolean {
   const canSeekNow = isBlobSource(a);
-  if (!canSeekNow) pendingSeek.set(a, t);
-  else pendingSeek.delete(a);
+  const shouldPlay = play ?? !a.paused;
+  if (canSeekNow) pendingSeek.delete(a);
+  else pendingSeek.set(a, { t, play: shouldPlay, at: Date.now() });
   try {
     a.currentTime = t;
   } catch {}
-  void a.play().catch(() => {});
+  // A press that cannot be honoured yet must not start the track: the sound would begin from the
+  // position the swap left behind, which is the fault this whole change exists to remove. When the
+  // element can seek, the press plays only if it should.
+  if (canSeekNow && shouldPlay) void a.play().catch(() => {});
   return canSeekNow;
+}
+
+// Any deliberate play or pause, a new seek, or the player closing means the reader has moved on:
+// the held request must not be applied afterwards.
+export function cancelPendingSeek(a: HTMLAudioElement) {
+  pendingSeek.delete(a);
 }
 
 type Action = { label: string; run: () => void };
@@ -112,6 +133,8 @@ function watchFailure(a: HTMLAudioElement) {
   });
   a.addEventListener('seeking', () => {
     const asked = a.currentTime;
+    const seq = (seekSeq.get(a) || 0) + 1;
+    seekSeq.set(a, seq);
     if (swapping.has(a)) return;
     // Before the blob lands the element plays the recording's own URL, and this host answers a
     // Range request with the whole body, so a seek there cannot land. The request itself is
@@ -121,6 +144,7 @@ function watchFailure(a: HTMLAudioElement) {
     const startedAt = Date.now();
     const check = () => {
       if (Date.now() - startedAt < 600 || a.seeking) return setTimeout(check, 200);
+      if (seekSeq.get(a) !== seq) return;
       if (Math.abs(a.currentTime - asked) <= SEEK_TOLERANCE) return;
       const landed = a.currentTime;
       a.dataset.seekMissed = asked.toFixed(2) + '->' + landed.toFixed(2);
@@ -215,8 +239,10 @@ export async function ensureSeekable(a: HTMLAudioElement, resumeAt?: number): Pr
       const wasPlaying = !a.paused && !a.ended;
       // A seek made while the recording was still downloading outranks the position the element
       // happened to be at when the blob arrived: it is the one the reader asked for.
-      const askedBeforeSwap = pendingSeek.get(a);
-      const restore = (attempt === 0 ? resumeAt : undefined) ?? askedBeforeSwap ?? a.currentTime;
+      const held = pendingSeek.get(a);
+      const heldLive = held && Date.now() - held.at <= PENDING_SEEK_TTL_MS ? held : undefined;
+      const restore = (attempt === 0 ? resumeAt : undefined) ?? heldLive?.t ?? a.currentTime;
+      const resumePlayback = heldLive ? heldLive.play : wasPlaying;
       a.dataset.originalSrc = want;
       const onMeta = () => {
         a.removeEventListener('loadedmetadata', onMeta);
@@ -225,8 +251,9 @@ export async function ensureSeekable(a: HTMLAudioElement, resumeAt?: number): Pr
         } catch {}
         swapping.delete(a);
         pendingSeek.delete(a);
-        // Resume from the restored position, never from the zero the swap left behind.
-        if (wasPlaying) void HTMLMediaElement.prototype.play.call(a);
+        // Resume from the restored position, never from the zero the swap left behind, and only if
+        // the press that is being honoured asked for playback.
+        if (resumePlayback) void HTMLMediaElement.prototype.play.call(a);
       };
       a.addEventListener('loadedmetadata', onMeta);
       const child = a.querySelector('source');
