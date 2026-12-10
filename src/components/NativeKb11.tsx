@@ -57,13 +57,14 @@ function Inner({data}:{data:NativePage}){
  // Set while a tap is being re-sent to the nearest word, so the re-sent click is not re-routed.
  const redirecting=useRef(false);
  const W=data.w,H=data.h;
-// The printed page number, spelled out in the bottom margin, is artwork and not prose: it must
-// never be a tap word, and the sentence resolver skips [aria-hidden="true"], so it can never be
-// joined onto the line above it.
- const pageNoBlock=(bl:any)=>{const ws=bl.ws||[];if(ws.length!==1)return false;
-  const t=String(ws[0].t||'').trim();
-  if(!/^\d{1,3}$/.test(t)&&!/^(?:(?:ein|zwei|drei|vier|fünf|sechs|sieben|acht|neun|zehn|elf|zwölf|dreizehn|vierzehn|fünfzehn|sechzehn|siebzehn|achtzehn|neunzehn|zwanzig|dreißig|vierzig|fünfzig|sechzig|siebzig|achtzig|neunzig|hundert|und)+)$/i.test(t))return false;
-  return bl.cy>=H*0.93&&(bl.x<W*0.25||bl.x>W*0.75)};
+// The printed page number is artwork, not prose. Every page file knows its own number, so the
+// number is identified by comparing a block's text against it, as digits and as the spelled word,
+// wherever on the page it sits. A number inside a sentence never matches a single-word block.
+ const deNum=(n:number):string=>{const u=['','eins','zwei','drei','vier','fünf','sechs','sieben','acht','neun','zehn','elf','zwölf','dreizehn','vierzehn','fünfzehn','sechzehn','siebzehn','achtzehn','neunzehn'];const z=['','','zwanzig','dreißig','vierzig','fünfzig','sechzig','siebzig','achtzig','neunzig'];
+  if(n===1)return 'eins';if(n<20)return u[n]||'';if(n<100){const t=Math.floor(n/10),r=n%10;return r?(r===1?'ein':u[r])+'und'+z[t]:z[t]}if(n===100)return 'hundert';return ''};
+ const pageNo=new Set<string>([String(Number(data.page))]);{const sp=deNum(Number(data.page));if(sp)pageNo.add(sp)}
+ const isPageNoWord=(t:string)=>pageNo.has(String(t||'').replace(/[^A-Za-zÄÖÜäöüß0-9]/g,'').toLowerCase());
+ const pageNoBlock=(bl:any)=>{const ws=bl.ws||[];return ws.length===1&&isPageNoWord(String(ws[0].t||''))};
  const pos=(x:number,y:number,w:number,h:number):CSSProperties=>({left:x/W*100+'%',top:y/H*100+'%',width:w/W*100+'%',height:h/H*100+'%'});
  usePageReset(data.page,key,()=>{setV({});setRes({})});
  const set=(id:string,val:string)=>{const n={...v,[id]:val};setV(n);try{localStorage.setItem(key,JSON.stringify(n))}catch{}
@@ -87,7 +88,7 @@ function Inner({data}:{data:NativePage}){
  const el=root.current!;
  const pressed={x:0,y:0};
  const onDown=(ev:PointerEvent)=>{pressed.x=ev.clientX;pressed.y=ev.clientY;if(ev.target instanceof HTMLElement&&sloppyHit(ev))ev.stopPropagation()};
- const onCap=(ev:MouseEvent)=>{if(!(ev.target instanceof HTMLElement)||redirecting.current)return;if(ev.detail===0)return;if(ev.detail>0&&Math.hypot(ev.clientX-pressed.x,ev.clientY-pressed.y)>8){ev.preventDefault();ev.stopPropagation();return}const b=sloppyHit(ev);if(b){ev.preventDefault();ev.stopPropagation();const cur=live.current;if(b.kind==='radio')cur.set(b.name||b.id,b.value!);else cur.set(b.id,cur.v[b.id]==='true'?'false':'true');return}const tgt=ev.target;if(tgt.closest('.nkbField,.nkbCheck,.nkbListen,button,a,input,select,textarea,audio'))return;const tapped=tgt.closest('.tapWord') as HTMLElement|null;if(tapped&&!el.contains(tapped))return;if(!tapped&&!el.contains(tgt))return;const near=resolveTapWord(ev.clientX,ev.clientY);if(near===tapped)return;if(!near){if(tapped){ev.preventDefault();ev.stopPropagation()}return}ev.preventDefault();ev.stopPropagation();redirecting.current=true;try{near.click()}finally{redirecting.current=false}};
+ const onCap=(ev:MouseEvent)=>{if(!(ev.target instanceof HTMLElement)||redirecting.current)return;if(ev.detail===0)return;if(ev.detail>0&&Math.hypot(ev.clientX-pressed.x,ev.clientY-pressed.y)>8){ev.preventDefault();ev.stopPropagation();return}const b=sloppyHit(ev);if(b){ev.preventDefault();ev.stopPropagation();const cur=live.current;if(b.kind==='radio')cur.set(b.name||b.id,b.value!);else cur.set(b.id,cur.v[b.id]==='true'?'false':'true');return}const tgt=ev.target;if(tgt.closest('[aria-hidden="true"]'))return;if(tgt.closest('.nkbField,.nkbCheck,.nkbListen,button,a,input,select,textarea,audio'))return;const tapped=tgt.closest('.tapWord') as HTMLElement|null;if(tapped&&!el.contains(tapped))return;if(!tapped&&!el.contains(tgt))return;const near=resolveTapWord(ev.clientX,ev.clientY);if(near===tapped)return;if(!near){if(tapped){ev.preventDefault();ev.stopPropagation()}return}ev.preventDefault();ev.stopPropagation();redirecting.current=true;try{near.click()}finally{redirecting.current=false}};
  el.addEventListener('pointerdown',onDown,true);
  el.addEventListener('click',onCap,true);
  return ()=>{ro.disconnect();el.removeEventListener('pointerdown',onDown,true);el.removeEventListener('click',onCap,true)}},[data]);
@@ -131,7 +132,7 @@ function Inner({data}:{data:NativePage}){
    {String(data.page)==='29'&&<KB11P29Marking values={v} onChange={set} pos={pos}/>}
    {data.art.map((a,i)=><PageImage key={i} className="nkbArt" src={a.src} alt="" draggable={false} style={pos(a.x,a.y,a.w,a.h)}/>)}
    {(data.blocks||[]).map((bl,i)=>{const pn=pageNoBlock(bl);return <div key={'b'+i} aria-hidden={pn?'true':undefined} className={'nkbLine'+(bl.sb?' nkbSB':bl.b?' nkbB':'')+(bl.sa?' nkbSans':'')+((bl as any).hand?' nkbHand':'')} data-tw={bl.w} data-rot={(bl as any).rot||undefined} data-nf={(bl as any).nf?'1':undefined} style={{left:bl.x/W*100+'%',top:(bl.cy-bl.f*0.62)/H*100+'%',fontSize:bl.f/W*100+'cqw',lineHeight:1.24}}>{bl.ws.map((w,j)=>{const tap=!pn&&/[A-Za-zÄÖÜäöüß]/.test(w.t);return <span key={j}>{j>0?' ':''}<span {...(tap?{className:'tapWord',role:'button',tabIndex:0,'data-word':w.t.replace(/^[.,!?„"()]+|[.,!?“"()\u2009]+$/g,''),'data-phrase':w.ph||w.t}:(w.t==='–'?{className:'nkbDash'}:{}))} style={{color:w.c,background:(w as any).hi?'linear-gradient(transparent 10%,#fff538 10% 90%,transparent 90%)':undefined,fontStyle:(w as any).i?'italic':undefined}}>{(w as any).parts?((w as any).parts as {t:string;c?:string;b?:number}[]).map((q,k)=><span key={k} style={{color:q.c,fontWeight:q.b?700:undefined}}>{q.t}</span>):w.t}</span></span>})}</div>})}
-   {lines.map((w,i)=>{const tap=/[A-Za-zÄÖÜäöüß]/.test(w.t);return <span key={i} className={'nkbWord nkbGhost'+(tap?' tapWord':'')} {...(tap?{role:'button',tabIndex:0,'data-word':w.t.replace(/^[.,!?„"()]+|[.,!?“"()]+$/g,''),'data-phrase':w.ph||w.t}:{})} style={{...pos(w.x,w.y,w.w,w.h),'--nkbHitL':hitPads[i]?.l,'--nkbHitR':hitPads[i]?.r} as CSSProperties}>{w.t}</span>})}
+   {lines.map((w,i)=>{const pn=isPageNoWord(w.t);const tap=!pn&&/[A-Za-zÄÖÜäöüß]/.test(w.t);return <span key={i} aria-hidden={pn?'true':undefined} className={'nkbWord nkbGhost'+(tap?' tapWord':'')} {...(tap?{role:'button',tabIndex:0,'data-word':w.t.replace(/^[.,!?„"()]+|[.,!?“"()]+$/g,''),'data-phrase':w.ph||w.t}:{})} style={{...pos(w.x,w.y,w.w,w.h),'--nkbHitL':hitPads[i]?.l,'--nkbHitR':hitPads[i]?.r} as CSSProperties}>{w.t}</span>})}
    {data.fields.map(f=>{const rowSel=f.kind==='radio'?v[f.name||f.id]:undefined;const rowEmpty=f.kind==='radio'&&f.answer!==undefined&&!rowSel;const hid=f.kind==='radio'&&!rowEmpty&&rowSel!==f.value;const cls='nkbField'+(f.circle?' nkbCircleOption':'')+((f as any).ul?' nkbUl':'')+(res[f.id]===undefined?'':rowEmpty?' bad':hid?'':res[f.id]?' ok':' bad');const common={key:f.id,className:cls,style:pos(f.x,f.y,f.w,f.h),'aria-label':f.label,'data-native-field':f.id,'data-compact-choice':f.w<=40&&f.h<=42?'true':undefined};
     if(f.kind==='radio')return <ChoiceInput {...common} type="radio" name={key+'-'+(f.name||f.id)} checked={v[f.name||f.id]===f.value} onChange={()=>set(f.name||f.id,f.value!)}/>;
     if(f.kind==='checkbox')return <ChoiceInput {...common} type="checkbox" checked={v[f.id]==='true'} onChange={e=>set(f.id,String(e.target.checked))}/>;
