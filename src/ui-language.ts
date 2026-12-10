@@ -36,6 +36,7 @@ export const UI_COPY: [string, string][] = [
  ['Sound','الصوت'], ['On','شغال'], ['Off','مقفول'], ['Feedback voices','أصوات الناس'],
  ['Voice comments on your answers','تعليقات صوتية مع نتيجة الحل'], ['Language','اللغة'],
  ['Sign out','تسجيل الخروج'], ['Sign in with Google','الدخول بحساب Google'], ['or with email','أو بالبريد'],
+ ['Continue with Google','كمّل بحساب جوجل'], ['Three days of reading. Sign in once with Google so your progress is kept.','قرأت ٣ أيام. سجّل مرة واحدة بحساب جوجل عشان تقدّمك يفضل محفوظ.'], ['You can keep reading offline - sign in with Google when you are back online.','من غير نت تقدر تكمّل قراية، وسجّل بجوجل أول ما النت يرجع.'],
  ['Name','الاسم'], ['Email','البريد الإلكتروني'], ['Password','كلمة السر'], ['Password (at least 8 characters)','كلمة سر (8 أحرف على الأقل)'],
  ['One moment…','لحظة…'], ['Sign in','تسجيل الدخول'], ['Create account','إنشاء الحساب'],
  ['New here? Create an account','لسه ماعندكش حساب؟ سجّل جديد'], ['Already have an account? Sign in','عندك حساب بالفعل؟ ادخل'],
