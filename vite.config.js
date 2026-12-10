@@ -2,6 +2,7 @@ import {defineConfig} from 'vite';
 import react from '@vitejs/plugin-react';
 import fs from 'node:fs';
 import path from 'node:path';
+import crypto from 'node:crypto';
 // Static files keep their original URL, and copyrighted source PDFs stay excluded.
 // One SPA entry (index.html); closeBundle emits a per-route html for every
 // legacy URL with its own title/OG meta stamped in, so crawlers that run no
@@ -170,7 +171,32 @@ export default defineConfig({define:{__MENSCHEN_TTS__:JSON.stringify(ON_CLOUDFLA
   }
   else if(/\.(css|svg|png|jpg|webp|mp3)$/.test(name))fs.copyFileSync(name,path.join('dist',name));
  }
- if(fs.existsSync('sw.js'))fs.copyFileSync('sw.js',path.join('dist','sw.js'));
+ // The worker is stamped with a build id, a hash of everything the deploy ships. Without it
+ // sw.js is byte-identical across deploys, the browser never installs a new worker, and an
+ // installed app keeps the build it first got for as long as it stays installed.
+ if(fs.existsSync('sw.js')){
+  const hash = crypto.createHash('sha256');
+  const MEDIA = /\.(mp3|wav|ogg|m4a|webp|jpg|jpeg|png|ico|svg|woff2?)$/i;
+  const walk = dir => {
+   for(const entry of fs.readdirSync(dir,{withFileTypes:true}).sort((a,b)=>a.name<b.name?-1:1)){
+    const full = path.join(dir,entry.name);
+    const rel = path.relative('dist',full).replace(/\\/g,'/');
+    if(rel === 'sw.js')continue;
+    if(entry.isDirectory()){walk(full);continue;}
+    hash.update(rel).update('\u0000');
+    // Every file the app itself is made of, by content, so a deploy that changes anything a
+    // reader can see changes the worker. Media is named by its own hashes and would cost a
+    // second pass over hundreds of MB, so it is skipped.
+    if(!MEDIA.test(rel))hash.update(fs.readFileSync(full));
+   }
+  };
+  if(fs.existsSync('dist'))walk('dist');
+  const build = hash.digest('hex').slice(0,12);
+  const worker = fs.readFileSync('sw.js','utf8');
+  if(!worker.includes('__MENSCHEN_BUILD__'))throw new Error('sw.js lost its __MENSCHEN_BUILD__ placeholder');
+  fs.writeFileSync(path.join('dist','sw.js'), worker.replace('__MENSCHEN_BUILD__', build));
+  console.log(`[sw] build ${build}`);
+ }
  const spa = fs.readFileSync('dist/index.html','utf8');
  const metas = JSON.parse(fs.readFileSync('src/route-meta.json','utf8'));
  for(const [file, m] of Object.entries(metas)){
