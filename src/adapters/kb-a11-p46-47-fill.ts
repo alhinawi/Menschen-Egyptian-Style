@@ -4,6 +4,7 @@ const W:Record<string,string>={
  "konzert":"حفلة موسيقية",
 };
 const P:Record<string,string>={
+ "leider habe ich doch":"للأسف معنديش وقت خالص. بس هنشوف بعض قريب، تمام؟",
  "vielleicht können wir morgen":"يمكن نقدر نروح المسرح بكره بالليل.",
  "abend ins theater gehen":"يمكن نقدر نروح المسرح بكره بالليل.",
  "keine zeit wir":"للأسف معنديش وقت خالص. بس هنشوف بعض قريب، تمام؟",
