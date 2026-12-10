@@ -3,6 +3,10 @@ export default function mount(){
 const W:Record<string,string>={
 };
 const P:Record<string,string>={
+ "hallo manuel":"أهلاً يا مانويل!",
+ "leider habe ich doch keine zeit":"للأسف معنديش وقت خلاص.",
+ "wir sehen uns aber bald, okay?":"بس هنشوف بعض قريب، تمام؟",
+ "lg karina":"تحياتي، كارينا",
  "ins konzert":"لحفلة موسيقية …",
  "in eine ausstellung":"لمعرض …",
  "lg liebe und grüße":"تحياتي، سلام (اختصار Liebe Grüße)",
