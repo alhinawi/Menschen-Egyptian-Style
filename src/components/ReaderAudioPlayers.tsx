@@ -47,7 +47,11 @@ function Player({audio,onClose}:{audio:HTMLAudioElement;onClose?:()=>void}){
  // key matches the src derivation above, so the loader's blob swap of the SAME
  // track does not close the panel.
  const trackKeyRef=useRef(src);
- useEffect(()=>()=>cancelPendingSeek(audio),[audio]);
+ // The held position belongs to the recording, so a switch to another track must not clear it:
+ // only a real close of the player drops what is still waiting. The ref names the element the
+ // panel shows now, so the cleanup cancels that one rather than the first one it was given.
+ const shownAudioRef=useRef(audio);shownAudioRef.current=audio;
+ useEffect(()=>()=>cancelPendingSeek(shownAudioRef.current),[]);
  useEffect(()=>{const onLoad=()=>{const a=audio.getAttribute('src');const k=a&&!a.startsWith('blob:')?a:audio.dataset.originalSrc||a;if(k&&k!==trackKeyRef.current){trackKeyRef.current=k;setShowTranscript(false)}};audio.addEventListener('loadstart',onLoad);return()=>audio.removeEventListener('loadstart',onLoad)},[audio]);
  // The printed exercise id comes from the page marker; when a player is
  // started from the page's own audio element instead, the track's own spoken
@@ -62,6 +66,12 @@ function Player({audio,onClose}:{audio:HTMLAudioElement;onClose?:()=>void}){
  // number to keep. The memory is keyed by the cd/track part of the file name, so a name without that
  // part has no key: it stores nothing and reads nothing back.
  const duration=known||rememberedDuration(lastDuration.current,trackKey);
+ // A seek during the load window is a real request. A new track is assigned before the element
+ // reports a duration, and the bar used to be disabled for exactly that window, so the drag was
+ // swallowed with no number and no notice. It stays live on the last duration this player saw, and
+ // the press is recorded from the input's own value, which is the only place the reader's number
+ // exists until the recording arrives; the held number is then shown until the element catches up.
+ const barDuration=duration||lastDuration.current.value;
  // The line being spoken: the last line whose start has passed. Lines without
  // a start are never marked.
  const activeLine=(()=>{
@@ -83,7 +93,7 @@ function Player({audio,onClose}:{audio:HTMLAudioElement;onClose?:()=>void}){
  const hasTranscript=!!(transcript&&transcript.lines.length>0);
  return <section className="readerAudioPlayer" aria-label={label}>
   <div className="readerAudioHeading"><strong>{label}</strong>{onClose&&<button type="button" className="readerAudioPanelClose" aria-label="Player schließen" title="Player schließen" onClick={onClose}><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>}{hasTranscript&&<button type="button" className="readerAudioTranscriptToggle" aria-pressed={showTranscript} aria-label="Transkript anzeigen" onClick={()=>setShowTranscript(v=>!v)}>Transkript</button>}<output aria-label="Playback time">{time(state.time)} / {time(duration)}</output></div>
-  <div className="readerAudioTransport"><button type="button" disabled={!src} aria-label={state.paused?'Play '+label:'Pause '+label} onClick={()=>{if(audio.paused){const held=heldSeek(audio);if(held!==undefined){requestSeek(audio,held,true);syncRef.current();return}document.querySelectorAll('audio').forEach(a=>{if(a!==audio)a.pause()});void audio.play()}else{cancelPendingSeek(audio);audio.pause()}syncRef.current()}}>{state.paused?'▶':'Ⅱ'}</button><input type="range" aria-label={'Seek '+label} min={0} max={duration||1} step={0.1} value={Math.min(state.time,duration||1)} disabled={!duration} onChange={e=>{const v=Number(e.target.value);requestSeek(audio,v);setState(s=>({...s,time:v}))}}/></div>
+  <div className="readerAudioTransport"><button type="button" disabled={!src} aria-label={state.paused?'Play '+label:'Pause '+label} onClick={()=>{if(audio.paused){const held=heldSeek(audio);if(held!==undefined){requestSeek(audio,held,true);syncRef.current();return}document.querySelectorAll('audio').forEach(a=>{if(a!==audio)a.pause()});void audio.play()}else{cancelPendingSeek(audio);audio.pause()}syncRef.current()}}>{state.paused?'▶':'Ⅱ'}</button><input type="range" aria-label={'Seek '+label} min={0} max={barDuration||1} step={0.1} value={Math.min(state.time,barDuration||1)} disabled={!barDuration} onChange={e=>{const v=Number(e.target.value);requestSeek(audio,v);setState(s=>({...s,time:v}))}}/></div>
   {hasTranscript&&showTranscript&&<div className="readerAudioTranscript">
    <p className="readerAudioTranscriptHead">Transkript <span className="readerAudioTranscriptHeadAr" lang="ar" dir="rtl">النص</span><button type="button" className="readerAudioTranscriptClose" aria-label="Transkript schließen" onClick={()=>setShowTranscript(false)}>×</button></p>
    <ol className="readerAudioTranscriptLines" ref={listRef}>{transcript.lines.map((line,i)=>{
