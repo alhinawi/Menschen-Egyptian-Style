@@ -38,11 +38,58 @@ const seekSeq = new WeakMap<HTMLAudioElement, number>();
 // between the press and the swap cannot turn into sound from nowhere. Sixty seconds is the ceiling:
 // a load over a slow mobile connection took about 35 seconds in measurement, so a shorter bound
 // would drop the record and lose the press again. Interaction, not the clock, is what keeps it
-// from going stale: the play and pause buttons clear it, a new seek overwrites it, and unmounting
-// the player clears it.
-const pendingSeek = new WeakMap<HTMLAudioElement, { t: number; play: boolean; at: number }>();
+// from going stale: the play and pause buttons clear it and a new seek overwrites it.
+//
+// It is keyed by the recording, not by the element. A lesson drives one <audio> element and gives
+// it a new src for every marker, so a value keyed on the element belonged to whichever track the
+// element was last pointed at: the player's unmount cleared it when the reader switched tracks
+// (losing the press), and after the switch it could be applied to the track that came next. Keyed
+// on the recording's own path, the press stays with the track the reader made it on.
+const pendingSeeks = new Map<string, { t: number; play: boolean; at: number }>();
 const PENDING_SEEK_TTL_MS = 60000;
+const MAX_PENDING_SEEKS = 40;
+
+// Where the reader left each recording. A track the reader switched away from keeps its place, so
+// coming back to it resumes there instead of at the start. This is the other half of the same
+// fault: assigning a new src resets the element to zero, and without a memory per recording the
+// position the reader was on is simply gone. Bounded, and dropped when the track ends, so a track
+// heard to the end plays again from the beginning.
+const lastPositions = new Map<string, number>();
+const MAX_POSITIONS = 60;
 const isBlobSource = (a: HTMLAudioElement) => ((a.getAttribute('src') || a.querySelector('source')?.getAttribute('src') || '').startsWith('blob:'));
+
+// The recording an element is on, as its own file path and never the blob the swap put there. A
+// marker that has just assigned a new src has already changed the attribute, so the live one wins
+// over the path kept from the last swap: that is what keeps a press with the track it was made on.
+function recordingKey(a: HTMLAudioElement): string | undefined {
+  return httpSrc(a) || a.dataset.originalSrc || undefined;
+}
+
+function prunePendingSeeks() {
+  const now = Date.now();
+  for (const [key, held] of pendingSeeks) if (now - held.at > PENDING_SEEK_TTL_MS) pendingSeeks.delete(key);
+  while (pendingSeeks.size >= MAX_PENDING_SEEKS) {
+    const oldest = pendingSeeks.keys().next().value;
+    if (oldest === undefined) break;
+    pendingSeeks.delete(oldest);
+  }
+}
+
+// The element's own events are the only honest source for where the reader is on a track, and they
+// keep coming while the recording plays and after a seek lands.
+function rememberPosition(a: HTMLAudioElement) {
+  if (swapping.has(a)) return;
+  const key = recordingKey(a);
+  const t = a.currentTime;
+  if (!key || !Number.isFinite(t) || t < 0.5) return;
+  lastPositions.delete(key);
+  lastPositions.set(key, t);
+  while (lastPositions.size > MAX_POSITIONS) {
+    const oldest = lastPositions.keys().next().value;
+    if (oldest === undefined) break;
+    lastPositions.delete(oldest);
+  }
+}
 
 // A seek can only be honoured once the element is playing the blob: on this host a Range request
 // gets the whole body, so the recording's own URL cannot seek and the browser clamps currentTime
@@ -51,8 +98,14 @@ const isBlobSource = (a: HTMLAudioElement) => ((a.getAttribute('src') || a.query
 export function requestSeek(a: HTMLAudioElement, t: number, play?: boolean): boolean {
   const canSeekNow = isBlobSource(a);
   const shouldPlay = play ?? !a.paused;
-  if (canSeekNow) pendingSeek.delete(a);
-  else pendingSeek.set(a, { t, play: shouldPlay, at: Date.now() });
+  const key = recordingKey(a);
+  if (key) {
+    if (canSeekNow) pendingSeeks.delete(key);
+    else {
+      prunePendingSeeks();
+      pendingSeeks.set(key, { t, play: shouldPlay, at: Date.now() });
+    }
+  }
   try {
     a.currentTime = t;
   } catch {}
@@ -66,17 +119,20 @@ export function requestSeek(a: HTMLAudioElement, t: number, play?: boolean): boo
 // Any deliberate play or pause, a new seek, or the player closing means the reader has moved on:
 // the held request must not be applied afterwards.
 export function cancelPendingSeek(a: HTMLAudioElement) {
-  pendingSeek.delete(a);
+  const key = recordingKey(a);
+  if (key) pendingSeeks.delete(key);
 }
 
 // A play press while a request is still held is an instruction to hear the place the reader
 // already chose, not to throw that choice away: without this, pressing play after dragging would
 // start the track from zero and snap the thumb back with it.
 export function heldSeek(a: HTMLAudioElement): number | undefined {
-  const held = pendingSeek.get(a);
+  const key = recordingKey(a);
+  if (!key) return undefined;
+  const held = pendingSeeks.get(key);
   if (!held) return undefined;
   if (Date.now() - held.at > PENDING_SEEK_TTL_MS) {
-    pendingSeek.delete(a);
+    pendingSeeks.delete(key);
     return undefined;
   }
   return held.t;
@@ -147,6 +203,13 @@ function watchFailure(a: HTMLAudioElement) {
         void a.play().catch(() => {});
       },
     });
+  });
+  a.addEventListener('timeupdate', () => rememberPosition(a));
+  a.addEventListener('seeked', () => rememberPosition(a));
+  // A track heard to the end has no place to come back to: the next press starts it again.
+  a.addEventListener('ended', () => {
+    const key = recordingKey(a);
+    if (key) lastPositions.delete(key);
   });
   a.addEventListener('seeking', () => {
     const asked = a.currentTime;
@@ -242,6 +305,10 @@ export async function ensureSeekable(a: HTMLAudioElement, resumeAt?: number): Pr
   const src = httpSrc(a);
   if (!src) return;
   watchFailure(a);
+  // The recording this element played last, before this press pointed it at another one. It is the
+  // difference between a press that comes back to a track it left earlier and a press on the marker
+  // of the track it is already on: the first resumes, the second restarts.
+  const previous = a.dataset.originalSrc;
   // Remember what this element asks for now, then let the download in flight notice it has been
   // superseded instead of overwriting the newer press when it lands.
   wanted.set(a, src);
@@ -255,10 +322,13 @@ export async function ensureSeekable(a: HTMLAudioElement, resumeAt?: number): Pr
       if (wanted.get(a) !== want) continue; // superseded while downloading: fetch the newer source
       const wasPlaying = !a.paused && !a.ended;
       // A seek made while the recording was still downloading outranks the position the element
-      // happened to be at when the blob arrived: it is the one the reader asked for.
-      const held = pendingSeek.get(a);
+      // happened to be at when the blob arrived: it is the one the reader asked for. After that, a
+      // track this element left earlier comes back to the place the reader left it at, which is
+      // otherwise lost because assigning the new src reset the element to zero.
+      const held = pendingSeeks.get(want);
       const heldLive = held && Date.now() - held.at <= PENDING_SEEK_TTL_MS ? held : undefined;
-      const restore = (attempt === 0 ? resumeAt : undefined) ?? heldLive?.t ?? a.currentTime;
+      const remembered = previous && previous !== want ? lastPositions.get(want) : undefined;
+      const restore = (attempt === 0 ? resumeAt : undefined) ?? heldLive?.t ?? remembered ?? a.currentTime;
       const resumePlayback = heldLive ? heldLive.play : wasPlaying;
       a.dataset.originalSrc = want;
       const onMeta = () => {
@@ -267,7 +337,7 @@ export async function ensureSeekable(a: HTMLAudioElement, resumeAt?: number): Pr
           if (restore > 0 && restore <= (a.duration || restore)) a.currentTime = restore;
         } catch {}
         swapping.delete(a);
-        pendingSeek.delete(a);
+        pendingSeeks.delete(want);
         // Resume from the restored position, never from the zero the swap left behind, and only if
         // the press that is being honoured asked for playback.
         if (resumePlayback) void HTMLMediaElement.prototype.play.call(a);
