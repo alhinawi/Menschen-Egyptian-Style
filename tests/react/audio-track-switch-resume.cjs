@@ -53,5 +53,25 @@ const readout=page=>page.locator('.readerAudioPanel output').innerText();
   assert(landed>36,'the seek made during load was dropped: landed at '+landed.toFixed(1)+'s');
   await q.screenshot({path:'/tmp/fidelity/audio-loadseek-'+width+'.png'});
   await q.close();
+
+  // 3. A track still downloading (it never reaches the blob swap) keeps its place too, and a track
+  // that never produced audio is not treated as one the reader left part way through.
+  const r=await open(width);
+  // The element's own request plays; the copy the seekable layer fetches for its blob never lands.
+  await r.route('**/kb-cd3-track1*.mp3',route=>route.request().resourceType()==='media'?route.continue():route.abort());
+  await marker(r,13).click();
+  await r.waitForFunction(()=>{const a=document.querySelector('.page[data-page="24"] audio.nkPlayer');return a&&a.duration>2&&!a.paused&&a.currentTime>3},null,{timeout:30000});
+  const beforeSwitch=await audio(r).evaluate(a=>({t:a.currentTime,swapped:!!a.dataset.originalSrc}));
+  await marker(r,14).click();
+  await r.waitForTimeout(400);
+  const neverStarted=await audio(r).evaluate(a=>a.currentTime);
+  await marker(r,13).click();
+  await r.waitForTimeout(1800);
+  const resumed=await audio(r).evaluate(a=>a.currentTime);
+  console.log(width,'still downloading at',beforeSwitch.t.toFixed(1),'s, blob swap',beforeSwitch.swapped,'; track 14 had produced',neverStarted.toFixed(1),'s; back on 13 at',resumed.toFixed(1),'s');
+  assert(resumed>2.5,'a track that was still downloading lost its place: came back at '+resumed.toFixed(1)+'s');
+  assert(neverStarted<0.5,'track 14 produced audio before it was left, so the never-started case is untested');
+  await r.screenshot({path:'/tmp/fidelity/audio-downloading-resume-'+width+'.png'});
+  await r.close();
  }
 }finally{await b.close();server.close()}})().catch(e=>{console.error(e);server.close();process.exitCode=1});

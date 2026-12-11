@@ -56,6 +56,13 @@ const MAX_PENDING_SEEKS = 40;
 // heard to the end plays again from the beginning.
 const lastPositions = new Map<string, number>();
 const MAX_POSITIONS = 60;
+// Which recording this element is actually on. A press writes the new src before anything else can
+// look, so the recording the reader just left is only knowable from what the element reported while
+// it was playing: reading it off the element's own events covers a track that is still downloading
+// and will never reach the blob swap, which is the normal case on a slow connection. A recording
+// that has produced no audio yet is deliberately not recorded here, so a track that never started
+// cannot look like one the reader left part way through.
+const currentRecording = new WeakMap<HTMLAudioElement, string>();
 const isBlobSource = (a: HTMLAudioElement) => ((a.getAttribute('src') || a.querySelector('source')?.getAttribute('src') || '').startsWith('blob:'));
 
 // The recording an element is on, as its own file path and never the blob the swap put there. A
@@ -82,6 +89,7 @@ function rememberPosition(a: HTMLAudioElement) {
   const key = recordingKey(a);
   const t = a.currentTime;
   if (!key || !Number.isFinite(t) || t < 0.5) return;
+  currentRecording.set(a, key);
   lastPositions.delete(key);
   lastPositions.set(key, t);
   while (lastPositions.size > MAX_POSITIONS) {
@@ -305,10 +313,11 @@ export async function ensureSeekable(a: HTMLAudioElement, resumeAt?: number): Pr
   const src = httpSrc(a);
   if (!src) return;
   watchFailure(a);
-  // The recording this element played last, before this press pointed it at another one. It is the
+  // The recording this element was on before this press pointed it at another one. It is the
   // difference between a press that comes back to a track it left earlier and a press on the marker
-  // of the track it is already on: the first resumes, the second restarts.
-  const previous = a.dataset.originalSrc;
+  // of the track it is already on: the first resumes, the second restarts. What the element reported
+  // while playing is preferred, because the src it just left is already overwritten by the press.
+  const previous = currentRecording.get(a) ?? a.dataset.originalSrc;
   // Remember what this element asks for now, then let the download in flight notice it has been
   // superseded instead of overwriting the newer press when it lands.
   wanted.set(a, src);
@@ -331,6 +340,7 @@ export async function ensureSeekable(a: HTMLAudioElement, resumeAt?: number): Pr
       const restore = (attempt === 0 ? resumeAt : undefined) ?? heldLive?.t ?? remembered ?? a.currentTime;
       const resumePlayback = heldLive ? heldLive.play : wasPlaying;
       a.dataset.originalSrc = want;
+      currentRecording.set(a, want);
       const onMeta = () => {
         a.removeEventListener('loadedmetadata', onMeta);
         try {
