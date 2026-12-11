@@ -30,7 +30,11 @@ function apply(): boolean {
   // the size that comes from the scan is also written as a rule of its own and cannot be undone.
   let rule = document.getElementById('scanPageSize') as HTMLStyleElement | null;
   if (!rule) { rule = document.createElement('style'); rule.id = 'scanPageSize'; document.head.append(rule); }
-  const css = `html[data-bookcss] .page,html[data-bookcss] .stf__item{height:${px}!important;min-height:${px}!important}`;
+  // The flip library centres a page of its own height (1515) inside the box, so with a shorter page
+  // it offsets the page upward by half the difference and the wrapper clips the top of the scan.
+  // Pinning the page to the top of the box and giving the box the same height removes the offset.
+  const css = `html[data-bookcss] .page,html[data-bookcss] .stf__item{height:${px}!important;min-height:${px}!important;top:0!important}`
+    + `html[data-bookcss] .stf__parent{height:${px}!important;min-height:${px}!important}`;
   if (rule.textContent !== css) {
     rule.textContent = css;
     // The adapters fit the page to the viewport once at init; the height they fitted to has just
