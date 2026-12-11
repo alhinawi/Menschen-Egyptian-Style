@@ -7,6 +7,7 @@ import { asBody, email, str, ValidationError } from './validate'
 import { finishGoogleLogin, googleConfigured, startGoogleLogin } from './google'
 import { debugOutboxOn, sendVerificationEmail } from './email'
 import { PagePresence } from './presence'
+import { TtsBudget } from './tts-budget'
 import { nwCallback } from './nwrelay'
 
 type Env = {
@@ -538,4 +539,4 @@ app.get('/api/presence', (c) => {
 })
 
 export default app
-export { PagePresence }
+export { PagePresence, TtsBudget }
