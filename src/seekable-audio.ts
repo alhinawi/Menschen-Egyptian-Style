@@ -323,6 +323,10 @@ export async function ensureSeekable(a: HTMLAudioElement, resumeAt?: number): Pr
   // of the track it is already on: the first resumes, the second restarts. What the element reported
   // while playing is preferred, because the src it just left is already overwritten by the press.
   const previous = currentRecording.get(a) ?? a.dataset.originalSrc;
+  // The element is on this recording from the moment the press assigns it, even if the track never
+  // gets far enough to report a position: a reader who presses another track and comes straight back
+  // must not be read as pressing the same marker again, which restarts on purpose.
+  currentRecording.set(a, src);
   // Remember what this element asks for now, then let the download in flight notice it has been
   // superseded instead of overwriting the newer press when it lands.
   wanted.set(a, src);
