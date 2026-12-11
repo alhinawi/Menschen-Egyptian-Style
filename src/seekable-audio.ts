@@ -63,6 +63,8 @@ const MAX_POSITIONS = 60;
 // that has produced no audio yet is deliberately not recorded here, so a track that never started
 // cannot look like one the reader left part way through.
 const currentRecording = new WeakMap<HTMLAudioElement, string>();
+// The recording the element was on when the newest press pointed it somewhere else.
+const leftRecording = new WeakMap<HTMLAudioElement, string>();
 const isBlobSource = (a: HTMLAudioElement) => ((a.getAttribute('src') || a.querySelector('source')?.getAttribute('src') || '').startsWith('blob:'));
 
 // The recording an element is on, as its own file path and never the blob the swap put there. A
@@ -318,11 +320,14 @@ export async function ensureSeekable(a: HTMLAudioElement, resumeAt?: number): Pr
   const src = httpSrc(a);
   if (!src) return;
   watchFailure(a);
-  // The recording this element was on before this press pointed it at another one. It is the
-  // difference between a press that comes back to a track it left earlier and a press on the marker
-  // of the track it is already on: the first resumes, the second restarts. What the element reported
-  // while playing is preferred, because the src it just left is already overwritten by the press.
-  const previous = currentRecording.get(a) ?? a.dataset.originalSrc;
+  // The recording this press leaves. It belongs to the press, not to the download: a press made
+  // while an earlier download is still running supersedes that download, and the loop below then
+  // works for the newer recording while the one it left is the press's, not the loop's. Without
+  // this, coming back to the first track looks like pressing the marker of the track it is already
+  // on, which restarts on purpose.
+  const on = currentRecording.get(a) ?? a.dataset.originalSrc;
+  if (on && on !== src) leftRecording.set(a, on);
+  else leftRecording.delete(a);
   // The element is on this recording from the moment the press assigns it, even if the track never
   // gets far enough to report a position: a reader who presses another track and comes straight back
   // must not be read as pressing the same marker again, which restarts on purpose.
@@ -345,7 +350,8 @@ export async function ensureSeekable(a: HTMLAudioElement, resumeAt?: number): Pr
       // otherwise lost because assigning the new src reset the element to zero.
       const held = pendingSeeks.get(want);
       const heldLive = held && Date.now() - held.at <= PENDING_SEEK_TTL_MS ? held : undefined;
-      const remembered = previous && previous !== want ? lastPositions.get(want) : undefined;
+      const left = leftRecording.get(a);
+      const remembered = left && left !== want ? lastPositions.get(want) : undefined;
       const restore = (attempt === 0 ? resumeAt : undefined) ?? heldLive?.t ?? remembered ?? a.currentTime;
       const resumePlayback = heldLive ? heldLive.play : wasPlaying;
       a.dataset.originalSrc = want;

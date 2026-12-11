@@ -73,5 +73,22 @@ const readout=page=>page.locator('.readerAudioPanel output').innerText();
   assert(neverStarted<0.5,'track 14 produced audio before it was left, so the never-started case is untested');
   await r.screenshot({path:'/tmp/fidelity/audio-downloading-resume-'+width+'.png'});
   await r.close();
+
+  // 4. A press made while the first track is still being fetched for memory supersedes that fetch,
+  // and coming straight back must still resume: the download in flight belongs to the earlier press.
+  const s=await open(width);
+  await s.route('**/kb-cd3-track1*.mp3',async route=>{if(route.request().resourceType()==='media')return route.continue();await new Promise(res=>setTimeout(res,5000));await route.continue()});
+  await marker(s,13).click();
+  await s.waitForFunction(()=>{const a=document.querySelector('.page[data-page="24"] audio.nkPlayer');return a&&a.duration>2&&!a.paused&&a.currentTime>3},null,{timeout:30000});
+  const at=await audio(s).evaluate(a=>({t:a.currentTime,swapped:!!a.dataset.originalSrc}));
+  await marker(s,14).click();
+  await s.waitForTimeout(150);
+  await marker(s,13).click();
+  await s.waitForTimeout(1800);
+  const backAgain=await audio(s).evaluate(a=>a.currentTime);
+  console.log(width,'superseded download at',at.t.toFixed(1),'s, blob swap',at.swapped,'; straight back at',backAgain.toFixed(1),'s');
+  assert(backAgain>2.5,'a superseded download lost the first track\'s place: came back at '+backAgain.toFixed(1)+'s');
+  await s.screenshot({path:'/tmp/fidelity/audio-superseded-resume-'+width+'.png'});
+  await s.close();
  }
 }finally{await b.close();server.close()}})().catch(e=>{console.error(e);server.close();process.exitCode=1});
