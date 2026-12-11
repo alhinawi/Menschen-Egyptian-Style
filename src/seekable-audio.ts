@@ -155,6 +155,11 @@ export function heldSeek(a: HTMLAudioElement): number | undefined {
 
 type Action = { label: string; run: () => void };
 
+// A seek notice is kept per element so it can be taken back the moment the position it was about is
+// reached. The swap that restores a track's place resets currentTime for a few milliseconds, and a
+// red banner about a place the reader is already hearing is worse than saying nothing at all.
+const seekNotices = new WeakMap<HTMLAudioElement, { asked: number; box: HTMLElement }>();
+
 function showNotice(message: string, action?: Action) {
   // A recording that will not play is never a red error in front of a student. The CDN answers a
   // missing path with 200 text/html, so this is the normal failure mode, not an edge case: the
@@ -181,6 +186,7 @@ function showNotice(message: string, action?: Action) {
   }
   document.body.append(box);
   setTimeout(() => box.remove(), action ? 15000 : 8000);
+  return box;
 }
 
 /* Revoke the blob URL an element has just stopped using, so a retry does not leak the old bytes. */
@@ -220,7 +226,16 @@ function watchFailure(a: HTMLAudioElement) {
     });
   });
   a.addEventListener('timeupdate', () => rememberPosition(a));
-  a.addEventListener('seeked', () => rememberPosition(a));
+  a.addEventListener('seeked', () => {
+    rememberPosition(a);
+    // The position the notice was about has been reached, whatever failed on the way there: the
+    // notice was about a moment, not a lost place, so it comes down instead of staying on screen.
+    const notice = seekNotices.get(a);
+    if (notice && Math.abs(a.currentTime - notice.asked) <= SEEK_TOLERANCE) {
+      if (notice.box.isConnected) notice.box.remove();
+      seekNotices.delete(a);
+    }
+  });
   // A track heard to the end has no place to come back to: the next press starts it again.
   a.addEventListener('ended', () => {
     const key = recordingKey(a);
@@ -238,12 +253,23 @@ function watchFailure(a: HTMLAudioElement) {
     if (!isBlobSource(a)) return;
     const startedAt = Date.now();
     const check = () => {
-      if (Date.now() - startedAt < 600 || a.seeking) return setTimeout(check, 200);
+      // The swap resets the element to zero while it loads the in-memory copy, and the held position
+      // is applied when that copy's metadata arrives. Zero in that window is not a lost position.
+      if (swapping.has(a)) return;
+      const waited = Date.now() - startedAt;
+      if (waited < 600 || a.seeking) {
+        if (waited < 5000) return setTimeout(check, 200);
+        return;
+      }
       if (seekSeq.get(a) !== seq) return;
       if (Math.abs(a.currentTime - asked) <= SEEK_TOLERANCE) return;
+      const held = heldSeek(a);
+      // The reader's press is still held for this recording and lands at the position being judged,
+      // so the notice would be about a seek that is on its way.
+      if (held !== undefined && Math.abs(held - asked) <= SEEK_TOLERANCE) return;
       const landed = a.currentTime;
       a.dataset.seekMissed = asked.toFixed(2) + '->' + landed.toFixed(2);
-      showNotice('Konnte nicht zu ' + Math.floor(asked / 60) + ':' + String(Math.floor(asked % 60)).padStart(2, '0') + ' springen.', {
+      const notice = showNotice('Konnte nicht zu ' + Math.floor(asked / 60) + ':' + String(Math.floor(asked % 60)).padStart(2, '0') + ' springen.', {
         label: 'Erneut versuchen',
         run: () => {
           // Same rule as the load retry: if the element is playing a blob, a short blob is a download
@@ -266,6 +292,7 @@ function watchFailure(a: HTMLAudioElement) {
           void a.play().catch(() => {});
         },
       });
+      if (notice) seekNotices.set(a, { asked, box: notice });
     };
     setTimeout(check, 600);
   });
@@ -369,6 +396,9 @@ export async function ensureSeekable(a: HTMLAudioElement, resumeAt?: number): Pr
       };
       a.addEventListener('loadedmetadata', onMeta);
       const child = a.querySelector('source');
+      // A swap resets the element, so any seek verdict still waiting belongs to a position the swap
+      // is about to restore: it must not be reported as a miss.
+      seekSeq.set(a, (seekSeq.get(a) || 0) + 1);
       swapping.add(a);
       if (!a.getAttribute('src') && child) {
         child.setAttribute('src', url);
