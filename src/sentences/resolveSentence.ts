@@ -10,7 +10,7 @@ export interface ResolvedSentence {sentence: string; paragraph: string; sentence
 interface Tok {el: HTMLElement; text: string; r: DOMRect; parent: Element | null; tap: boolean}
 const HARD = '\u0001';
 const ABBR = /(?:^|[\s(„"])(?:z|d|u|o|s|v|i|b|usw|bzw|ca|Nr|Dr|Hr|Fr|Tel|Str|Mio|Std|Min|vgl|ggf|evtl|inkl|etc|St|Prof|Abb|Bsp|Jh|geb|ev)\.$|^\s*[A-Za-z]\.$/;
-const SKIP = 'button,select,option,input,textarea,.translation,.number,[aria-hidden="true"],.lnv-panelBox,.nkbListen,.meaningPopup';
+const SKIP = 'button,select,option,input,textarea,.translation,.number,[aria-hidden="true"],.lnv-panelBox,.nkbListen,.meaningPopup,.nkAB,.naAB';
 const clean = (s: string) => s.replace(/[\u00ad\u200b\u2009]/g, '').replace(/\s+/g, ' ').trim();
 // Compounds the page layout breaks across two lines without a hyphen (print boxes cut the word).
 const FRAG: Record<string, string> = {Früh: 'stück', Schoko: 'lade', Sonnen: 'schein', Wochen: 'ende'};
@@ -138,7 +138,9 @@ export function resolveAll(root: Element): Map<HTMLElement, ResolvedSentence> {
         if (Math.abs(pr.left - cr.left) < Math.max(8, pr.width * 0.8) && Math.abs((pr.top + pr.height / 2) - (cr.top + cr.height / 2)) < 8 && Math.abs(pr.height - cr.height) < 5) { pos.push([pe[0], pe[1], toks[k]]); lineOf.set(toks[k], lineNo); twinAt.push(pe[0]); continue; }
       }
       // Cross-reference labels ("KB 6c", "AB 12a") are print metadata, not sentence text.
-      if (/^(KB|AB)\s*\d{1,2}[a-z]?$/.test(t)) { if (text && !text.endsWith(HARD)) text += HARD; continue; }
+      // «AB 7» / «KB 6c» are lesson cross-references, print metadata, not prose. The label and its
+      // number can arrive as two tokens, so the number that follows a bare label is swallowed too.
+      if (/^(KB|AB)(\s*\d{1,2}[a-z]?)?$/.test(t)) { if (text && !text.endsWith(HARD)) text += HARD; if (/^(KB|AB)$/.test(t) && toks[k+1] && /^\d{1,2}[a-z]?$/.test(clean(toks[k+1].text))) k++; continue; }
       const prev = k > i ? toks[k - 1] : null;
       const newLine = !!prev && (toks[k].r.top + toks[k].r.height / 2) - (prev.r.top + prev.r.height / 2) > Math.max(prev.r.height, 8) * 0.45;
       const fragKey = Object.keys(FRAG).find(fk => text.endsWith(fk) && !/[A-Za-zÄÖÜäöüß]$/.test(text.slice(0, text.length - fk.length)));
