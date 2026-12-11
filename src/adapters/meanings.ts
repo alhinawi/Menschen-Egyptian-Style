@@ -43,7 +43,7 @@ let playGen=0;
 // blocked autoplay (ask the user to press the button, don't stack voices).
 function playFailed(err: any,gen: number){
  if(gen!==playGen)return;if(err&&(err.name==='AbortError'||err.name==='NotAllowedError'))return;
- const browserFallback=()=>{if(gen===playGen&&!speakCurrent())meaningStore.update({pendingHidden:false,pending:'التسجيل مشتغلش. اضغط اسمع النطق عشان تجرّب تاني.'});else if(gen===playGen)meaningStore.update({voice:'device'})};
+ const browserFallback=()=>{if(gen!==playGen)return;if(speakCurrent())meaningStore.update({voice:'device'});else meaningStore.update({voice:'none',audioDisabled:true})};
  // Keep the free server voice available during a CDN outage or first deployment.
  if(!current?.selectionParts&&audioPath?.startsWith('https://menscheny-audio.pages.dev/')){
   const text=mode==='sentence'?current?.phrase:current?.word;

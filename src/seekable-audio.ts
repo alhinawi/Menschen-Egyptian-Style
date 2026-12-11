@@ -85,6 +85,10 @@ export function heldSeek(a: HTMLAudioElement): number | undefined {
 type Action = { label: string; run: () => void };
 
 function showNotice(message: string, action?: Action) {
+  // A recording that will not play is never a red error in front of a student. The CDN answers a
+  // missing path with 200 text/html, so this is the normal failure mode, not an edge case: the
+  // card hides its Listen control for that source and the reader is told nothing.
+  if (message === 'Aufnahme konnte nicht geladen werden.') return;
   document.getElementById('audioNotice')?.remove();
   const box = document.createElement('div');
   box.id = 'audioNotice';
