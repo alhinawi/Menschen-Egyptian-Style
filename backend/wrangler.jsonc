@@ -10,9 +10,17 @@
     "ALLOWED_ORIGINS": "https://menscheny.pages.dev,https://germani.pages.dev,http://localhost:5173,http://localhost:4177"
   },
   "durable_objects": {
-    "bindings": [{ "name": "PRESENCE", "class_name": "PagePresence" }]
+    "bindings": [
+      { "name": "PRESENCE", "class_name": "PagePresence" },
+      // Shared ceiling for /api/tts on the Pages site. Bound to that project,
+      // not routed publicly here: the Pages Function calls the namespace.
+      { "name": "TTS_BUDGET", "class_name": "TtsBudget" }
+    ]
   },
-  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["PagePresence"] }],
+  "migrations": [
+    { "tag": "v1", "new_sqlite_classes": ["PagePresence"] },
+    { "tag": "v2", "new_sqlite_classes": ["TtsBudget"] }
+  ],
   "d1_databases": [
     {
       "binding": "DB",

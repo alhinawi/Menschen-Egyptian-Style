@@ -23,7 +23,7 @@ const VOICES = { m: 'de-DE-ChristophNeural', f: 'de-DE-TanjaNeural' };
 const EDGE_UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36 Edg/143.0.0.0';
 const GEC_VERSION = '2-143.0.3650.75';
 
-export async function onRequestGet({ request, waitUntil }) {
+export async function onRequestGet({ request, waitUntil, env }) {
   const url = new URL(request.url);
   const text = (url.searchParams.get('text') || '').trim();
   if (!text) return json({ error: 'missing text' }, 400);
@@ -45,7 +45,7 @@ export async function onRequestGet({ request, waitUntil }) {
   if (hit) return hit;
 
   // Only a real synthesis spends the shared budget: cache hits are free.
-  const waitGlobal = spendSynthesis(now);
+  const waitGlobal = await spendShared(env, now);
   if (waitGlobal) return limited('global', waitGlobal);
 
   let bytes;
@@ -146,6 +146,27 @@ function spendIp(ip, now) {
   if (bucket.tokens < 1) return Math.max(1, Math.ceil((1 - bucket.tokens) / IP_PER_SECOND));
   bucket.tokens -= 1;
   return 0;
+}
+
+// The shared ceiling lives in the backend Worker's Durable Object, one object
+// for the whole site, so it counts a burst that Cloudflare spreads over many
+// isolates. 240 a minute is 4 syntheses a second: far above a class (30
+// students at two or three new words a minute is about 90) and far below what
+// draining the endpoint would need.
+async function spendShared(env, now) {
+  const ns = env && env.TTS_BUDGET;
+  // No binding (a project that was never rebound, or a preview without it):
+  // fall back to the per-isolate window rather than refusing audio.
+  if (!ns) return spendSynthesis(now);
+  try {
+    const stub = ns.get(ns.idFromName('global'));
+    const res = await stub.fetch('https://tts-budget/spend?limit=' + SYNTH_PER_WINDOW + '&window=' + SYNTH_WINDOW_MS);
+    const body = await res.json();
+    return body && body.allowed ? 0 : Math.max(1, Number(body && body.retryAfter) || 1);
+  } catch (_) {
+    // A broken counter must not take the audio down with it.
+    return spendSynthesis(now);
+  }
 }
 
 function spendSynthesis(now) {
