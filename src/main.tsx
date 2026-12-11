@@ -4,11 +4,13 @@ import './answer-cross';
 import {createRoot} from 'react-dom/client';
 import App from './App';
 import './adapters/page-flip';
+import {installPageHeight} from './adapters/page-height';
 import {installSeekableAudio} from './audio-bootstrap';
 import {installTtsMode} from './tts-audio';
 import {applyGeoDefaults} from './geo-language';
 
 installUiLanguage();
+installPageHeight();
 installSeekableAudio();
 installTtsMode();
 void applyGeoDefaults();

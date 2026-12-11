@@ -232,7 +232,7 @@ header:not(.page header) .lnv-headerSlot > *{position:absolute;left:50%;top:50%;
 header:not(.page header):has(.lnv-headerSlot > *) .actionLink{margin-inline-start:auto}
 @media(max-width:380px){header:not(.page header):has(.lnv-headerSlot > *) .headerBrand>b{display:inline}}
 :where(html[data-bookcss]) header:not(.page header) button{min-width:44px;padding:7px}
-:where(html[data-bookcss]) .page{height:1515px!important;min-height:1515px!important;margin:0!important;background:#fffefa}
+:where(html[data-bookcss]) .page{height:var(--scan-page-h,1515px)!important;min-height:var(--scan-page-h,1515px)!important;margin:0!important;background:#fffefa}
 .p11body{padding:38px 55px 65px 112px}
 .sixGrid{display:grid;grid-template-columns:480px 215px;gap:20px}
 .bookDialogue{font:18px/1.5 Georgia;margin-top:15px}
@@ -294,8 +294,9 @@ label.answerCorrect{outline:1px solid #6ca47b;border-radius:4px}
 .meaningPopup small{display:block;color:#717971;font-size:12px;margin-top:10px}
 .tapWord{cursor:pointer}
 .tapWord:hover{text-decoration:underline;text-decoration-color:var(--accent);text-underline-offset:3px}
-:where(html[data-bookcss]) #pageStage{position:relative;width:900px;height:1515px;overflow:hidden;background:#fffefa;box-shadow:3px 2px #cfcfc5,5px 4px #fffefa,6px 5px #cfcfc5}
-:where(html[data-bookcss]) .stf__wrapper{position:relative;width:100%;height:1515px;overflow:hidden}
+:where(html[data-bookcss]) #pageStage{position:relative;width:900px;height:var(--scan-page-h,1515px);overflow:hidden;background:#fffefa;box-shadow:3px 2px #cfcfc5,5px 4px #fffefa,6px 5px #cfcfc5}
+:where(html[data-bookcss]) .stf__wrapper{position:relative;width:100%;height:var(--scan-page-h,1515px);overflow:hidden}
+:where(html[data-bookcss]) .stf__item{height:var(--scan-page-h,1515px)!important}
 :where(html[data-bookcss]) .stf__block{position:absolute;inset:0}
 :where(html[data-bookcss]) .stf__item{display:none;position:absolute;left:0;top:0;background:#fffefa;will-change:transform}
 :where(html[data-bookcss]) .stf__item:not(.--simple)[style*="z-index: 5"]{background:linear-gradient(115deg,#fffdf7,#f6f3ea 43%,#fffefa 67%,#ebe7dc)!important}
