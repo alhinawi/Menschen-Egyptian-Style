@@ -87,9 +87,14 @@ function prunePendingSeeks() {
 function rememberPosition(a: HTMLAudioElement) {
   if (swapping.has(a)) return;
   const key = recordingKey(a);
-  const t = a.currentTime;
-  if (!key || !Number.isFinite(t) || t < 0.5) return;
+  if (!key) return;
+  // Which recording the element is on is known as soon as it reports anything about itself, even at
+  // zero: a reader who presses another track and comes straight back must not be read as pressing
+  // the same marker again. Only the position waits for real playback, so a recording that never
+  // produced audio has no place to come back to and still starts at zero.
   currentRecording.set(a, key);
+  const t = a.currentTime;
+  if (!Number.isFinite(t) || t < 0.5) return;
   lastPositions.delete(key);
   lastPositions.set(key, t);
   while (lastPositions.size > MAX_POSITIONS) {
