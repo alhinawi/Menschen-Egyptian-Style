@@ -10,6 +10,14 @@
 // (text, voice, rate) and cached at the edge, so repeat presses are free.
 // Pages Functions only run for paths missing from the static output, so this
 // never touches page traffic.
+//
+// Admission: only a page on one of our two sites (or an offline desktop shell
+// answering on loopback) may synthesize. Anything else - curl, a script, a
+// foreign site - is refused with a JSON error instead of being served, and a
+// per-IP token bucket plus a global synthesis budget cap what a single client
+// or a loop can spend. A browser cannot be made to prove it is the site (any
+// script can copy the headers), so these checks raise the cost of casual use;
+// the two limits are what actually bound the damage.
 const MAX_TEXT = 500;
 const VOICES = { m: 'de-DE-ChristophNeural', f: 'de-DE-TanjaNeural' };
 const EDGE_UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36 Edg/143.0.0.0';
@@ -23,20 +31,22 @@ export async function onRequestGet({ request, waitUntil }) {
   const voice = VOICES[url.searchParams.get('voice')] || VOICES.m;
   const rate = Math.min(1.5, Math.max(0.5, parseFloat(url.searchParams.get('rate') || '0.95') || 0.95));
 
-  // Cheap hotlink guard: when a Referer is present it must be one of our sites.
-  // Audio element fetches send Referer on all modern browsers; absent = allow.
-  const ref = request.headers.get('Referer');
-  if (ref) {
-    const host = new URL(ref).hostname;
-    if (!/(^|\.)menscheny\.pages\.dev$|(^|\.)germani\.pages\.dev$|^localhost$/.test(host)) {
-      return json({ error: 'forbidden' }, 403);
-    }
-  }
+  const refused = originVerdict(request);
+  if (refused) return json({ error: 'forbidden_origin', reason: refused }, 403);
+
+  const now = Date.now();
+  const ip = request.headers.get('CF-Connecting-IP') || 'unknown';
+  const waitIp = spendIp(ip, now);
+  if (waitIp) return limited('ip', waitIp);
 
   const cache = caches.default;
   const key = new Request(url.toString(), request);
   const hit = await cache.match(key);
   if (hit) return hit;
+
+  // Only a real synthesis spends the shared budget: cache hits are free.
+  const waitGlobal = spendSynthesis(now);
+  if (waitGlobal) return limited('global', waitGlobal);
 
   let bytes;
   try {
@@ -57,7 +67,94 @@ export async function onRequestGet({ request, waitUntil }) {
 }
 
 function json(body, status) {
-  return new Response(JSON.stringify(body), { status, headers: { 'Content-Type': 'application/json' } });
+  return new Response(JSON.stringify(body), { status, headers: { 'Content-Type': 'application/json', 'Cache-Control': 'no-store' } });
+}
+
+function limited(scope, seconds) {
+  return new Response(JSON.stringify({ error: 'rate_limited', scope, retry_after: seconds }), {
+    status: 429,
+    headers: {
+      'Content-Type': 'application/json',
+      'Cache-Control': 'no-store',
+      'Retry-After': String(seconds),
+    },
+  });
+}
+
+// --- who may call ----------------------------------------------------------
+// The site in a browser, the installed PWA and the service-worker shell all
+// fetch this from a page on menscheny/germani.pages.dev, so Referer is that
+// origin (preview deployments are <hash>.menscheny.pages.dev, hence the
+// subdomain form). The offline desktop apps serve the book from a loopback
+// server (Electron 127.0.0.1:47313, Tauri 127.0.0.1:47314) and would send that
+// as Referer; their current builds ship with CF_PAGES unset, which turns the
+// TTS fallback off, so they do not call this endpoint at all - the loopback
+// and app:// forms are here so a future build that does call it still works.
+const SITE_HOST = /(^|\.)(menscheny|germani)\.pages\.dev$/i;
+const LOOPBACK_HOST = /^(localhost|127\.0\.0\.1|\[::1\]|0\.0\.0\.0)$/i;
+const SHELL_SCHEMES = new Set(['http:', 'https:', 'app:', 'tauri:']);
+
+function originVerdict(request) {
+  const ref = request.headers.get('Referer');
+  if (ref) {
+    let from;
+    try { from = new URL(ref); } catch (_) { return 'bad_referer'; }
+    if (SITE_HOST.test(from.hostname)) return from.protocol === 'https:' ? null : 'insecure_origin';
+    if (LOOPBACK_HOST.test(from.hostname) && SHELL_SCHEMES.has(from.protocol)) return null;
+    return 'foreign_origin';
+  }
+  // No Referer at all: a browser with a stricter referrer policy still marks a
+  // same-origin subresource as same-origin, which a script does not send.
+  if (request.headers.get('Sec-Fetch-Site') === 'same-origin') return null;
+  return 'no_origin';
+}
+
+// --- how much they may call ------------------------------------------------
+// Both counters live in the isolate: they are exact within one instance and
+// are not shared between instances, so the effective ceiling is per instance.
+// They still turn a loop into a trickle. IP_BURST covers a word tap opening
+// several clips at once; IP_PER_SECOND is far above what a class sharing one
+// school address produces (30 students tapping a few words a minute is about
+// one request a second) and far below what a loop wants. The global budget
+// counts only real synthesis, so repeat taps on cached text stay free.
+const IP_BURST = 40;
+const IP_PER_SECOND = 2;
+const IP_IDLE_MS = 10 * 60 * 1000;
+const IP_TRACK_MAX = 5000;
+const SYNTH_PER_WINDOW = 240;
+const SYNTH_WINDOW_MS = 60 * 1000;
+
+const ipBuckets = new Map();
+let synthWindow = { count: 0, startedAt: 0 };
+let prunedAt = 0;
+
+function spendIp(ip, now) {
+  if (now - prunedAt > SYNTH_WINDOW_MS) {
+    prunedAt = now;
+    for (const [key, bucket] of ipBuckets) {
+      if (now - bucket.at > IP_IDLE_MS) ipBuckets.delete(key);
+    }
+    if (ipBuckets.size > IP_TRACK_MAX) ipBuckets.clear();
+  }
+  let bucket = ipBuckets.get(ip);
+  if (!bucket) {
+    bucket = { tokens: IP_BURST, at: now };
+    ipBuckets.set(ip, bucket);
+  }
+  bucket.tokens = Math.min(IP_BURST, bucket.tokens + Math.max(0, now - bucket.at) / 1000 * IP_PER_SECOND);
+  bucket.at = now;
+  if (bucket.tokens < 1) return Math.max(1, Math.ceil((1 - bucket.tokens) / IP_PER_SECOND));
+  bucket.tokens -= 1;
+  return 0;
+}
+
+function spendSynthesis(now) {
+  if (now - synthWindow.startedAt >= SYNTH_WINDOW_MS) synthWindow = { count: 0, startedAt: now };
+  if (synthWindow.count >= SYNTH_PER_WINDOW) {
+    return Math.max(1, Math.ceil((synthWindow.startedAt + SYNTH_WINDOW_MS - now) / 1000));
+  }
+  synthWindow.count += 1;
+  return 0;
 }
 
 function xmlEscape(s) {
