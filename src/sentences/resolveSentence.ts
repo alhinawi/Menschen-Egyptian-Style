@@ -10,7 +10,7 @@ export interface ResolvedSentence {sentence: string; paragraph: string; sentence
  /** A short block of rows on one left edge with no stray punctuation is a printed table cell,
   * not a run of prose: a cell is one phrase, so a caller must not read it as a glue. */
  cell?: boolean}
-interface Tok {el: HTMLElement; text: string; r: DOMRect; parent: Element | null; tap: boolean; box?: string}
+interface Tok {el: HTMLElement; text: string; r: DOMRect; parent: Element | null; tap: boolean; box?: string; label?: boolean}
 const HARD = '\u0001';
 const ABBR = /(?:^|[\s(„"])(?:z|d|u|o|s|v|i|b|usw|bzw|ca|Nr|Dr|Hr|Fr|Tel|Str|Mio|Std|Min|vgl|ggf|evtl|inkl|etc|St|Prof|Abb|Bsp|Jh|geb|ev)\.$|^\s*[A-Za-z]\.$/;
 const SKIP = 'button,select,option,input,textarea,.translation,.number,[aria-hidden="true"],.lnv-panelBox,.nkbListen,.meaningPopup,.nkAB,.naAB';
@@ -145,6 +145,10 @@ function blocks(toks: Tok[], gutters: [number, number][]): Tok[][] {
       if (sg.left - first.left > h * 1.2 && sg.right > last.right + h && !/[.!?:]$/.test(last.toks[last.toks.length - 1].text.trim())) continue;
       // Two different printed mark boxes never run on into one sentence.
       if (sg.box !== undefined || last.box !== undefined) { if (sg.box !== last.box) continue; }
+      // A one-letter or one-number label on a line of its own ("C" over the next ad) is print
+      // furniture: it may sit in the same block, but it starts a new sentence, never the tail of
+      // the line above it.
+      if (sg.toks.length === 1 && /^[A-Za-z]$|^\d{1,2}[.)]?$/.test(clean(sg.toks[0].text))) sg.toks[0].label = true;
       if (Math.min(sg.right, last.right) - Math.max(sg.left, last.left) <= 0) continue;
       const score = dy + Math.abs(sg.left - first.left);
       if (score < bestScore) { best = bl; bestScore = score; }
@@ -252,6 +256,7 @@ export function resolveAll(root: Element): Map<HTMLElement, ResolvedSentence> {
         const head = !before || /^[A-Ea-e]$/.test(clean(before.text));
         if (/^\d{1,2}$/.test(t) && head && sameLine && /^[A-ZÄÖÜ„"]/.test(clean(nx.text))) continue;
       }
+      if (toks[k].label && text && !text.endsWith(HARD)) text += HARD;
       const prev = k > i ? toks[k - 1] : null;
       const newLine = !!prev && (toks[k].r.top + toks[k].r.height / 2) - (prev.r.top + prev.r.height / 2) > Math.max(prev.r.height, 8) * 0.45;
       const fragKey = Object.keys(FRAG).find(fk => text.endsWith(fk) && !/[A-Za-zÄÖÜäöüß]$/.test(text.slice(0, text.length - fk.length)));
