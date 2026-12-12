@@ -88,8 +88,8 @@ const repairFragment=(text: string, word: HTMLElement|null|undefined)=>{
  const pw=prv?String(prv.dataset.word||''):'';
  // A word ending in a hyphen is a print break whatever its case: «Perso-» + «nalpronomen» is Personalpronomen.
  if(/-$/.test(pw)&&/[A-Za-zÄÖÜäöüß]$/.test(pw.slice(0,-1))){toks[0]=pw.slice(0,-1)+toks[0];return toks.join(' ')}
- return toks.length>1?toks.slice(1).join(' '):''};
-function fullPhrase0(word: HTMLElement|null|undefined,fallback: string){try{if(!word)return fallback;const res=resolveSentence(word);const r=res?.sentence;if(!r)return fallback;const n=r.split(/\s+/).length;const suspect=!!res.twin||(!/[.!?…]["“”)]*$/.test(r)&&n>6)||n>45||/\b(\S+) \1\b/.test(r)||(!/[.!?…]["“”)]*$/.test(r)&&/\s(Ich|Du|Er|Sie|Wir|Ihr|Der|Die|Das|Und|Wo|Was|Wer|Wann|Wie)(\s|$)/.test(r));if(!suspect)return r;const ln=res?.line;const lnBad=!!ln&&(/\b(\S+) \1\b/.test(ln)||(!/[.!?…]["“”)]*$/.test(ln)&&ln.split(/\s+/).length>6));return ln&&!lnBad&&ln.length>=word.textContent!.trim().length?ln:fallback}catch{return fallback}}
+ return text};
+function fullPhrase0(word: HTMLElement|null|undefined,fallback: string){try{if(!word)return fallback;const res=resolveSentence(word);const r=res?.sentence;if(!r)return fallback;const n=r.split(/\s+/).length;const suspect=!res.cell&&(!!res.twin||(!/[.!?…]["“”)]*$/.test(r)&&n>6)||n>45||/\b(\S+) \1\b/.test(r)||(!/[.!?…]["“”)]*$/.test(r)&&/\s(Ich|Du|Er|Sie|Wir|Ihr|Der|Die|Das|Und|Wo|Was|Wer|Wann|Wie)(\s|$)/.test(r)));if(!suspect)return r;const ln=res?.line;const lnBad=!!ln&&(/\b(\S+) \1\b/.test(ln)||(!/[.!?…]["“”)]*$/.test(ln)&&ln.split(/\s+/).length>6));return ln&&!lnBad&&ln.length>=word.textContent!.trim().length?ln:fallback}catch{return fallback}}
 function open(word: string|undefined, phrase: string, wanted: 'word'|'sentence'){activeAudio.pause();ttsStop();current={word:(word||'').replace(/^[.,:;!?…]+|[.,:;!?…]+$/g,''),phrase};mode=wanted;refresh();if(!dialog.open)dialog.showModal();play()}
 window.openBookMeaning=open;
 meaningStore.connect({retryTranslation(){refresh()},word(){mode='word';refresh(true)},sentence(){mode='sentence';refresh(true)},play,pause:()=>{activeAudio.pause();ttsStop()}});
