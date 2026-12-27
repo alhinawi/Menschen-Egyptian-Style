@@ -10,7 +10,7 @@ export interface ResolvedSentence {sentence: string; paragraph: string; sentence
  /** A short block of rows on one left edge with no stray punctuation is a printed table cell,
   * not a run of prose: a cell is one phrase, so a caller must not read it as a glue. */
  cell?: boolean}
-interface Tok {el: HTMLElement; text: string; r: DOMRect; parent: Element | null; tap: boolean; box?: string; label?: boolean}
+interface Tok {el: HTMLElement; text: string; r: DOMRect; parent: Element | null; tap: boolean; box?: string; label?: boolean; kind?: string}
 const HARD = '\u0001';
 const ABBR = /(?:^|[\s(„"])(?:z|d|u|o|s|v|i|b|usw|bzw|ca|Nr|Dr|Hr|Fr|Tel|Str|Mio|Std|Min|vgl|ggf|evtl|inkl|etc|St|Prof|Abb|Bsp|Jh|geb|ev)\.$|^\s*[A-Za-z]\.$/;
 const SKIP = 'button,select,option,input,textarea,.translation,.number,[aria-hidden="true"],.lnv-panelBox,.nkbListen,.meaningPopup,.nkAB,.naAB';
@@ -43,8 +43,12 @@ function tokens(root: Element): Tok[] {
     // A phrase the page prints as its own mark button is a printed box of its own: the diary
     // sets six of them in two columns whose lines share rows, and no gap or gutter separates
     // the columns, so the box id is what keeps one column's phrase out of the other's.
+    // A section banner and an exercise title are printed headings, not the first line of the
+    // text under them: the box's own class says which, at every width.
+    const heading = el.closest('.nkModule,.nkTitle');
+    const kind = heading ? (/nkModule|nkTitle/.exec(heading.className) || [''])[0] : '';
     const mark = el.closest('.nkDiaryMark');
-    out.push({el, text, r, parent: el.parentElement, tap, box: mark ? (mark.getAttribute('data-native-field') || '') : undefined});
+    out.push({el, text, r, parent: el.parentElement, tap, kind, box: mark ? (mark.getAttribute('data-native-field') || '') : undefined});
   });
   // Bare text nodes that sit beside other elements (a numeral between two spans, the euro sign
   // after a word) are never an element of their own, so the loop above cannot see them. Read
@@ -60,7 +64,7 @@ function tokens(root: Element): Tok[] {
     range.selectNodeContents(node);
     const r = range.getBoundingClientRect();
     if (!text.trim() || (!r.width && !r.height)) continue;
-    out.push({el, text, r, parent: el, tap: false});
+    out.push({el, text, r, parent: el, tap: false, kind: ''});
   }
   (out as Tok[] & {dups?: [HTMLElement, Tok][]}).dups = dups;
   return out;
@@ -84,7 +88,7 @@ function splitSentences(text: string, lineStart: Set<number> = new Set()): [numb
 }
 
 const cyOf = (t: Tok) => t.r.top + t.r.height / 2;
-interface Seg {toks: Tok[]; left: number; right: number; cy: number; h: number; box?: string}
+interface Seg {toks: Tok[]; left: number; right: number; cy: number; h: number; box?: string; kind?: string}
 
 /**
  * Column model. Words are placed by geometry only (DOM order is unreliable: one printed
@@ -93,7 +97,7 @@ interface Seg {toks: Tok[]; left: number; right: number; cy: number; h: number; 
  * horizontal gap separates columns or chat bubbles, 3. stack segments into blocks when
  * the next segment sits on the line right below and is left-aligned and overlapping.
  */
-function blocks(toks: Tok[], gutters: [number, number][]): Tok[][] {
+function blocks(toks: Tok[], gutters: [number, number][], headings = true): Tok[][] {
   const sorted = [...toks].sort((a, b) => cyOf(a) - cyOf(b) || a.r.left - b.r.left);
   const lines: Tok[][] = [];
   for (const t of sorted) {
@@ -112,7 +116,7 @@ function blocks(toks: Tok[], gutters: [number, number][]): Tok[][] {
     let right = -Infinity;
     const flush = () => {
       if (!cur.length) return;
-      segs.push({toks: cur, left: Math.min(...cur.map(x => x.r.left)), right: Math.max(...cur.map(x => x.r.right)), cy: cur.reduce((n, x) => n + cyOf(x), 0) / cur.length, h: Math.max(...cur.map(x => x.r.height), 4), box: cur[0].box});
+      segs.push({toks: cur, left: Math.min(...cur.map(x => x.r.left)), right: Math.max(...cur.map(x => x.r.right)), cy: cur.reduce((n, x) => n + cyOf(x), 0) / cur.length, h: Math.max(...cur.map(x => x.r.height), 4), box: cur[0].box, kind: cur[0].kind});
       cur = [];
     };
     for (const t of line) {
@@ -143,6 +147,9 @@ function blocks(toks: Tok[], gutters: [number, number][]): Tok[][] {
       if (Math.abs(sg.left - first.left) > Math.max(h * 2.5, 10)) continue;
       // A heading without end punctuation followed by a longer, indented line is a new block, not a wrapped line.
       if (sg.left - first.left > h * 1.2 && sg.right > last.right + h && !/[.!?:]$/.test(last.toks[last.toks.length - 1].text.trim())) continue;
+      // A printed heading never runs into the block above or below it: the section banner and
+      // the exercise title are separate lines the reader taps separately.
+      if (headings && (sg.kind || last.kind) && sg.kind !== last.kind) continue;
       // Two different printed mark boxes never run on into one sentence.
       if (sg.box !== undefined || last.box !== undefined) { if (sg.box !== last.box) continue; }
       // A one-letter or one-number label on a line of its own ("C" over the next ad) is print
@@ -222,7 +229,10 @@ function pageGutters(toks: Tok[]): [number, number][] {
 /** Every tapWord under `root` mapped to its full sentence. One pass per page. */
 export function resolveAll(root: Element): Map<HTMLElement, ResolvedSentence> {
   const tk = tokens(root);
-  const runs = blocks(tk, pageGutters(tk));
+  // A page that draws its words twice (a ghost overlay layer) pairs the copies by geometry, and
+  // splitting a heading there pairs them wrongly, so those pages keep the old reading.
+  const headings = !root.querySelector('.nkbGhost');
+  const runs = blocks(tk, pageGutters(tk), headings);
   const result = new Map<HTMLElement, ResolvedSentence>();
   for (const run of runs) {
     const toks = run;
