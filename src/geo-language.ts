@@ -11,20 +11,37 @@ export function languageForCountry(country: string): UiLanguage {
   return ARABIC.has(c) ? 'ar' : GERMAN.has(c) ? 'de' : 'en';
 }
 
+/** The visitor's own browser preference, limited to the languages the site ships.
+ * Used only when the country lookup gives no answer, so a slow or blocked geo call
+ * does not hand an Egyptian student an English interface. */
+export function languageForBrowser(): UiLanguage | null {
+  const tags: string[] = (navigator.languages && navigator.languages.length ? [...navigator.languages] : [navigator.language]);
+  for (const tag of tags) {
+    const base = String(tag || '').trim().toLowerCase().split(/[-_]/)[0];
+    if (base === 'ar' || base === 'de' || base === 'en') return base;
+  }
+  return null;
+}
+
 /** Visitors who never chose a language get their country's language, for both
  * the interface and the translation. A saved choice always wins. The default
  * is not saved, so it follows the visitor, while an explicit pick persists. */
 export async function applyGeoDefaults() {
   const needUi = !hasSavedUiLanguage(), needTr = !hasSavedTranslationLanguage();
   if (!needUi && !needTr) return;
+  const apply = (lang: UiLanguage) => {
+    if (needUi && !hasSavedUiLanguage()) applyDefaultUiLanguage(lang);
+    if (needTr && !hasSavedTranslationLanguage()) applyDefaultTranslationLanguage(lang);
+  };
+  // No answer from the country lookup (offline, slow, blocked): read the browser's own
+  // preference instead of falling straight to English, which is the last resort only.
+  const fallback = () => {const lang = languageForBrowser(); if (lang) apply(lang);};
   try {
     const ctl = new AbortController(), timer = setTimeout(() => ctl.abort(), 4000);
     const r = await fetch('/api/geo', {signal: ctl.signal, cache: 'no-store'});
     clearTimeout(timer);
     const {country} = await r.json() as {country?: string};
-    if (!country) return;
-    const lang = languageForCountry(country);
-    if (needUi && !hasSavedUiLanguage()) applyDefaultUiLanguage(lang);
-    if (needTr && !hasSavedTranslationLanguage()) applyDefaultTranslationLanguage(lang);
-  } catch { /* offline or no endpoint: keep English UI and Arabic translation */ }
+    if (!country) {fallback(); return;}
+    apply(languageForCountry(country));
+  } catch { fallback(); }
 }
