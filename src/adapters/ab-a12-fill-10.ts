@@ -82,7 +82,7 @@ Object.assign(window.MENSCHEN_PHRASES,{
 "Aber nach dem Kurs habe ich Zeit.":"بس بعد الكورس عندي وقت.",
 "dem Mittagessen habe ich keine Zeit. Aber wir können uns gern am":"...الغدا معنديش وقت. بس نقدر نتقابل بكل سرور...",
 "der Mittagspause treffen.":"...بريك الغدا نتقابل.",
-"Der Techniker kann leider erst":"الفني للأسف مش يقدر إلا...",
+"Der Techniker kann leider erst":"الفني للأسف أقرب وقت يقدر ييجي فيه هو...",
 "drei Wochen.":"3 أسابيع.",
 "Eine Freundin hat Sie am Samstag zum Abendessen eingeladen. Sie haben keine Zeit.":"صاحبة دعاك على العشا يوم السبت. معندكش وقت.",
 "einer Stunde kommen.":"...ساعة ييجي.",
