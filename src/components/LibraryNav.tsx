@@ -337,5 +337,5 @@ function LessonDownload({target}: {target: string}) {
       setSaving(true);
       try { await saveLesson(target, setProgress); } catch { setFailed(true); } finally { setSaving(false); }
     }}>{glyph}</button>
-    {counter && <span ref={cue} className="lnv-dlCue basis-full px-5 pb-1.5 text-right text-[10.5px] leading-none text-[#a2946f]" role="status">{counter}</span>}</>;
+    {counter && <span ref={cue} className="lnv-dlCue basis-full px-5 pb-3 pt-0.5 text-right text-[10.5px] leading-[1.5] text-[#a2946f] scroll-mb-4" role="status">{counter}</span>}</>;
 }

@@ -46,7 +46,9 @@ const BUTTON = '.lnv-rowWrap.cur .lnv-dl';
     assert.equal(await page.locator(CUE).isVisible(), true, 'the counter is visible');
     const panel = await page.locator('.lnv-panelBox').boundingBox();
     const cueBox = await page.locator(CUE).boundingBox();
-    assert(cueBox.y + cueBox.height <= panel.y + panel.height + 1, 'the counter sits inside the drawer');
+    assert(cueBox.y + cueBox.height <= panel.y + panel.height - 2, 'the counter sits fully inside the drawer');
+    assert(cueBox.y >= panel.y, 'the counter starts inside the drawer');
+    await page.screenshot({path: '/downloads/drawer-counter-row.png', clip: {x: panel.x, y: Math.max(panel.y, cueBox.y - 60), width: panel.width, height: Math.min(120, panel.y + panel.height - Math.max(panel.y, cueBox.y - 60))}});
     await page.screenshot({path: '/downloads/drawer-preparing.png'});
     await page.locator('.lnv-panelBox').screenshot({path: '/downloads/drawer-preparing-panel.png'});
 
@@ -66,6 +68,9 @@ const BUTTON = '.lnv-rowWrap.cur .lnv-dl';
           assert.equal(await page.locator('.lnv-dlRing').count(), 1, 'the saving phase draws the ring');
           await page.screenshot({path: '/downloads/drawer-saving.png'});
           await page.locator('.lnv-panelBox').screenshot({path: '/downloads/drawer-saving-panel.png'});
+          const panelBox = await page.locator('.lnv-panelBox').boundingBox();
+          const savingCue = await page.locator(CUE).boundingBox();
+          await page.screenshot({path: '/downloads/drawer-counter-saving.png', clip: {x: panelBox.x, y: Math.max(panelBox.y, savingCue.y - 60), width: panelBox.width, height: Math.min(120, panelBox.y + panelBox.height - Math.max(panelBox.y, savingCue.y - 60))}});
           savingShot = true;
         }
       }
