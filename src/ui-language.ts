@@ -105,6 +105,11 @@ export function uiText(text: string, lang: UiLanguage = language): string {
     [/^(.+) - jump to any page$/, m => `${m[1]} - اختار أي صفحة`],
     [/^(.+) \(unnumbered\)$/, m => `${uiText(m[1], lang)} (من غير رقم)`],
     [/^(Play|Pause|Seek) (.+)$/, m => `${({Play:'تشغيل',Pause:'إيقاف مؤقت',Seek:'تقديم وتأخير'} as Record<string,string>)[m[1]]} ${m[2]}`],
+    // The download control's two phases, each with the count that belongs to it.
+    [/^Preparing the lesson · (\d+)\/(\d+) pages$/, m => `بنجهّز الدرس · ${m[1]}/${m[2]} صفحة`],
+    [/^Preparing the lesson · (\d+) pages$/, m => `بنجهّز الدرس · ${m[1]} صفحة`],
+    [/^(\d+) of (\d+) pages saved$/, m => `${m[1]} صفحة محفوظة من ${m[2]}`],
+    [/^(\d+) pages saved$/, m => `${m[1]} صفحة محفوظة`],
   ] : lang === 'de' ? [
     [/^Choose page, current page (.+)$/,m=>`Seite wählen, aktuelle Seite ${uiText(m[1],lang)}`],
     [/^Reset page (.+)\?$/,m=>`Seite ${m[1]} zurücksetzen?`],
