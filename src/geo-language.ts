@@ -33,9 +33,15 @@ export async function applyGeoDefaults() {
     if (needUi && !hasSavedUiLanguage()) applyDefaultUiLanguage(lang);
     if (needTr && !hasSavedTranslationLanguage()) applyDefaultTranslationLanguage(lang);
   };
-  // No answer from the country lookup (offline, slow, blocked): read the browser's own
-  // preference instead of falling straight to English, which is the last resort only.
-  const fallback = () => {const lang = languageForBrowser(); if (lang) apply(lang);};
+  // No answer from the country lookup (offline, slow, blocked): the interface reads the
+  // browser's own preference instead of falling straight to English, but the translation
+  // does not follow it. The book is Egyptian-Arabic-first and the center has no internet,
+  // so an English phone must never hand a student English translations for a whole lesson.
+  const fallback = () => {
+    const lang = languageForBrowser();
+    if (lang && needUi && !hasSavedUiLanguage()) applyDefaultUiLanguage(lang);
+    if (needTr && !hasSavedTranslationLanguage()) applyDefaultTranslationLanguage('ar');
+  };
   try {
     const ctl = new AbortController(), timer = setTimeout(() => ctl.abort(), 4000);
     const r = await fetch('/api/geo', {signal: ctl.signal, cache: 'no-store'});
