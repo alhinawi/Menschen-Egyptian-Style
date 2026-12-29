@@ -280,7 +280,7 @@ export function LibraryNav({slug}: {slug: string}) {
  * the page and the recordings are really in a cache, and a failed save shows a retry mark instead.
  */
 function LessonDownload({target}: {target: string}) {
-  const {t} = useUiLanguage();
+  const {t, language} = useUiLanguage();
   const [saving, setSaving] = useState(false);
   // One record for the whole control: which phase the save is in and how many of its pages are
   // done. The text and the ring both read it, so they can never show different numbers.
@@ -337,5 +337,5 @@ function LessonDownload({target}: {target: string}) {
       setSaving(true);
       try { await saveLesson(target, setProgress); } catch { setFailed(true); } finally { setSaving(false); }
     }}>{glyph}</button>
-    {counter && <span ref={cue} className="lnv-dlCue basis-full px-5 pb-3 pt-0.5 text-right text-[10.5px] leading-[1.5] text-[#a2946f] scroll-mb-4" role="status">{counter}</span>}</>;
+    {counter && <span ref={cue} dir={language === 'ar' ? 'rtl' : undefined} className="lnv-dlCue basis-full px-5 pb-3 pt-0.5 text-right text-[10.5px] leading-[1.5] text-[#a2946f] scroll-mb-4" role="status">{counter}</span>}</>;
 }

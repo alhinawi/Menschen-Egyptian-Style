@@ -44,6 +44,9 @@ const BUTTON = '.lnv-rowWrap.cur .lnv-dl';
     assert.equal(await page.locator('.lnv-dlRing').count(), 0, 'no ring while the lesson is only being prepared');
     // The counter has to be on screen, not below the fold of the drawer.
     assert.equal(await page.locator(CUE).isVisible(), true, 'the counter is visible');
+    // Arabic reads right to left: with an LTR base direction "0 صفحة محفوظة من 4" would put the
+    // numbers in the wrong places, so the line carries its own direction.
+    assert.equal(await page.locator(CUE).evaluate(el => getComputedStyle(el).direction), 'rtl', 'the Arabic counter runs right to left');
     const panel = await page.locator('.lnv-panelBox').boundingBox();
     const cueBox = await page.locator(CUE).boundingBox();
     assert(cueBox.y + cueBox.height <= panel.y + panel.height - 2, 'the counter sits fully inside the drawer');
@@ -66,6 +69,7 @@ const BUTTON = '.lnv-rowWrap.cur .lnv-dl';
         if (firstSaving === null && /صفحة محفوظة/.test(value)) firstSaving = value;
         if (!savingShot && /صفحة محفوظة/.test(value)) {
           assert.equal(await page.locator('.lnv-dlRing').count(), 1, 'the saving phase draws the ring');
+          assert.equal((await page.locator('.lnv-dlRing').textContent()).trim(), value.match(/^(\d+)/)[1], 'the ring shows the same page count as the line');
           await page.screenshot({path: '/downloads/drawer-saving.png'});
           await page.locator('.lnv-panelBox').screenshot({path: '/downloads/drawer-saving-panel.png'});
           const panelBox = await page.locator('.lnv-panelBox').boundingBox();
