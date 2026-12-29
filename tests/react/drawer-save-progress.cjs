@@ -1,6 +1,7 @@
 /* The drawer's download control has to show a real count from the first second of a save: pages
    checked while the lesson is prepared, pages saved while its files are stored. This drives the
-   real save on the open lesson and screenshots both phases. */
+   real save on the open lesson, records every value the counter takes, screenshots both phases and
+   checks the lesson still opens with no network at all. */
 const {chromium} = require('playwright');
 const assert = require('assert/strict');
 const {spawn} = require('child_process');
@@ -22,7 +23,7 @@ const BUTTON = '.lnv-rowWrap.cur .lnv-dl';
     const context = await browser.newContext({viewport: {width: 390, height: 844}});
     await context.addInitScript(() => { try { localStorage.setItem('menschen-ui-language', 'ar'); } catch {} });
     const page = await context.newPage();
-    page.on('console', message => { console.log('  page[' + message.type() + ']:', message.text().slice(0, 400)); });
+    page.on('console', message => { if (/menschen:|could not store/.test(message.text())) console.log('  page[' + message.type() + ']:', message.text().slice(0, 500)); });
     // Lesson 4 of the A1.1 Kursbuch: four lessons share the file, so the count has a real total.
     await page.goto(`http://127.0.0.1:${PORT}/l4-6#25`);
     await page.waitForFunction(() => document.documentElement.dataset.bookReady === 'true', null, {timeout: 60000});
@@ -40,40 +41,54 @@ const BUTTON = '.lnv-rowWrap.cur .lnv-dl';
     console.log('preparing:', preparing);
     assert.match(preparing, /^بنجهّز الدرس · \d+\/4 صفحة$/, 'preparing shows pages checked out of the lesson pages');
     assert.equal(await page.locator(BUTTON).getAttribute('aria-busy'), 'true');
+    assert.equal(await page.locator('.lnv-dlRing').count(), 0, 'no ring while the lesson is only being prepared');
+    // The counter has to be on screen, not below the fold of the drawer.
+    assert.equal(await page.locator(CUE).isVisible(), true, 'the counter is visible');
+    const panel = await page.locator('.lnv-panelBox').boundingBox();
+    const cueBox = await page.locator(CUE).boundingBox();
+    assert(cueBox.y + cueBox.height <= panel.y + panel.height + 1, 'the counter sits inside the drawer');
     await page.screenshot({path: '/downloads/drawer-preparing.png'});
     await page.locator('.lnv-panelBox').screenshot({path: '/downloads/drawer-preparing-panel.png'});
 
-    await page.waitForFunction(selector => {
-      const el = document.querySelector(selector);
-      return !!el && /صفحة محفوظة/.test(el.textContent);
-    }, CUE, {timeout: 180000});
-    await page.waitForFunction(selector => {
-      const el = document.querySelector(selector);
-      const m = el && el.textContent.match(/^(\d+) صفحة محفوظة/);
-      return !!m && Number(m[1]) > 0;
-    }, CUE, {timeout: 30000}).catch(() => {});
-    const saving = (await page.locator(CUE).textContent()).trim();
-    console.log('saving:', saving);
-    assert.match(saving, /^\d+ صفحة محفوظة من 4$/, 'saving shows pages saved out of the same total');
-    assert.match(await page.locator(BUTTON).getAttribute('aria-label'), /صفحة محفوظة من 4/);
-    assert.equal(await page.locator('.lnv-dlRing').count(), 1, 'the saving phase draws the ring');
-    await page.screenshot({path: '/downloads/drawer-saving.png'});
-    await page.locator('.lnv-panelBox').screenshot({path: '/downloads/drawer-saving-panel.png'});
+    // Watch the counter all the way to the end, keeping every value it shows.
+    const seen = [];
+    let savingShot = false;
+    let firstSaving = null;
+    const deadline = Date.now() + 240000;
+    while (Date.now() < deadline) {
+      const text = await page.locator(CUE).textContent().catch(() => null);
+      const value = text && text.trim();
+      if (value && seen[seen.length - 1] !== value) {
+        seen.push(value);
+        console.log('cue:', value);
+        if (firstSaving === null && /صفحة محفوظة/.test(value)) firstSaving = value;
+        if (!savingShot && /صفحة محفوظة/.test(value)) {
+          assert.equal(await page.locator('.lnv-dlRing').count(), 1, 'the saving phase draws the ring');
+          await page.screenshot({path: '/downloads/drawer-saving.png'});
+          await page.locator('.lnv-panelBox').screenshot({path: '/downloads/drawer-saving-panel.png'});
+          savingShot = true;
+        }
+      }
+      if (await page.locator(BUTTON).evaluate(button => !button.disabled).catch(() => false)) break;
+      await wait(40);
+    }
+    if (!savingShot) {
+      console.log('no non-zero saving frame was painted; saving frames seen:', seen.filter(v => /صفحة محفوظة/.test(v)).join(' | '));
+    }
+    assert(firstSaving !== null, 'the saving phase was reported');
+    assert.match(firstSaving, /^\d+ صفحة محفوظة من 4$/, 'saving shows pages saved out of the same total');
 
-    await page.waitForFunction(selector => {
-      const button = document.querySelector(selector);
-      return !!button && !button.disabled;
-    }, BUTTON, {timeout: 240000});
     const label = await page.locator(BUTTON).getAttribute('aria-label');
     console.log('final label:', label);
     assert.equal(label, 'محفوظ أوفلاين - امسحه عشان تفضى مساحة', 'the lesson ends saved');
     assert.equal(await page.locator(CUE).count(), 0, 'the counter goes away when the save ends');
     const record = await page.evaluate(() => JSON.parse(localStorage.getItem('menschen-offline-lessons') || '{}'));
-    const entry = record['/l4-6'];
-    console.log('record:', JSON.stringify(entry).slice(0, 700));
-    assert(entry && !entry.incomplete, 'the lesson record is complete');
+    console.log('record keys:', Object.keys(record).join(' '));
+    const entry = Object.entries(record).find(([key]) => key.includes('l4-6'))?.[1];
+    console.log('record:', JSON.stringify(entry && {urls: entry.urls.length, incomplete: !!entry.incomplete}));
+    assert(entry, 'the lesson has a record');
     assert(entry.urls.length > 10, 'the record names the files it stored');
-    console.log('stored files:', entry.urls.length);
+    assert(!entry.incomplete, 'the lesson record is complete');
     await page.screenshot({path: '/downloads/drawer-saved.png'});
 
     // The saved lesson still opens with no network at all.

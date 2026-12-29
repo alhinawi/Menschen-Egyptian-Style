@@ -1,6 +1,6 @@
 import {useUiLanguage} from '../ui-language';
 import {PageImage} from './PageImage';
-import {useContext, useEffect, useLayoutEffect, useState} from 'react';
+import {useContext, useEffect, useLayoutEffect, useRef, useState} from 'react';
 import {createPortal} from 'react-dom';
 import {ReaderContext} from './ReaderControls';
 import type {ReaderStore} from './ReaderControls';
@@ -287,7 +287,11 @@ function LessonDownload({target}: {target: string}) {
   const [progress, setProgress] = useState<SaveProgress | null>(null);
   const [failed, setFailed] = useState(false);
   const [, setTick] = useState(0);
+  const cue = useRef<HTMLSpanElement | null>(null);
   useEffect(() => onDownloadsChange(() => setTick(tick => tick + 1)), []);
+  // A lesson at the bottom of the drawer would show its count below the fold. Bring the row into
+  // view once, when the save starts, so the number the reader just asked for is actually visible.
+  useEffect(() => { if (saving) cue.current?.scrollIntoView({block: 'nearest'}); }, [saving]);
   const saved = lessonSaved(target);
   const phase = saving ? progress?.phase ?? 'preparing' : null;
   const done = progress?.done ?? 0;
@@ -333,5 +337,5 @@ function LessonDownload({target}: {target: string}) {
       setSaving(true);
       try { await saveLesson(target, setProgress); } catch { setFailed(true); } finally { setSaving(false); }
     }}>{glyph}</button>
-    {counter && <span className="lnv-dlCue basis-full px-5 pb-1.5 text-end text-[10.5px] leading-none text-[#a2946f]" role="status">{counter}</span>}</>;
+    {counter && <span ref={cue} className="lnv-dlCue basis-full px-5 pb-1.5 text-right text-[10.5px] leading-none text-[#a2946f]" role="status">{counter}</span>}</>;
 }
