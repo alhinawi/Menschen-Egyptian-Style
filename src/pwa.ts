@@ -315,7 +315,7 @@ export function showOfflineNotice() {
 type WorkerAnswer = {type: string; stored?: string[]; failed?: string[]};
 
 /** Post to the worker and resolve with its answer; null when there is no worker or it stays silent. */
-function send(message: unknown, timeout = 60000, onProgress?: (done: number, total: number) => void): Promise<WorkerAnswer | null> {
+function send(message: unknown, timeout = 60000, onProgress?: (done: number, total: number, storedUrl: string | null) => void): Promise<WorkerAnswer | null> {
   return new Promise(resolve => {
     const worker = navigator.serviceWorker.controller;
     if (!worker) { resolve(null); return; }
@@ -324,10 +324,11 @@ function send(message: unknown, timeout = 60000, onProgress?: (done: number, tot
     // and only that request's numbers reach this caller.
     const id = Math.random().toString(36).slice(2);
     const done = (event: MessageEvent) => {
-      // The worker reports every file it stores, so the drawer can show how far a save has got
-      // instead of an indeterminate ring (the other book shows the number in the circle).
+      // The worker names each file as it finishes with it, and whether the bytes really landed in
+      // a cache, so a save can count pages instead of guessing from a percentage of files.
       if (event.data && event.data.type === 'CACHE_PROGRESS' && onProgress && event.data.id === id) {
-        onProgress(Number(event.data.done) || 0, Number(event.data.total) || 0);
+        const storedUrl = event.data.ok === true && typeof event.data.url === 'string' ? event.data.url : null;
+        onProgress(Number(event.data.done) || 0, Number(event.data.total) || 0, storedUrl);
         return;
       }
       if (event.data && (event.data.type === 'CACHED' || event.data.type === 'FREED')) {
@@ -430,10 +431,36 @@ function lessonStartsIn(key: string): number[] {
   return mod.lessons.map(lesson => lesson.pages[0]).filter(page => Number.isFinite(page));
 }
 
+/* How far a save has got, in the units the drawer shows. While the lesson is being prepared the
+   count is pages checked out of the pages this file holds; while its files are being stored it is
+   pages saved. `total` is null for a file the library does not list, so the control shows the
+   count without a ring rather than inventing a total it cannot back up. */
+/* What a reader needs on the device for one page: the page itself, its scans and its recordings.
+   Shell files a page happens to load (fonts, styles, chunks) are shared by every page and are not
+   what makes this lesson usable, so they never hold a page back from counting as saved. */
+const PAGE_FILE = /\.(png|jpe?g|webp|gif|svg|avif|mp3|wav|m4a|ogg|aac)(\?|$)/i;
+
+export type SaveProgress = {
+  phase: 'preparing' | 'saving';
+  done: number;
+  total: number | null;
+};
+
 /** Save one lesson for offline use: its page, every scan and audio file, transcripts and the assets it loads. */
-export async function saveLesson(url: string, onProgress?: (pct: number) => void) {
+export async function saveLesson(url: string, onProgress?: (progress: SaveProgress) => void) {
   const key = lessonKeyOf(url);
   if (!(await controlled())) throw new SaveFailed(['service worker']);
+  const currentPage = Number(new URL(url, location.origin).hash.replace('#', '')) || 0;
+  // Every lesson that lives in the same page file. The save opens each of them in turn, so the
+  // drawer can count the pages it has checked instead of spinning through the whole collection.
+  const starts = lessonStartsIn(key);
+  const total = starts.length ? starts.length : null;
+  let phase: SaveProgress['phase'] = 'preparing';
+  let done = 0;
+  const report = () => onProgress?.({phase, done, total});
+  // A number from the first second: collecting the lesson takes tens of seconds before the worker
+  // stores a single file, and a bare spinner for that long reads as a save that never started.
+  report();
   const frame = document.createElement('iframe');
   frame.setAttribute('aria-hidden', 'true');
   frame.style.cssText = 'position:fixed;left:-9999px;top:0;width:412px;height:915px;border:0;visibility:hidden';
@@ -452,12 +479,24 @@ export async function saveLesson(url: string, onProgress?: (pct: number) => void
   await import('./seekable-audio').catch(() => {});
   const urls = collect(frame, key);
   const later = await new Promise<string[]>(resolve => setTimeout(() => resolve(collect(frame, key)), 8000));
-  for (const url of later) if (!urls.includes(url)) urls.push(url);
+  for (const found of later) if (!urls.includes(found)) urls.push(found);
+  // What each page of this file loaded, so a page counts as saved only when every file it needs is
+  // in a cache. The page the reader is on is one of them; each sibling lesson is opened below.
+  const pageFiles = (list: string[]) => list.filter(url => PAGE_FILE.test(url) || url === location.origin + key);
+  const pageUrls = new Map<number, string[]>([[currentPage, pageFiles(urls)]]);
+  const checked = new Set<number>();
+  const markChecked = (page: number) => {
+    if (total != null && !starts.includes(page)) return;
+    if (checked.has(page)) return;
+    checked.add(page);
+    done = checked.size;
+    report();
+  };
+  markChecked(currentPage);
   // Collect the audio of every lesson in the same file: the iframe renders one lesson at a time,
   // so each sibling has to be opened to see which tracks it plays.
-  const current = new URL(url, location.origin).hash.replace('#', '');
-  for (const page of lessonStartsIn(key)) {
-    if (String(page) === current) continue;
+  for (const page of starts) {
+    if (page === currentPage) continue;
     frame.src = key + '#' + page;
     const opened = Date.now();
     while (Date.now() - opened < 20000) {
@@ -465,12 +504,34 @@ export async function saveLesson(url: string, onProgress?: (pct: number) => void
       await new Promise(resolve => setTimeout(resolve, 250));
     }
     await new Promise(resolve => setTimeout(resolve, 1200));
-    for (const found of collect(frame, key)) if (!urls.includes(found)) urls.push(found);
+    const found = collect(frame, key);
+    for (const url of found) if (!urls.includes(url)) urls.push(url);
+    pageUrls.set(page, pageFiles(found));
+    markChecked(page);
   }
   const withChunks = await expandChunks(urls);
   frame.remove();
-  const answer = await send({type: 'CACHE_URLS', urls: withChunks}, 60000, (done, total) => onProgress?.(total ? Math.round((done / total) * 100) : 0));
+  // Storing. The counter is pages whose every file really landed in a cache, never a share of the
+  // files standing in for pages, and the drawer draws its ring from this same count.
+  phase = 'saving';
+  done = 0;
+  report();
+  const counted = [...pageUrls]
+    .filter(([page]) => total == null || starts.includes(page))
+    .map(([, list]) => list);
+  const storedNow = new Set<string>();
+  const pagesSaved = () => counted.filter(list => list.every(file => storedNow.has(file))).length;
+  const answer = await send({type: 'CACHE_URLS', urls: withChunks}, 60000, (_done, _total, storedUrl) => {
+    if (!storedUrl || storedNow.has(storedUrl)) return;
+    storedNow.add(storedUrl);
+    done = pagesSaved();
+    report();
+  });
   if (!answer || !Array.isArray(answer.stored)) throw new SaveFailed(['service worker']);
+  // The worker's own answer is the last word on what is on the device.
+  for (const url of answer.stored) storedNow.add(url);
+  done = pagesSaved();
+  report();
   const stored = new Set(answer.stored);
   const pageUrl = location.origin + key;
   const required = [pageUrl, ...withChunks.filter(u => /\.mp3(\?|$)/i.test(u) || /\/assets\/[^/]+\.js(\?|$)/i.test(u))];

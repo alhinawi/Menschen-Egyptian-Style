@@ -201,8 +201,9 @@ self.addEventListener('message', event => {
       try { ok = await storeOne(url); } catch (error) { ok = false; }
       (ok ? stored : failed).push(url);
       done++;
-      // Tell the page how far the save has got, so the drawer can show a real percentage.
-      if (event.source) event.source.postMessage({type: 'CACHE_PROGRESS', id: data.id, done, total: list.length});
+      // Tell the page which file just finished with, and whether it really landed in a cache, so
+      // the drawer can count saved pages instead of guessing from a share of the files.
+      if (event.source) event.source.postMessage({type: 'CACHE_PROGRESS', id: data.id, done, total: list.length, url, ok});
     }
     await trim(MEDIA, MEDIA_MAX);
     await trim(ASSETS, ASSETS_MAX);

@@ -1,6 +1,6 @@
 import {useUiLanguage} from '../ui-language';
 import {PageImage} from './PageImage';
-import {useContext, useEffect, useLayoutEffect, useState} from 'react';
+import {useContext, useEffect, useLayoutEffect, useRef, useState} from 'react';
 import {createPortal} from 'react-dom';
 import {ReaderContext} from './ReaderControls';
 import type {ReaderStore} from './ReaderControls';
@@ -11,6 +11,7 @@ import {
 import {navigateLesson, prefetchLesson, resolveHref, lessonUrl as spaLessonUrl} from '../navigate';
 import {bookEntry} from '../last-page';
 import {freeLesson, lessonSaved, onDownloadsChange, reconcileDownloads, saveLesson} from '../pwa';
+import type {SaveProgress} from '../pwa';
 // Styles: Tailwind utilities (see classNames) + authored shell rules in ../tailwind.css
 
 type Panel = 'nav' | 'pages' | null;
@@ -214,7 +215,7 @@ export function LibraryNav({slug}: {slug: string}) {
                   // The current lesson is a rounded pill inset from the drawer edges, the shape the
                   // Netzwerky drawer uses, and it wraps the download button with the row.
                   return (
-                    <div key={entry.slug + entry.label} className={'lnv-rowWrap relative flex items-center' + (isCurrent ? ' cur' : '')}>
+                    <div key={entry.slug + entry.label} className={'lnv-rowWrap relative flex flex-wrap items-center' + (isCurrent ? ' cur' : '')}>
                     <a key={entry.slug + entry.label} className={'lnv-row flex-1 min-w-0 flex items-center gap-[11px] px-5 py-[8.5px] font-normal text-[13.5px] font-[Arial,sans-serif] no-underline dark:text-[#ddd6c6]' + (isCurrent ? '' : ' text-[#3a332b]')}
                       href={lessonUrl(entry)}
                       onClick={e => { e.preventDefault(); close(); void navigateLesson(entry.slug, String(entry.pages[0])); }}>
@@ -273,45 +274,57 @@ export function LibraryNav({slug}: {slug: string}) {
 }
 
 /**
- * The download control for one lesson. While the files are being cached it is disabled and shows
- * progress, so a second tap cannot start a second save; the check mark only appears after the
- * worker confirmed the page and the recordings are really in a cache, and a failed save shows a
- * retry mark instead of a check.
+ * The download control for one lesson. While the lesson is prepared and then stored it shows a
+ * count of the pages it has got through, so a save that takes tens of seconds reads as work in
+ * progress instead of a ring over nothing; the check mark only appears after the worker confirmed
+ * the page and the recordings are really in a cache, and a failed save shows a retry mark instead.
  */
 function LessonDownload({target}: {target: string}) {
   const {t} = useUiLanguage();
   const [saving, setSaving] = useState(false);
-  // How far the save has got, as a percentage of the files the worker has to store. The other
-  // book shows the number inside the circle while a lesson downloads; a ring alone leaves the
-  // reader guessing whether a slow save is stuck.
-  const [pct, setPct] = useState<number|null>(null);
+  // One record for the whole control: which phase the save is in and how many of its pages are
+  // done. The text and the ring both read it, so they can never show different numbers.
+  const [progress, setProgress] = useState<SaveProgress | null>(null);
   const [failed, setFailed] = useState(false);
   const [, setTick] = useState(0);
+  const cue = useRef<HTMLSpanElement | null>(null);
   useEffect(() => onDownloadsChange(() => setTick(tick => tick + 1)), []);
+  // A lesson at the bottom of the drawer would show its count below the fold. Bring the row into
+  // view once, when the save starts, so the number the reader just asked for is actually visible.
+  useEffect(() => { if (saving) cue.current?.scrollIntoView({block: 'nearest'}); }, [saving]);
   const saved = lessonSaved(target);
-  const label = saving ? t('Saving…') : saved ? t('Saved offline - free up space') : failed ? t('Could not save the lesson. Please try again.') : t('Save for offline');
+  const phase = saving ? progress?.phase ?? 'preparing' : null;
+  const done = progress?.done ?? 0;
+  const total = progress?.total ?? null;
+  /* Two named phases, each with the number that belongs to it: pages checked while the lesson is
+     prepared, pages saved once the worker starts storing it. The ring is drawn from the same count
+     as the text beside it, so a full ring can never sit over a smaller number. */
+  const counter = phase === 'preparing'
+    ? t(total == null ? `Preparing the lesson · ${done} pages` : `Preparing the lesson · ${done}/${total} pages`)
+    : phase === 'saving'
+      ? t(total == null ? `${done} pages saved` : `${done} of ${total} pages saved`)
+      : null;
+  const label = saving ? (counter || t('Saving…')) : saved ? t('Saved offline - free up space') : failed ? t('Could not save the lesson. Please try again.') : t('Save for offline');
   const tone = saved ? 'border-[var(--accent,#713c46)] bg-[var(--accent,#713c46)] text-white' : failed ? 'border-[#a8422f] bg-[#fbe6e1] text-[#8a2f20]' : 'border-[#d8cba4] bg-white text-[#6b6152]';
   /* The mark is drawn, not typed: a text arrow (⤓) leans with the font and never sits straight in the
      circle. Same shape as the one the other book uses - arrow into a tray, a check when the lesson is
-     really in the cache, a spinning ring while it saves (the save reports no percentage, so the ring
-     stays honest instead of inventing a number). */
-  // A save spends its first seconds opening the lesson and reading what it loads, before the worker
-  // stores a single file. A number there would sit at 0 and read as stuck, so the ring only starts
-  // once the worker reports real progress; until then the mark spins.
+     really in the cache. While the lesson is prepared the arrow stays still and the count beside it
+     says how far the scan has got; no spinner, and no number before there is one to report. */
+  const arrow = <svg viewBox="0 0 24 24" className="size-4" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true"><path d="M12 4v10m0 0l-3.5-3.5M12 14l3.5-3.5" strokeLinecap="round" strokeLinejoin="round"/><path d="M5 17.5v1A1.5 1.5 0 006.5 20h11a1.5 1.5 0 001.5-1.5v-1" strokeLinecap="round"/></svg>;
+  // The ring fills with pages, not with files: the number inside it is the pages saved so far, the
+  // same number the line beside it spells out.
+  const ringDeg = total ? Math.round((Math.min(done, total) / total) * 360) : 0;
   const glyph = saving
-    ? pct === null
-      ? <span className="lnv-dlSpin block size-4 animate-spin rounded-full border-2 border-[#e6dcc0] border-t-[var(--accent,#713c46)]"/>
-      : <span className="lnv-dlRing relative grid size-[22px] place-items-center rounded-full" style={{background: `conic-gradient(var(--accent,#713c46) ${Math.max(4, Math.round(pct * 3.6))}deg, #e6dcc0 0deg)`}}>
-          <span className="grid size-[16px] place-items-center rounded-full bg-white text-[8px] font-bold leading-none text-[#6b6152]">{pct}</span>
+    ? phase === 'saving' && total
+      ? <span className="lnv-dlRing relative grid size-[22px] place-items-center rounded-full" style={{background: `conic-gradient(var(--accent,#713c46) ${ringDeg}deg, #e6dcc0 0deg)`}}>
+          <span className="grid size-[16px] place-items-center rounded-full bg-white text-[8px] font-bold leading-none text-[#6b6152]">{done}</span>
         </span>
+      : arrow
     : saved
       ? <svg viewBox="0 0 24 24" className="size-4" fill="none" stroke="currentColor" strokeWidth="2.4" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7" strokeLinecap="round" strokeLinejoin="round"/></svg>
       : failed
         ? <svg viewBox="0 0 24 24" className="size-4" fill="none" stroke="currentColor" strokeWidth="2.2" aria-hidden="true"><path d="M12 7v6M12 16.5v.5" strokeLinecap="round"/></svg>
-        : <svg viewBox="0 0 24 24" className="size-4" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true"><path d="M12 4v10m0 0l-3.5-3.5M12 14l3.5-3.5" strokeLinecap="round" strokeLinejoin="round"/><path d="M5 17.5v1A1.5 1.5 0 006.5 20h11a1.5 1.5 0 001.5-1.5v-1" strokeLinecap="round"/></svg>;
-  // While the lesson is being scanned the worker has stored nothing, so there is no number to show;
-  // a short cue under the page range says the save is alive until the real count starts.
-  const preparing = saving && pct === null;
+        : arrow;
   return <><button type="button" disabled={saving} aria-busy={saving || undefined} aria-label={label} title={saved ? label : t('Save this lesson for offline use')}
     className={'lnv-dl me-5 size-7 min-h-7 flex-none grid place-items-center rounded-full border p-0 ' + tone}
     onClick={async e => {
@@ -320,9 +333,9 @@ function LessonDownload({target}: {target: string}) {
       if (saving) return;
       if (saved) { await freeLesson(target); return; }
       setFailed(false);
-      setPct(null);
+      setProgress(null);
       setSaving(true);
-      try { await saveLesson(target, setPct); } catch { setFailed(true); } finally { setSaving(false); }
+      try { await saveLesson(target, setProgress); } catch { setFailed(true); } finally { setSaving(false); }
     }}>{glyph}</button>
-    {preparing && <span className="lnv-dlCue pointer-events-none absolute end-[68px] bottom-[1px] text-[10.5px] leading-none text-[#a2946f]" role="status">{t('Preparing…')}</span>}</>;
+    {counter && <span ref={cue} className="lnv-dlCue basis-full px-5 pb-1.5 text-right text-[10.5px] leading-none text-[#a2946f]" role="status">{counter}</span>}</>;
 }
