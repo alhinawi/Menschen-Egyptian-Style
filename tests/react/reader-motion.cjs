@@ -1,7 +1,7 @@
 const {chromium}=require('playwright');const fs=require('fs'),http=require('http'),path=require('path');const root=path.resolve(__dirname,'../../dist');const mime={'.html':'text/html','.js':'text/javascript','.css':'text/css','.ttf':'font/ttf','.json':'application/json'};
 const server=http.createServer((req,res)=>{let f=path.join(root,new URL(req.url,'http://localhost').pathname);try{res.setHeader('Content-Type',mime[path.extname(f)]||'application/octet-stream');res.end(fs.readFileSync(f))}catch{res.writeHead(404);res.end('missing')}});
 const assert=require('node:assert/strict');
-(async()=>{await new Promise(r=>server.listen(5193,r));const browser=await chromium.launch({args:['--no-sandbox']});try{
+(async()=>{await new Promise(r=>server.listen(5193,r));const browser=await chromium.launch({...(require('node:fs').existsSync('/usr/bin/google-chrome-stable')?{executablePath:'/usr/bin/google-chrome-stable'}:{}),args:['--no-sandbox']});try{
 for(const [route,token,lesson] of [['index.html','cover','Lesson 2'],['kb-a12-l13-16.html','cover','Lesson 14'],['ab1.html','abcover','Lesson 2'],['ab-a12-l13-16.html','abcover','Lesson 14']]){
  const page=await browser.newPage({viewport:{width:390,height:844},isMobile:true});const errors=[];page.on('pageerror',e=>errors.push(e.message));
  await page.addInitScript(()=>localStorage.setItem('menschen-ui-language','en'));

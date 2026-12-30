@@ -4,7 +4,7 @@ const fs=require('node:fs'),path=require('node:path'),http=require('node:http');
 const root=path.resolve(__dirname,'../..');
 const mime={'.html':'text/html','.js':'text/javascript','.css':'text/css','.json':'application/json','.ttf':'font/ttf','.webp':'image/webp'};
 const server=http.createServer((req,res)=>{const url=new URL(req.url,'http://localhost');const f=path.join(root,'dist',url.pathname==='/'?'index.html':url.pathname);try{res.setHeader('Content-Type',mime[path.extname(f)]||'application/octet-stream');res.end(fs.readFileSync(f));}catch{res.writeHead(404);res.end('not found');}});
-(async()=>{await new Promise(r=>server.listen(5192,'127.0.0.1',r));const browser=await chromium.launch({args:['--no-sandbox']});try{
+(async()=>{await new Promise(r=>server.listen(5192,'127.0.0.1',r));const browser=await chromium.launch({...(require('node:fs').existsSync('/usr/bin/google-chrome-stable')?{executablePath:'/usr/bin/google-chrome-stable'}:{}),args:['--no-sandbox']});try{
  const routes=[['index.html','cover','Kursbuch','A1.1'],['kb-a12-l13-16.html','cover','Kursbuch','A1.2'],['ab1.html','abcover','Arbeitsbuch','A1.1'],['ab-a12-l13-16.html','abcover','Arbeitsbuch','A1.2']];
  for(const width of [1280,390])for(const [route,token,book,level] of routes){
  const page=await browser.newPage({viewport:{width,height:width===390?844:900},isMobile:width===390,hasTouch:width===390});const errors=[];page.on('pageerror',e=>errors.push(e.message));
