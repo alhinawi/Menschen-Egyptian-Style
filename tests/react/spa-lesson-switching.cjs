@@ -46,7 +46,8 @@ fs.mkdirSync(shots, {recursive: true});
     ok('new lesson rendered (flip pages present)', await p.locator('.page').count() > 0, `${await p.locator('.page').count()} pages`);
     const missing = toolbarSamples.filter(s => s.controls !== 1 || !s.select);
     ok('toolbar never disappeared during swap (390px)', missing.length === 0, `${toolbarSamples.length} samples, ${missing.length} bad`);
-    ok('theme button present after swap', await p.locator('.themesTrigger').count() === 1);
+    ok('theme button stays removed after swap', await p.locator('.themesTrigger').count() === 0);
+    ok('reader theme stays light after swap', await p.evaluate(() => document.documentElement.dataset.theme) === 'light');
 
     // LibraryNav lesson row switch
     await p.click('.lnv-pill');
