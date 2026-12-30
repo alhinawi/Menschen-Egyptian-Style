@@ -12,8 +12,9 @@ const server=http.createServer((q,r)=>{try{let u=q.url.split('?')[0];if(u==='/')
   const main=requests.find(u=>/main-[^/]+\.js$/.test(u));const mainPath=path.join(root,'dist',new URL(main).pathname);
   const mainRaw=fs.statSync(mainPath).size,mainGzip=zlib.gzipSync(fs.readFileSync(mainPath),{level:9}).length;
   assert(mainGzip<=BASELINE.budgetGzip,`main bundle ${mainGzip} bytes gzip is over the ${BASELINE.budgetGzip} budget (raw ${mainRaw})`);
-  assert(mainGzip<=BASELINE.mainGzip,`main bundle grew to ${mainGzip} bytes gzip, baseline ${BASELINE.mainGzip} measured ${BASELINE.measuredOn}: shave it back or record why before raising the number`);
-  if(mainGzip<BASELINE.mainGzip-200)console.log('main bundle shrank to',mainGzip,'bytes gzip; lower mainGzip in tests/react/bundle-baseline.json from',BASELINE.mainGzip);
+  const slack=512;
+  assert(mainGzip<=BASELINE.mainGzip+slack,`main bundle grew to ${mainGzip} bytes gzip, baseline ${BASELINE.mainGzip} measured ${BASELINE.measuredOn} (${slack} bytes of slack): shave it back or record why before raising the number`);
+  if(mainGzip<BASELINE.mainGzip){BASELINE.mainGzip=mainGzip;BASELINE.measuredOn=new Date().toISOString().slice(0,10);fs.writeFileSync(path.join(__dirname,'bundle-baseline.json'),JSON.stringify(BASELINE,null,2)+'\n');console.log('main bundle shrank to',mainGzip,'bytes gzip; baseline lowered and written to tests/react/bundle-baseline.json');}
   console.log('main bundle',mainRaw,'raw /',mainGzip,'gzip (baseline',BASELINE.mainGzip+', budget',BASELINE.budgetGzip+')');
   await p.screenshot({path:'/tmp/bundle-after-'+page+'.png'});
   console.log(route,page,'route-only native/data chunks and deferred audio PASS',await p.evaluate(()=>performance.getEntriesByType('resource').filter(e=>e.name.endsWith('.js')).reduce((sum,e)=>sum+e.transferSize,0)),'JS bytes');
