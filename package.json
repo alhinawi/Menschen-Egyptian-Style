@@ -11,7 +11,10 @@
     "test:react:all": "node tests/react/run-all.cjs",
     "typecheck": "tsc --noEmit",
     "tailwind:watch": "tailwindcss -i src/tailwind.css -o src/tailwind.gen.css --watch",
-    "build:desktop": "node scripts/build-desktop.mjs"
+    "build:desktop": "node scripts/build-desktop.mjs",
+    "test:react:core": "node tests/react/run-all.cjs service-lifecycle asset-integrity foundation all-routes-1 all-routes-2 all-routes-3",
+    "test:react:reader": "node tests/react/run-all.cjs exercise-state fixed-choices custom-tasks reader-extras meaning-dialog legacy-regressions gesture-regressions original-viewer-controls reader-polish reader-motion premium-covers",
+    "test:react:exercises": "node tests/react/run-all.cjs exercise-completion subanswer-scoring subanswer-blank subanswer-hybrid subanswer-practice subanswer-custom exercise-ids"
   },
   "devDependencies": {
     "@electron/asar": "^4.3.2",
