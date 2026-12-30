@@ -11,7 +11,7 @@ for(const [file,cfg]of files){let p=await b.newPage({viewport:{width:390,height:
 let graded=result.n;
 for(const meta of await p.locator('.hybridScan').evaluateAll(els=>els.map(e=>({book:e.dataset.scanBook,page:e.dataset.scanPage})))){
 const scan=p.locator('.hybridScan[data-scan-book='+JSON.stringify(meta.book)+'][data-scan-page='+JSON.stringify(meta.page)+']');
- {const h=await scan.elementHandle();await p.evaluate(el=>{const pages=[...(window.menschenPages||[])];const i=pages.findIndex(pg=>pg&&pg.contains(el));if(i>=0)window.bookPage(i)},h);await p.waitForFunction(el=>{const pages=[...(window.menschenPages||[])];const i=pages.findIndex(pg=>pg&&pg.contains(el));return window.menschenBook&&window.menschenBook.getCurrentPageIndex&&window.menschenBook.getCurrentPageIndex()===i},h);await p.waitForTimeout(700)}
+ {const h=await scan.elementHandle();await p.evaluate(el=>{const pages=[...(window.menschenPages||[])];const i=pages.findIndex(pg=>pg&&pg.contains(el));if(i>=0)window.bookPage(i)},h);await p.waitForFunction(el=>{const pages=[...(window.menschenPages||[])];const i=pages.findIndex(pg=>pg&&pg.contains(el));return window.menschenBook&&window.menschenBook.getCurrentPageIndex&&window.menschenBook.getCurrentPageIndex()===i},h);await p.waitForFunction(el=>{const r=el.getBoundingClientRect();return r.width>0&&r.height>0},h,{timeout:5000});await p.waitForTimeout(120)}
  const book=await scan.getAttribute('data-scan-book'),pg=await scan.getAttribute('data-scan-page'),data=SCAN[book+':'+pg];
  assert(data,file+' scan-data '+book+':'+pg);if(!data.groups.length||!data.fields.some(f=>f.answer!==undefined))continue;
  // Fields that share one answer list hold one alternative each (a sort-into-columns task), so
