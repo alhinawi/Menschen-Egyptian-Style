@@ -899,6 +899,6 @@ body[data-profile-open="true"] .controls{z-index:70}
 /* 320-360px phones: every toolbar button keeps a 38px touch target; the row pays for it
    with tighter gaps and padding, not with smaller buttons. */
 @media (max-width:360px){
-  html body.readerSplitControls .controls.controls{grid-template-columns:repeat(7,minmax(38px,1fr))!important;gap:2px!important;padding:2px!important}
+  html body.readerSplitControls .controls.controls{grid-template-columns:repeat(auto-fit,minmax(38px,1fr))!important;gap:2px!important;padding:2px!important}
   html body.readerSplitControls .controls.controls button{min-width:38px!important}
 }
