@@ -38,10 +38,8 @@ const scan=p.locator('.hybridScan[data-scan-book='+JSON.stringify(meta.book)+'][
    await scan.locator('.sharedMatching [data-match-right="'+String(m.answers[i])+'"]').evaluate(e=>e.click());await p.waitForTimeout(150);
   }
  }
- // Check one group at a time and read its own output, the way a student works.
- const outs=[];
- const checkButtons=await scan.locator('.hybridCheck button').all();
- for(let b=0;b<checkButtons.length;b++){await checkButtons[b].evaluate(x=>x.click());await p.waitForTimeout(250);outs.push(...await scan.locator('.hybridCheck output').nth(b).allTextContents())}
+ for(const btn of await scan.locator('.hybridCheck button').all())await btn.evaluate(b=>b.click());
+ const outs=await scan.locator('.hybridCheck output').allTextContents();
  assert(outs.length>0&&outs.every(t=>t.includes('Richtig')),file+' scan '+pg+' grading: '+outs.join(','));
  graded++;
 }
