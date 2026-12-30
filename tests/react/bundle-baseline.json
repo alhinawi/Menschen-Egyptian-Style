@@ -1,0 +1,6 @@
+{
+  "mainGzip": 591089,
+  "budgetGzip": 634880,
+  "measuredOn": "2026-12-30",
+  "note": "dist/assets/main-*.js as gzip level 9 measured by node:zlib on origin/main (the gzip CLI reports 589520 for the same file; the guard uses node so the baseline matches what it measures). The guard fails when the main bundle grows past this number and when it passes the budget; lower this number when the bundle shrinks."
+}
