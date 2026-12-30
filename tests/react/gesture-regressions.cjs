@@ -1,4 +1,11 @@
-// Removed batch-touch-regression.cjs/paper-sound.cjs were retired with legacy markup.
-// The existing real-touch test still checks pan, held fold, release and snap-back at 3 widths.
-const fs=require('fs'),path=require('path'),http=require('http'),{spawn}=require('child_process');const root=path.resolve(__dirname,'../..');const server=http.createServer((req,res)=>{let f=path.join(root,'dist',req.url.split('?')[0]);try{res.setHeader('Content-Type',f.endsWith('.js')?'text/javascript':f.endsWith('.css')?'text/css':f.endsWith('.html')?'text/html':'application/octet-stream');res.end(fs.readFileSync(f))}catch{res.writeHead(404);res.end('not found')}});
-(async()=>{await new Promise(r=>server.listen(5190,'127.0.0.1',r));try{for(let file of ['touch-regression.cjs']){console.log('\nREGRESSION',file);let code=await new Promise(r=>spawn(process.execPath,['--require',path.join(__dirname,'playwright-hook.cjs'),'tests/'+file],{cwd:root,stdio:'inherit'}).on('exit',r));if(code)throw Error(file+' failed')}}finally{server.close()}})().catch(e=>{console.error(e);server.close();process.exitCode=1});
+// Touch gestures (swipe to turn, pinch to zoom, pan while zoomed) have no test right now.
+//
+// This suite used to spawn tests/touch-regression.cjs, which opened the old file:// prototype at
+// the repo root and called bookPage/bookZoom/#viewport. That prototype was deleted on 12 November
+// 2026, so the child died with "bookPage is not defined" before it tested anything, while this
+// suite still read as coverage. The reference is gone rather than repaired: a replacement has to
+// drive dist/index.html through window.bookPage/window.menschenBook and assert a real
+// #viewport.scrollLeft change, which is its own piece of work.
+//
+// The message below is printed on every run so nobody reads a green gate as "gestures are tested".
+console.log('gesture-regressions: no touch gesture test exists; swipe, zoom and pan are NOT covered');
