@@ -6,14 +6,18 @@ const scan=p.locator('.hybridScan[data-scan-book='+JSON.stringify(meta.book)+'][
  {const h=await scan.elementHandle();await p.evaluate(el=>{const pages=[...(window.menschenPages||[])];const i=pages.findIndex(pg=>pg&&pg.contains(el));if(i>=0)window.bookPage(i)},h);await p.waitForFunction(el=>{const pages=[...(window.menschenPages||[])];const i=pages.findIndex(pg=>pg&&pg.contains(el));return window.menschenBook&&window.menschenBook.getCurrentPageIndex&&window.menschenBook.getCurrentPageIndex()===i},h);await p.waitForTimeout(700)}
  const book=await scan.getAttribute('data-scan-book'),pg=await scan.getAttribute('data-scan-page'),data=SCAN[book+':'+pg];
  assert(data,file+' scan-data '+book+':'+pg);if(!data.groups.length||!data.fields.some(f=>f.answer!==undefined))continue;
+ // Fields that share one answer list hold one alternative each (a sort-into-columns task), so
+ // the list is distributed across them instead of every field taking the first entry.
+ const shared={};for(const f of data.fields){if(f.answer===undefined||f.kind==='radio'||f.kind==='checkbox')continue;if(!f.answer.includes('|'))continue;(shared[f.answer]=shared[f.answer]||[]).push(f.id)}
+ const assign={};for(const [list,ids] of Object.entries(shared)){const alts=list.split('|');ids.forEach((id,i)=>{assign[id]=alts[i%alts.length]})}
  const radios={};
  for(const f of data.fields){
   if(f.answer===undefined)continue;
   const loc=scan.locator('[data-field-id='+JSON.stringify(f.id)+']');
   if(f.kind==='radio'){if(f.answer.split('|').includes('true'))radios[f.name||f.id]=f.id}
   else if(f.kind==='checkbox'){await loc.evaluate((e,want)=>{if(e.checked!==want)e.click()},f.answer.split('|').includes('true'))}
-  else if(await loc.evaluate(e=>e.tagName==='SELECT'))await loc.selectOption(f.answer.split('|')[0]);
-  else await loc.fill(f.answer.split('|')[0]);
+  else if(await loc.evaluate(e=>e.tagName==='SELECT'))await loc.selectOption(assign[f.id]||f.answer.split('|')[0]);
+  else await loc.fill(assign[f.id]||f.answer.split('|')[0]);
  }
  for(const id of Object.values(radios))await scan.locator('[data-field-id='+JSON.stringify(id)+']').evaluate(e=>e.click());
  for(const btn of await scan.locator('.hybridCheck button').all())await btn.evaluate(b=>b.click());

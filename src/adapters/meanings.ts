@@ -90,7 +90,7 @@ const repairFragment=(text: string, word: HTMLElement|null|undefined)=>{
  if(/-$/.test(pw)&&/[A-Za-zÄÖÜäöüß]$/.test(pw.slice(0,-1))){toks[0]=pw.slice(0,-1)+toks[0];return toks.join(' ')}
  return text};
 function fullPhrase0(word: HTMLElement|null|undefined,fallback: string){try{if(!word)return fallback;const res=resolveSentence(word);const r=res?.sentence;if(!r)return fallback;const n=r.split(/\s+/).length;const suspect=!res.cell&&(!!res.twin||(!/[.!?…]["“”)]*$/.test(r)&&n>6)||n>45||/\b(\S+) \1\b/.test(r)||(!/[.!?…]["“”)]*$/.test(r)&&/\s(Ich|Du|Er|Sie|Wir|Ihr|Der|Die|Das|Und|Wo|Was|Wer|Wann|Wie)(\s|$)/.test(r)));if(!suspect)return r;const ln=res?.line;const lnBad=!!ln&&(/\b(\S+) \1\b/.test(ln)||(!/[.!?…]["“”)]*$/.test(ln)&&ln.split(/\s+/).length>6));return ln&&!lnBad&&ln.length>=word.textContent!.trim().length?ln:fallback}catch{return fallback}}
-function open(word: string|undefined, phrase: string, wanted: 'word'|'sentence'){activeAudio.pause();ttsStop();current={word:(word||'').replace(/^[.,:;!?…]+|[.,:;!?…]+$/g,''),phrase};mode=wanted;refresh();if(!dialog.open)dialog.showModal();play()}
+function open(word: string|undefined, phrase: string, wanted: 'word'|'sentence'){activeAudio.pause();ttsStop();current={word:(word||'').replace(/^[.,:;!?…]+|[.,:;!?…]+$/g,''),phrase};mode=wanted;refresh();if(!dialog.open){dialog.showModal();dialog.focus()}play()}
 window.openBookMeaning=open;
 meaningStore.connect({retryTranslation(){refresh()},word(){mode='word';refresh(true)},sentence(){mode='sentence';refresh(true)},play,pause:()=>{activeAudio.pause();ttsStop()}});
 window.initMeanings=()=>{
@@ -158,7 +158,7 @@ function selectedUnits(text: string, range?: Range|null){
 const cleanSelection=(t:string)=>t.replace(/[•·●○◦▪▫‣⁃∙※]/g,' ').replace(/\s+/g,' ').trim();
 const translateSelection=()=>{const text=cleanSelection(chosen);selectionStore.update({actionHidden:true});if(!text)return;let matched=selectedUnits(text,chosenRange);let parts=matched.map((u: any)=>{const base=compose(u.text)||{text:u.text,arabic:u.arabic,audio:[u.audio].filter(Boolean)};return {text:u.text,arabic:window.BOOK_UNIT_ARABIC?.[u.id]||base.arabic||'الجزء ده لسه ناقص من الترجمة.',audio:window.BOOK_UNIT_AUDIO?.[u.id]?[window.BOOK_UNIT_AUDIO[u.id]]:base.audio||[]}});if(!parts.length){const composed=compose(text);if(composed)parts=[composed]}
  if(!parts.length)parts=[{text,arabic:'مفيش ترجمة للجزء ده.',audio:[]}];
- activeAudio.pause();ttsStop();current={selectionParts:parts};mode='sentence';refresh();if(!dialog.open)dialog.showModal();play();window.getSelection()?.removeAllRanges()};
+ activeAudio.pause();ttsStop();current={selectionParts:parts};mode='sentence';refresh();if(!dialog.open){dialog.showModal();dialog.focus()}play();window.getSelection()?.removeAllRanges()};
 
 selectionStore.connect({toggleMode,translate:translateSelection});
 function pageTapWords(pg: Element|null){if(!pg)return [] as HTMLElement[];const out: HTMLElement[]=[];const w=document.createTreeWalker(pg,NodeFilter.SHOW_ELEMENT,{acceptNode:n=>(n as Element).classList?.contains('tapWord')?NodeFilter.FILTER_ACCEPT:NodeFilter.FILTER_SKIP});while(w.nextNode())out.push(w.currentNode as HTMLElement);return out}

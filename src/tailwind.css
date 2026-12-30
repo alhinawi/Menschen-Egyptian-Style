@@ -286,6 +286,9 @@ label.answerCorrect{outline:1px solid #6ca47b;border-radius:4px}
 :where(html[data-bookcss]) .page .check{background:#fffefa;border-color:#b2c7b6;color:#2d673e;min-height:27px;font-size:11px;padding:4px 9px}
 .meaningPopup{max-width:360px;width:calc(100vw - 30px);padding:20px;border:1px solid #ddd6c8;border-radius:12px;color:#26352d;background:#fffefa;box-shadow:0 15px 80px #0003}
 .meaningPopup::backdrop{background:#0005}
+/* The dialog takes focus when the card opens, so a touch does not light up the Word tab;
+   the panel itself needs no ring, keyboard users still get one on the buttons. */
+.meaningPopup:focus,.meaningPopup:focus-visible{outline:none}
 .meaningHeader{display:flex;justify-content:space-between}
 .meaningHeader button{font-size:13px}
 .meaningPopup h3{font:24px Georgia;margin:20px 0 8px}
