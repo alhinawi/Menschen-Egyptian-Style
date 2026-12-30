@@ -1048,7 +1048,6 @@
       "ab-a22-m5"
     ],
     "bodyAttrs": {},
-    "reactExercises": true,
     "batchcss": true,
     "bookcss": true
   },
@@ -1066,7 +1065,6 @@
       "kb-b11-m1"
     ],
     "bodyAttrs": {},
-    "reactExercises": true,
     "batchcss": true,
     "bookcss": true
   },
@@ -1084,7 +1082,6 @@
       "kb-b11-m2"
     ],
     "bodyAttrs": {},
-    "reactExercises": true,
     "batchcss": true,
     "bookcss": true
   },
@@ -1102,7 +1099,6 @@
       "kb-b11-m3"
     ],
     "bodyAttrs": {},
-    "reactExercises": true,
     "batchcss": true,
     "bookcss": true
   },
@@ -1120,7 +1116,6 @@
       "kb-b11-m4"
     ],
     "bodyAttrs": {},
-    "reactExercises": true,
     "batchcss": true,
     "bookcss": true
   },
@@ -1138,7 +1133,6 @@
       "kb-b11-m5"
     ],
     "bodyAttrs": {},
-    "reactExercises": true,
     "batchcss": true,
     "bookcss": true
   },
@@ -1156,7 +1150,6 @@
       "kb-b12-m1"
     ],
     "bodyAttrs": {},
-    "reactExercises": true,
     "batchcss": true,
     "bookcss": true
   },
@@ -1174,7 +1167,6 @@
       "kb-b12-m2"
     ],
     "bodyAttrs": {},
-    "reactExercises": true,
     "batchcss": true,
     "bookcss": true
   },
@@ -1192,7 +1184,6 @@
       "kb-b12-m3"
     ],
     "bodyAttrs": {},
-    "reactExercises": true,
     "batchcss": true,
     "bookcss": true
   },
@@ -1210,7 +1201,6 @@
       "kb-b12-m4"
     ],
     "bodyAttrs": {},
-    "reactExercises": true,
     "batchcss": true,
     "bookcss": true
   },
@@ -1228,7 +1218,6 @@
       "kb-b12-m5"
     ],
     "bodyAttrs": {},
-    "reactExercises": true,
     "batchcss": true,
     "bookcss": true
   },
@@ -1346,7 +1335,6 @@
       "ab-b12-m1"
     ],
     "bodyAttrs": {},
-    "reactExercises": true,
     "batchcss": true,
     "bookcss": true
   },
@@ -1364,7 +1352,6 @@
       "ab-b12-m2"
     ],
     "bodyAttrs": {},
-    "reactExercises": true,
     "batchcss": true,
     "bookcss": true
   },
@@ -1382,7 +1369,6 @@
       "ab-b12-m3"
     ],
     "bodyAttrs": {},
-    "reactExercises": true,
     "batchcss": true,
     "bookcss": true
   },
@@ -1400,7 +1386,6 @@
       "ab-b12-m4"
     ],
     "bodyAttrs": {},
-    "reactExercises": true,
     "batchcss": true,
     "bookcss": true
   },
@@ -1418,7 +1403,6 @@
       "ab-b12-m5"
     ],
     "bodyAttrs": {},
-    "reactExercises": true,
     "batchcss": true,
     "bookcss": true
   }
