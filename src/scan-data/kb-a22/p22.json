@@ -1700,11 +1700,231 @@
    "h": 13
   }
  ],
- "fields": [],
+ "fields": [
+  {
+   "id": "p22-1a-Kartoffelsuppe",
+   "group": "g1a",
+   "kind": "radio",
+   "label": "1 a Kartoffelsuppe",
+   "x": 284,
+   "y": 314,
+   "w": 180,
+   "h": 26,
+   "answer": "false",
+   "name": "1a",
+   "value": "Kartoffelsuppe"
+  },
+  {
+   "id": "p22-1a-Labskaus",
+   "group": "g1a",
+   "kind": "radio",
+   "label": "1 a Labskaus",
+   "x": 464,
+   "y": 314,
+   "w": 120,
+   "h": 26,
+   "answer": "true",
+   "name": "1a",
+   "value": "Labskaus"
+  },
+  {
+   "id": "p22-1b-1",
+   "group": "g1b",
+   "kind": "checkbox",
+   "label": "1 b Kartoffeln",
+   "x": 176,
+   "y": 436,
+   "w": 150,
+   "h": 26,
+   "answer": "true",
+   "value": "Kartoffeln"
+  },
+  {
+   "id": "p22-1b-2",
+   "group": "g1b",
+   "kind": "checkbox",
+   "label": "1 b Reis",
+   "x": 176,
+   "y": 463,
+   "w": 150,
+   "h": 26,
+   "value": "Reis"
+  },
+  {
+   "id": "p22-1b-3",
+   "group": "g1b",
+   "kind": "checkbox",
+   "label": "1 b Fleisch",
+   "x": 176,
+   "y": 490,
+   "w": 150,
+   "h": 26,
+   "answer": "true",
+   "value": "Fleisch"
+  },
+  {
+   "id": "p22-1b-4",
+   "group": "g1b",
+   "kind": "checkbox",
+   "label": "1 b Hering",
+   "x": 176,
+   "y": 516,
+   "w": 150,
+   "h": 26,
+   "value": "Hering"
+  },
+  {
+   "id": "p22-1b-5",
+   "group": "g1b",
+   "kind": "checkbox",
+   "label": "1 b Würstchen",
+   "x": 176,
+   "y": 544,
+   "w": 150,
+   "h": 26,
+   "value": "Würstchen"
+  },
+  {
+   "id": "p22-1b-6",
+   "group": "g1b",
+   "kind": "checkbox",
+   "label": "1 b Zwiebeln",
+   "x": 176,
+   "y": 571,
+   "w": 150,
+   "h": 26,
+   "value": "Zwiebeln"
+  },
+  {
+   "id": "p22-1b-7",
+   "group": "g1b",
+   "kind": "checkbox",
+   "label": "1 b Bohnen",
+   "x": 176,
+   "y": 597,
+   "w": 150,
+   "h": 26,
+   "value": "Bohnen"
+  },
+  {
+   "id": "p22-1b-8",
+   "group": "g1b",
+   "kind": "checkbox",
+   "label": "1 b Rote Bete",
+   "x": 176,
+   "y": 625,
+   "w": 150,
+   "h": 26,
+   "answer": "true",
+   "value": "Rote Bete"
+  },
+  {
+   "id": "p22-1b-9",
+   "group": "g1b",
+   "kind": "checkbox",
+   "label": "1 b Essiggurken",
+   "x": 176,
+   "y": 651,
+   "w": 150,
+   "h": 26,
+   "answer": "true",
+   "value": "Essiggurken"
+  },
+  {
+   "id": "p22-1b-10",
+   "group": "g1b",
+   "kind": "checkbox",
+   "label": "1 b Salatgurken",
+   "x": 176,
+   "y": 679,
+   "w": 150,
+   "h": 26,
+   "value": "Salatgurken"
+  },
+  {
+   "id": "p22-1c-1",
+   "group": "g1c",
+   "kind": "text",
+   "label": "1 c (1)",
+   "x": 350,
+   "y": 839,
+   "w": 280,
+   "h": 24,
+   "answer": "Seefahrer"
+  },
+  {
+   "id": "p22-1c-2",
+   "group": "g1c",
+   "kind": "text",
+   "label": "1 c (2)",
+   "x": 332,
+   "y": 866,
+   "w": 238,
+   "h": 24,
+   "answer": "norddeutsches"
+  },
+  {
+   "id": "p22-1c-3",
+   "group": "g1c",
+   "kind": "text",
+   "label": "1 c (3)",
+   "x": 224,
+   "y": 893,
+   "w": 218,
+   "h": 24,
+   "answer": "Lenas Großvater"
+  },
+  {
+   "id": "p22-1c-4",
+   "group": "g1c",
+   "kind": "text",
+   "label": "1 c (4)",
+   "x": 203,
+   "y": 921,
+   "w": 269,
+   "h": 24,
+   "answer": "Melanies Großvater"
+  },
+  {
+   "id": "p22-1c-5",
+   "group": "g1c",
+   "kind": "text",
+   "label": "1 c (5)",
+   "x": 549,
+   "y": 946,
+   "w": 281,
+   "h": 24,
+   "answer": "Bayern"
+  },
+  {
+   "id": "p22-1c-6",
+   "group": "g1c",
+   "kind": "text",
+   "label": "1 c (6)",
+   "x": 203,
+   "y": 975,
+   "w": 237,
+   "h": 24,
+   "answer": "Weißwürste"
+  }
+ ],
  "audio": [],
- "groups": [],
+ "groups": [
+  {
+   "id": "g1a",
+   "label": "1 a"
+  },
+  {
+   "id": "g1b",
+   "label": "1 b"
+  },
+  {
+   "id": "g1c",
+   "label": "1 c"
+  }
+ ],
  "review": {
-  "status": "reviewed-no-gradeable",
-  "note": "Film-Stationen Clip 5: all tasks depend on the video. Not gradeable from the page."
+  "status": "reviewed",
+  "note": "Answers from the official Hueber Loesungen (Lektion 15, Film-Stationen). Six 1 b boxes carry no answer on purpose: the key confirms four components only, and the pen marks on the page disagree with the key for Hering and Zwiebeln although both are real ingredients of the Labskaus. A field without an answer is not graded; no answer was invented for it."
  }
 }

@@ -2050,11 +2050,69 @@
    "h": 15
   }
  ],
- "fields": [],
+ "fields": [
+  {
+   "id": "p23-1-a",
+   "group": "g1",
+   "kind": "radio",
+   "label": "1 a",
+   "x": 781,
+   "y": 976,
+   "w": 22,
+   "h": 26,
+   "answer": "true",
+   "name": "1",
+   "value": "a"
+  },
+  {
+   "id": "p23-1-b",
+   "group": "g1",
+   "kind": "radio",
+   "label": "1 b",
+   "x": 781,
+   "y": 1003,
+   "w": 22,
+   "h": 26,
+   "answer": "false",
+   "name": "1",
+   "value": "b"
+  },
+  {
+   "id": "p23-1-c",
+   "group": "g1",
+   "kind": "radio",
+   "label": "1 c",
+   "x": 781,
+   "y": 1030,
+   "w": 22,
+   "h": 26,
+   "answer": "false",
+   "name": "1",
+   "value": "c"
+  },
+  {
+   "id": "p23-1-d",
+   "group": "g1",
+   "kind": "radio",
+   "label": "1 d",
+   "x": 781,
+   "y": 1056,
+   "w": 22,
+   "h": 26,
+   "answer": "false",
+   "name": "1",
+   "value": "d"
+  }
+ ],
  "audio": [],
- "groups": [],
+ "groups": [
+  {
+   "id": "g1",
+   "label": "1"
+  }
+ ],
  "review": {
-  "status": "reviewed-no-gradeable",
-  "note": "Projekt Landeskunde: ex1 'Was ist richtig?' is reading comprehension of the website text (derived); ex2 group poster project. Nothing mechanically gradeable."
+  "status": "reviewed",
+  "note": "Answer from the official Hueber Loesungen (Lektion 15, Projekt Landeskunde), exercise 1 'Was ist richtig?'."
  }
 }
