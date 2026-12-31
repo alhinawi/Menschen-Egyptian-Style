@@ -1305,16 +1305,16 @@
      "label": "die Straßenbahn"
     },
     {
-     "value": "der Bus",
-     "label": "der Bus"
+     "value": "der Zug",
+     "label": "der Zug"
     },
     {
      "value": "die U-Bahn",
      "label": "die U-Bahn"
     },
     {
-     "value": "der Zug",
-     "label": "der Zug"
+     "value": "der Bus",
+     "label": "der Bus"
     }
    ]
   },
@@ -1342,16 +1342,16 @@
      "label": "die Straßenbahn"
     },
     {
-     "value": "der Bus",
-     "label": "der Bus"
+     "value": "der Zug",
+     "label": "der Zug"
     },
     {
      "value": "die U-Bahn",
      "label": "die U-Bahn"
     },
     {
-     "value": "der Zug",
-     "label": "der Zug"
+     "value": "der Bus",
+     "label": "der Bus"
     }
    ]
   },
@@ -1379,16 +1379,16 @@
      "label": "die Straßenbahn"
     },
     {
-     "value": "der Bus",
-     "label": "der Bus"
+     "value": "der Zug",
+     "label": "der Zug"
     },
     {
      "value": "die U-Bahn",
      "label": "die U-Bahn"
     },
     {
-     "value": "der Zug",
-     "label": "der Zug"
+     "value": "der Bus",
+     "label": "der Bus"
     }
    ]
   },
@@ -1416,16 +1416,16 @@
      "label": "die Straßenbahn"
     },
     {
-     "value": "der Bus",
-     "label": "der Bus"
+     "value": "der Zug",
+     "label": "der Zug"
     },
     {
      "value": "die U-Bahn",
      "label": "die U-Bahn"
     },
     {
-     "value": "der Zug",
-     "label": "der Zug"
+     "value": "der Bus",
+     "label": "der Bus"
     }
    ]
   },
@@ -1453,16 +1453,16 @@
      "label": "die Straßenbahn"
     },
     {
-     "value": "der Bus",
-     "label": "der Bus"
+     "value": "der Zug",
+     "label": "der Zug"
     },
     {
      "value": "die U-Bahn",
      "label": "die U-Bahn"
     },
     {
-     "value": "der Zug",
-     "label": "der Zug"
+     "value": "der Bus",
+     "label": "der Bus"
     }
    ]
   },
