@@ -1685,16 +1685,16 @@
    "h": 30,
    "options": [
     {
-     "value": "Am",
-     "label": "Am"
-    },
-    {
      "value": "um",
      "label": "um"
     },
     {
-     "value": "Von",
-     "label": "Von"
+     "value": "am",
+     "label": "am"
+    },
+    {
+     "value": "von",
+     "label": "von"
     },
     {
      "value": "bis",
@@ -1718,16 +1718,16 @@
    "h": 30,
    "options": [
     {
-     "value": "Am",
-     "label": "Am"
-    },
-    {
      "value": "um",
      "label": "um"
     },
     {
-     "value": "Von",
-     "label": "Von"
+     "value": "am",
+     "label": "am"
+    },
+    {
+     "value": "von",
+     "label": "von"
     },
     {
      "value": "bis",
@@ -1751,16 +1751,16 @@
    "h": 30,
    "options": [
     {
-     "value": "Am",
-     "label": "Am"
-    },
-    {
      "value": "um",
      "label": "um"
     },
     {
-     "value": "Von",
-     "label": "Von"
+     "value": "am",
+     "label": "am"
+    },
+    {
+     "value": "von",
+     "label": "von"
     },
     {
      "value": "bis",
@@ -1784,16 +1784,16 @@
    "h": 30,
    "options": [
     {
-     "value": "Am",
-     "label": "Am"
-    },
-    {
      "value": "um",
      "label": "um"
     },
     {
-     "value": "Von",
-     "label": "Von"
+     "value": "am",
+     "label": "am"
+    },
+    {
+     "value": "von",
+     "label": "von"
     },
     {
      "value": "bis",
@@ -1817,16 +1817,16 @@
    "h": 30,
    "options": [
     {
-     "value": "Am",
-     "label": "Am"
-    },
-    {
      "value": "um",
      "label": "um"
     },
     {
-     "value": "Von",
-     "label": "Von"
+     "value": "am",
+     "label": "am"
+    },
+    {
+     "value": "von",
+     "label": "von"
     },
     {
      "value": "bis",
