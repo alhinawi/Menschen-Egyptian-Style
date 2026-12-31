@@ -1,4 +1,5 @@
 import {ChoiceInput} from '../exercises/ChoiceInput';
+import {printedNumber} from '../page-numbers';
 import {CheckButton} from './CheckButton';
 import {PageImage} from './PageImage';
 import {usePageReset} from '../exercises/usePageReset';
@@ -42,7 +43,7 @@ export function HybridScan({data}:{data:ScanData}){
  return <div className="hybridScan" data-scan-book={data.book} data-scan-page={data.page} data-auto-check={auto||undefined} data-review-status={data.review.status}>
 
    <div className="hybridCanvas" style={{aspectRatio:`${data.width}/${data.height}`,'--scan-ratio':data.width/data.height,'--hybrid-tool-space':!auto&&(data.audio.length||data.fields.some(f=>f.answer!==undefined)||matchings.some(m=>m.answers))?toolSpace+'px':'0px'} as CSSProperties}>
-   <PageImage className="hybridImage" src={data.image} alt={`Originalbuch Seite ${data.page}`} draggable={false}/>
+   <PageImage className="hybridImage" src={data.image} alt={`Originalbuch Seite ${printedNumber(data.book, data.page)}`} draggable={false}/>
 
    <div className="hybridWords">{data.words.map((w,i)=>/[A-Za-zÄÖÜäöüß]/.test(w.text)?<span key={i} className="hybridWord tapWord" data-word={w.text} data-phrase={w.phrase||w.text} role="button" tabIndex={0} aria-label={`${w.text} · Bedeutung`} style={box(w)}>{w.text}</span>:<span key={i} className="hybridWord" style={box(w)}>{w.text}</span>)}</div>
    <div className="hybridFields">{data.fields.filter(f=>!(data.book==='ab-a11'&&String(data.page)==='42'&&f.id.startsWith('u3p-'))&&!(data.book==='ab-a11'&&String(data.page)==='49'&&f.id.startsWith('g4-pair-')&&!f.id.startsWith('g4-pair-0-'))).filter(f=>!(data.book==='ab-a11'&&String(data.page)==='54'&&f.id.startsWith('l7-3-sentence-'))).filter(f=>!(data.book==='ab-a11'&&['62','66'].includes(String(data.page))&&f.id.startsWith('own-sentence-'))).filter(f=>!(data.book==='ab-a11'&&['75','76','79','99','100'].includes(String(data.page))&&f.id.startsWith('own-modal-'))).filter(f=>!(data.book==='ab-a11'&&String(data.page)==='99'&&f.id==='own-photo')).filter(f=>!(data.book==='ab-a11'&&String(data.page)==='85'&&f.id.startsWith('pair-'))).map(f=>{
