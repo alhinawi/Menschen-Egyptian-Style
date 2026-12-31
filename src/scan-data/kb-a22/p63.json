@@ -2478,6 +2478,31 @@
    "h": 24
   },
   {
+   "id": "p63-5a-1",
+   "group": "g5a",
+   "kind": "select",
+   "label": "p63-5a-1",
+   "answer": "unzufrieden",
+   "x": 4,
+   "y": 681,
+   "w": 155,
+   "h": 26,
+   "options": [
+    {
+     "value": "zufrieden",
+     "label": "zufrieden"
+    },
+    {
+     "value": "neutral",
+     "label": "neutral"
+    },
+    {
+     "value": "unzufrieden",
+     "label": "unzufrieden"
+    }
+   ]
+  },
+  {
    "id": "p63-5a-2",
    "group": "g5a",
    "kind": "select",
