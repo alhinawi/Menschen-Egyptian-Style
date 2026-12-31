@@ -1907,18 +1907,18 @@
    "group": "au2",
    "kind": "select",
    "label": "Grüße",
-   "answer": "32:lang",
+   "answer": "lang",
    "x": 231,
    "y": 1323,
    "w": 50,
    "h": 23,
    "options": [
     {
-     "value": "32:lang",
+     "value": "lang",
      "label": "lang (Strich)"
     },
     {
-     "value": "32:kurz",
+     "value": "kurz",
      "label": "kurz (Punkt)"
     }
    ]
@@ -1928,18 +1928,18 @@
    "group": "au2",
    "kind": "select",
    "label": "Schlüssel",
-   "answer": "47:kurz",
+   "answer": "kurz",
    "x": 303,
    "y": 1321,
    "w": 76,
    "h": 23,
    "options": [
     {
-     "value": "47:lang",
+     "value": "lang",
      "label": "lang (Strich)"
     },
     {
-     "value": "47:kurz",
+     "value": "kurz",
      "label": "kurz (Punkt)"
     }
    ]
@@ -1949,18 +1949,18 @@
    "group": "au2",
    "kind": "select",
    "label": "Stühle",
-   "answer": "46:lang",
+   "answer": "lang",
    "x": 403,
    "y": 1320,
    "w": 54,
    "h": 23,
    "options": [
     {
-     "value": "46:lang",
+     "value": "lang",
      "label": "lang (Strich)"
     },
     {
-     "value": "46:kurz",
+     "value": "kurz",
      "label": "kurz (Punkt)"
     }
    ]
@@ -1970,18 +1970,18 @@
    "group": "au2",
    "kind": "select",
    "label": "fünf",
-   "answer": "35:kurz",
+   "answer": "kurz",
    "x": 479,
    "y": 1319,
    "w": 38,
    "h": 23,
    "options": [
     {
-     "value": "35:lang",
+     "value": "lang",
      "label": "lang (Strich)"
     },
     {
-     "value": "35:kurz",
+     "value": "kurz",
      "label": "kurz (Punkt)"
     }
    ]
@@ -1991,18 +1991,18 @@
    "group": "au2",
    "kind": "select",
    "label": "grün",
-   "answer": "60:lang",
+   "answer": "lang",
    "x": 230,
    "y": 1349,
    "w": 41,
    "h": 23,
    "options": [
     {
-     "value": "60:lang",
+     "value": "lang",
      "label": "lang (Strich)"
     },
     {
-     "value": "60:kurz",
+     "value": "kurz",
      "label": "kurz (Punkt)"
     }
    ]
@@ -2012,18 +2012,18 @@
    "group": "au2",
    "kind": "select",
    "label": "tschüs",
-   "answer": "72:kurz",
+   "answer": "kurz",
    "x": 293,
    "y": 1347,
    "w": 53,
    "h": 23,
    "options": [
     {
-     "value": "72:lang",
+     "value": "lang",
      "label": "lang (Strich)"
     },
     {
-     "value": "72:kurz",
+     "value": "kurz",
      "label": "kurz (Punkt)"
     }
    ]
@@ -2033,18 +2033,18 @@
    "group": "au2",
    "kind": "select",
    "label": "Büro",
-   "answer": "40:lang",
+   "answer": "lang",
    "x": 369,
    "y": 1347,
    "w": 39,
    "h": 23,
    "options": [
     {
-     "value": "40:lang",
+     "value": "lang",
      "label": "lang (Strich)"
     },
     {
-     "value": "40:kurz",
+     "value": "kurz",
      "label": "kurz (Punkt)"
     }
    ]
@@ -2054,27 +2054,27 @@
    "group": "au3",
    "kind": "select",
    "label": "Termine Vokal markieren",
-   "answer": "62:lang",
+   "answer": "lang",
    "x": 618,
    "y": 1028,
    "w": 73,
    "h": 24,
    "options": [
     {
-     "value": "20:lang",
-     "label": "Termine: Vokal links lang"
+     "value": "lang",
+     "label": " Vokal links lang"
     },
     {
-     "value": "20:kurz",
-     "label": "Termine: Vokal links kurz"
+     "value": "kurz",
+     "label": " Vokal links kurz"
     },
     {
-     "value": "62:lang",
-     "label": "Termine: Vokal rechts lang"
+     "value": "lang",
+     "label": " Vokal rechts lang"
     },
     {
-     "value": "62:kurz",
-     "label": "Termine: Vokal rechts kurz"
+     "value": "kurz",
+     "label": " Vokal rechts kurz"
     }
    ]
   },
@@ -2083,19 +2083,19 @@
    "group": "au3",
    "kind": "select",
    "label": "Um Vokal markieren",
-   "answer": "20:kurz",
+   "answer": "kurz",
    "x": 620,
    "y": 1053,
    "w": 29,
    "h": 24,
    "options": [
     {
-     "value": "20:lang",
-     "label": "Um: Vokal links lang"
+     "value": "lang",
+     "label": " Vokal links lang"
     },
     {
-     "value": "20:kurz",
-     "label": "Um: Vokal links kurz"
+     "value": "kurz",
+     "label": " Vokal links kurz"
     }
    ]
   },
@@ -2104,19 +2104,19 @@
    "group": "au3",
    "kind": "select",
    "label": "vier Vokal markieren",
-   "answer": "44:lang",
+   "answer": "lang",
    "x": 653,
    "y": 1052,
    "w": 34,
    "h": 24,
    "options": [
     {
-     "value": "44:lang",
-     "label": "vier: Vokal links lang"
+     "value": "lang",
+     "label": " Vokal links lang"
     },
     {
-     "value": "44:kurz",
-     "label": "vier: Vokal links kurz"
+     "value": "kurz",
+     "label": " Vokal links kurz"
     }
    ]
   },
@@ -2125,19 +2125,19 @@
    "group": "au3",
    "kind": "select",
    "label": "Uhr Vokal markieren",
-   "answer": "14:lang",
+   "answer": "lang",
    "x": 694,
    "y": 1051,
    "w": 32,
    "h": 24,
    "options": [
     {
-     "value": "14:lang",
-     "label": "Uhr: Vokal links lang"
+     "value": "lang",
+     "label": " Vokal links lang"
     },
     {
-     "value": "14:kurz",
-     "label": "Uhr: Vokal links kurz"
+     "value": "kurz",
+     "label": " Vokal links kurz"
     }
    ]
   },
@@ -2146,19 +2146,19 @@
    "group": "au3",
    "kind": "select",
    "label": "im Vokal markieren",
-   "answer": "10:kurz",
+   "answer": "kurz",
    "x": 732,
    "y": 1051,
    "w": 22,
    "h": 24,
    "options": [
     {
-     "value": "10:lang",
-     "label": "im: Vokal links lang"
+     "value": "lang",
+     "label": " Vokal links lang"
     },
     {
-     "value": "10:kurz",
-     "label": "im: Vokal links kurz"
+     "value": "kurz",
+     "label": " Vokal links kurz"
     }
    ]
   },
@@ -2167,19 +2167,19 @@
    "group": "au3",
    "kind": "select",
    "label": "Büro Vokal markieren",
-   "answer": "34:lang",
+   "answer": "lang",
    "x": 761,
    "y": 1051,
    "w": 44,
    "h": 24,
    "options": [
     {
-     "value": "34:lang",
-     "label": "Büro: Vokal links lang"
+     "value": "lang",
+     "label": " Vokal links lang"
     },
     {
-     "value": "34:kurz",
-     "label": "Büro: Vokal links kurz"
+     "value": "kurz",
+     "label": " Vokal links kurz"
     }
    ]
   },
@@ -2188,27 +2188,27 @@
    "group": "au3",
    "kind": "select",
    "label": "Nicht Vokal markieren",
-   "answer": "35:kurz",
+   "answer": "kurz",
    "x": 620,
    "y": 1077,
    "w": 46,
    "h": 24,
    "options": [
     {
-     "value": "35:lang",
-     "label": "Nicht: Vokal links lang"
+     "value": "lang",
+     "label": " Vokal links lang"
     },
     {
-     "value": "35:kurz",
-     "label": "Nicht: Vokal links kurz"
+     "value": "kurz",
+     "label": " Vokal links kurz"
     },
     {
-     "value": "80:lang",
-     "label": "Nicht: Vokal rechts lang"
+     "value": "lang",
+     "label": " Vokal rechts lang"
     },
     {
-     "value": "80:kurz",
-     "label": "Nicht: Vokal rechts kurz"
+     "value": "kurz",
+     "label": " Vokal rechts kurz"
     }
    ]
   },
@@ -2217,19 +2217,19 @@
    "group": "au3",
    "kind": "select",
    "label": "um Vokal markieren",
-   "answer": "20:kurz",
+   "answer": "kurz",
    "x": 673,
    "y": 1080,
    "w": 27,
    "h": 24,
    "options": [
     {
-     "value": "20:lang",
-     "label": "um: Vokal links lang"
+     "value": "lang",
+     "label": " Vokal links lang"
     },
     {
-     "value": "20:kurz",
-     "label": "um: Vokal links kurz"
+     "value": "kurz",
+     "label": " Vokal links kurz"
     }
    ]
   },
@@ -2238,19 +2238,19 @@
    "group": "au3",
    "kind": "select",
    "label": "fünf Vokal markieren",
-   "answer": "30:kurz",
+   "answer": "kurz",
    "x": 706,
    "y": 1075,
    "w": 45,
    "h": 24,
    "options": [
     {
-     "value": "30:lang",
-     "label": "fünf: Vokal links lang"
+     "value": "lang",
+     "label": " Vokal links lang"
     },
     {
-     "value": "30:kurz",
-     "label": "fünf: Vokal links kurz"
+     "value": "kurz",
+     "label": " Vokal links kurz"
     }
    ]
   },
@@ -2259,19 +2259,19 @@
    "group": "au3",
    "kind": "select",
    "label": "Nein Vokal markieren",
-   "answer": "46:lang",
+   "answer": "lang",
    "x": 620,
    "y": 1103,
    "w": 45,
    "h": 24,
    "options": [
     {
-     "value": "46:lang",
-     "label": "Nein: Vokal links lang"
+     "value": "lang",
+     "label": " Vokal links lang"
     },
     {
-     "value": "46:kurz",
-     "label": "Nein: Vokal links kurz"
+     "value": "kurz",
+     "label": " Vokal links kurz"
     }
    ]
   },
@@ -2280,19 +2280,19 @@
    "group": "au3",
    "kind": "select",
    "label": "um Vokal markieren",
-   "answer": "20:kurz",
+   "answer": "kurz",
    "x": 673,
    "y": 1105,
    "w": 27,
    "h": 24,
    "options": [
     {
-     "value": "20:lang",
-     "label": "um: Vokal links lang"
+     "value": "lang",
+     "label": " Vokal links lang"
     },
     {
-     "value": "20:kurz",
-     "label": "um: Vokal links kurz"
+     "value": "kurz",
+     "label": " Vokal links kurz"
     }
    ]
   },
@@ -2301,27 +2301,27 @@
    "group": "au3",
    "kind": "select",
    "label": "sieben Vokal markieren",
-   "answer": "28:lang",
+   "answer": "lang",
    "x": 706,
    "y": 1100,
    "w": 58,
    "h": 24,
    "options": [
     {
-     "value": "28:lang",
-     "label": "sieben: Vokal links lang"
+     "value": "lang",
+     "label": " Vokal links lang"
     },
     {
-     "value": "28:kurz",
-     "label": "sieben: Vokal links kurz"
+     "value": "kurz",
+     "label": " Vokal links kurz"
     },
     {
-     "value": "80:lang",
-     "label": "sieben: Vokal rechts lang"
+     "value": "lang",
+     "label": " Vokal rechts lang"
     },
     {
-     "value": "80:kurz",
-     "label": "sieben: Vokal rechts kurz"
+     "value": "kurz",
+     "label": " Vokal rechts kurz"
     }
    ]
   },
@@ -2330,27 +2330,27 @@
    "group": "au3",
    "kind": "select",
    "label": "Viele Vokal markieren",
-   "answer": "37:lang",
+   "answer": "lang",
    "x": 620,
    "y": 1165,
    "w": 43,
    "h": 24,
    "options": [
     {
-     "value": "37:lang",
-     "label": "Viele: Vokal links lang"
+     "value": "lang",
+     "label": " Vokal links lang"
     },
     {
-     "value": "37:kurz",
-     "label": "Viele: Vokal links kurz"
+     "value": "kurz",
+     "label": " Vokal links kurz"
     },
     {
-     "value": "80:lang",
-     "label": "Viele: Vokal rechts lang"
+     "value": "lang",
+     "label": " Vokal rechts lang"
     },
     {
-     "value": "80:kurz",
-     "label": "Viele: Vokal rechts kurz"
+     "value": "kurz",
+     "label": " Vokal rechts kurz"
     }
    ]
   },
@@ -2359,27 +2359,27 @@
    "group": "au3",
    "kind": "select",
    "label": "Grüße Vokal markieren",
-   "answer": "37:lang",
+   "answer": "lang",
    "x": 669,
    "y": 1164,
    "w": 50,
    "h": 24,
    "options": [
     {
-     "value": "37:lang",
-     "label": "Grüße: Vokal links lang"
+     "value": "lang",
+     "label": " Vokal links lang"
     },
     {
-     "value": "37:kurz",
-     "label": "Grüße: Vokal links kurz"
+     "value": "kurz",
+     "label": " Vokal links kurz"
     },
     {
-     "value": "80:lang",
-     "label": "Grüße: Vokal rechts lang"
+     "value": "lang",
+     "label": " Vokal rechts lang"
     },
     {
-     "value": "80:kurz",
-     "label": "Grüße: Vokal rechts kurz"
+     "value": "kurz",
+     "label": " Vokal rechts kurz"
     }
    ]
   },
@@ -2388,19 +2388,19 @@
    "group": "au3",
    "kind": "select",
    "label": "und Vokal markieren",
-   "answer": "20:kurz",
+   "answer": "kurz",
    "x": 725,
    "y": 1163,
    "w": 33,
    "h": 24,
    "options": [
     {
-     "value": "20:lang",
-     "label": "und: Vokal links lang"
+     "value": "lang",
+     "label": " Vokal links lang"
     },
     {
-     "value": "20:kurz",
-     "label": "und: Vokal links kurz"
+     "value": "kurz",
+     "label": " Vokal links kurz"
     }
    ]
   },
@@ -2409,27 +2409,27 @@
    "group": "au3",
    "kind": "select",
    "label": "tschüs Vokal markieren",
-   "answer": "70:kurz",
+   "answer": "kurz",
    "x": 764,
    "y": 1163,
    "w": 58,
    "h": 24,
    "options": [
     {
-     "value": "20:lang",
-     "label": "tschüs: Vokal links lang"
+     "value": "lang",
+     "label": " Vokal links lang"
     },
     {
-     "value": "20:kurz",
-     "label": "tschüs: Vokal links kurz"
+     "value": "kurz",
+     "label": " Vokal links kurz"
     },
     {
-     "value": "70:lang",
-     "label": "tschüs: Vokal rechts lang"
+     "value": "lang",
+     "label": " Vokal rechts lang"
     },
     {
-     "value": "70:kurz",
-     "label": "tschüs: Vokal rechts kurz"
+     "value": "kurz",
+     "label": " Vokal rechts kurz"
     }
    ]
   },
@@ -2438,19 +2438,19 @@
    "group": "au3",
    "kind": "select",
    "label": "Fünf Vokal markieren",
-   "answer": "34:kurz",
+   "answer": "kurz",
    "x": 622,
    "y": 1228,
    "w": 40,
    "h": 24,
    "options": [
     {
-     "value": "34:lang",
-     "label": "Fünf: Vokal links lang"
+     "value": "lang",
+     "label": " Vokal links lang"
     },
     {
-     "value": "34:kurz",
-     "label": "Fünf: Vokal links kurz"
+     "value": "kurz",
+     "label": " Vokal links kurz"
     }
    ]
   },
@@ -2459,27 +2459,27 @@
    "group": "au3",
    "kind": "select",
    "label": "Stühle Vokal markieren",
-   "answer": "46:lang",
+   "answer": "lang",
    "x": 669,
    "y": 1227,
    "w": 58,
    "h": 24,
    "options": [
     {
-     "value": "46:lang",
-     "label": "Stühle: Vokal links lang"
+     "value": "lang",
+     "label": " Vokal links lang"
     },
     {
-     "value": "46:kurz",
-     "label": "Stühle: Vokal links kurz"
+     "value": "kurz",
+     "label": " Vokal links kurz"
     },
     {
-     "value": "80:lang",
-     "label": "Stühle: Vokal rechts lang"
+     "value": "lang",
+     "label": " Vokal rechts lang"
     },
     {
-     "value": "80:kurz",
-     "label": "Stühle: Vokal rechts kurz"
+     "value": "kurz",
+     "label": " Vokal rechts kurz"
     }
    ]
   },
@@ -2488,19 +2488,19 @@
    "group": "au3",
    "kind": "select",
    "label": "grün Vokal markieren",
-   "answer": "60:lang",
+   "answer": "lang",
    "x": 733,
    "y": 1228,
    "w": 41,
    "h": 24,
    "options": [
     {
-     "value": "60:lang",
-     "label": "grün: Vokal rechts lang"
+     "value": "lang",
+     "label": " Vokal rechts lang"
     },
     {
-     "value": "60:kurz",
-     "label": "grün: Vokal rechts kurz"
+     "value": "kurz",
+     "label": " Vokal rechts kurz"
     }
    ]
   },
@@ -2509,27 +2509,27 @@
    "group": "au3",
    "kind": "select",
    "label": "günstig Vokal markieren",
-   "answer": "24:kurz",
+   "answer": "kurz",
    "x": 819,
    "y": 1226,
    "w": 68,
    "h": 24,
    "options": [
     {
-     "value": "24:lang",
-     "label": "günstig: Vokal links lang"
+     "value": "lang",
+     "label": " Vokal links lang"
     },
     {
-     "value": "24:kurz",
-     "label": "günstig: Vokal links kurz"
+     "value": "kurz",
+     "label": " Vokal links kurz"
     },
     {
-     "value": "80:lang",
-     "label": "günstig: Vokal rechts lang"
+     "value": "lang",
+     "label": " Vokal rechts lang"
     },
     {
-     "value": "80:kurz",
-     "label": "günstig: Vokal rechts kurz"
+     "value": "kurz",
+     "label": " Vokal rechts kurz"
     }
    ]
   },
@@ -2538,19 +2538,19 @@
    "group": "au3",
    "kind": "select",
    "label": "für Vokal markieren",
-   "answer": "45:lang",
+   "answer": "lang",
    "x": 622,
    "y": 1253,
    "w": 26,
    "h": 24,
    "options": [
     {
-     "value": "45:lang",
-     "label": "für: Vokal links lang"
+     "value": "lang",
+     "label": " Vokal links lang"
     },
     {
-     "value": "45:kurz",
-     "label": "für: Vokal links kurz"
+     "value": "kurz",
+     "label": " Vokal links kurz"
     }
    ]
   },
@@ -2559,19 +2559,19 @@
    "group": "au3",
    "kind": "select",
    "label": "Sie Vokal markieren",
-   "answer": "55:lang",
+   "answer": "lang",
    "x": 655,
    "y": 1254,
    "w": 24,
    "h": 24,
    "options": [
     {
-     "value": "55:lang",
-     "label": "Sie: Vokal rechts lang"
+     "value": "lang",
+     "label": " Vokal rechts lang"
     },
     {
-     "value": "55:kurz",
-     "label": "Sie: Vokal rechts kurz"
+     "value": "kurz",
+     "label": " Vokal rechts kurz"
     }
    ]
   },
@@ -2580,19 +2580,19 @@
    "group": "au3",
    "kind": "select",
    "label": "zum Vokal markieren",
-   "answer": "44:kurz",
+   "answer": "kurz",
    "x": 685,
    "y": 1255,
    "w": 36,
    "h": 24,
    "options": [
     {
-     "value": "44:lang",
-     "label": "zum: Vokal links lang"
+     "value": "lang",
+     "label": " Vokal links lang"
     },
     {
-     "value": "44:kurz",
-     "label": "zum: Vokal links kurz"
+     "value": "kurz",
+     "label": " Vokal links kurz"
     }
    ]
   },
@@ -2601,27 +2601,27 @@
    "group": "au3",
    "kind": "select",
    "label": "Sonderpreis Vokal markieren",
-   "answer": "18:kurz",
+   "answer": "kurz",
    "x": 727,
    "y": 1252,
    "w": 106,
    "h": 24,
    "options": [
     {
-     "value": "18:lang",
-     "label": "Sonderpreis: Vokal links lang"
+     "value": "lang",
+     "label": " Vokal links lang"
     },
     {
-     "value": "18:kurz",
-     "label": "Sonderpreis: Vokal links kurz"
+     "value": "kurz",
+     "label": " Vokal links kurz"
     },
     {
-     "value": "80:lang",
-     "label": "Sonderpreis: Vokal rechts lang"
+     "value": "lang",
+     "label": " Vokal rechts lang"
     },
     {
-     "value": "80:kurz",
-     "label": "Sonderpreis: Vokal rechts kurz"
+     "value": "kurz",
+     "label": " Vokal rechts kurz"
     }
    ]
   }
