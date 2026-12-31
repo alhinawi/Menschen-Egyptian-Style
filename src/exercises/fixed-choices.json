@@ -1600,13 +1600,37 @@
         "au2-4",
         "au2-5",
         "au2-6",
-        "au2-7"
+        "au2-7",
+        "au3-1",
+        "au3-2",
+        "au3-3",
+        "au3-4",
+        "au3-5",
+        "au3-6",
+        "au3-7",
+        "au3-8",
+        "au3-9",
+        "au3-10",
+        "au3-11",
+        "au3-12",
+        "au3-13",
+        "au3-14",
+        "au3-15",
+        "au3-16",
+        "au3-17",
+        "au3-18",
+        "au3-19",
+        "au3-20",
+        "au3-21",
+        "au3-22",
+        "au3-23",
+        "au3-24"
       ],
       "options": [
         "lang",
         "kurz"
       ],
-      "source": "Aussprache 2: explicit short/long classification"
+      "source": "Aussprache 2/3: explicit short/long classification; the value carries the mark position (offset:markStyle) HybridScan draws on the line"
     }
   ],
   "ab-a11:61": [
