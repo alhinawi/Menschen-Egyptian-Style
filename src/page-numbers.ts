@@ -3,14 +3,17 @@
 // prints 84, 88 prints 86, ... 98 prints 96; scans 84 and 85 are second scans of printed 82 and
 // 83). A student told to open page 86 must see 86, and a link to #86 must open the scan printed
 // 86. Page ids stay keyed by the scan index, so nothing else in the book data moves.
-const OFFSET: Record<string, {fromIndex: number; by: number}> = {'kb-a22': {fromIndex: 84, by: 2}};
+// The shift covers only the scans that print a number: the last one is scan 98, which prints 96.
+// Scans 100 and 102 carry no number at all (back matter and the back cover), so they keep their
+// index rather than getting a number worked out from the offset that is not on the paper.
+const OFFSET: Record<string, {fromIndex: number; toIndex: number; by: number}> = {'kb-a22': {fromIndex: 84, toIndex: 98, by: 2}};
 
 /** The number printed on the page, for a scan index. */
 export function printedNumber(book: string, page: string | number): string {
   const n = Number(page);
   if (!Number.isFinite(n)) return String(page);
   const o = OFFSET[book];
-  return String(o && n >= o.fromIndex ? n - o.by : n);
+  return String(o && n >= o.fromIndex && n <= o.toIndex ? n - o.by : n);
 }
 
 /** The scan-data book id for a library module: a module says book 'kb' and level 'A2.2', the
