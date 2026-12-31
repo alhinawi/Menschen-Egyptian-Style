@@ -8,6 +8,13 @@ const publish=()=>listeners.forEach(fn=>fn());
 export function getTranslationPreference(){return preference;}
 export function getTranslationLanguage(){return preference;}
 export function subscribeTranslationLanguage(fn:()=>void){listeners.add(fn);return()=>{listeners.delete(fn);};}
+/** Which languages the book can actually translate into. German has explanations for a
+ * handful of words only, so a German default would open empty cards; a language without
+ * coverage falls back to Egyptian Arabic, the language the book was written for. */
+export const TRANSLATION_COVERAGE:Record<TranslationPreference,boolean>={ar:true,en:true,de:false};
+/** The translation language to open with for a visitor from a given country language:
+ * that language when the book covers it, Egyptian Arabic when it does not. */
+export function translationDefaultFor(lang:TranslationPreference):TranslationPreference{return TRANSLATION_COVERAGE[lang]?lang:'ar';}
 export function hasSavedTranslationLanguage(){try{const v=localStorage.getItem(KEY);return v==='ar'||v==='en'||v==='de';}catch{return false;}}
 export function applyDefaultTranslationLanguage(value:TranslationPreference){if(!['ar','en','de'].includes(value))return;preference=value;publish();}
 export function setTranslationLanguage(value:TranslationPreference){if(!['ar','en','de'].includes(value))return;preference=value;try{localStorage.setItem(KEY,value);}catch{}publish();}

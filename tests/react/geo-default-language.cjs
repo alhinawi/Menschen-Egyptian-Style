@@ -22,6 +22,12 @@ const run=async(country,saved,{translation,probe=false}={})=>{const p=await b.ne
  await p.close();return r};
 const exp=[['EG',null,'ar'],['DE',null,'de'],['AT',null,'de'],['GB',null,'en'],['US',null,'en'],['AE',null,'en'],['SA',null,'ar'],['FR',null,'en'],['DE','en','en'],['EG','de','de']];
 let bad=0;for(const[c,s,w]of exp){const r=await run(c,s);const ok=r.ui===w&&(s?r.stored===s:r.stored===null);if(!ok)bad++;console.log(ok?'PASS':'FAIL',c,s||'-',JSON.stringify(r))}
+// The translation follows the country only where the book has meanings in that language
+// (English and Arabic yes, German no), and falls back to Arabic instead of an empty card.
+for(const [c,want] of [['EG','ar'],['DE','ar'],['AT','ar'],['GB','en'],['US','en'],['AE','en'],['FR','en']]){const r=await run(c,null,{probe:true});const ok=r.translation===want&&r.stored===null;if(!ok)bad++;console.log(ok?'PASS':'FAIL','country',c,'translation',want,JSON.stringify(r))}
+// Negative: a country whose language the book cannot translate into must land on Arabic,
+// never on that language and never on the "no explanation" card.
+for(const c of ['DE','AT']){const r=await run(c,null,{probe:true});const ok=r.translation==='ar'&&r.ui==='de';if(!ok)bad++;console.log(ok?'PASS':'FAIL','uncovered language falls back to Arabic',c,JSON.stringify(r))}
 // No country answer: the interface still follows the browser (en-US here), the translation does not.
 const offline=[['default',null,'ar'],['saved en','en','en'],['saved de','de','de']];
 for(const[label,translation,want]of offline){const r=await run(null,null,{translation,probe:true});const ok=r.translation===want&&r.ui==='en';if(!ok)bad++;console.log(ok?'PASS':'FAIL','no lookup',label,JSON.stringify(r))}
