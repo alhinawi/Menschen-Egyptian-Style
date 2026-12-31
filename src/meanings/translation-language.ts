@@ -8,10 +8,15 @@ const publish=()=>listeners.forEach(fn=>fn());
 export function getTranslationPreference(){return preference;}
 export function getTranslationLanguage(){return preference;}
 export function subscribeTranslationLanguage(fn:()=>void){listeners.add(fn);return()=>{listeners.delete(fn);};}
-/** Which languages the book can actually translate into. German has explanations for a
- * handful of words only, so a German default would open empty cards; a language without
- * coverage falls back to Egyptian Arabic, the language the book was written for. */
-export const TRANSLATION_COVERAGE:Record<TranslationPreference,boolean>={ar:true,en:true,de:false};
+/** Which languages the book can actually translate into, read from the corpus files
+ * themselves so it cannot drift from the data: a language has coverage when its reviewed
+ * batch folder holds at least one batch. English has the page corpus; German ships
+ * hand-written explanations for a few dozen words and no corpus, so a German default would
+ * open empty cards. Arabic is the book's own text and is always there. The glob is not
+ * eager, so this costs no bundle weight. */
+const ENGLISH_CORPUS=Object.keys(import.meta.glob('./english/*.json')).length>0;
+const GERMAN_CORPUS=Object.keys(import.meta.glob('./german/*.json')).length>0;
+export const TRANSLATION_COVERAGE:Record<TranslationPreference,boolean>={ar:true,en:ENGLISH_CORPUS,de:GERMAN_CORPUS};
 /** The translation language to open with for a visitor from a given country language:
  * that language when the book covers it, Egyptian Arabic when it does not. */
 export function translationDefaultFor(lang:TranslationPreference):TranslationPreference{return TRANSLATION_COVERAGE[lang]?lang:'ar';}
