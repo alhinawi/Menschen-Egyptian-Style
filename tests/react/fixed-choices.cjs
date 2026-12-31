@@ -14,9 +14,6 @@ const manifest=require('../../src/lessons/manifest.json');
 // with the measured reason. The gate prints them every run; a listed page that starts matching
 // fails the run so the entry cannot rot. Fixing these is content work, not a test change.
 const NOT_COVERED={
- 'ab-a11:6':'rule ids 1-*/2-*/5-* do not exist: no route renders ab-a11 page 6',
- 'ab-a11:8':'rule ids 12-*/13-*/15-* do not exist: no route renders ab-a11 page 8',
- 'ab-a11:9':'rule ids 1-answer-*/1-q* do not exist: no route renders ab-a11 page 9',
  'ab-a11:70':'rule ids t1-b1..b3 do not exist: page renders 36 fields under other ids',
  'ab-a11:72':'rule ids u2-a1..b3 do not exist: page renders 57 fields under other ids',
  'ab-a11:82':'rule ids u2-a..d2 and u4-l*/u4-r* do not exist: page renders 23 positional ids (u2-0..u2-5)',
@@ -30,10 +27,17 @@ const server=http.createServer((q,r)=>{try{const f=path.join(root,'dist',q.url.s
  let count=0;
  try{
   const page=await b.newPage();
+  // The reader resumes the last page read in a book; without this the sweep silently
+  // opens a different module's pages and measures them under this route's name.
+  await page.addInitScript(()=>{try{localStorage.clear()}catch{}});
   for(const [file,c] of Object.entries(manifest).filter(([f,c])=>c.reader&&!f.includes('viewer'))){
    await page.goto('http://127.0.0.1:5196/'+file);
    await page.waitForFunction(()=>document.documentElement.dataset.bookReady==='true');
    const pages=await page.evaluate(()=>[...document.querySelectorAll('.page')].map(h=>({pg:h.dataset.page,book:h.getAttribute('data-native-book')})));
+   const expected=manifest[file]&&manifest[file].book;
+   const wrong=pages.filter(p=>p.book&&expected&&p.book!==expected);
+   assert.deepEqual(wrong.map(p=>p.book),[],file+': opened pages of the wrong book (expected '+expected+')');
+   assert.equal(await page.evaluate(()=>document.querySelectorAll('.page').length>0),true,file+': no pages rendered');
    for(const p of pages){
     if(!p.book){unknown.push(file+' page '+p.pg);continue}
     const key=p.book+':'+p.pg;
@@ -59,7 +63,8 @@ const server=http.createServer((q,r)=>{try{const f=path.join(root,'dist',q.url.s
    }
   }
  }finally{await b.close();server.close()}
- if(notCovered.length)console.log('NOT covered by this gate (closed list, '+notCovered.length+'):\n  '+notCovered.map(k=>k+' — '+NOT_COVERED[k]).join('\n  '));
+ const nc=[...new Set(notCovered)];
+ if(nc.length)console.log('NOT covered by this gate (closed list, '+nc.length+'):\n  '+nc.map(k=>k+' — '+NOT_COVERED[k]).join('\n  '));
  const stale=Object.keys(NOT_COVERED).filter(k=>!seen.has(k));
  assert.deepEqual(stale,[],'NOT_COVERED lists pages that no route renders: '+stale.join(', '));
  assert.deepEqual(unknown,[],'book unknown for '+unknown.length+' page(s): '+unknown.slice(0,8).join(', '));
