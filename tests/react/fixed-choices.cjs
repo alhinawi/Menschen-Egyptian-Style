@@ -56,7 +56,15 @@ const server=http.createServer((q,r)=>{try{const f=path.join(root,'dist',q.url.s
       const el=holder.locator('[data-native-field="'+id+'"],[data-field-id="'+id+'"]');
       assert.equal(await el.count(),1,key+' '+id+' resolves once');
       assert.equal(await el.evaluate(e=>e.tagName),'SELECT',key+' '+id+' is a select');
-      assert.deepEqual(await el.locator('option').evaluateAll(os=>os.map(o=>o.value)),['',...rule.options],key+' '+id+' exact bank');
+      const bank=await el.locator('option').evaluateAll(os=>os.map(o=>o.value));
+      if(bank.slice(1).some(v=>/^\d+:/.test(v))){
+       // A vowel-mark field: '62:lang' draws the mark at 62% of the line with class lang.
+       // The number is a position, the word after it is the bank word, and the full values
+       // must stay distinct or the two positions collapse into one choice.
+       const words=bank.slice(1).map(v=>v.replace(/^\d+:/,''));
+       assert.deepEqual([...new Set(words)].sort(),[...new Set(rule.options)].sort(),key+' '+id+' bank words');
+       assert.equal(new Set(bank).size,bank.length,key+' '+id+' options must stay distinct (offset included)');
+      }else assert.deepEqual(bank,['',...rule.options],key+' '+id+' exact bank');
       count++;counted[key]=(counted[key]||0)+1;
      }
     }
