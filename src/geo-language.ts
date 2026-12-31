@@ -1,5 +1,5 @@
-import {applyDefaultUiLanguage, hasSavedUiLanguage, type UiLanguage} from './ui-language';
-import {applyDefaultTranslationLanguage, hasSavedTranslationLanguage, translationDefaultFor} from './meanings/translation-language';
+import {applyDefaultUiLanguage, getUiLanguage, hasSavedUiLanguage, type UiLanguage} from './ui-language';
+import {applyDefaultTranslationLanguage, hasSavedTranslationLanguage, TRANSLATION_COVERAGE} from './meanings/translation-language';
 
 // Most common language of the visitor's country, limited to the languages the
 // site ships (ar, en, de). Everything else opens in English. The UAE (Dubai)
@@ -32,8 +32,15 @@ export function languageForBrowser(): UiLanguage | null {
 export async function applyGeoDefaults() {
   const needUi = !hasSavedUiLanguage(), needTr = !hasSavedTranslationLanguage();
   if (!needUi && !needTr) return;
-  const applyTranslationDefault = (lang: UiLanguage) => {
-    if (!hasSavedTranslationLanguage()) applyDefaultTranslationLanguage(translationDefaultFor(lang));
+  // The card, in order: an Arabic browser always gets Arabic (an Egyptian in England, or on a
+  // foreign SIM or VPN, must not be handed an English card); otherwise the country's language
+  // when the book has meanings in it; otherwise the interface language if that is Arabic;
+  // otherwise English. The interface itself still follows the country.
+  const applyTranslationDefault = (countryLang: UiLanguage) => {
+    if (hasSavedTranslationLanguage()) return;
+    if (languageForBrowser() === 'ar') { applyDefaultTranslationLanguage('ar'); return; }
+    if (TRANSLATION_COVERAGE[countryLang]) { applyDefaultTranslationLanguage(countryLang); return; }
+    applyDefaultTranslationLanguage(getUiLanguage() === 'ar' ? 'ar' : 'en');
   };
   const apply = (lang: UiLanguage) => {
     if (needUi && !hasSavedUiLanguage()) applyDefaultUiLanguage(lang);

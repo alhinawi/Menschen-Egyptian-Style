@@ -10,7 +10,7 @@ const server=http.createServer((req,res)=>{const u=req.url.split('?')[0].split('
 await new Promise(r=>server.listen(5199,'127.0.0.1',r));
 const b=await chromium.launch({executablePath:'/usr/bin/google-chrome-stable',args:['--no-sandbox','--lang=en-US']});
 // country null = the lookup itself fails, the way it does with no network.
-const run=async(country,saved,{translation,probe=false}={})=>{const p=await b.newPage({viewport:{width:390,height:650},locale:'en-US'});if(country)await p.route('**/api/geo',r=>r.fulfill({json:{country}}));else await p.route('**/api/geo',r=>r.abort());await p.route('**/menscheny-api**',r=>r.fulfill({json:{}}));
+const run=async(country,saved,{translation,probe=false,locale='en-US'}={})=>{const p=await b.newPage({viewport:{width:390,height:650},locale});if(country)await p.route('**/api/geo',r=>r.fulfill({json:{country}}));else await p.route('**/api/geo',r=>r.abort());await p.route('**/menscheny-api**',r=>r.fulfill({json:{}}));
  if(saved)await p.addInitScript(l=>localStorage.setItem('menschen-ui-language',l),saved);
  if(translation)await p.addInitScript(l=>localStorage.setItem('menschen-translation-language',l),translation);
  await p.goto('http://127.0.0.1:5199/index.html#howto');await p.waitForFunction(()=>document.documentElement.dataset.bookReady==='true');await p.waitForTimeout(600);
@@ -22,12 +22,19 @@ const run=async(country,saved,{translation,probe=false}={})=>{const p=await b.ne
  await p.close();return r};
 const exp=[['EG',null,'ar'],['DE',null,'de'],['AT',null,'de'],['GB',null,'en'],['US',null,'en'],['AE',null,'en'],['SA',null,'ar'],['FR',null,'en'],['DE','en','en'],['EG','de','de']];
 let bad=0;for(const[c,s,w]of exp){const r=await run(c,s);const ok=r.ui===w&&(s?r.stored===s:r.stored===null);if(!ok)bad++;console.log(ok?'PASS':'FAIL',c,s||'-',JSON.stringify(r))}
-// The translation follows the country only where the book has meanings in that language
-// (English and Arabic yes, German no), and falls back to Arabic instead of an empty card.
-for(const [c,want] of [['EG','ar'],['DE','ar'],['AT','ar'],['GB','en'],['US','en'],['AE','en'],['FR','en']]){const r=await run(c,null,{probe:true});const ok=r.translation===want&&r.stored===null;if(!ok)bad++;console.log(ok?'PASS':'FAIL','country',c,'translation',want,JSON.stringify(r))}
-// Negative: a country whose language the book cannot translate into must land on Arabic,
-// never on that language and never on the "no explanation" card.
-for(const c of ['DE','AT']){const r=await run(c,null,{probe:true});const ok=r.translation==='ar'&&r.ui==='de';if(!ok)bad++;console.log(ok?'PASS':'FAIL','uncovered language falls back to Arabic',c,JSON.stringify(r))}
+// The card, in order: Arabic browser -> Arabic; else the country's language when the book has
+// meanings in it; else Arabic when the interface is Arabic; else English. The interface always
+// follows the country. German has no corpus (src/meanings/german/ holds no batch), so a German
+// visitor keeps a German interface and gets the English card.
+for(const [label,country,loc,wantUi,wantTr] of [
+ ['EG + ar browser','EG','ar-EG','ar','ar'],
+ ['EG + en browser','EG','en-US','ar','ar'],
+ ['GB + ar browser','GB','ar-EG','en','ar'],
+ ['GB + en browser','GB','en-GB','en','en'],
+ ['DE + de browser','DE','de-DE','de','en'],
+ ['DE + ar browser','DE','ar-EG','de','ar'],
+ ['BR + pt browser','BR','pt-BR','en','en'],
+]){const r=await run(country,null,{probe:true,locale:loc});const ok=r.translation===wantTr&&r.ui===wantUi&&r.stored===null;if(!ok)bad++;console.log(ok?'PASS':'FAIL',label,'interface',wantUi,'translation',wantTr,JSON.stringify(r))}
 // No country answer: the interface still follows the browser (en-US here), the translation does not.
 const offline=[['default',null,'ar'],['saved en','en','en'],['saved de','de','de']];
 for(const[label,translation,want]of offline){const r=await run(null,null,{translation,probe:true});const ok=r.translation===want&&r.ui==='en';if(!ok)bad++;console.log(ok?'PASS':'FAIL','no lookup',label,JSON.stringify(r))}
