@@ -1,5 +1,5 @@
-import {applyDefaultUiLanguage, hasSavedUiLanguage, type UiLanguage} from './ui-language';
-import {applyDefaultTranslationLanguage, hasSavedTranslationLanguage} from './meanings/translation-language';
+import {applyDefaultUiLanguage, getUiLanguage, hasSavedUiLanguage, type UiLanguage} from './ui-language';
+import {applyDefaultTranslationLanguage, hasSavedTranslationLanguage, TRANSLATION_COVERAGE} from './meanings/translation-language';
 
 // Most common language of the visitor's country, limited to the languages the
 // site ships (ar, en, de). Everything else opens in English. The UAE (Dubai)
@@ -23,15 +23,28 @@ export function languageForBrowser(): UiLanguage | null {
   return null;
 }
 
-/** Visitors who never chose a language get their country's language, for both
- * the interface and the translation. A saved choice always wins. The default
- * is not saved, so it follows the visitor, while an explicit pick persists. */
+/** Visitors who never chose an interface language get their country's language.
+ * The translation follows the country only when the book has meanings in that
+ * language; otherwise it opens in Egyptian Arabic, the language the book was
+ * written for. A German visitor used to get a card saying no German explanation
+ * existed. A saved choice always wins. The default is not saved, so it follows
+ * the visitor, while an explicit pick persists. */
 export async function applyGeoDefaults() {
   const needUi = !hasSavedUiLanguage(), needTr = !hasSavedTranslationLanguage();
   if (!needUi && !needTr) return;
+  // The card, in order: an Arabic browser always gets Arabic (an Egyptian in England, or on a
+  // foreign SIM or VPN, must not be handed an English card); otherwise the country's language
+  // when the book has meanings in it; otherwise the interface language if that is Arabic;
+  // otherwise English. The interface itself still follows the country.
+  const applyTranslationDefault = (countryLang: UiLanguage) => {
+    if (hasSavedTranslationLanguage()) return;
+    if (languageForBrowser() === 'ar') { applyDefaultTranslationLanguage('ar'); return; }
+    if (TRANSLATION_COVERAGE[countryLang]) { applyDefaultTranslationLanguage(countryLang); return; }
+    applyDefaultTranslationLanguage(getUiLanguage() === 'ar' ? 'ar' : 'en');
+  };
   const apply = (lang: UiLanguage) => {
     if (needUi && !hasSavedUiLanguage()) applyDefaultUiLanguage(lang);
-    if (needTr && !hasSavedTranslationLanguage()) applyDefaultTranslationLanguage(lang);
+    applyTranslationDefault(lang);
   };
   // No answer from the country lookup (offline, slow, blocked): the interface reads the
   // browser's own preference instead of falling straight to English, but the translation
@@ -40,7 +53,7 @@ export async function applyGeoDefaults() {
   const fallback = () => {
     const lang = languageForBrowser();
     if (lang && needUi && !hasSavedUiLanguage()) applyDefaultUiLanguage(lang);
-    if (needTr && !hasSavedTranslationLanguage()) applyDefaultTranslationLanguage('ar');
+    applyTranslationDefault('ar');
   };
   try {
     const ctl = new AbortController(), timer = setTimeout(() => ctl.abort(), 4000);
