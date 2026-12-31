@@ -2,6 +2,7 @@
   "ab-a12-l13-16.html": {
     "slug": "ab-a12-l13-16",
     "title": "Menschen A1.2 · Arbeitsbuch Lektion 13–16",
+    "book": "ab-a12",
     "reader": true,
     "themes": true,
     "styles": [],
@@ -43,6 +44,7 @@
   "ab-a12-l17-20.html": {
     "slug": "ab-a12-l17-20",
     "title": "Menschen A1.2 · Arbeitsbuch 17-20",
+    "book": "ab-a12",
     "reader": true,
     "themes": true,
     "styles": [
@@ -86,6 +88,7 @@
   "ab-a12-l21-24.html": {
     "slug": "ab-a12-l21-24",
     "title": "Menschen · Arbeitsbuch A1.2 Lektion 21–24",
+    "book": "ab-a12",
     "reader": true,
     "themes": true,
     "styles": [],
@@ -141,6 +144,7 @@
   "ab-l10-12.html": {
     "slug": "ab-l10-12",
     "title": "Menschen · Arbeitsbuch Lektion 10–12",
+    "book": "ab-a11",
     "reader": true,
     "themes": true,
     "styles": [],
@@ -179,6 +183,7 @@
   "ab-l7-9.html": {
     "slug": "ab-l7-9",
     "title": "Menschen Arbeitsbuch · Lektion 7–9",
+    "book": "ab-a11",
     "reader": true,
     "themes": true,
     "styles": [],
@@ -216,6 +221,7 @@
   "ab1.html": {
     "slug": "ab1",
     "title": "Menschen · Arbeitsbuch A1.1 · Lektion 1",
+    "book": "ab-a11",
     "reader": true,
     "themes": true,
     "styles": [],
@@ -243,6 +249,7 @@
   "ab2.html": {
     "slug": "ab2",
     "title": "Menschen · Arbeitsbuch A1.1 · Lektion 2",
+    "book": "ab-a11",
     "reader": true,
     "themes": true,
     "styles": [],
@@ -270,6 +277,7 @@
   "ab3.html": {
     "slug": "ab3",
     "title": "Menschen · Arbeitsbuch A1.1 · Lektion 3",
+    "book": "ab-a11",
     "reader": true,
     "themes": true,
     "styles": [],
@@ -297,6 +305,7 @@
   "ab4-6.html": {
     "slug": "ab4-6",
     "title": "Menschen · Arbeitsbuch Lektion 4–6",
+    "book": "ab-a11",
     "reader": true,
     "themes": true,
     "styles": [],
@@ -325,6 +334,7 @@
   "abm1.html": {
     "slug": "abm1",
     "title": "Menschen · Arbeitsbuch A1.1 · Lektion 3",
+    "book": "ab-a11",
     "reader": true,
     "themes": true,
     "styles": [],
@@ -352,6 +362,7 @@
   "index.html": {
     "slug": "index",
     "title": "Menschen Egyptian Style · Deutsch A1",
+    "book": "kb-a11",
     "reader": true,
     "themes": true,
     "styles": [],
@@ -383,6 +394,7 @@
   "kb-a12-l13-16.html": {
     "slug": "kb-a12-l13-16",
     "title": "Menschen A1.2 · Lektion 13–16",
+    "book": "kb-a12",
     "reader": true,
     "themes": true,
     "styles": [
@@ -414,6 +426,7 @@
   "kb-a12-l17-20.html": {
     "slug": "kb-a12-l17-20",
     "title": "Menschen A1.2 · Lektion 17–20",
+    "book": "kb-a12",
     "reader": true,
     "themes": true,
     "styles": [
@@ -456,6 +469,7 @@
   "l10-12.html": {
     "slug": "l10-12",
     "title": "Menschen · Lektion 10–12",
+    "book": "kb-a11",
     "reader": true,
     "themes": true,
     "styles": [],
@@ -490,6 +504,7 @@
   "l2-3.html": {
     "slug": "l2-3",
     "title": "Menschen · Lektion 2–3",
+    "book": "kb-a11",
     "reader": true,
     "themes": true,
     "styles": [],
@@ -524,6 +539,7 @@
   "l21-24.html": {
     "slug": "l21-24",
     "title": "Menschen · A1.2 · Lektion 21-24 & Aktionsseiten",
+    "book": "kb-a12",
     "reader": true,
     "themes": true,
     "styles": [],
@@ -557,6 +573,7 @@
   "l4-6.html": {
     "slug": "l4-6",
     "title": "Menschen · Lektion 4–6",
+    "book": "kb-a11",
     "reader": true,
     "themes": true,
     "styles": [],
@@ -588,6 +605,7 @@
   "l7-9.html": {
     "slug": "l7-9",
     "title": "Menschen · Lektion 7–9",
+    "book": "kb-a11",
     "reader": true,
     "themes": true,
     "styles": [],
@@ -671,6 +689,7 @@
   "kb-a21-m1.html": {
     "slug": "kb-a21-m1",
     "title": "Menschen A2.1 · Kursbuch · Lektion 1",
+    "book": "kb-a21",
     "reader": true,
     "themes": true,
     "styles": [],
@@ -690,6 +709,7 @@
   "kb-a21-m2.html": {
     "slug": "kb-a21-m2",
     "title": "Menschen A2.1 · Kursbuch · Lektion 4-6",
+    "book": "kb-a21",
     "reader": true,
     "themes": true,
     "styles": [],
@@ -709,6 +729,7 @@
   "kb-a21-m3.html": {
     "slug": "kb-a21-m3",
     "title": "Menschen A2.1 · Kursbuch · Lektion 7-9",
+    "book": "kb-a21",
     "reader": true,
     "themes": true,
     "styles": [],
@@ -728,6 +749,7 @@
   "kb-a21-m4.html": {
     "slug": "kb-a21-m4",
     "title": "Menschen A2.1 · Kursbuch · Lektion 10-12",
+    "book": "kb-a21",
     "reader": true,
     "themes": true,
     "styles": [],
@@ -747,6 +769,7 @@
   "kb-a21-m5.html": {
     "slug": "kb-a21-m5",
     "title": "Menschen A2.1 · Kursbuch · Aktionsseiten + Wortliste",
+    "book": "kb-a21",
     "reader": true,
     "themes": true,
     "styles": [],
@@ -765,7 +788,8 @@
   },
   "ab-a21-m1.html": {
     "slug": "ab-a21-m1",
-    "title": "Menschen A2.1 · Kursbuch · Lektion 10-12",
+    "title": "Menschen A2.1 · Arbeitsbuch · Modul 1",
+    "book": "ab-a21",
     "reader": true,
     "themes": true,
     "styles": [],
@@ -784,7 +808,8 @@
   },
   "ab-a21-m2.html": {
     "slug": "ab-a21-m2",
-    "title": "Menschen A2.1 · Kursbuch · Lektion 10-12",
+    "title": "Menschen A2.1 · Arbeitsbuch · Modul 2",
+    "book": "ab-a21",
     "reader": true,
     "themes": true,
     "styles": [],
@@ -803,7 +828,8 @@
   },
   "ab-a21-m3.html": {
     "slug": "ab-a21-m3",
-    "title": "Menschen A2.1 · Kursbuch · Lektion 10-12",
+    "title": "Menschen A2.1 · Arbeitsbuch · Modul 3",
+    "book": "ab-a21",
     "reader": true,
     "themes": true,
     "styles": [],
@@ -822,7 +848,8 @@
   },
   "ab-a21-m4.html": {
     "slug": "ab-a21-m4",
-    "title": "Menschen A2.1 · Kursbuch · Lektion 10-12",
+    "title": "Menschen A2.1 · Arbeitsbuch · Modul 4",
+    "book": "ab-a21",
     "reader": true,
     "themes": true,
     "styles": [],
@@ -841,7 +868,8 @@
   },
   "ab-a21-m5.html": {
     "slug": "ab-a21-m5",
-    "title": "Menschen A2.1 · Kursbuch · Lektion 10-12",
+    "title": "Menschen A2.1 · Arbeitsbuch · Modul 5",
+    "book": "ab-a21",
     "reader": true,
     "themes": true,
     "styles": [],
@@ -860,6 +888,7 @@
   "kb-a22-m1.html": {
     "slug": "kb-a22-m1",
     "title": "Menschen A2.2 · Kursbuch · Lektion 13-15",
+    "book": "kb-a22",
     "reader": true,
     "themes": true,
     "styles": [],
@@ -879,6 +908,7 @@
   "kb-a22-m2.html": {
     "slug": "kb-a22-m2",
     "title": "Menschen A2.2 · Kursbuch · Lektion 16-18",
+    "book": "kb-a22",
     "reader": true,
     "themes": true,
     "styles": [],
@@ -898,6 +928,7 @@
   "kb-a22-m3.html": {
     "slug": "kb-a22-m3",
     "title": "Menschen A2.2 · Kursbuch · Lektion 19-21",
+    "book": "kb-a22",
     "reader": true,
     "themes": true,
     "styles": [],
@@ -917,6 +948,7 @@
   "kb-a22-m4.html": {
     "slug": "kb-a22-m4",
     "title": "Menschen A2.2 · Kursbuch · Lektion 22-24",
+    "book": "kb-a22",
     "reader": true,
     "themes": true,
     "styles": [],
@@ -936,6 +968,7 @@
   "kb-a22-m5.html": {
     "slug": "kb-a22-m5",
     "title": "Menschen A2.2 · Kursbuch · Aktionsseiten + Wortliste",
+    "book": "kb-a22",
     "reader": true,
     "themes": true,
     "styles": [],
@@ -955,6 +988,7 @@
   "ab-a22-m1.html": {
     "slug": "ab-a22-m1",
     "title": "Menschen A2.2 · Arbeitsbuch · Lektion 13-15",
+    "book": "ab-a22",
     "reader": true,
     "themes": true,
     "styles": [],
@@ -975,6 +1009,7 @@
   "ab-a22-m2.html": {
     "slug": "ab-a22-m2",
     "title": "Menschen A2.2 · Arbeitsbuch · Lektion 16-18",
+    "book": "ab-a22",
     "reader": true,
     "themes": true,
     "styles": [],
@@ -995,6 +1030,7 @@
   "ab-a22-m3.html": {
     "slug": "ab-a22-m3",
     "title": "Menschen A2.2 · Arbeitsbuch · Lektion 19-21",
+    "book": "ab-a22",
     "reader": true,
     "themes": true,
     "styles": [],
@@ -1015,6 +1051,7 @@
   "ab-a22-m4.html": {
     "slug": "ab-a22-m4",
     "title": "Menschen A2.2 · Arbeitsbuch · Lektion 22-24",
+    "book": "ab-a22",
     "reader": true,
     "themes": true,
     "styles": [],
@@ -1035,6 +1072,7 @@
   "ab-a22-m5.html": {
     "slug": "ab-a22-m5",
     "title": "Menschen A2.2 · Arbeitsbuch · Anhang: Grammatik + Lösungen",
+    "book": "ab-a22",
     "reader": true,
     "themes": true,
     "styles": [],
@@ -1054,6 +1092,7 @@
   "kb-b11-m1.html": {
     "slug": "kb-b11-m1",
     "title": "Menschen B1.1 · Kursbuch · Lektion 1-3",
+    "book": "kb-b11",
     "reader": true,
     "themes": true,
     "styles": [],
@@ -1071,6 +1110,7 @@
   "kb-b11-m2.html": {
     "slug": "kb-b11-m2",
     "title": "Menschen B1.1 · Kursbuch · Lektion 4-6",
+    "book": "kb-b11",
     "reader": true,
     "themes": true,
     "styles": [],
@@ -1088,6 +1128,7 @@
   "kb-b11-m3.html": {
     "slug": "kb-b11-m3",
     "title": "Menschen B1.1 · Kursbuch · Lektion 7-9",
+    "book": "kb-b11",
     "reader": true,
     "themes": true,
     "styles": [],
@@ -1105,6 +1146,7 @@
   "kb-b11-m4.html": {
     "slug": "kb-b11-m4",
     "title": "Menschen B1.1 · Kursbuch · Lektion 10-12",
+    "book": "kb-b11",
     "reader": true,
     "themes": true,
     "styles": [],
@@ -1122,6 +1164,7 @@
   "kb-b11-m5.html": {
     "slug": "kb-b11-m5",
     "title": "Menschen B1.1 · Kursbuch · Aktionsseiten + Wortliste",
+    "book": "kb-b11",
     "reader": true,
     "themes": true,
     "styles": [],
@@ -1139,6 +1182,7 @@
   "kb-b12-m1.html": {
     "slug": "kb-b12-m1",
     "title": "Menschen B1.2 · Kursbuch · Lektion 13-15",
+    "book": "kb-b12",
     "reader": true,
     "themes": true,
     "styles": [],
@@ -1156,6 +1200,7 @@
   "kb-b12-m2.html": {
     "slug": "kb-b12-m2",
     "title": "Menschen B1.2 · Kursbuch · Lektion 16-18",
+    "book": "kb-b12",
     "reader": true,
     "themes": true,
     "styles": [],
@@ -1173,6 +1218,7 @@
   "kb-b12-m3.html": {
     "slug": "kb-b12-m3",
     "title": "Menschen B1.2 · Kursbuch · Lektion 19-21",
+    "book": "kb-b12",
     "reader": true,
     "themes": true,
     "styles": [],
@@ -1190,6 +1236,7 @@
   "kb-b12-m4.html": {
     "slug": "kb-b12-m4",
     "title": "Menschen B1.2 · Kursbuch · Lektion 22-24",
+    "book": "kb-b12",
     "reader": true,
     "themes": true,
     "styles": [],
@@ -1207,6 +1254,7 @@
   "kb-b12-m5.html": {
     "slug": "kb-b12-m5",
     "title": "Menschen B1.2 · Kursbuch · Aktionsseiten + Wortliste",
+    "book": "kb-b12",
     "reader": true,
     "themes": true,
     "styles": [],
@@ -1224,6 +1272,7 @@
   "ab-b11-m1.html": {
     "slug": "ab-b11-m1",
     "title": "Menschen B1.1 · Arbeitsbuch · Lektion 1-3",
+    "book": "ab-b11",
     "reader": true,
     "themes": true,
     "styles": [
@@ -1244,6 +1293,7 @@
   "ab-b11-m2.html": {
     "slug": "ab-b11-m2",
     "title": "Menschen B1.1 · Arbeitsbuch · Lektion 4-6",
+    "book": "ab-b11",
     "reader": true,
     "themes": true,
     "styles": [
@@ -1264,6 +1314,7 @@
   "ab-b11-m3.html": {
     "slug": "ab-b11-m3",
     "title": "Menschen B1.1 · Arbeitsbuch · Lektion 7-9",
+    "book": "ab-b11",
     "reader": true,
     "themes": true,
     "styles": [
@@ -1284,6 +1335,7 @@
   "ab-b11-m4.html": {
     "slug": "ab-b11-m4",
     "title": "Menschen B1.1 · Arbeitsbuch · Lektion 10-12",
+    "book": "ab-b11",
     "reader": true,
     "themes": true,
     "styles": [
@@ -1304,6 +1356,7 @@
   "ab-b11-m5.html": {
     "slug": "ab-b11-m5",
     "title": "Menschen B1.1 · Arbeitsbuch · Audio: Alle Titel",
+    "book": "ab-b11",
     "reader": true,
     "themes": true,
     "styles": [
@@ -1324,6 +1377,7 @@
   "ab-b12-m1.html": {
     "slug": "ab-b12-m1",
     "title": "Menschen B1.2 · Arbeitsbuch · Lektion 13-15",
+    "book": "ab-b12",
     "reader": true,
     "themes": true,
     "styles": [],
@@ -1341,6 +1395,7 @@
   "ab-b12-m2.html": {
     "slug": "ab-b12-m2",
     "title": "Menschen B1.2 · Arbeitsbuch · Lektion 16-18",
+    "book": "ab-b12",
     "reader": true,
     "themes": true,
     "styles": [],
@@ -1358,6 +1413,7 @@
   "ab-b12-m3.html": {
     "slug": "ab-b12-m3",
     "title": "Menschen B1.2 · Arbeitsbuch · Lektion 19-21",
+    "book": "ab-b12",
     "reader": true,
     "themes": true,
     "styles": [],
@@ -1375,6 +1431,7 @@
   "ab-b12-m4.html": {
     "slug": "ab-b12-m4",
     "title": "Menschen B1.2 · Arbeitsbuch · Lektion 22-24",
+    "book": "ab-b12",
     "reader": true,
     "themes": true,
     "styles": [],
@@ -1392,6 +1449,7 @@
   "ab-b12-m5.html": {
     "slug": "ab-b12-m5",
     "title": "Menschen B1.2 · Arbeitsbuch · Anhang: Grammatik + Lösungen",
+    "book": "ab-b12",
     "reader": true,
     "themes": true,
     "styles": [],

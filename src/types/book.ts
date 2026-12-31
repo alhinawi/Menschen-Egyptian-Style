@@ -7,6 +7,8 @@ export type MarkupNode = string | [string, MarkupAttrs, MarkupNode[]];
 export interface LessonConfig {
   slug: string;
   title: string;
+  /** The book this route belongs to (ab-a11, kb-a22, …). Pages carry it as data-native-book. */
+  book?: string;
   reader?: boolean;
   themes?: boolean;
   styles: string[];
