@@ -14,7 +14,6 @@ const manifest=require('../../src/lessons/manifest.json');
 // with the measured reason. The gate prints them every run; a listed page that starts matching
 // fails the run so the entry cannot rot. Fixing these is content work, not a test change.
 const NOT_COVERED={
- 'ab-a11:70':'rule ids t1-b1..b3 do not exist: page renders 36 fields under other ids',
 };
 const server=http.createServer((q,r)=>{try{const f=path.join(root,'dist',q.url.split('?')[0]);r.setHeader('content-type',({'.html':'text/html','.js':'text/javascript','.css':'text/css'})[path.extname(f)]||'application/octet-stream');r.end(fs.readFileSync(f))}catch{r.writeHead(404);r.end()}});
 (async()=>{
