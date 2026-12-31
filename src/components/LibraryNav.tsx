@@ -1,4 +1,5 @@
 import {useUiLanguage} from '../ui-language';
+import {printedNumber, scanBookId} from '../page-numbers';
 import {PageImage} from './PageImage';
 import {useContext, useEffect, useLayoutEffect, useRef, useState} from 'react';
 import {createPortal} from 'react-dom';
@@ -152,7 +153,8 @@ export function LibraryNav({slug}: {slug: string}) {
   const pillText = currentPage == null
     ? (['imprint', 'inside-back-cover', 'back-cover'].includes(currentToken) ? (currentToken === 'inside-back-cover' ? 'Inside cover' : special[currentToken]) : `${bookTag} ${mod.level} · ${special[currentToken] ?? 'Cover'}`)
     : `${bookTag} ${mod.level} · ${currentLesson?.short ?? 'p.' + currentPage}`;
-  const pagePillText = currentPage == null ? (special[currentToken] ?? 'Cover') : String(currentPage);
+  // The pill shows the number printed on the page, which is not always the scan index (kb-a22).
+  const pagePillText = currentPage == null ? (special[currentToken] ?? 'Cover') : printedNumber(scanBookId(mod.book, mod.level), currentPage);
 
   const close = () => setPanel(null);
 
@@ -251,7 +253,7 @@ export function LibraryNav({slug}: {slug: string}) {
                 <div className="lnv-pgrid grid grid-cols-4 gap-2 px-5">
                   {entry.pages.map(p => (
                     <button type="button" key={p} className={'lnv-pg h-9 rounded-[9px] border flex items-center justify-center font-semibold text-[12.5px] font-[Arial,sans-serif] cursor-pointer p-0 min-h-9' + (p === currentPage ? ' cur bg-[#c9a45a] border-[#b08d3f] text-[#2b2620] font-extrabold' : ' border-[#ddd2b8] bg-white text-[#4a4234]')}
-                      onClick={() => {close(); gotoPage(p);}}>{p}</button>
+                      onClick={() => {close(); gotoPage(p);}}>{printedNumber(scanBookId(mod.book, mod.level), p)}</button>
                   ))}
                 </div>
               </div>
@@ -262,7 +264,7 @@ export function LibraryNav({slug}: {slug: string}) {
                 <div className="lnv-pgrid grid grid-cols-4 gap-2 px-5">
                   {entry.pages.map(p => (
                     <button type="button" key={p} className={'lnv-pg h-9 rounded-[9px] border flex items-center justify-center font-semibold text-[12.5px] font-[Arial,sans-serif] cursor-pointer p-0 min-h-9' + (p === currentPage ? ' cur bg-[#c9a45a] border-[#b08d3f] text-[#2b2620] font-extrabold' : ' border-[#ddd2b8] bg-white text-[#4a4234]')}
-                      onClick={() => {close(); gotoPage(p);}}>{p}</button>
+                      onClick={() => {close(); gotoPage(p);}}>{printedNumber(scanBookId(mod.book, mod.level), p)}</button>
                   ))}
                 </div>
               </div>
