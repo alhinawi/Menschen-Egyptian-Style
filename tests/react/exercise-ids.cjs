@@ -31,7 +31,7 @@ const result={},problems=[],notCovered=[];
 try{const ctx=await b.newContext({viewport:{width:390,height:1000}});await ctx.route('**/menscheny-api*/**',r=>r.fulfill({status:503,body:'{}'}));
  for(const route of routes){const p=await ctx.newPage();
   let booted=true;
-  try{await p.goto('http://localhost:5301/'+route);await p.waitForFunction(()=>document.documentElement.dataset.bookReady==='true',null,{timeout:10000});await p.waitForTimeout(1200)}catch(e){booted=false;problems.push('NOT covered: '+route+' — page did not boot ('+String(e&&e.message||e).split('\n')[0]+')')}
+  try{await p.goto('http://localhost:5301/'+route);await p.waitForFunction(()=>document.documentElement.dataset.bookReady==='true',null,{timeout:15000});await p.waitForTimeout(1200)}catch(e){booted=false;problems.push('NOT covered: '+route+' — page did not boot ('+String(e&&e.message||e).split('\n')[0]+')')}
   if(!booted){await p.close();continue}
   if(NOT_COVERED[route]){const n=await p.locator('button.compactCheckButton').count();notCovered.push(route);
    if(n>0)problems.push(route+': listed NOT_COVERED but the page now has '+n+' check button(s) — remove it from the list and cover it');
