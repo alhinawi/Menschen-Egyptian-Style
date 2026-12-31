@@ -1,6 +1,6 @@
 {
-  "mainGzip": 591089,
+  "mainGzip": 602623,
   "budgetGzip": 634880,
-  "measuredOn": "2026-12-30",
-  "note": "dist/assets/main-*.js as gzip level 9 measured by node:zlib (the gzip CLI reports 589520 for the same file; the guard measures with node so the baseline matches what it measures). The guard allows 512 bytes of growth over this number and fails beyond that, and it lowers and rewrites this file by itself when the bundle shrinks, so the ceiling only moves down without a decision."
+  "measuredOn": "2026-12-31",
+  "note": "dist/assets/main-*.js as gzip level 9 measured by node:zlib (the gzip CLI reports 589520 for the same file; the guard measures with node so the baseline matches what it measures). The guard allows 512 bytes of growth over this number and fails beyond that, and it lowers and rewrites this file by itself when the bundle shrinks, so the ceiling only moves down without a decision. Raised 591089 -> 602623 on 2026-12-31 with the reason measured, not guessed: #1364 (fd916d31) turned the 1.28MB sentences-ar dictionary into a dynamic import, so the separate meanings chunk disappeared and its remaining ~122KB raw / ~10.4KB gzip moved into main while the dictionary left the critical path. Total JavaScript across the whole build moved 6982911 -> 6982939 gzip (+28 bytes), and a reader page went from ~1036KB gzip (main 591 + meanings 445) to 602KB plus the dictionary on idle or first tap, so this is a chunking shift with a measured win, not growth. route-chunks.cjs now also asserts that sentences-ar is its own chunk and that the main chunk does not contain the dictionary, so a static re-import that puts 432KB gzip back on every page fails the gate."
 }
