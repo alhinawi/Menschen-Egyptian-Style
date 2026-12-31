@@ -236,6 +236,10 @@ export default defineConfig({define:{__MENSCHEN_TTS__:JSON.stringify(ON_CLOUDFLA
   fs.writeFileSync(path.join('dist','_redirects'),lines.join('\n')+'\n');
   console.log(`[cf-audio] _redirects: ${lines.length} audio rules`);
  }
- console.log(`[cf-audio] dist holds ${total} files (cap 20,000)`);
+ // Say what each number is for: the local build carries every audio file for the offline
+ // copy, while a Cloudflare build serves audio from the audio host and stays far under the
+ // cap. Printing "cap 20,000" next to the local count read like a deploy about to fail.
+ const shippedToPages = ON_CLOUDFLARE_PAGES ? total : total - listAllAudio().length;
+ console.log(`[cf-audio] dist holds ${total} files (${shippedToPages} without the audio that is served from the audio host; Pages cap 20,000)`);
  if(ON_CLOUDFLARE_PAGES && total > HARD_FILE_LIMIT)throw new Error(`dist has ${total} files, over the safety limit of ${HARD_FILE_LIMIT} (Cloudflare cap 20,000) - the adaptive audio budget already shrank to fit; raise VITE_OUTPUT_ALLOWANCE or move content off Pages`);
 }}],build:{outDir:'dist',emptyOutDir:true,rolldownOptions:{input:{main:'index.html'},output:{manualChunks(id){const m=/scan-data\/(kb-a2\d|ab-a2\d|kb-b1\d|ab-b1\d)\/p(\d+)\.json/.exec(id.replace(/\\/g,'/'));return m?'scan-'+m[1]+'-'+Math.floor(Number(m[2])/25):undefined}}}},server:{host:'127.0.0.1'}});
