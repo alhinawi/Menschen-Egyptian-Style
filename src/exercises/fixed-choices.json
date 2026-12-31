@@ -1962,17 +1962,17 @@
   "ab-a11:92": [
     {
       "ids": [
-        "ab11-p92-u7-a",
-        "ab11-p92-u7-b",
-        "ab11-p92-u7-c",
-        "ab11-p92-u7-d1",
-        "ab11-p92-u7-d2"
+        "u7-a",
+        "u7-b",
+        "u7-c",
+        "u7-d1",
+        "u7-d2"
       ],
       "options": [
         "war",
         "hatte"
       ],
-      "source": "7: explicit war/hatte"
+      "source": "7: explicit war/hatte ; ids match the page (u7-a..u7-d2)"
     }
   ],
   "ab-a12:8": [

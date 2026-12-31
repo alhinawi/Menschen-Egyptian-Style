@@ -17,7 +17,6 @@ const NOT_COVERED={
  'ab-a11:70':'rule ids t1-b1..b3 do not exist: page renders 36 fields under other ids',
  'ab-a11:72':'rule ids u2-a1..b3 do not exist: page renders 57 fields under other ids',
  'ab-a11:82':'rule ids u2-a..d2 and u4-l*/u4-r* do not exist: page renders 23 positional ids (u2-0..u2-5)',
- 'ab-a11:92':'rule ids ab11-p92-u7-* do not exist: page renders 22 fields under other ids',
 };
 const server=http.createServer((q,r)=>{try{const f=path.join(root,'dist',q.url.split('?')[0]);r.setHeader('content-type',({'.html':'text/html','.js':'text/javascript','.css':'text/css'})[path.extname(f)]||'application/octet-stream');r.end(fs.readFileSync(f))}catch{r.writeHead(404);r.end()}});
 (async()=>{
@@ -32,7 +31,8 @@ const server=http.createServer((q,r)=>{try{const f=path.join(root,'dist',q.url.s
   await page.addInitScript(()=>{try{localStorage.clear()}catch{}});
   for(const [file,c] of Object.entries(manifest).filter(([f,c])=>c.reader&&!f.includes('viewer'))){
    await page.goto('http://127.0.0.1:5196/'+file);
-   await page.waitForFunction(()=>document.documentElement.dataset.bookReady==='true');
+   try{await page.waitForFunction(()=>document.documentElement.dataset.bookReady==='true')}
+   catch(e){throw new Error(file+': page did not boot within 30s ('+e.message.split('\n')[0]+')')}
    const pages=await page.evaluate(()=>[...document.querySelectorAll('.page')].map(h=>({pg:h.dataset.page,book:h.getAttribute('data-native-book')})));
    const expected=manifest[file]&&manifest[file].book;
    const wrong=pages.filter(p=>p.book&&expected&&p.book!==expected);
