@@ -145,7 +145,7 @@ html[data-theme="dark"] .lnv-pg.cur {
 /* ==== book.css absorbed verbatim. Selectors that could match markup on
    routes that never loaded book.css (AB A1.2 L17-20, viewers) are scoped to
    html[data-bookcss]; the loader sets that attribute from the manifest flag. ==== */
-@font-face{font-family:'Cairo';src:url('/assets/cairo-Cairo[slnt,wght].ttf') format('truetype');font-weight:200 1000;font-display:swap}
+@font-face{font-family:'Cairo';src:url('/assets/cairo-Cairo[slnt,wght].woff2') format('woff2');font-weight:200 1000;font-display:swap}
 :where(html[data-bookcss]) *{box-sizing:border-box}
 :where(html[data-bookcss]) body{margin:0;background:#e8e8e4;color:#222;font:17px/1.4 Arial,sans-serif;padding:72px 0 55px}
 :where(html[data-bookcss]) header:not(.page header){position:fixed;z-index:30;top:0;left:0;right:0;background:#fffefa;border-bottom:1px solid #d7d7ce;padding:10px 16px;display:flex;align-items:center;justify-content:space-between;font-size:12px;gap:8px}
