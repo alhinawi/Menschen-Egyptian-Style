@@ -843,3 +843,11 @@ html body .hybridScan[data-scan-book='ab-a11'][data-scan-page='73'] .hybridField
 :where(html[data-bookcss]) .page:has(>.hybridScan[data-auto-check]){height:var(--scan-page-h,1515px)!important;min-height:var(--scan-page-h,1515px)!important}
 /* The flip container paints the sheet behind the page; it takes the scan height too, so the desk shows instead of a white strip. */
 :where(html[data-bookcss]) .stf__parent{height:var(--scan-page-h,1515px)!important;min-height:var(--scan-page-h,1515px)!important}
+
+/* kb-a22 p63: the 5a answers are the only selects in the book that sit on a printed answer
+   circle. The field is the answer place, so it covers the circle instead of letting it show
+   through; the answer text stops before the circle and the arrow stays at the box's right end. */
+html body .hybridScan[data-scan-book='kb-a22'][data-scan-page='63'] select.hybridField[data-field-id^='p63-5a']{
+ font-size:15px!important;line-height:1!important;text-align:left!important;
+ background-color:#fff!important;opacity:1!important;padding:0!important;
+}
