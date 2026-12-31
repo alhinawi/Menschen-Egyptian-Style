@@ -2476,6 +2476,56 @@
    "y": 405,
    "w": 85,
    "h": 24
+  },
+  {
+   "id": "p63-5a-2",
+   "group": "g5a",
+   "kind": "select",
+   "label": "p63-5a-2",
+   "answer": "zufrieden",
+   "options": [
+    {
+     "value": "zufrieden",
+     "label": "zufrieden"
+    },
+    {
+     "value": "neutral",
+     "label": "neutral"
+    },
+    {
+     "value": "unzufrieden",
+     "label": "unzufrieden"
+    }
+   ],
+   "x": 4,
+   "y": 782,
+   "w": 155,
+   "h": 26
+  },
+  {
+   "id": "p63-5a-3",
+   "group": "g5a",
+   "kind": "select",
+   "label": "p63-5a-3",
+   "answer": "neutral",
+   "options": [
+    {
+     "value": "zufrieden",
+     "label": "zufrieden"
+    },
+    {
+     "value": "neutral",
+     "label": "neutral"
+    },
+    {
+     "value": "unzufrieden",
+     "label": "unzufrieden"
+    }
+   ],
+   "x": 4,
+   "y": 879,
+   "w": 155,
+   "h": 26
   }
  ],
  "audio": [
@@ -2511,6 +2561,10 @@
   {
    "id": "g4a",
    "label": "Exercise 4a: Relativpronomen im Nominativ ergänzen (Hilfe im Text 3a)"
+  },
+  {
+   "id": "g5a",
+   "label": "5 a Hören Sie die Aussagen und notieren Sie: zufrieden, neutral oder unzufrieden? (Sprecherin 1 ist das gedruckte Beispiel)"
   }
  ],
  "review": {
