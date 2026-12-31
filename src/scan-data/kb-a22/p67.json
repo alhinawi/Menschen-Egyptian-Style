@@ -2806,6 +2806,10 @@
  "audio": [],
  "groups": [
   {
+   "id": "g1",
+   "label": "4 b Sind die Sätze richtig? Kreuzen Sie an."
+  },
+  {
    "id": "g5a",
    "label": "Exercise 5a: Tabelle mit den Präteritumformen ergänzen (musste/wollte/durfte/hatte are given)"
   }
