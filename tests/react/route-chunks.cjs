@@ -11,6 +11,23 @@ const server=http.createServer((q,r)=>{try{let u=q.url.split('?')[0];if(u==='/')
   assert(!requests.some(u=>u.includes('seekable-audio-')),'seek code downloaded before use');
   const main=requests.find(u=>/main-[^/]+\.js$/.test(u));const mainPath=path.join(root,'dist',new URL(main).pathname);
   const mainRaw=fs.statSync(mainPath).size,mainGzip=zlib.gzipSync(fs.readFileSync(mainPath),{level:9}).length;
+  // The sentence dictionary (1.28MB raw / 432KB gzip) must stay out of main: it is only needed
+  // once a learner taps a sentence. A static import would drag it back into main and every reader
+  // page would pay for it before the first line, which is what #1364 removed.
+
+  const dict=require(path.join(root,'src','sentences','sentences-ar.json'));
+  const probe=Object.values(dict).sort((a,b)=>b.length-a.length)[0];
+  assert(!fs.readFileSync(mainPath,'utf8').includes(probe),'the main chunk must not contain the sentence dictionary');
+  // A static import does not always inline the dictionary: Rollup can keep it as a shared chunk
+  // and load it eagerly, which costs the same 432KB gzip on every page before the first line.
+  assert(!requests.some(u=>/sentences-ar-.*\.js$/.test(u)),'the sentence dictionary must not be requested before the learner taps a sentence');
+  // Rollup has two ways to put the dictionary back on the critical path: inline it into main, or
+  // keep it as a chunk that is loaded before the learner asks for a sentence. Both cost the same
+  // 432KB gzip before the first line, so check every chunk this page actually fetched.
+  for(const u of requests){
+   let text='';try{text=fs.readFileSync(path.join(root,'dist',new URL(u).pathname),'utf8')}catch{continue}
+   assert(!text.includes(probe),'a chunk loaded before the learner taps a sentence contains the sentence dictionary: '+u);
+  }
   assert(mainGzip<=BASELINE.budgetGzip,`main bundle ${mainGzip} bytes gzip is over the ${BASELINE.budgetGzip} budget (raw ${mainRaw})`);
   const slack=512;
   assert(mainGzip<=BASELINE.mainGzip+slack,`main bundle grew to ${mainGzip} bytes gzip, baseline ${BASELINE.mainGzip} measured ${BASELINE.measuredOn} (${slack} bytes of slack): shave it back or record why before raising the number`);
