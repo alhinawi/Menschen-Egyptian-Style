@@ -15,7 +15,6 @@ const manifest=require('../../src/lessons/manifest.json');
 // fails the run so the entry cannot rot. Fixing these is content work, not a test change.
 const NOT_COVERED={
  'ab-a11:70':'rule ids t1-b1..b3 do not exist: page renders 36 fields under other ids',
- 'ab-a11:72':'rule ids u2-a1..b3 do not exist: page renders 57 fields under other ids',
  'ab-a11:82':'rule ids u2-a..d2 and u4-l*/u4-r* do not exist: page renders 23 positional ids (u2-0..u2-5)',
 };
 const server=http.createServer((q,r)=>{try{const f=path.join(root,'dist',q.url.split('?')[0]);r.setHeader('content-type',({'.html':'text/html','.js':'text/javascript','.css':'text/css'})[path.extname(f)]||'application/octet-stream');r.end(fs.readFileSync(f))}catch{r.writeHead(404);r.end()}});

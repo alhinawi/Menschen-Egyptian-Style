@@ -1779,16 +1779,16 @@
   "ab-a11:72": [
     {
       "ids": [
-        "u2-a1",
-        "u2-a2",
-        "u2-b1",
-        "u2-b2",
-        "u2-b3",
-        "u2-b4",
-        "u2-b5",
-        "u2-c1",
-        "u2-c2",
-        "u2-c3"
+        "order-0",
+        "order-1",
+        "order-2",
+        "order-3",
+        "order-4",
+        "order-5",
+        "order-6",
+        "order-7",
+        "order-8",
+        "order-9"
       ],
       "options": [
         "Mittag",
@@ -1803,7 +1803,7 @@
         "Nachmittag",
         "manchmal"
       ],
-      "source": "2: exact printed sequence bank"
+      "source": "2: printed sequence bank (11 words). Ids follow the page fields in reading order: line a two, line b five, line c three; the printed example manchmal is a bank word, not a field."
     }
   ],
   "ab-a11:73": [
