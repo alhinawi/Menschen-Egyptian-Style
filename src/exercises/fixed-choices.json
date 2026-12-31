@@ -1858,12 +1858,12 @@
   "ab-a11:82": [
     {
       "ids": [
-        "u2-a",
-        "u2-b",
-        "u2-c1",
-        "u2-c2",
-        "u2-d1",
-        "u2-d2"
+        "u2-0",
+        "u2-1",
+        "u2-2",
+        "u2-3",
+        "u2-4",
+        "u2-5"
       ],
       "options": [
         "Gleis",
@@ -1874,32 +1874,37 @@
         "Halt",
         "Zug"
       ],
-      "source": "2: exact printed transport bank"
+      "source": "2: printed seven-word bank (Gepäck is the printed example, still a bank word); ids follow the page in reading order a, b, c1, c2, d1, d2"
     },
     {
       "ids": [
-        "u4-l1",
-        "u4-l2",
-        "u4-l3",
-        "u4-l4",
-        "u4-r1",
-        "u4-r2",
-        "u4-r3",
-        "u4-r4"
+        "u4-0-q",
+        "u4-1-q",
+        "u4-2-q",
+        "u4-3-q"
       ],
       "options": [
         "Nehmt ihr ein Taxi?",
-        "Wo fährt der Zug nach Köln ab?",
-        "Ich habe leider keine Zeit.",
-        "Am Rathausplatz.",
-        "Um 09:45 Uhr.",
-        "Nein, die U-Bahn.",
-        "Auf Gleis 15.",
         "Holst du mich ab?",
         "Wann kommt der Zug an?",
         "Wo steigst du um?"
       ],
-      "source": "4: choose unchanged full printed dialogue lines"
+      "source": "4: the four printed questions left after the printed example pair (Wo fährt der Zug nach Köln ab? / Auf Gleis 15.)"
+    },
+    {
+      "ids": [
+        "u4-0-a",
+        "u4-1-a",
+        "u4-2-a",
+        "u4-3-a"
+      ],
+      "options": [
+        "Nein, die U-Bahn.",
+        "Ich habe leider keine Zeit.",
+        "Um 09:45 Uhr.",
+        "Am Rathausplatz."
+      ],
+      "source": "4: the four printed answers left after the printed example pair"
     }
   ],
   "ab-a11:84": [
