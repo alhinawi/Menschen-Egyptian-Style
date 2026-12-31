@@ -1754,9 +1754,9 @@
     {
       "ids": [
         "t1-a",
-        "t1-b1",
-        "t1-b2",
-        "t1-b3",
+        "t1-b-1",
+        "t1-b-2",
+        "t1-b-3",
         "t1-c",
         "t1-d",
         "t1-e",
@@ -1773,7 +1773,7 @@
         "Zitronen",
         "Sahne"
       ],
-      "source": "1: exact printed food bank"
+      "source": "1: printed food bank, 9 words (Ei | Orangen | Suppe | Braten | Kuchen | Tee | Äpfel | Zitronen | Sahne). Kuchen is printed in the bank and also written by hand in the printed example sentence a."
     }
   ],
   "ab-a11:72": [

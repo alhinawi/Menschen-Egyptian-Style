@@ -10,11 +10,17 @@
 const {chromium}=require('playwright'),assert=require('node:assert/strict'),fs=require('node:fs'),http=require('node:http'),path=require('node:path');
 const root=path.resolve(__dirname,'../..'),rules=require('../../src/exercises/fixed-choices.json');
 const manifest=require('../../src/lessons/manifest.json');
+// When the page and the rule disagree, the printed book is the judge: not the page and
+// not the rule. The default direction is that the page gains what the print carries
+// (p70 Kuchen, p72 manchmal, p82 Gepaeck, p85 geschlafen), never that the rule is cut
+// down to the size of a short page. Cutting the rule to match a short page matches the
+// rule to the defect. And when the print itself is unreadable - a bad scan, a word that
+// cannot be read - the page stays in NOT_COVERED with a written reason: no guessing a
+// word into a bank. (owner, 2026-12-31, from QA)
 // Rule pages whose ids do not exist on the page that renders today. Closed list, one line each,
 // with the measured reason. The gate prints them every run; a listed page that starts matching
 // fails the run so the entry cannot rot. Fixing these is content work, not a test change.
 const NOT_COVERED={
- 'ab-a11:70':'rule ids t1-b1..b3 do not exist: page renders 36 fields under other ids',
 };
 const server=http.createServer((q,r)=>{try{const f=path.join(root,'dist',q.url.split('?')[0]);r.setHeader('content-type',({'.html':'text/html','.js':'text/javascript','.css':'text/css'})[path.extname(f)]||'application/octet-stream');r.end(fs.readFileSync(f))}catch{r.writeHead(404);r.end()}});
 (async()=>{
