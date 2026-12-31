@@ -20,11 +20,14 @@ const server=http.createServer((q,r)=>{try{let u=q.url.split('?')[0];if(u==='/')
   assert(!fs.readFileSync(mainPath,'utf8').includes(probe),'the main chunk must not contain the sentence dictionary');
   // A static import does not always inline the dictionary: Rollup can keep it as a shared chunk
   // and load it eagerly, which costs the same 432KB gzip on every page before the first line.
-  // Rollup has two ways to put the dictionary back on the critical path: inline it into main
-  // (caught by the text probe above) or keep it as a chunk that main imports eagerly. Both cost
-  // the same 432KB gzip before the first line, so both are refused here.
   assert(!requests.some(u=>/sentences-ar-.*\.js$/.test(u)),'the sentence dictionary must not be requested before the learner taps a sentence');
-  assert(!requests.some(u=>/[/-]meanings-.*\.js$/.test(u)),'the meanings adapter must not come back as its own eagerly loaded chunk (that chunk carried the dictionary before #1364)');
+  // Rollup has two ways to put the dictionary back on the critical path: inline it into main, or
+  // keep it as a chunk that is loaded before the learner asks for a sentence. Both cost the same
+  // 432KB gzip before the first line, so check every chunk this page actually fetched.
+  for(const u of requests){
+   let text='';try{text=fs.readFileSync(path.join(root,'dist',new URL(u).pathname),'utf8')}catch{continue}
+   assert(!text.includes(probe),'a chunk loaded before the learner taps a sentence contains the sentence dictionary: '+u);
+  }
   assert(mainGzip<=BASELINE.budgetGzip,`main bundle ${mainGzip} bytes gzip is over the ${BASELINE.budgetGzip} budget (raw ${mainRaw})`);
   const slack=512;
   assert(mainGzip<=BASELINE.mainGzip+slack,`main bundle grew to ${mainGzip} bytes gzip, baseline ${BASELINE.mainGzip} measured ${BASELINE.measuredOn} (${slack} bytes of slack): shave it back or record why before raising the number`);
