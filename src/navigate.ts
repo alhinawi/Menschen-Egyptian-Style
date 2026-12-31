@@ -113,6 +113,14 @@ export async function prepareDestination(slug:string,token?:string):Promise<void
   const lesson=await prepareLesson(slug);
   await warmImages(lesson.nodes,token);
 }
+/** Every page element declares the book it belongs to. The identity comes from the lesson
+ * config, never from the route name: ab-a21-m1 is an Arbeitsbuch route whose name looks
+ * like ab-a11, and kb-a22-m4 is not listed anywhere. */
+export function stampPageBook(book?: string) {
+  if (!book) return;
+  for (const el of document.querySelectorAll<HTMLElement>('.page')) el.setAttribute('data-native-book', book);
+}
+
 export async function loadLesson(slug: string): Promise<LoadedLesson> {
   const config = configs[slugToFile[slug]] ?? configs['index.html'];
   const [lesson] = await Promise.all([prepareLesson(slug), ensureStyles(config)]);

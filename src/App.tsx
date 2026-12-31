@@ -20,7 +20,7 @@ import {LibraryNav} from './components/LibraryNav';
 import {LastPageMemory} from './components/LastPageMemory';
 import {LessonHop} from './components/LessonHop';
 import type {LoadedLesson} from './navigate';
-import {lessonUrl, loadLesson, prepareDestination, navigateLesson, registerNavigator, resolveHref, slugFromLocation, slugToFile, applyRouteMeta} from './navigate';
+import { applyRouteMeta, lessonUrl, loadLesson, navigateLesson, prepareDestination, registerNavigator, resolveHref, slugFromLocation, slugToFile, stampPageBook } from './navigate';
 
 // Adapters have mounted the destination. Decode its visible artwork before
 // revealing the new snapshot; do not wait on off-page images or audio.
@@ -40,6 +40,8 @@ export default function App({initial}: {initial: LoadedLesson}) {
   const quizzes = useMemo(() => createQuizStore(), []);
   const reader = useMemo(() => createReaderStore(), []);
   const {nodes, initializers, config} = lesson;
+  // Identity travels with the lesson config; every page carries it for tests and for the reader.
+  useLayoutEffect(() => {stampPageBook(config.book);}, [config.book, config.slug]);
   const film = useMemo(()=>prepareFilmMedia(nodes),[nodes]);
 
   // In-app lesson switching: fetch the target lesson, push its URL, swap the
@@ -84,6 +86,7 @@ export default function App({initial}: {initial: LoadedLesson}) {
         // the new lesson instead of keeping the old lesson's scroll offset.
         scrollTo(0, 0);
         await waitForPageArtwork();
+        stampPageBook(next.config.book);
         },direction);
       } catch (err) {
         // A failed lazy load (offline, deploy mid-switch) must not look like a
