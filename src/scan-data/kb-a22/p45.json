@@ -664,7 +664,47 @@
    "h": 13
   }
  ],
- "fields": [],
+ "fields": [
+  {
+   "id": "p45-2-a",
+   "group": "g2",
+   "kind": "radio",
+   "label": "2 a",
+   "x": 720,
+   "y": 1364,
+   "w": 22,
+   "h": 26,
+   "answer": "false",
+   "name": "2",
+   "value": "a"
+  },
+  {
+   "id": "p45-2-b",
+   "group": "g2",
+   "kind": "radio",
+   "label": "2 b",
+   "x": 720,
+   "y": 1392,
+   "w": 22,
+   "h": 26,
+   "answer": "false",
+   "name": "2",
+   "value": "b"
+  },
+  {
+   "id": "p45-2-c",
+   "group": "g2",
+   "kind": "radio",
+   "label": "2 c",
+   "x": 720,
+   "y": 1420,
+   "w": 22,
+   "h": 26,
+   "answer": "true",
+   "name": "2",
+   "value": "c"
+  }
+ ],
  "audio": [
   {
    "id": "cd2-21-1",
@@ -676,9 +716,14 @@
    "h": 26
   }
  ],
- "groups": [],
+ "groups": [
+  {
+   "id": "g2",
+   "label": "2"
+  }
+ ],
  "review": {
-  "status": "reviewed-no-gradeable",
-  "note": "L20 opener: reading-habit questions (own answers) + listening 'Was ist richtig?'. Nothing mechanically gradeable."
+  "status": "reviewed",
+  "note": "Answer from the official Hueber Loesungen (Lektion 20, Kursbuch), exercise 2."
  }
 }
