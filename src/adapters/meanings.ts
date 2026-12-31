@@ -6,20 +6,38 @@ import {selectionStore} from '../meanings/selectionStore';
 import {recordPronunciationUrl,ttsUrl} from '../tts-audio';
 import {meaningStore} from '../meanings/meaningStore';
 import {resolveSentence} from '../sentences/resolveSentence';
-import sentenceArabic from '../sentences/sentences-ar.json';
 import type {MeaningSnapshot} from '../meanings/meaningStore';
 export default function mount(){
 const lifecycle=serviceLifecycle(),setTimeout=lifecycle.timeout,requestAnimationFrame=lifecycle.frame;
 let onArtResize: (()=>void)|undefined;
 /* Local Egyptian Arabic meanings. Pronunciation plays only after a learner taps. */
 return(()=>{
+// The sentence dictionary is not needed to read the page, so it is not in the first load:
+// fetch it when the browser is idle (a tap is usually later than that), and immediately on
+// the first tap so a learner who taps straight away is not waiting on the idle callback.
+const idle=(window as any).requestIdleCallback;
+if(typeof idle==='function')idle(()=>ensureSentences(),{timeout:4000});else setTimeout(ensureSentences,2500);
+document.addEventListener('pointerdown',()=>ensureSentences(),{once:true,capture:true});
+document.addEventListener('keydown',()=>ensureSentences(),{once:true,capture:true});
 const names={nicole:'نيكول',paco:'باكو',winfried:'ڤينفريد',wachter:'ڤاختر',rodriguez:'رودريجز',ewa:'إيڤا',wolska:'ڤولسكا',angela:'أنجيلا',merkel:'ميركل',wolfgang:'ڤولفجانج',amadeus:'أماديوس',mozart:'موتسارت',johann:'يوهان',von:'من / ڤون في الأسامي',goethe:'جوته',cleopatra:'كليوباترا',agatha:'أجاثا',christie:'كريستي',mahatma:'مهاتما',gandhi:'غاندي',pablo:'بابلو',picasso:'بيكاسو',mutter:'أم',teresa:'تريزا',riemann:'ريمان',nathalie:'ناتالي',valerie:'ڤاليري',wulf:'ڤولف'};
 Object.assign(window.MENSCHEN_WORDS,names);
 const selectionNorm=(s: string)=>s.normalize('NFC').replace(/[’]/g,"'").replace(/^\s*(?:[0-9]+|[a-z](?=\s))\s*[.)]?\s*(?=[A-ZÄÖÜ])/,'').toLocaleLowerCase('de').replace(/([a-zäöüß])(\d)/g,'$1 $2').replace(/(\d)([a-zäöüß])/g,'$1 $2').replace(/[^a-zäöüß0-9]+/g,' ').trim();
 const norm=(s: string)=>s.normalize('NFC').trim().replace(/[’]/g,"'").replace(/\s+/g,' ').replace(/^[.,:;!?"'„“”‚‘()\[\]{}<>|/\\–—-]+|[.,:;!?"'„“”‚‘()\[\]{}<>|/\\–—-]+$/g,'').replace(/[.!?…]+$/g,'').toLocaleLowerCase('de');
 const phrases=new Map(Object.entries(window.MENSCHEN_PHRASES).map(([k,v])=>[norm(k),v]));
-// Full-sentence translations (reviewed Egyptian Arabic) win over the old line-level entries.
-for(const [k,v] of Object.entries(sentenceArabic as Record<string,string>))phrases.set(norm(k),v);
+// Full-sentence translations (reviewed Egyptian Arabic) win over the old line-level entries,
+// but they are 1.3MB of JSON that only matters once a learner taps a sentence. Loading them
+// with the lesson made every reader page pay 427KB gzip before the student could read. They
+// now arrive on their own: started when the page goes idle, and again on the first tap, and
+// the popup refills itself when they land (its pending state is already on screen).
+let sentencePhrases: Map<string,string>|null=null;let sentencesLoading=false;
+function ensureSentences(){
+ if(sentencePhrases||sentencesLoading)return;sentencesLoading=true;
+ void import('../sentences/sentences-ar.json').then(m=>{
+  sentencePhrases=new Map(Object.entries(m.default as Record<string,string>).map(([k,v])=>[norm(k),v]));
+  if(current)refresh();
+ }).catch(()=>{sentencesLoading=false});
+}
+const phraseFor=(text: string)=>sentencePhrases?.get(norm(text))??phrases.get(norm(text));
 // Separable verbs print with a middle dot (ab·stimmen); dictionary keys use a hyphen or the closed form. Try those fallbacks after the exact lookup.
 const stripWordAccents=(s: string)=>s.normalize('NFD').replace(/[\u0323\u0332]/g,'').normalize('NFC');
 const lookupWord=(t: string)=>{const n=norm(t),s=stripWordAccents(n);return words[n]??words[s]??words[s.replace(/·/g,'-')]??words[s.replace(/·/g,'')]??words[n.replace(/·/g,'-')]??words[n.replace(/·/g,'')]};
@@ -60,7 +78,7 @@ function refresh(autoplay=false){
  const version=++translationVersion;const missing:{text:string;index:number}[]=[];
  let view: Partial<MeaningSnapshot>;
  if(current?.selectionParts){const parts=current.selectionParts;audioPath=parts.flatMap((p: any)=>p.audio||[])[0];view={mode:'sentence',german:parts.map((p: any)=>p.text).join('\n\n'),arabic:parts.map((p:any,index:number)=>{if(hasCuratedTranslation(p.arabic))return p.arabic;missing.push({text:p.text,index});return '…'}).join('\n\n'),wordDisabled:true,sentenceDisabled:true,audioDisabled:!audioPath&&!ttsAvailable(),voice:audioPath?'recording':(ttsAvailable()?'device':'none'),pendingHidden:parts.every((p: any)=>p.audio?.length)||ttsAvailable(),pending:'بعض أجزاء التحديد مفيهاش تسجيل. هنشغّل الأجزاء المتاحة.'};}
- else{const text=mode==='sentence'?current.phrase:current.word;const translated=mode==='sentence'?(phrases.get(norm(text))??lookupWord(text)):lookupWord(text);const record=records.find((r: any)=>r.type===mode&&norm(r.text)===norm(text))||(mode==='sentence'?records.find((r: any)=>r.type==='word'&&norm(r.text)===norm(text)):undefined);audioPath=recordPronunciationUrl(record);if(!hasCuratedTranslation(translated))missing.push({text,index:0});view={german:text,arabic:hasCuratedTranslation(translated)?translated:'…',sentenceDisabled:!current.phrase,wordDisabled:!current.word,mode,audioDisabled:!audioPath&&!ttsAvailable(),voice:audioPath?'recording':(ttsAvailable()?'device':'none'),pendingHidden:!!audioPath||ttsAvailable(),pending:mode==='sentence'?'مفيش نطق للجملة دي. التسجيلات الأصلية شغّالة جوّه التمارين.':'مفيش نطق للكلمة دي. تقدر تختار الجملة لو ليها نطق.'};}
+ else{const text=mode==='sentence'?current.phrase:current.word;const translated=mode==='sentence'?(phraseFor(text)??lookupWord(text)):lookupWord(text);const record=records.find((r: any)=>r.type===mode&&norm(r.text)===norm(text))||(mode==='sentence'?records.find((r: any)=>r.type==='word'&&norm(r.text)===norm(text)):undefined);audioPath=recordPronunciationUrl(record);if(!hasCuratedTranslation(translated))missing.push({text,index:0});view={german:text,arabic:hasCuratedTranslation(translated)?translated:'…',sentenceDisabled:!current.phrase,wordDisabled:!current.word,mode,audioDisabled:!audioPath&&!ttsAvailable(),voice:audioPath?'recording':(ttsAvailable()?'device':'none'),pendingHidden:!!audioPath||ttsAvailable(),pending:mode==='sentence'?'مفيش نطق للجملة دي. التسجيلات الأصلية شغّالة جوّه التمارين.':'مفيش نطق للكلمة دي. تقدر تختار الجملة لو ليها نطق.'};}
  if(getTranslationLanguage()!=='ar'){missing.length=0;view.arabic='';}
  view.machine=missing.length>0;view.machineState=missing.length?'loading':'idle';
  flushSync(()=>meaningStore.update(view));if(autoplay)play();
