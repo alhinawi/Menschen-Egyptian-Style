@@ -10,6 +10,11 @@
 const {chromium}=require('playwright'),assert=require('node:assert/strict'),fs=require('node:fs'),http=require('node:http'),path=require('node:path');
 const root=path.resolve(__dirname,'../..'),rules=require('../../src/exercises/fixed-choices.json');
 const manifest=require('../../src/lessons/manifest.json');
+// When the page and the rule disagree, the printed book is the judge: not the page and
+// not the rule. The default direction is that the page gains what the print carries
+// (p70 Kuchen, p72 manchmal, p82 Gepaeck, p85 geschlafen), never that the rule is cut
+// down to the size of a short page. Cutting the rule to match a short page matches the
+// rule to the defect. (owner, 2026-12-31)
 // Rule pages whose ids do not exist on the page that renders today. Closed list, one line each,
 // with the measured reason. The gate prints them every run; a listed page that starts matching
 // fails the run so the entry cannot rot. Fixing these is content work, not a test change.
