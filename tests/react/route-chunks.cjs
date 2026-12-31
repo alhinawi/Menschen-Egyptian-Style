@@ -19,6 +19,9 @@ const server=http.createServer((q,r)=>{try{let u=q.url.split('?')[0];if(u==='/')
   const dict=require(path.join(root,'src','sentences','sentences-ar.json'));
   const probe=Object.values(dict).sort((a,b)=>b.length-a.length)[0];
   assert(!fs.readFileSync(mainPath,'utf8').includes(probe),'the main chunk must not contain the sentence dictionary');
+  // A static import does not always inline the dictionary: Rollup can keep it as a shared chunk
+  // and load it eagerly, which costs the same 432KB gzip on every page before the first line.
+  assert(!requests.some(u=>/sentences-ar-.*\.js$/.test(u)),'the sentence dictionary must not be requested before the learner taps a sentence');
   assert(mainGzip<=BASELINE.budgetGzip,`main bundle ${mainGzip} bytes gzip is over the ${BASELINE.budgetGzip} budget (raw ${mainRaw})`);
   const slack=512;
   assert(mainGzip<=BASELINE.mainGzip+slack,`main bundle grew to ${mainGzip} bytes gzip, baseline ${BASELINE.mainGzip} measured ${BASELINE.measuredOn} (${slack} bytes of slack): shave it back or record why before raising the number`);
