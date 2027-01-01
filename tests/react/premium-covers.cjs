@@ -7,7 +7,12 @@ const server=http.createServer((req,res)=>{const url=new URL(req.url,'http://loc
 (async()=>{await new Promise(r=>server.listen(5192,'127.0.0.1',r));const browser=await chromium.launch({...(require('node:fs').existsSync('/usr/bin/google-chrome-stable')?{executablePath:'/usr/bin/google-chrome-stable'}:{}),args:['--no-sandbox']});try{
  const routes=[['index.html','cover','Kursbuch','A1.1'],['kb-a12-l13-16.html','cover','Kursbuch','A1.2'],['ab1.html','abcover','Arbeitsbuch','A1.1'],['ab-a12-l13-16.html','abcover','Arbeitsbuch','A1.2']];
  for(const width of [1280,390])for(const [route,token,book,level] of routes){
- const page=await browser.newPage({viewport:{width,height:width===390?844:900},isMobile:width===390,hasTouch:width===390});const errors=[];page.on('pageerror',e=>errors.push(e.message));
+ const page=await browser.newPage({viewport:{width,height:width===390?844:900},isMobile:width===390,hasTouch:width===390});
+ // The cover follows the interface language the reader picked (#1376), so this
+ // pass has to seed Arabic: a bare browser takes the default and renders
+ // "By Hinawi", which is not a defect. The English case at the end proves the
+ // other direction.
+ await page.addInitScript(()=>{try{localStorage.setItem('menschen-ui-language','ar')}catch{}});const errors=[];page.on('pageerror',e=>errors.push(e.message));
  await page.goto(`http://127.0.0.1:5192/${route}#${token}`);
  await page.waitForFunction(()=>window.menschenBook&&document.querySelector('.fullscreenCover .coverArtwork')?.naturalWidth>0);
  await page.evaluate(()=>document.fonts.ready);
@@ -33,4 +38,14 @@ const server=http.createServer((req,res)=>{const url=new URL(req.url,'http://loc
  else console.log(`${route}: no account button in existing lesson markup`);
  assert.deepEqual(errors,[]);console.log(`${book} ${level} @${width}: artwork, footer, links, open book PASS`);await page.close();
  }
+ // The same cover with the interface set to English: the attribution must read
+ // "By Hinawi" and lay out left to right, which is the half a bare browser shows.
+ {const page=await browser.newPage({viewport:{width:1280,height:900}});
+ await page.addInitScript(()=>{try{localStorage.setItem('menschen-ui-language','en')}catch{}});
+ await page.goto('http://127.0.0.1:5192/index.html#cover');
+ await page.waitForFunction(()=>window.menschenBook&&document.querySelector('.fullscreenCover .coverArtwork')?.naturalWidth>0);
+ assert.equal(await page.locator('.coverOwner').innerText(),'By\nHinawi');
+ assert.equal(await page.locator('.coverOwner').getAttribute('dir'),'ltr');
+ assert.equal(await page.locator('.coverSmall').innerText(),'By');
+ console.log('en cover attribution PASS');await page.close();}
 }finally{await browser.close();server.close();}})().catch(e=>{console.error(e);server.close();process.exitCode=1;});
