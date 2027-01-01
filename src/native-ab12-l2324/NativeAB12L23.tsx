@@ -520,9 +520,9 @@ export function NativeAB12L23({page}:{page:string}){
   {/* The marker plays tracks 40-43 in sequence, and the offline saver reads one URL per
       [data-audio-src] element, so the three later tracks are named here too. They carry no marker
       class, are hidden and inert: nothing can focus, tap, announce or lay them out. */}
-  <span hidden aria-hidden="true" inert="" data-audio-src={'assets/ab-cd2-track41.mp3'} />
-  <span hidden aria-hidden="true" inert="" data-audio-src={'assets/ab-cd2-track42.mp3'} />
-  <span hidden aria-hidden="true" inert="" data-audio-src={'assets/ab-cd2-track43.mp3'} />
+  <span hidden aria-hidden="true" inert data-audio-src={'assets/ab-cd2-track41.mp3'} />
+  <span hidden aria-hidden="true" inert data-audio-src={'assets/ab-cd2-track42.mp3'} />
+  <span hidden aria-hidden="true" inert data-audio-src={'assets/ab-cd2-track43.mp3'} />
   {text(108,412,16,'a','naBookSerif')}{text(126,412,380,'Am 23. August kann man die Praxis wieder besuchen.','naBookSerif naNw')}
   {text(108,432,16,'b','naBookSerif')}{text(126,432,300,'Luisa schafft es sicher um 15.30 Uhr.','naBookSerif naNw')}
   {text(108,452,16,'c','naBookSerif')}{text(126,452,380,'Der Anrufer wartet noch 10 Minuten vor dem Kino.','naBookSerif naNw')}
