@@ -50,6 +50,12 @@ jobs:
         run: |
           sudo ln -sf "${{ steps.chrome.outputs.chrome-path }}" /usr/bin/google-chrome-stable
           /usr/bin/google-chrome-stable --version
+      # The suites save their screenshots under /downloads, a path this box has
+      # and a runner does not: foundation died with ENOENT while taking its 390
+      # shot, after 320 had already passed. Create it writable so a suite fails
+      # on its assertion, not on the picture it takes afterwards.
+      - name: give the suites their screenshot directory
+        run: sudo mkdir -p /downloads && sudo chmod 777 /downloads
       - name: reader suites
         run: node tests/react/run-all.cjs service-lifecycle asset-integrity foundation
 
@@ -81,5 +87,7 @@ jobs:
       # Red on main on 1 Jan 2027, each with its own baseline. Measured against
       # main 3ea88f15: the first five were already known, the last four were
       # proven identical on the pre-merge tree before being listed here.
+      - name: give the suites their screenshot directory
+        run: sudo mkdir -p /downloads && sudo chmod 777 /downloads
       - name: KNOWN_RED
         run: node tests/react/run-all.cjs fixed-choices legacy-regressions reader-extras custom-tasks exercise-completion exercise-state original-viewer-controls reader-motion premium-covers
