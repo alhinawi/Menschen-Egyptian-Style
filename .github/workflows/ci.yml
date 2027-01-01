@@ -4,7 +4,7 @@
 # automation was the Cloudflare Pages build and two manual desktop workflows, so
 # every merge relied on someone remembering to run the suites by hand.
 #
-# The gates are the suites that pass on main. The four that are still red on
+# The gates are the suites that pass on main. The five that are still red on
 # main run in their own job with continue-on-error: their state stays visible in
 # the run, but a red suite nobody is going to fix today must not teach everyone
 # to ignore a red CI. Remove a suite from that job when it is fixed; a suite
