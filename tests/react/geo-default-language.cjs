@@ -35,6 +35,14 @@ for(const [label,country,loc,wantUi,wantTr] of [
  ['DE + ar browser','DE','ar-EG','de','ar'],
  ['BR + pt browser','BR','pt-BR','en','en'],
 ]){const r=await run(country,null,{probe:true,locale:loc});const ok=r.translation===wantTr&&r.ui===wantUi&&r.stored===null;if(!ok)bad++;console.log(ok?'PASS':'FAIL',label,'interface',wantUi,'translation',wantTr,JSON.stringify(r))}
+// The reader picked the Arabic interface on a non-Arabic phone in a non-Arabic country, and never
+// saved a translation language: the card must be Arabic. This is the case the QA found: an English
+// phone, interface switched to Arabic, card said "who" for "Wer".
+for(const [label,country,loc] of [
+ ['saved ar interface, US','US','en-US'],
+ ['saved ar interface, DE','DE','en-US'],
+ ['saved ar interface, no lookup',null,'en-US'],
+]){const r=await run(country,'ar',{probe:true,locale:loc});const ok=r.translation==='ar'&&r.ui==='ar';if(!ok)bad++;console.log(ok?'PASS':'FAIL',label,'translation ar',JSON.stringify(r))}
 // No country answer: the interface still follows the browser (en-US here), the translation does not.
 const offline=[['default',null,'ar'],['saved en','en','en'],['saved de','de','de']];
 for(const[label,translation,want]of offline){const r=await run(null,null,{translation,probe:true});const ok=r.translation===want&&r.ui==='en';if(!ok)bad++;console.log(ok?'PASS':'FAIL','no lookup',label,JSON.stringify(r))}
