@@ -38,3 +38,29 @@ export async function loadTranscript(src:string):Promise<AudioTranscript|undefin
 }
 
 export type {AudioTranscript,TranscriptLine} from './types';
+
+// The book a recording belongs to, read from its own file name: the level is
+// printed in the asset path ("assets/ab-a12-cd2-track02.mp3" -> ab-a12), and
+// the bare A1.1 naming ("assets/kb-cd1-track02.mp3") carries no level.
+export function transcriptBookOf(src:string):string|undefined{
+  const key=transcriptKey(src);
+  const named=key.match(/(?:^|\/)(kb|ab)-([a-z0-9]+)-(?:cd\d+-track|pista)\d+\.(?:mp3|wav|ogg)$/i);
+  if(named)return `${named[1].toLowerCase()}-${named[2].toLowerCase()}`;
+  const bare=key.match(/(?:^|\/)(kb|ab)-(?:cd\d+-track|pista)\d+\.(?:mp3|wav|ogg)$/i);
+  if(bare)return `${bare[1].toLowerCase()}-a11`;
+  return undefined;
+}
+
+// One book's records, without pulling the whole 1MB index: a sentence tap knows
+// which recording the page plays, so it only needs that recording's book.
+const booksLoaded=new Set<string>();
+export async function loadTranscriptBook(book:string):Promise<boolean>{
+  if(!book||booksLoaded.has(book))return true;
+  const load=books[`./${book}.json`];
+  if(!load)return false;
+  booksLoaded.add(book);
+  const data=await load().catch(()=>undefined);
+  if(!data)return false;
+  for(const[src,transcript]of Object.entries(data))loaded.set(transcriptKey(src),transcript);
+  return true;
+}
