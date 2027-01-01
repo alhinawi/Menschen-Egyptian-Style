@@ -12,6 +12,12 @@
 name: CI
 on:
   pull_request:
+  # Until 1 Jan 2027 this workflow only ran on pull requests and on a manual
+  # dispatch, so a merge into main produced no run at all: "green on main" could
+  # only ever mean a run of the PR that was merged, not of what main now holds.
+  # A broken main then stayed broken until the next PR opened.
+  push:
+    branches: [main]
   workflow_dispatch:
 concurrency:
   group: ci-${{ github.ref }}
