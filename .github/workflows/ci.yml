@@ -87,7 +87,98 @@ jobs:
       # Red on main on 1 Jan 2027, each with its own baseline. Measured against
       # main 3ea88f15: the first five were already known, the last four were
       # proven identical on the pre-merge tree before being listed here.
+      # fixed-choices and legacy-regressions left this list on 1 Jan 2027: the
+      # first run that executed them one at a time showed both passing (113
+      # pages / 875 fields, and every l10-12 l21-24 and circle check).
+      # reader-extras fails on a timeout, not an assertion: .rateRow .rateDot
+      # never appears on the page it opens. If that repeats, the element may be
+      # gone from the product rather than the test being slow.
       - name: give the suites their screenshot directory
         run: sudo mkdir -p /downloads && sudo chmod 777 /downloads
-      - name: KNOWN_RED
-        run: node tests/react/run-all.cjs fixed-choices legacy-regressions reader-extras custom-tasks exercise-completion exercise-state original-viewer-controls reader-motion premium-covers
+      # One step per suite. run-all stops at the first failure, so the single
+      # command this replaces reported "nine suites" after running three and
+      # said nothing at all about the other six. continue-on-error keeps the job
+      # non-gating while every suite's own result stays visible.
+      - name: suite reader-extras
+        continue-on-error: true
+        run: |
+          start=$(date +%s)
+          if node tests/react/reader-extras.cjs; then result=pass; else result=fail; fi
+          echo "$result $(( $(date +%s) - start ))" > "/tmp/suite-result-reader-extras"
+          # continue-on-error makes the step's own conclusion read "success"
+          # whatever happens, so a red suite is announced here as an annotation
+          # and in the summary table, or nobody would see it in the run view.
+          [ "$result" = pass ] || echo "::error::known-red suite reader-extras failed"
+      - name: suite custom-tasks
+        continue-on-error: true
+        run: |
+          start=$(date +%s)
+          if node tests/react/custom-tasks.cjs; then result=pass; else result=fail; fi
+          echo "$result $(( $(date +%s) - start ))" > "/tmp/suite-result-custom-tasks"
+          # continue-on-error makes the step's own conclusion read "success"
+          # whatever happens, so a red suite is announced here as an annotation
+          # and in the summary table, or nobody would see it in the run view.
+          [ "$result" = pass ] || echo "::error::known-red suite custom-tasks failed"
+      - name: suite exercise-completion
+        continue-on-error: true
+        run: |
+          start=$(date +%s)
+          if node tests/react/exercise-completion.cjs; then result=pass; else result=fail; fi
+          echo "$result $(( $(date +%s) - start ))" > "/tmp/suite-result-exercise-completion"
+          # continue-on-error makes the step's own conclusion read "success"
+          # whatever happens, so a red suite is announced here as an annotation
+          # and in the summary table, or nobody would see it in the run view.
+          [ "$result" = pass ] || echo "::error::known-red suite exercise-completion failed"
+      - name: suite exercise-state
+        continue-on-error: true
+        run: |
+          start=$(date +%s)
+          if node tests/react/exercise-state.cjs; then result=pass; else result=fail; fi
+          echo "$result $(( $(date +%s) - start ))" > "/tmp/suite-result-exercise-state"
+          # continue-on-error makes the step's own conclusion read "success"
+          # whatever happens, so a red suite is announced here as an annotation
+          # and in the summary table, or nobody would see it in the run view.
+          [ "$result" = pass ] || echo "::error::known-red suite exercise-state failed"
+      - name: suite original-viewer-controls
+        continue-on-error: true
+        run: |
+          start=$(date +%s)
+          if node tests/react/original-viewer-controls.cjs; then result=pass; else result=fail; fi
+          echo "$result $(( $(date +%s) - start ))" > "/tmp/suite-result-original-viewer-controls"
+          # continue-on-error makes the step's own conclusion read "success"
+          # whatever happens, so a red suite is announced here as an annotation
+          # and in the summary table, or nobody would see it in the run view.
+          [ "$result" = pass ] || echo "::error::known-red suite original-viewer-controls failed"
+      - name: suite reader-motion
+        continue-on-error: true
+        run: |
+          start=$(date +%s)
+          if node tests/react/reader-motion.cjs; then result=pass; else result=fail; fi
+          echo "$result $(( $(date +%s) - start ))" > "/tmp/suite-result-reader-motion"
+          # continue-on-error makes the step's own conclusion read "success"
+          # whatever happens, so a red suite is announced here as an annotation
+          # and in the summary table, or nobody would see it in the run view.
+          [ "$result" = pass ] || echo "::error::known-red suite reader-motion failed"
+      - name: suite premium-covers
+        continue-on-error: true
+        run: |
+          start=$(date +%s)
+          if node tests/react/premium-covers.cjs; then result=pass; else result=fail; fi
+          echo "$result $(( $(date +%s) - start ))" > "/tmp/suite-result-premium-covers"
+          # continue-on-error makes the step's own conclusion read "success"
+          # whatever happens, so a red suite is announced here as an annotation
+          # and in the summary table, or nobody would see it in the run view.
+          [ "$result" = pass ] || echo "::error::known-red suite premium-covers failed"
+      - name: known-red summary
+        if: always()
+        run: |
+          {
+            echo '| suite | result | seconds |'
+            echo '|---|---|---|'
+            for f in /tmp/suite-result-*; do
+              [ -e "$f" ] || continue
+              name=$(basename "$f" | sed 's/^suite-result-//')
+              read -r result seconds < "$f"
+              echo "| $name | $result | $seconds |"
+            done
+          } | tee -a "$GITHUB_STEP_SUMMARY"
