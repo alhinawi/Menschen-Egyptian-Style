@@ -38,6 +38,10 @@ export async function applyGeoDefaults() {
   // otherwise English. The interface itself still follows the country.
   const applyTranslationDefault = (countryLang: UiLanguage) => {
     if (hasSavedTranslationLanguage()) return;
+    // The card follows the interface the reader is looking at. A reader whose phone is English
+    // and whose country is not Arabic, who then picks the Arabic interface himself, must not be
+    // handed an English card for every word he taps: an Arabic interface always gets Arabic.
+    if (getUiLanguage() === 'ar') { applyDefaultTranslationLanguage('ar'); return; }
     if (languageForBrowser() === 'ar') { applyDefaultTranslationLanguage('ar'); return; }
     if (TRANSLATION_COVERAGE[countryLang]) { applyDefaultTranslationLanguage(countryLang); return; }
     applyDefaultTranslationLanguage(getUiLanguage() === 'ar' ? 'ar' : 'en');
