@@ -3,7 +3,7 @@ import {automaticArabic,hasCuratedTranslation,recordMissingTranslation} from '..
 import {serviceLifecycle} from './lifecycle';
 import {flushSync} from 'react-dom';
 import {selectionStore} from '../meanings/selectionStore';
-import {recordPronunciationUrl,ttsUrl} from '../tts-audio';
+import {recordPronunciationUrl,ttsUrl,trackAudioUrl} from '../tts-audio';
 import {meaningStore} from '../meanings/meaningStore';
 import {resolveSentence} from '../sentences/resolveSentence';
 import type {MeaningSnapshot} from '../meanings/meaningStore';
@@ -69,8 +69,68 @@ function playFailed(err: any,gen: number){
  }
  browserFallback();
 }
+// ---- A tapped sentence plays the book's own recording, from its own second ----
+// The recording the page's marker plays carries every printed line at a known
+// second (src/audio-transcripts). A sentence card whose text matches one of
+// those lines seeks there instead of playing the 1.1s pronunciation clip.
+// No match keeps the old clip exactly as it was: the import stays dynamic, so a
+// page that never taps a sentence downloads none of it.
+let anchorPage: HTMLElement|null=null;
+let trackSegment: {phrase: string;src: string;start: number;end: number}|null=null;
+let segmentTicket=0;
+const flatLine=(t: string)=>String(t||'').toLowerCase().replace(/[„“”"'’`´«»]/g,' ').replace(/[^a-zäöüß0-9\s]/g,' ').replace(/\s+/g,' ').trim();
+function matchTranscriptLine(lines: any[],want: string){
+ if(!want)return null;
+ const timed=lines.filter((l: any)=>l&&typeof l.start==='number'&&typeof l.end==='number'&&typeof l.de==='string');
+ const exact=timed.find((l: any)=>flatLine(l.de)===want);if(exact)return exact;
+ const contained=timed.filter((l: any)=>{const d=flatLine(l.de);return d&&(d.includes(want)||want.includes(d))&&Math.min(d.length,want.length)>=20});
+ if(contained.length)return contained[0];
+ // Nothing else: an exact line or a line that contains the printed sentence.
+ // A near match is not a match - the wrong second is worse than the old clip,
+ // because the learner has no way to tell the recording started somewhere else.
+ return null;
+}
+async function resolveSentenceTrack(phrase: string,page: HTMLElement|null){
+ const want=flatLine(phrase),ticket=++segmentTicket;
+ if(!want||!page){trackSegment=null;return}
+ const sources: string[]=[];
+ for(const el of page.querySelectorAll<HTMLElement>('[data-audio-src],[data-src]')){
+  const src=el.dataset.audioSrc||el.dataset.src||'';
+  if(src&&!sources.includes(src))sources.push(src);
+ }
+ if(!sources.length){trackSegment=null;if(current)refresh();return}
+ const books=await import('../audio-transcripts');
+ for(const src of sources){
+  const book=books.transcriptBookOf(src);
+  if(book)await books.loadTranscriptBook(book);
+  const transcript=books.transcriptFor(src)||await books.loadTranscript(src);
+  if(!transcript?.lines?.length)continue;
+  const hit=matchTranscriptLine(transcript.lines,want);
+  if(!hit)continue;
+  if(ticket!==segmentTicket)return;
+  trackSegment={phrase:want,src,start:hit.start,end:hit.end};
+  if(current&&flatLine(mode==='sentence'?current.phrase:current.word)===want)refresh();
+  return;
+ }
+ if(ticket!==segmentTicket)return;
+ trackSegment=null;if(current)refresh();
+}
+const sentenceSegment=()=>mode==='sentence'&&trackSegment&&current&&flatLine(current.phrase)===trackSegment.phrase?trackSegment:null;
+// This host answers a Range request with the whole body, so a media element
+// cannot seek until the track is a blob; seekable-audio does that swap on play
+// and holds the second across it. Stopping at the line's end keeps a sentence
+// card to its sentence.
+function playSegment(seg: {src: string;start: number;end: number},gen: number){
+ activeAudio.dataset.segmentEnd=String(seg.end);
+ activeAudio.src=trackAudioUrl(seg.src);
+ void import('../seekable-audio').then(m=>m.requestSeek(activeAudio,seg.start,true)).catch(()=>{});
+ activeAudio.play().catch((e: any)=>playFailed(e,gen));
+}
+activeAudio.addEventListener('timeupdate',()=>{const end=Number(activeAudio.dataset.segmentEnd||0);if(end&&activeAudio.currentTime>=end){delete activeAudio.dataset.segmentEnd;activeAudio.pause()}});
 function play(){activeAudio.pause();ttsStop();const gen=++playGen;
  if(current?.selectionParts){const parts=current.selectionParts;if(parts.every((p: any)=>p.audio?.length)){audioQueue=parts.flatMap((p: any)=>p.audio||[]);queueAt=0;activeAudio.src=audioQueue[0];activeAudio.play().catch((e: any)=>playFailed(e,gen));return}if(speak(parts.map((p: any)=>p.text).join(' ')))return;audioQueue=parts.flatMap((p: any)=>p.audio||[]);if(!audioQueue.length)return;queueAt=0;activeAudio.src=audioQueue[0];activeAudio.play().catch((e: any)=>playFailed(e,gen));return}
+ const seg=sentenceSegment();
+ if(seg){audioQueue=[];queueAt=0;playSegment(seg,gen);return}
  if(!audioPath){speakCurrent();return}
  audioQueue=[audioPath];queueAt=0;activeAudio.src=audioQueue[0];activeAudio.play().catch((e: any)=>playFailed(e,gen))}
 let translationVersion=0;
@@ -78,7 +138,7 @@ function refresh(autoplay=false){
  const version=++translationVersion;const missing:{text:string;index:number}[]=[];
  let view: Partial<MeaningSnapshot>;
  if(current?.selectionParts){const parts=current.selectionParts;audioPath=parts.flatMap((p: any)=>p.audio||[])[0];view={mode:'sentence',german:parts.map((p: any)=>p.text).join('\n\n'),arabic:parts.map((p:any,index:number)=>{if(hasCuratedTranslation(p.arabic))return p.arabic;missing.push({text:p.text,index});return '…'}).join('\n\n'),wordDisabled:true,sentenceDisabled:true,audioDisabled:!audioPath&&!ttsAvailable(),voice:audioPath?'recording':(ttsAvailable()?'device':'none'),pendingHidden:parts.every((p: any)=>p.audio?.length)||ttsAvailable(),pending:'بعض أجزاء التحديد مفيهاش تسجيل. هنشغّل الأجزاء المتاحة.'};}
- else{const text=mode==='sentence'?current.phrase:current.word;const translated=mode==='sentence'?(phraseFor(text)??lookupWord(text)):lookupWord(text);const record=records.find((r: any)=>r.type===mode&&norm(r.text)===norm(text))||(mode==='sentence'?records.find((r: any)=>r.type==='word'&&norm(r.text)===norm(text)):undefined);audioPath=recordPronunciationUrl(record);if(!hasCuratedTranslation(translated))missing.push({text,index:0});view={german:text,arabic:hasCuratedTranslation(translated)?translated:'…',sentenceDisabled:!current.phrase,wordDisabled:!current.word,mode,audioDisabled:!audioPath&&!ttsAvailable(),voice:audioPath?'recording':(ttsAvailable()?'device':'none'),pendingHidden:!!audioPath||ttsAvailable(),pending:mode==='sentence'?'مفيش نطق للجملة دي. التسجيلات الأصلية شغّالة جوّه التمارين.':'مفيش نطق للكلمة دي. تقدر تختار الجملة لو ليها نطق.'};}
+ else{const seg=sentenceSegment();const text=mode==='sentence'?current.phrase:current.word;const translated=mode==='sentence'?(phraseFor(text)??lookupWord(text)):lookupWord(text);const record=records.find((r: any)=>r.type===mode&&norm(r.text)===norm(text))||(mode==='sentence'?records.find((r: any)=>r.type==='word'&&norm(r.text)===norm(text)):undefined);audioPath=recordPronunciationUrl(record);if(!hasCuratedTranslation(translated))missing.push({text,index:0});view={german:text,arabic:hasCuratedTranslation(translated)?translated:'…',sentenceDisabled:!current.phrase,wordDisabled:!current.word,mode,audioDisabled:!seg&&!audioPath&&!ttsAvailable(),voice:seg?'recording':(audioPath?'recording':(ttsAvailable()?'device':'none')),pendingHidden:!!seg||!!audioPath||ttsAvailable(),pending:mode==='sentence'?'مفيش نطق للجملة دي. التسجيلات الأصلية شغّالة جوّه التمارين.':'مفيش نطق للكلمة دي. تقدر تختار الجملة لو ليها نطق.'};}
  if(getTranslationLanguage()!=='ar'){missing.length=0;view.arabic='';}
  view.machine=missing.length>0;view.machineState=missing.length?'loading':'idle';
  flushSync(()=>meaningStore.update(view));if(autoplay)play();
@@ -108,9 +168,20 @@ const repairFragment=(text: string, word: HTMLElement|null|undefined)=>{
  if(/-$/.test(pw)&&/[A-Za-zÄÖÜäöüß]$/.test(pw.slice(0,-1))){toks[0]=pw.slice(0,-1)+toks[0];return toks.join(' ')}
  return text};
 function fullPhrase0(word: HTMLElement|null|undefined,fallback: string){try{if(!word)return fallback;const res=resolveSentence(word);const r=res?.sentence;if(!r)return fallback;const n=r.split(/\s+/).length;const suspect=!res.cell&&(!!res.twin||(!/[.!?…]["“”)]*$/.test(r)&&n>6)||n>45||/\b(\S+) \1\b/.test(r)||(!/[.!?…]["“”)]*$/.test(r)&&/\s(Ich|Du|Er|Sie|Wir|Ihr|Der|Die|Das|Und|Wo|Was|Wer|Wann|Wie)(\s|$)/.test(r)));if(!suspect)return r;const ln=res?.line;const lnBad=!!ln&&(/\b(\S+) \1\b/.test(ln)||(!/[.!?…]["“”)]*$/.test(ln)&&ln.split(/\s+/).length>6));return ln&&!lnBad&&ln.length>=word.textContent!.trim().length?ln:fallback}catch{return fallback}}
-function open(word: string|undefined, phrase: string, wanted: 'word'|'sentence'){activeAudio.pause();ttsStop();current={word:(word||'').replace(/^[.,:;!?…]+|[.,:;!?…]+$/g,''),phrase};mode=wanted;refresh();if(!dialog.open){dialog.showModal();dialog.focus()}play()}
+function open(word: string|undefined, phrase: string, wanted: 'word'|'sentence',anchor?: Element|null){
+ activeAudio.pause();ttsStop();
+ anchorPage=(anchor?.closest?.('.page') as HTMLElement|null)??null;trackSegment=null;segmentTicket++;
+ current={word:(word||'').replace(/^[.,:;!?…]+|[.,:;!?…]+$/g,''),phrase};mode=wanted;refresh();
+ if(!dialog.open){dialog.showModal();dialog.focus()}
+ if(mode!=='sentence'){play();return}
+ // One sound, after the transcript answers: the card is open at once, and the
+ // learner hears the sentence's own second instead of a clip that starts over.
+ // A press on Listen in the meantime bumps playGen and takes over.
+ const gen=playGen;
+ void resolveSentenceTrack(phrase,anchorPage).then(()=>{if(playGen!==gen||!dialog.open||!current)return;if(flatLine(current.phrase)!==flatLine(phrase))return;play()});
+}
 window.openBookMeaning=open;
-meaningStore.connect({retryTranslation(){refresh()},word(){mode='word';refresh(true)},sentence(){mode='sentence';refresh(true)},play,pause:()=>{activeAudio.pause();ttsStop()}});
+meaningStore.connect({retryTranslation(){refresh()},word(){mode='word';refresh(true)},sentence(){mode='sentence';refresh(true);void resolveSentenceTrack(current?.phrase||'',anchorPage).then(()=>{if(mode==='sentence'&&dialog.open)refresh()})},play,pause:()=>{activeAudio.pause();ttsStop()}});
 window.initMeanings=()=>{
 const selector='.abBody p,.abBody h1,.abBody h2,.abBody h3,.abBody td,.abBody th,.abBody .wordbank,.page h1,.page h2,.page .instruction,.page .assign>span,.page .dialog,.page .person span,.page .bookDialogue span,.page .gapdialog p,.page .bookLines,.page .speakerTable td:first-child,.page .grammar td,.page .communicationTable td,.page .feelings,.page .communication,.batch p,.batch .profile label,.batch .treePerson span,.batch .opinion label>span,.batch .choiceRows label>span,.batch .corrections span,.batch .nameRiddle span,.batch .grammarNote';
 const escape=(s: string)=>s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
@@ -197,8 +268,8 @@ const stage=document.querySelector<HTMLElement>('#pageStage')!;
 const openFromTarget=(word: Element|null, sentence: Element|null)=>{
  const w=word as HTMLElement|null, sn=sentence as HTMLElement|null;
  if(!w&&!sn)return;
- if(tapMode==='sentence'||!w)open(w?.dataset.word,fullPhrase(w,sn?.dataset.phrase||w?.dataset.phrase||''),'sentence');
- else open(resolveHyphen(w),fullPhrase(w,sn?.dataset.phrase||w.dataset.phrase||''),'word');
+ if(tapMode==='sentence'||!w)open(w?.dataset.word,fullPhrase(w,sn?.dataset.phrase||w?.dataset.phrase||''),'sentence',w||sn);
+ else open(resolveHyphen(w),fullPhrase(w,sn?.dataset.phrase||w.dataset.phrase||''),'word',w||sn);
 };
 stage.addEventListener('click',(e: any)=>{if(holdConsumed||movedSincePress(e))return;const word=e.target.closest('.tapWord'),sentence=e.target.closest('.tapSentence');if(!word&&!sentence)return;e.stopPropagation();openFromTarget(word,sentence)});
 stage.addEventListener('keydown',(e: any)=>{if(e.key!=='Enter'&&e.key!==' ')return;const t=e.target instanceof Element?e.target:null;if(!t)return;const word=t.closest('.tapWord'),sentence=t.closest('.tapSentence');if(!word&&!sentence)return;e.preventDefault();e.stopPropagation();openFromTarget(word,sentence)});for(const span of document.querySelectorAll<HTMLElement>('.tapWord,.tapSentence'))for(const type of ['mousedown','touchstart'])span.addEventListener(type,(e: any)=>e.stopPropagation());
