@@ -4,12 +4,11 @@
 # automation was the Cloudflare Pages build and two manual desktop workflows, so
 # every merge relied on someone remembering to run the suites by hand.
 #
-# The gates are the suites that pass on main. The nine that were already red on
-# main before this workflow existed are listed in KNOWN_RED and run in their own
-# job with continue-on-error: their state stays visible in the run, but a red
-# suite nobody is going to fix today must not teach everyone to ignore a red CI.
-# Remove a suite from KNOWN_RED when it is fixed; a suite that goes red there is
-# still visible in the log of the known-red job.
+# The gates are the suites that pass on main. The five that are still red on
+# main run in their own job with continue-on-error: their state stays visible in
+# the run, but a red suite nobody is going to fix today must not teach everyone
+# to ignore a red CI. Remove a suite from that job when it is fixed; a suite
+# that goes red there is still visible in the log of the known-red job.
 name: CI
 on:
   pull_request:
@@ -58,6 +57,15 @@ jobs:
         run: sudo mkdir -p /downloads && sudo chmod 777 /downloads
       - name: reader suites
         run: node tests/react/run-all.cjs service-lifecycle asset-integrity foundation
+      # premium-covers and exercise-state left the known-red job on 1 Jan 2027:
+      # main run 53161297167 (workflow_dispatch on 31c5d820) passed both, after
+      # the ui-language seeding fix and the select-option-by-value fix landed.
+      # They are gates now, and they run here because both drive the built app
+      # in Chrome and save screenshots under /downloads, which exist by now.
+      - name: suite premium-covers
+        run: node tests/react/premium-covers.cjs
+      - name: suite exercise-state
+        run: node tests/react/exercise-state.cjs
 
   known-red:
     name: known-red suites (not a gate)
@@ -129,16 +137,6 @@ jobs:
           # whatever happens, so a red suite is announced here as an annotation
           # and in the summary table, or nobody would see it in the run view.
           [ "$result" = pass ] || echo "::error::known-red suite exercise-completion failed"
-      - name: suite exercise-state
-        continue-on-error: true
-        run: |
-          start=$(date +%s)
-          if node tests/react/exercise-state.cjs; then result=pass; else result=fail; fi
-          echo "$result $(( $(date +%s) - start ))" > "/tmp/suite-result-exercise-state"
-          # continue-on-error makes the step's own conclusion read "success"
-          # whatever happens, so a red suite is announced here as an annotation
-          # and in the summary table, or nobody would see it in the run view.
-          [ "$result" = pass ] || echo "::error::known-red suite exercise-state failed"
       - name: suite original-viewer-controls
         continue-on-error: true
         run: |
@@ -159,16 +157,6 @@ jobs:
           # whatever happens, so a red suite is announced here as an annotation
           # and in the summary table, or nobody would see it in the run view.
           [ "$result" = pass ] || echo "::error::known-red suite reader-motion failed"
-      - name: suite premium-covers
-        continue-on-error: true
-        run: |
-          start=$(date +%s)
-          if node tests/react/premium-covers.cjs; then result=pass; else result=fail; fi
-          echo "$result $(( $(date +%s) - start ))" > "/tmp/suite-result-premium-covers"
-          # continue-on-error makes the step's own conclusion read "success"
-          # whatever happens, so a red suite is announced here as an annotation
-          # and in the summary table, or nobody would see it in the run view.
-          [ "$result" = pass ] || echo "::error::known-red suite premium-covers failed"
       - name: known-red summary
         if: always()
         run: |
