@@ -24,7 +24,7 @@ const scan=p.locator('.hybridScan[data-scan-book='+JSON.stringify(meta.book)+'][
   const loc=scan.locator('[data-field-id='+JSON.stringify(f.id)+']');
   if(f.kind==='radio'){if(f.answer.split('|').includes('true'))radios[f.name||f.id]=f.id}
   else if(f.kind==='checkbox'){await loc.evaluate((e,want)=>{if(e.checked!==want)e.click()},f.answer.split('|').includes('true'))}
-  else if(await loc.evaluate(e=>e.tagName==='SELECT'))await loc.selectOption(assign[f.id]||f.answer.split('|')[0]);
+  else if(await loc.evaluate(e=>e.tagName==='SELECT')){const want=assign[f.id]||f.answer.split('|')[0];const hit=await loc.evaluate((e,w)=>{const os=[...e.options];const m=os.find(o=>o.value===w)||os.find(o=>o.value.toLowerCase()===String(w).toLowerCase())||os.find(o=>o.textContent.trim().toLowerCase()===String(w).trim().toLowerCase());return m?m.value:null;},want);assert.notEqual(hit,null,`${file} ${book}:${pg} ${f.id}: no option matches "${want}" (options: ${await loc.evaluate(e=>[...e.options].map(o=>o.value).join(', '))})`);await loc.selectOption(hit);}
   else await loc.fill(assign[f.id]||f.answer.split('|')[0]);
  }
  for(const id of Object.values(radios))await scan.locator('[data-field-id='+JSON.stringify(id)+']').evaluate(e=>e.click());
