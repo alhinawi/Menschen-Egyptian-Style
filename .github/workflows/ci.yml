@@ -105,42 +105,70 @@ jobs:
           start=$(date +%s)
           if node tests/react/reader-extras.cjs; then result=pass; else result=fail; fi
           echo "$result $(( $(date +%s) - start ))" > "/tmp/suite-result-reader-extras"
+          # continue-on-error makes the step's own conclusion read "success"
+          # whatever happens, so a red suite is announced here as an annotation
+          # and in the summary table, or nobody would see it in the run view.
+          [ "$result" = pass ] || echo "::error::known-red suite reader-extras failed"
       - name: suite custom-tasks
         continue-on-error: true
         run: |
           start=$(date +%s)
           if node tests/react/custom-tasks.cjs; then result=pass; else result=fail; fi
           echo "$result $(( $(date +%s) - start ))" > "/tmp/suite-result-custom-tasks"
+          # continue-on-error makes the step's own conclusion read "success"
+          # whatever happens, so a red suite is announced here as an annotation
+          # and in the summary table, or nobody would see it in the run view.
+          [ "$result" = pass ] || echo "::error::known-red suite custom-tasks failed"
       - name: suite exercise-completion
         continue-on-error: true
         run: |
           start=$(date +%s)
           if node tests/react/exercise-completion.cjs; then result=pass; else result=fail; fi
           echo "$result $(( $(date +%s) - start ))" > "/tmp/suite-result-exercise-completion"
+          # continue-on-error makes the step's own conclusion read "success"
+          # whatever happens, so a red suite is announced here as an annotation
+          # and in the summary table, or nobody would see it in the run view.
+          [ "$result" = pass ] || echo "::error::known-red suite exercise-completion failed"
       - name: suite exercise-state
         continue-on-error: true
         run: |
           start=$(date +%s)
           if node tests/react/exercise-state.cjs; then result=pass; else result=fail; fi
           echo "$result $(( $(date +%s) - start ))" > "/tmp/suite-result-exercise-state"
+          # continue-on-error makes the step's own conclusion read "success"
+          # whatever happens, so a red suite is announced here as an annotation
+          # and in the summary table, or nobody would see it in the run view.
+          [ "$result" = pass ] || echo "::error::known-red suite exercise-state failed"
       - name: suite original-viewer-controls
         continue-on-error: true
         run: |
           start=$(date +%s)
           if node tests/react/original-viewer-controls.cjs; then result=pass; else result=fail; fi
           echo "$result $(( $(date +%s) - start ))" > "/tmp/suite-result-original-viewer-controls"
+          # continue-on-error makes the step's own conclusion read "success"
+          # whatever happens, so a red suite is announced here as an annotation
+          # and in the summary table, or nobody would see it in the run view.
+          [ "$result" = pass ] || echo "::error::known-red suite original-viewer-controls failed"
       - name: suite reader-motion
         continue-on-error: true
         run: |
           start=$(date +%s)
           if node tests/react/reader-motion.cjs; then result=pass; else result=fail; fi
           echo "$result $(( $(date +%s) - start ))" > "/tmp/suite-result-reader-motion"
+          # continue-on-error makes the step's own conclusion read "success"
+          # whatever happens, so a red suite is announced here as an annotation
+          # and in the summary table, or nobody would see it in the run view.
+          [ "$result" = pass ] || echo "::error::known-red suite reader-motion failed"
       - name: suite premium-covers
         continue-on-error: true
         run: |
           start=$(date +%s)
           if node tests/react/premium-covers.cjs; then result=pass; else result=fail; fi
           echo "$result $(( $(date +%s) - start ))" > "/tmp/suite-result-premium-covers"
+          # continue-on-error makes the step's own conclusion read "success"
+          # whatever happens, so a red suite is announced here as an annotation
+          # and in the summary table, or nobody would see it in the run view.
+          [ "$result" = pass ] || echo "::error::known-red suite premium-covers failed"
       - name: known-red summary
         if: always()
         run: |
