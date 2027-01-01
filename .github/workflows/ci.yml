@@ -1,0 +1,67 @@
+# Tests on every pull request.
+#
+# Until 1 Jan 2027 Menschen had no workflow that ran the tests on a PR: the only
+# automation was the Cloudflare Pages build and two manual desktop workflows, so
+# every merge relied on someone remembering to run the suites by hand.
+#
+# The gates are the suites that pass on main. The nine that were already red on
+# main before this workflow existed are listed in KNOWN_RED and run in their own
+# job with continue-on-error: their state stays visible in the run, but a red
+# suite nobody is going to fix today must not teach everyone to ignore a red CI.
+# Remove a suite from KNOWN_RED when it is fixed; a suite that goes red there is
+# still visible in the log of the known-red job.
+name: CI
+on:
+  pull_request:
+  workflow_dispatch:
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  checks:
+    name: typecheck, content and the reader suites
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      # The build comes first because src/generated/cf-audio-manifest.json is
+      # produced by the build and is not in git: a typecheck that runs before it
+      # fails on src/tts-audio.ts with TS2307 for a file nothing has written yet.
+      - name: build
+        run: npm run build
+      - name: typecheck
+        run: npm run typecheck
+      - name: content and asset checks
+        run: npm test
+      # The suites launch the system Chrome at this path; a runner ships it as
+      # google-chrome, so point the name they expect at it.
+      - name: point the suites at the runner's Chrome
+        run: sudo ln -sf "$(command -v google-chrome)" /usr/bin/google-chrome-stable
+      - name: reader suites
+        run: node tests/react/run-all.cjs service-lifecycle asset-integrity foundation
+
+  known-red:
+    name: known-red suites (not a gate)
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - name: point the suites at the runner's Chrome
+        run: sudo ln -sf "$(command -v google-chrome)" /usr/bin/google-chrome-stable
+      # Red on main on 1 Jan 2027, each with its own baseline. Measured against
+      # main 3ea88f15: the first five were already known, the last four were
+      # proven identical on the pre-merge tree before being listed here.
+      - name: KNOWN_RED
+        run: node tests/react/run-all.cjs fixed-choices legacy-regressions reader-extras custom-tasks exercise-completion exercise-state original-viewer-controls reader-motion premium-covers
