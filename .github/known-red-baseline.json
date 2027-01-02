@@ -1,0 +1,5 @@
+{
+  "note": "Suites the known-red job runs. The summary step prints the failed count and names, and raises an error annotation when the count grows past this baseline. Lower the number when a suite is fixed; raise it only with a reason in the commit.",
+  "count": 5,
+  "suites": ["reader-extras", "custom-tasks", "exercise-completion", "original-viewer-controls", "reader-motion"]
+}
