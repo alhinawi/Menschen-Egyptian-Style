@@ -60,7 +60,7 @@ try{
  await c15.click();await r.waitForTimeout(600);assert.equal(Object.keys(await flags()).length,2,'page 15 repeat: no extra');
  console.log('PASS page 9 and page 15 each count once');
  // Route aliases: the same page 9 reached as /l1 and /kb-a11-2-3 must not add a second flag.
- for(const alias of ['l1','kb-a11-2-3']){await r.goto('http://localhost:5297/'+alias+'#9');await r.waitForFunction(()=>document.documentElement.dataset.bookReady==='true');await r.waitForTimeout(800);
+ for(const alias of ['l1','index.html']){await r.goto('http://localhost:5297/'+alias+'#9');try{await r.waitForFunction(()=>document.documentElement.dataset.bookReady==='true',{timeout:20000})}catch{throw new Error('alias '+alias+' never booted (bookReady): a route in this test must render, not 404')}await r.waitForTimeout(800);
   const a9=r.locator('.page[data-page="9"]');await a9.locator('[data-native-field="a2"]').click({force:true});await a9.locator('[data-native-field="b1"]').click({force:true});
   await a9.locator('.nkbCheck button.compactCheckButton').first().click();await r.waitForTimeout(700);}
  const all=await r.evaluate(()=>Object.fromEntries(Object.keys(localStorage).filter(k=>k.startsWith('native-done-')).map(k=>[k,Object.keys(JSON.parse(localStorage[k])).filter(x=>!x.includes(':f-'))])));

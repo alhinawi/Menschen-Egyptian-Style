@@ -182,3 +182,18 @@ jobs:
               echo "| $name | $result | $seconds |"
             done
           } | tee -a "$GITHUB_STEP_SUMMARY"
+          # A green job with five red suites inside it is a gate lying to whoever reads
+          # the checks list. One line, always printed, names the failures; the baseline
+          # file makes a new failure visible instead of being absorbed into "still red".
+          failed=$(for f in /tmp/suite-result-*; do
+            [ -e "$f" ] || continue
+            read -r result _ < "$f"
+            [ "$result" = pass ] || basename "$f" | sed 's/^suite-result-//'
+          done | sort | paste -sd, -)
+          count=$(printf '%s' "$failed" | tr ',' '\n' | grep -c . || true)
+          baseline=$(node -e "try{process.stdout.write(String(require('./.github/known-red-baseline.json').count))}catch{process.stdout.write('0')}")
+          line="known-red: ${count} failed${failed:+ (${failed//,/ · })} · baseline ${baseline}"
+          echo "$line" | tee -a "$GITHUB_STEP_SUMMARY"
+          if [ "$count" -gt "$baseline" ]; then
+            echo "::error::$line — grew by $((count - baseline)); a suite that was green is red"
+          fi

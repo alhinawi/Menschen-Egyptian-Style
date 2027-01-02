@@ -70,7 +70,10 @@ const out=process.env.VIEWER_SCREENSHOTS;
   const entry=await p.locator('a[href*="original-viewer"]').first().getAttribute('href');assert(entry);
   await p.locator('a[href*="original-viewer"]').first().evaluate(a=>a.click());await ready();
   await p.locator('#plus').tap();await zoom('125%');await p.locator('#next').tap();await ready();
-  await p.getByRole('button',{name:'Schließen',exact:true}).tap();await p.waitForFunction(()=>!document.querySelector('.originalViewer')&&document.documentElement.dataset.bookReady==='true');
+  // The viewer ships both labels; only the one for the current interface is visible
+  // (Arabic shell shows "Close", German shows "Schließen"). Tapping the hidden one
+  // waits 30s for an element the user cannot reach, which is not what this test means.
+  await p.getByRole('button',{name:/^(Schließen|Close)$/}).filter({visible:true}).first().tap();await p.waitForFunction(()=>!document.querySelector('.originalViewer')&&document.documentElement.dataset.bookReady==='true');
   if(out&&!before)await p.screenshot({path:path.join(out,'after-12-close-390.png')});
  }
  for(const width of [320,430,1280]){await p.setViewportSize({width,height:844});await p.goto('http://127.0.0.1:5193/original-viewer.html?page=17');await ready();assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));await p.locator('#plus').tap();await zoom('125%');await p.locator('#fit').tap();await zoom('100%');}
