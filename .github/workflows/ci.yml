@@ -72,6 +72,12 @@ jobs:
         run: node tests/react/premium-covers.cjs
       - name: suite exercise-state
         run: node tests/react/exercise-state.cjs
+      # fixed-choices left the known-red job on 1 Jan 2027 and never entered this
+      # one, so the suite that guards the book word banks ran nowhere at all. It
+      # is a gate here: it fails on a rule id that resolves to no field on the
+      # page, and on a rule page that renders zero fields.
+      - name: suite fixed-choices
+        run: node tests/react/fixed-choices.cjs
 
   known-red:
     name: known-red suites (not a gate)
