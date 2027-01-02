@@ -26,7 +26,7 @@ const server=http.createServer((q,r)=>{try{const f=path.join(root,'dist',q.url.s
 (async()=>{
  await new Promise(r=>server.listen(5196,'127.0.0.1',r));
  const b=await chromium.launch({executablePath:process.env.CHROME_BIN||'/usr/bin/google-chrome-stable',args:['--no-sandbox']});
- const seen=new Set(),unknown=[],counted={},notCovered=[];
+ const seen=new Set(),unknown=[],counted={},notCovered=[],deadIds=[],fieldCount={};
  let count=0;
  try{
   const page=await b.newPage();
@@ -49,6 +49,7 @@ const server=http.createServer((q,r)=>{try{const f=path.join(root,'dist',q.url.s
     if(!rs)continue;
     seen.add(key);
     const holder=page.locator('.page[data-page="'+p.pg+'"]');
+    fieldCount[key]=await holder.locator('[data-native-field],[data-field-id]').count();
     if(NOT_COVERED[key]){notCovered.push(key);const present=await holder.locator('[data-native-field]').evaluateAll(es=>es.map(e=>e.getAttribute('data-native-field')));
      const nowPresent=rs.flatMap(r=>r.ids||[]).filter(i=>present.includes(i));
      assert.deepEqual(nowPresent,[],key+': listed NOT_COVERED but these ids now exist: '+nowPresent.join(', '));
@@ -58,6 +59,10 @@ const server=http.createServer((q,r)=>{try{const f=path.join(root,'dist',q.url.s
      const ids=rule.ids||(rule.prefix?await holder.locator('[data-native-field^="'+rule.prefix+'"]').evaluateAll(es=>es.map(e=>e.getAttribute('data-native-field'))):[]);
      for(const id of ids){
       const el=holder.locator('[data-native-field="'+id+'"],[data-field-id="'+id+'"]');
+      // A rule id with no field on the page that renders today is a dead rule: the
+      // student never sees the bank. Collect them all and fail once at the end, so a
+      // run reports the count instead of dying on the first one and hiding the rest.
+      if(await el.count()===0){deadIds.push(key+' '+id);continue}
       assert.equal(await el.count(),1,key+' '+id+' resolves once');
       assert.equal(await el.evaluate(e=>e.tagName),'SELECT',key+' '+id+' is a select');
       const bank=await el.locator('option').evaluateAll(os=>os.map(o=>o.value));
@@ -83,5 +88,15 @@ const server=http.createServer((q,r)=>{try{const f=path.join(root,'dist',q.url.s
  const allKeys=Object.keys(rules);
  const never=allKeys.filter(k=>!seen.has(k));
  assert.deepEqual(never,[],'rule pages that no route renders (the rule can never apply): '+never.join(', '));
+ // The two gates this suite was missing. A dead id means the rule names a field the page
+ // does not draw, so the book's word bank never reaches the student; a rule page that
+ // renders zero fields means the page itself came up empty and every id on it is dead
+ // for a different reason. Both are counted, both fail the run, and the count is printed
+ // whether the run passes or fails.
+ const zeroField=Object.keys(rules).filter(k=>seen.has(k)&&(fieldCount[k]||0)===0);
+ const ruleIdCount=Object.keys(rules).reduce((n,k)=>n+(rules[k]||[]).reduce((m,r)=>m+(r.ids||[]).length,0),0);
+ console.log('fixed choices: '+allKeys.length+' rule pages, '+count+' fields matched, '+ruleIdCount+' rule ids checked, '+deadIds.length+' dead, '+zeroField.length+' rule pages with zero fields');
+ assert.deepEqual(zeroField,[],'rule pages that rendered zero fields ('+zeroField.length+'): '+zeroField.join(', '));
+ assert.deepEqual(deadIds,[],'rule ids with no field on the page that renders today ('+deadIds.length+'): '+deadIds.slice(0,12).join(', ')+(deadIds.length>12?' …':''));
  console.log('PASS fixed choices: '+allKeys.length+' pages, '+count+' fields, every rule page rendered and every bank matched');
 })().catch(e=>{console.error(e);process.exitCode=1});
